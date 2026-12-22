@@ -110,5 +110,30 @@
     "kind": "military",
     "url": "https://classic.bobcat.ws/5th-infantry-chorus.html",
     "note": "Names Boyce Bankson in row three and in the 2002 reunion caption. Concert history applies to the group."
+  },
+  "sanborn-1898": {
+    "title": "Sanborn fire insurance map of Greenville, Dec 1898, sheet 3",
+    "kind": "map",
+    "url": "https://www.loc.gov/item/sanborn06719_003/"
+  },
+  "sanborn-1905": {
+    "title": "Sanborn fire insurance map of Greenville, Aug 1905, sheet 3",
+    "kind": "map",
+    "url": "https://www.loc.gov/item/sanborn06719_004/"
+  },
+  "sanborn-1910": {
+    "title": "Sanborn fire insurance map of Greenville, Nov 1910, sheet 3",
+    "kind": "map",
+    "url": "https://www.loc.gov/item/sanborn06719_005/"
+  },
+  "sanborn-1920": {
+    "title": "Sanborn fire insurance map of Greenville, Mar 1920, sheet 3",
+    "kind": "map",
+    "url": "https://www.loc.gov/item/sanborn06719_006/"
+  },
+  "ohio-health-laws-1892": {
+    "title": "Manual of the Health Laws of the State of Ohio, State Board of Health, in effect Jan 1, 1892, sec. 4",
+    "kind": "book",
+    "url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101610369-bk"
   }
 }

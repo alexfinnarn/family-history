@@ -10,3 +10,6 @@ dist/
 node_modules/
 playwright-report/
 test-results/
+
+# Astro's generated types and cache.
+.astro/

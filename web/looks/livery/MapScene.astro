@@ -1,0 +1,46 @@
+---
+import Scene from '../../components/Scene.astro';
+import { SURVEYS, VIEWS, type Moment, type ViewName } from './sheets';
+
+interface Props {
+  title: string;
+  /** Where the map goes while this is being read. */
+  view: ViewName;
+  moment?: Moment;
+  /** Show a still picture of the map when the moving one can’t run. */
+  still?: boolean;
+}
+const { title, view, moment = VIEWS[view].year, still = moment !== 'today' } = Astro.props;
+const year = VIEWS[view].year;
+const part = view === 'third' ? 'third' : 'square';
+---
+
+<Scene title={title} data-view={view} data-moment={moment}>
+  <slot />
+  {
+    still && (
+      <figure class="still">
+        <img src={`/sheets/${year}-${part}.webp`} alt="" loading="lazy" />
+        <figcaption>
+          <a href={SURVEYS[year].item}>Sanborn map, {SURVEYS[year].month} {year}</a>
+        </figcaption>
+      </figure>
+    )
+  }
+</Scene>
+
+<style>
+  /* The moving map takes over from these pictures when it can run. */
+  .still {
+    margin: 1.5rem 0 0;
+  }
+  .still img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1.5px solid var(--ink);
+  }
+  :global(.has-stage) .still {
+    display: none;
+  }
+</style>

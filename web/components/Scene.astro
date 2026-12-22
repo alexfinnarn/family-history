@@ -1,0 +1,55 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+
+// One passage of a chapter. Any data-* attributes are read by that chapter's stage.
+interface Props extends HTMLAttributes<'section'> {
+  title: string;
+}
+const { title, ...cues } = Astro.props;
+---
+
+<section class="scene" {...cues}>
+  <h2>{title}</h2>
+  <slot />
+</section>
+
+<style>
+  .scene {
+    padding-block: 3rem;
+  }
+  /* A short rule and a centered heading, as the 1914 history opens each sketch. */
+  h2 {
+    margin: 0 0 1.25rem;
+    font-size: 1.4em;
+    line-height: 1.2;
+    text-align: center;
+    text-wrap: balance;
+  }
+  h2::before {
+    content: '';
+    display: block;
+    width: 8rem;
+    margin: 0 auto 1.75rem;
+    border-top: 3px solid;
+  }
+  /* Paragraphs run on with an indent, not a gap, and fill the column where it's wide
+     enough to do that without holes. */
+  .scene :global(p) {
+    margin: 0;
+    text-indent: 1.6em;
+  }
+  @media (min-width: 34rem) {
+    .scene :global(p) {
+      text-align: justify;
+      hyphens: auto;
+      hyphenate-limit-chars: 7 3 3;
+      text-wrap: wrap;
+    }
+  }
+  @media (min-width: 60rem) {
+    :global(.has-stage) .scene {
+      min-height: 88vh;
+      display: flow-root;
+    }
+  }
+</style>

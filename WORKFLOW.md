@@ -55,6 +55,32 @@ python3 build.py
 5. Delete the raw `.ged` file from `private-records/` once extracted.
 6. Run `python3 build.py` to validate links, enforce privacy checks, and rebuild the site.
 
+## The New Chapters
+
+`web/` is an Astro site that reads `dist/archive.json`, so everything it shows has
+passed the archive's link and privacy checks. It needs Node 22.23.4 or newer.
+
+```bash
+npm install
+npm run web:dev     # write and preview at http://localhost:4321
+npm run web:build   # finished pages in dist/web/
+npm run web:check   # type checks
+```
+
+- `web/content/chapters/*.mdx` — one file per chapter: the prose, plus the events,
+  sources, and guesses it relies on. Unknown ids fail the build.
+- `web/looks/<id>/` — what makes one chapter look like its source: its title, and the
+  stage beside the story.
+- `web/looks/livery/sheets.ts` — lines the old fire maps up with today's streets, and names
+  the views a chapter's scenes can move to.
+- `build/fetch_sheets.mjs` — downloads the map crops again if
+  `web/looks/livery/sheet-crops.json` changes.
+- `build/shoot_chapter.mjs` — photographs every passage on desktop and phone.
+
+To make a chapter, follow
+[.claude/skills/family-chapter/SKILL.md](.claude/skills/family-chapter/SKILL.md), from
+reading the source to testing the page. In Claude Code, `/family-chapter` starts it.
+
 ## Local Server & Testing
 
 Serve the site locally over HTTP (needed as the project grows beyond a single file):
@@ -70,7 +96,7 @@ Run all build, privacy, link, and JS syntax checks:
 python3 build/check_repo.py
 ```
 
-Run the Playwright end-to-end smoke tests (requires Node 20+, e.g. `nvm use 20`):
+Run the Playwright end-to-end smoke tests (requires Node 22.23.4+, e.g. `nvm use 22`):
 
 ```bash
 npm install

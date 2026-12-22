@@ -1,0 +1,180 @@
+---
+name: family-chapter
+description: Research, write, design, and test a chapter of the family history in web/ (the Astro site). Use when adding a new chapter, converting a stop from the old story map into a chapter, or reworking an existing chapter's story, look, or sources.
+---
+
+# Making a chapter
+
+A chapter covers a stretch of someone's life through several real documents. The livery
+chapter is the model: twenty-seven years of Theodore Finnarn's life, told with four fire
+maps, a newspaper notice, and a county history. Read it before starting another:
+`web/content/chapters/livery.mdx` and `web/looks/livery/`.
+
+Work through the steps in order. Each ends with something you can point to.
+
+## 1. Read the source itself
+
+Open the scan, not the summary of it. Zoom in until you can read every word.
+
+- Write down what it says, what it leaves out, and what it gets wrong. The gaps often
+  carry the story: the 1897 notice never names Tommy's mother or brother, and the 1914
+  book never names Tommy.
+- Gather what the project already holds on the same people and years:
+  `archive/people.json`, `archive/events.json`, `sources.md`, `research-log.md`,
+  `story.md`, `narrative/stops.json`.
+- Read the ground rules in `README.md` for how each source may be shown. The 1914 book
+  pages can be shown in full. For the 1897 notice, show the words and link to the image.
+
+**Done when** you can list the chapter's facts, each with the source it came from.
+
+## 2. Look for a second source
+
+Look for something from the same place and time that shows what the first one can't:
+fire maps, directories, laws, census pages. Prefer public-domain scans from a library.
+
+- Open anything you mean to rely on. A search result is a lead, not a source.
+- If you looked for something and didn't find it, say so in `research-log.md`, and
+  don't let the chapter imply it. (We found no Ohio law requiring private funerals, so
+  the passage about Tommy doesn't mention one.)
+- Never send living people's details or anything from `private-records/` to a website.
+
+**Done when** new sources are in `archive/sources.json` and `sources.md`, new facts are
+in `archive/events.json`, and `python3 build.py` passes.
+
+## 3. Decide whether it's a chapter
+
+One document is a passage, not a chapter, however moving it is. A chapter needs all of
+these:
+
+- **Something changes** between the start and the end: a place, a job, a family.
+- **At least three different documents**, not three quotes from one.
+- **At least four really different things to look at** beside the story. Marking another
+  line of the same page doesn't count as different.
+- **Five or more passages**, each with something of its own to say.
+
+If it falls short, make it a passage in the chapter it belongs to, or combine it with
+the years before or after. If it belongs nowhere yet, leave it in `research-log.md` with
+what would fill it out. Don't stretch it.
+
+We learned this from Tommy Finnarn's death notice. As its own chapter it was one article
+with a new line highlighted at each scroll. As a passage in his father's chapter, it
+explains the years around it.
+
+**Done when** you can list the passages with a different thing to look at for most of
+them. Show that list to the user before building.
+
+## 4. Sort what we know from what we think
+
+| It is | Write it as | Where it goes |
+|---|---|---|
+| In a record or published notice | Plain fact | `events`, confidence `record` or `published` |
+| In the 1914 book | Plain fact, or "the county history says" | `events`, `family account` |
+| Remembered by the family | "The family says" | `events`, `family memory`, or `guesses` |
+| Worked out by us | "Most likely", "almost certainly", with the reason beside it | `guesses`: the claim and why |
+| Unknown | Say we don't know | The last passage |
+
+A map showing a stable at an address doesn't prove whose it was. Say what the document
+shows, then what we make of it.
+
+## 5. Decide what the reader looks at
+
+Every chapter shares one frame: story on one side, a **stage** beside it holding the
+source. As the reader reaches each passage, the stage shows the part it is about.
+
+Choose the stage by asking what the document is good for:
+
+- **Many versions of one place:** move between them, like the livery's maps.
+- **A journey:** follow the route on a map from the time.
+- **Several papers or photographs:** change from one to the next as the story reaches them.
+- **A single short document:** put it in the story column as an excerpt, like Tommy's
+  notice, and let the stage carry on with something else.
+- **No document yet:** no stage and no special look. Leave the chapter out of `LOOKS` and
+  it becomes a plain page of the book.
+
+Match the mood too. The map holds still while the reader is with Tommy.
+
+## 6. Take the look from the document
+
+The same in every chapter: Libre Caslon Text (chosen by comparing 13 typefaces with the
+1914 page), the page layout, the ledger, and brick / frame / outline for how sure we are.
+
+Different in each: how the title is drawn, the stage, and a color or two from the source.
+The livery's title is a stable as the map draws one.
+
+- **Never fake a document.** No made-up telegrams or imitation forms. If we set a
+  source's words in our own type, say so and link to the original.
+- **No fake aging:** no stains, torn edges, or sepia. The real scans do that.
+- **Keep rules above and below every excerpt**, so readers can see where the source's
+  words stop and ours start.
+- **Mark one phrase per excerpt.** More than that and the marking means nothing.
+- **Excerpts open the full page** when selected, with a visible link saying so.
+
+## 7. Write it
+
+- One idea per passage, 40 to 90 words, present tense, short plain sentences.
+- Title a passage with the document's own words in quotation marks when they're good.
+- Start from what the reader can see beside the text.
+- Don't tell the reader how to feel. The facts will do it.
+- Explain a term where it first appears ("The crossed lines are how these maps mark a
+  stable").
+- End with what we don't know and what a relative could send us. Credit whoever found
+  the source.
+- No exact birth or marriage dates, or other private details, for living people.
+
+## 8. Build it
+
+1. `web/content/chapters/<id>.mdx`: frontmatter (`title`, `years`, `starts`,
+   `description`, `events`, `guesses`, `sources`), then `<Scene title="…" data-…>`
+   passages. Unknown ids fail the build, on purpose.
+2. `web/looks/<id>/Title.astro` and `Stage.astro`. Give the stage the class `stage`.
+   Use `onReading` from `web/scripts/reading.ts` to follow the reader.
+3. Add both to `LOOKS` in `web/pages/chapters/[id].astro`. The stage's script adds
+   `has-stage` to `<html>` once it can run. Until then readers get the story in one
+   column, so give each passage a still picture to fall back on.
+4. Excerpts from the 1914 book: `<PageCrop>`. Boxes are x, y, width, height on a page 1490
+   units wide. A width of about 1020 fills the column and matches our type size.
+
+5. A source we may quote but not show: set its words line for line, as
+   `web/looks/livery/Notice.astro` does.
+
+Only put something in `web/components/` once two chapters use it. Links between
+chapters appear by themselves, in order of `starts`.
+
+## 9. Look at it
+
+```bash
+npm run web:build
+npm run web:preview                        # leave running
+node build/shoot_chapter.mjs <id>          # dist/shots/<id>-*.png
+```
+
+Open both sheets and go through every passage. Ask:
+
+- Scrolling through, does what's beside the story really change? If not, go back to step 3.
+- Is the marked phrase or map view the one this passage talks about?
+- Do highlights sit exactly on their words?
+- Is anything cut off, overlapping, or cramped on the phone?
+- Would a reader mistake our words for the document's, or a guess for a fact?
+
+Then read the text once more against the source, word by word.
+
+## 10. Test it
+
+Add `tests/e2e/<id>.spec.js`; Playwright picks it up by itself. Copy from
+`livery.spec.js`. Cover: the stage follows the story, quoted words match what's on
+file, nothing is cut off on short or narrow screens, facts and guesses are listed, axe
+finds nothing, and the story reads without JavaScript.
+
+```bash
+npm run web:check
+npx playwright test
+python3 build/check_repo.py
+```
+
+## 11. Hand it over
+
+Show the chapter on desktop and phone. Say what is new, which parts are our guesses,
+what we looked for and didn't find, and what only the family can answer. Don't commit
+or publish until asked.
+
+If this chapter taught you something the steps above don't cover, add it here.

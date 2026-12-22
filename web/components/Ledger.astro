@@ -1,0 +1,124 @@
+---
+import { getEntries, getEntry, type CollectionEntry } from 'astro:content';
+import { when } from '../lib/dates';
+import Wall from './Wall.astro';
+
+interface Props {
+  chapter: CollectionEntry<'chapters'>;
+}
+const { events, guesses, sources } = Astro.props.chapter.data;
+
+const wall = (confidence: string): 'brick' | 'frame' | 'open' =>
+  confidence === 'record' || confidence === 'published' ? 'brick' : confidence === 'family account' ? 'frame' : 'open';
+const names = new Intl.ListFormat('en');
+const rows = await Promise.all(
+  (await getEntries(events)).map(async ({ data }) => ({
+    wall: wall(data.confidence),
+    what: data.event,
+    who: names.format((await getEntries(data.people)).map(p => p.data.name)),
+    when: when(data),
+    where: (await getEntry(data.place)).data.name,
+    // Some notes end by explaining a pin on the original story map.
+    note: data.note?.replace(/; the pin marks .*$/, '.'),
+  })),
+);
+const cited = await getEntries(sources);
+---
+
+<section class="ledger" aria-labelledby="how">
+  <h2 id="how">How we know</h2>
+  <p>
+    Fire insurance maps of the time colored each building by what it was made of, so an insurer could see how sturdy
+    it was. We’ve done the same with our facts.
+  </p>
+  <ul class="key">
+    <li><Wall of="brick" />Brick: written in a record or published notice</li>
+    <li><Wall of="frame" />Frame: the family’s own account</li>
+    <li><Wall of="open" />Outline only: memory, or something we worked out</li>
+  </ul>
+  <ul class="facts">
+    {
+      rows.map(row => (
+        <li>
+          <Wall of={row.wall} />
+          <div>
+            <strong>{row.what}</strong>
+            <p>{row.who}. {row.when}. {row.where}.</p>
+            {row.note && <p class="note">{row.note}</p>}
+          </div>
+        </li>
+      ))
+    }
+    {
+      guesses.map(({ claim, why }) => (
+        <li>
+          <Wall of="open" />
+          <div>
+            <strong>{claim}</strong>
+            <p>{why}</p>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+  <h3>Sources</h3>
+  <ul class="sources">
+    {cited.map(({ data }) => <li>{data.url ? <a href={data.url}>{data.title}</a> : data.title}</li>)}
+  </ul>
+</section>
+
+<style>
+  .ledger {
+    padding-block: 3rem 5rem;
+  }
+  h2 {
+    margin: 0 0 1.25rem;
+    font-size: 1.4em;
+    line-height: 1.2;
+    text-align: center;
+    text-wrap: balance;
+  }
+  h2::before {
+    content: '';
+    display: block;
+    width: 8rem;
+    margin: 0 auto 1.75rem;
+    border-top: 3px solid;
+  }
+  h3 {
+    margin: 2.5rem 0 0.5rem;
+    font-size: 1.35rem;
+  }
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .key li,
+  .facts li {
+    display: grid;
+    grid-template-columns: 2.25rem 1fr;
+    gap: 0.9rem;
+  }
+  .key {
+    margin-block: 1.5rem;
+    padding-block: 1rem;
+    border-block: 1.5px solid var(--ink);
+    display: grid;
+    gap: 0.5rem;
+  }
+  .facts {
+    display: grid;
+    gap: 1.4rem;
+  }
+  .facts p {
+    margin: 0.15rem 0 0;
+  }
+  .note {
+    font-style: italic;
+  }
+  .sources {
+    display: grid;
+    gap: 0.4rem;
+  }
+</style>

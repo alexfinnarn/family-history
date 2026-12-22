@@ -35,6 +35,13 @@ genealogy department and shared it with the family in April 2021.
 > but it is thought to be improving and out of danger. Mr. Finnarn and wife
 > have the sympathy of all.
 
+**Manual of the Health Laws of the State of Ohio, State Board of Health, in effect
+Jan 1, 1892** · `ohio-health-laws-1892`
+[National Library of Medicine](https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101610369-bk)
+Section 4 lists scarlet fever with cholera, yellow fever, smallpox, diphtheria,
+typhus, and typhoid as diseases that had to be reported to the state board.
+Nothing in it requires a private funeral.
+
 **Family email, "Little Tommy Finnarn — Grandpa Ora's brother," April 2021**
 Between Holly and Theodore; the thread is in Alex's Gmail, not copied here. It
 says Theodore's grandfather was Ora "Orrie" Finnarn, that Ora had a brother
@@ -77,6 +84,16 @@ County, OH.
 [Ancestry index](https://search.ancestry.com/cgi-bin/sse.dll?db=ohobit&h=1384586)
 (APID `1,1671::1384586`). Rutherford B. Hayes Presidential Center index; born
 Aug 7, 1918, died Feb 8, 2003, Dayton, OH.
+
+**Sanborn fire insurance maps of Greenville, sheet 3** · `sanborn-1898`,
+`sanborn-1905`, `sanborn-1910`, `sanborn-1920`
+Library of Congress, public domain: [Dec 1898](https://www.loc.gov/item/sanborn06719_003/),
+[Aug 1905](https://www.loc.gov/item/sanborn06719_004/),
+[Nov 1910](https://www.loc.gov/item/sanborn06719_005/),
+[Mar 1920](https://www.loc.gov/item/sanborn06719_006/). Building-by-building
+surveys of the blocks around Public Square. They show a livery at 19–21 Public
+Square, next to the Fire Department, in 1898, 1905, and 1910, and a garage there
+in 1920. They never name an owner.
 
 ## Knee
 

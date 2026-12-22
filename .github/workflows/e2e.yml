@@ -13,6 +13,8 @@ on:
           - all
           - desktop
           - mobile
+          - web-desktop
+          - web-mobile
         default: all
       grep:
         description: Optional test title filter
