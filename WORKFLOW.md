@@ -70,7 +70,7 @@ Run all build, privacy, link, and JS syntax checks:
 python3 build/check_repo.py
 ```
 
-Run the Playwright end-to-end smoke tests (desktop and mobile viewports):
+Run the Playwright end-to-end smoke tests (requires Node 20+, e.g. `nvm use 20`):
 
 ```bash
 npm install
@@ -78,8 +78,13 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-GitHub Actions (`.github/workflows/ci.yml`) runs the archive/privacy/freshness checks
-and Playwright smoke tests on pushes to `main` and pull requests.
+CI runs as two separate, SHA-pinned GitHub Actions workflows (kept updated by
+`.github/dependabot.yml`):
+
+- `.github/workflows/archive-check.yml` — archive build, privacy gate, local
+  Markdown link check, JS syntax check, and `site/site-data.js` freshness check.
+- `.github/workflows/e2e.yml` — Playwright desktop and mobile smoke tests
+  (supports manual `workflow_dispatch` filtering by `project` and `grep`).
 
 ## Privacy Rules
 
