@@ -21,7 +21,7 @@ import { SURVEYS, YEARS } from './sheets';
       }
       <button type="button" data-moment="today" aria-pressed="false">Today</button>
     </div>
-    <a class="closer" id="closer" href={SURVEYS['1910'].item}>Look closer</a>
+    <a class="closer" id="closer" href={SURVEYS['1910'].item} hidden>Look closer</a>
   </div>
 </div>
 
@@ -91,7 +91,7 @@ import { SURVEYS, YEARS } from './sheets';
   .closer {
     padding-block: 0.6rem;
   }
-  @media (max-width: 60rem) {
+  @media (width < 60rem) {
     .tools {
       padding: 0.2rem 0.5rem;
       flex-wrap: nowrap;

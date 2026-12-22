@@ -17,35 +17,42 @@ const SIZES = {
 };
 
 await mkdir(OUT, { recursive: true });
-const browser = await chromium.launch({ args: ['--use-angle=metal', '--enable-gpu'] });
-await Promise.all(
-  Object.entries(SIZES).map(async ([name, { width, height, across, scale }]) => {
-    const page = await browser.newPage({ viewport: { width, height }, reducedMotion: 'reduce' });
-    page.on('pageerror', e => console.log(`${name}: ${e.message}`));
-    const reply = await page.goto(`${base}/chapters/${id}/`);
-    if (!reply.ok()) throw new Error(`${reply.status()} for ${reply.url()}`);
-    await page.waitForTimeout(2500); // Let a map draw its first picture.
-    const w = Math.round(width * scale);
-    const h = Math.round(height * scale);
-    const passages = page.locator('.opening, .scene, .ledger');
-    const shots = [];
-    for (let i = 0; i < (await passages.count()); i++) {
-      await passages.nth(i).evaluate((p, phone) => {
-        const top = p.matches('.opening') ? 0 : p.getBoundingClientRect().top + scrollY;
-        scrollTo(0, top - innerHeight * (phone ? 0.5 : 0.07));
-      }, name === 'phone');
-      await page.waitForTimeout(900);
-      shots.push(await sharp(await page.screenshot()).resize(w, h).toBuffer());
-    }
-    const file = `${OUT}/${id}-${name}.png`;
-    await sharp({
-      create: { width: across * (w + 8), height: Math.ceil(shots.length / across) * (h + 8), channels: 3, background: '#888' },
-    })
-      .composite(shots.map((input, i) => ({ input, left: (i % across) * (w + 8), top: Math.floor(i / across) * (h + 8) })))
-      .png()
-      .toFile(file);
-    const wide = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
-    console.log(`${file}: ${shots.length} passages${wide ? ', SCROLLS SIDEWAYS' : ''}`);
-  }),
-);
-await browser.close();
+const gpuArgs =
+  process.platform === 'darwin'
+    ? ['--use-angle=metal', '--enable-gpu']
+    : ['--enable-unsafe-swiftshader'];
+const browser = await chromium.launch({ args: gpuArgs });
+try {
+  await Promise.all(
+    Object.entries(SIZES).map(async ([name, { width, height, across, scale }]) => {
+      const page = await browser.newPage({ viewport: { width, height }, reducedMotion: 'reduce' });
+      page.on('pageerror', e => console.log(`${name}: ${e.message}`));
+      const reply = await page.goto(`${base}/chapters/${id}/`);
+      if (!reply.ok()) throw new Error(`${reply.status()} for ${reply.url()}`);
+      await page.waitForTimeout(2500); // Let a map draw its first picture.
+      const w = Math.round(width * scale);
+      const h = Math.round(height * scale);
+      const passages = page.locator('.opening, .scene, .ledger');
+      const shots = [];
+      for (let i = 0; i < (await passages.count()); i++) {
+        await passages.nth(i).evaluate((p, phone) => {
+          const top = p.matches('.opening') ? 0 : p.getBoundingClientRect().top + scrollY;
+          scrollTo(0, top - innerHeight * (phone ? 0.5 : 0.07));
+        }, name === 'phone');
+        await page.waitForTimeout(900);
+        shots.push(await sharp(await page.screenshot()).resize(w, h).toBuffer());
+      }
+      const file = `${OUT}/${id}-${name}.png`;
+      await sharp({
+        create: { width: across * (w + 8), height: Math.ceil(shots.length / across) * (h + 8), channels: 3, background: '#888' },
+      })
+        .composite(shots.map((input, i) => ({ input, left: (i % across) * (w + 8), top: Math.floor(i / across) * (h + 8) })))
+        .png()
+        .toFile(file);
+      const wide = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
+      console.log(`${file}: ${shots.length} passages${wide ? ', SCROLLS SIDEWAYS' : ''}`);
+    }),
+  );
+} finally {
+  await browser.close();
+}

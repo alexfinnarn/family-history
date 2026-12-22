@@ -19,7 +19,7 @@ const ready = page => expect(page.locator('#stage[data-ready]')).toBeVisible({ t
 const shownYear = page => page.locator('.years [aria-pressed="true"]');
 const read = (page, title) =>
   page.getByRole('heading', { name: title }).evaluate(h => {
-    const phone = matchMedia('(max-width: 60rem)').matches;
+    const phone = matchMedia('(width < 60rem)').matches;
     scrollTo(0, h.getBoundingClientRect().top + scrollY - innerHeight * (phone ? 0.66 : 0.4));
   });
 
@@ -74,6 +74,9 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The livery on Public Square');
   const ledger = page.locator('.ledger');
   await expect(ledger.locator('.facts > li')).toHaveCount(11);
+  await expect(ledger.locator('.facts')).toContainText('Documented record:');
+  await expect(ledger.locator('.facts')).toContainText('Family account:');
+  await expect(ledger.locator('.facts')).toContainText('Memory or guess:');
   await expect(ledger).toContainText('never names an owner');
   await expect(ledger.locator('.sources a[href*="loc.gov/item/sanborn06719"]')).toHaveCount(4);
   expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);

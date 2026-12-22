@@ -10,6 +10,11 @@ const { events, guesses, sources } = Astro.props.chapter.data;
 
 const wall = (confidence: string): 'brick' | 'frame' | 'open' =>
   confidence === 'record' || confidence === 'published' ? 'brick' : confidence === 'family account' ? 'frame' : 'open';
+const WALL_LABEL: Record<'brick' | 'frame' | 'open', string> = {
+  brick: 'Documented record',
+  frame: 'Family account',
+  open: 'Memory or guess',
+};
 const names = new Intl.ListFormat('en');
 const rows = await Promise.all(
   (await getEntries(events)).map(async ({ data }) => ({
@@ -42,7 +47,7 @@ const cited = await getEntries(sources);
         <li>
           <Wall of={row.wall} />
           <div>
-            <strong>{row.what}</strong>
+            <span class="sr-only">{WALL_LABEL[row.wall]}: </span><strong>{row.what}</strong>
             <p>{row.who}. {row.when}. {row.where}.</p>
             {row.note && <p class="note">{row.note}</p>}
           </div>
@@ -54,7 +59,7 @@ const cited = await getEntries(sources);
         <li>
           <Wall of="open" />
           <div>
-            <strong>{claim}</strong>
+            <span class="sr-only">{WALL_LABEL.open}: </span><strong>{claim}</strong>
             <p>{why}</p>
           </div>
         </li>

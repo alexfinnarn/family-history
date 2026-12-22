@@ -51,6 +51,9 @@ function camera({ year, box: [x, y, w, h] }: View) {
 }
 
 function start(style: StyleSpecification) {
+  // The stage needs its size before the map can measure it, so show it now that
+  // streets() has resolved and put the still pictures back if the map can't run.
+  root.classList.add('has-stage');
   const hasStreets = style.layers.length > 0;
   const map = new maplibregl.Map({
     container: 'map',
@@ -142,15 +145,11 @@ function start(style: StyleSpecification) {
       if (next !== moment) showMoment(next);
       if (scene.dataset.view !== view) showView(scene.dataset.view as ViewName);
     });
+    for (const b of buttons) b.addEventListener('click', () => showMoment(b.dataset.moment as Moment));
     map.on('resize', () => map.jumpTo(camera(VIEWS[view])));
   });
-
-  for (const b of buttons) b.addEventListener('click', () => showMoment(b.dataset.moment as Moment));
 }
 
-// The stage needs its size before the map can measure it, so show it first and
-// put the still pictures back if the map can't run here.
-root.classList.add('has-stage');
 streets()
   .then(start)
   .catch(error => {

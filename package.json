@@ -11,7 +11,7 @@
     "web:dev": "python3 build/build_archive.py && astro dev",
     "web:build": "python3 build/build_archive.py && astro build",
     "web:preview": "astro preview",
-    "web:check": "astro check",
+    "web:check": "python3 build/build_archive.py && astro check",
     "test:e2e": "playwright test",
     "test": "npm run check && npm run test:e2e"
   },
@@ -25,6 +25,7 @@
     "astro": "^7.5.3",
     "maplibre-gl": "^5.24.2",
     "openseadragon": "^6.1.1",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3"
   }
 }

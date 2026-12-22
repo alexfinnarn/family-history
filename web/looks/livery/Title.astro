@@ -26,12 +26,13 @@ const word = letters.map(([d, width]) => {
     <svg class="stable" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
       <path d="M0 0 66 66M86 86 100 100M100 0 34 66M14 86 0 100" vector-effect="non-scaling-stroke"></path>
     </svg>
-    <h1 aria-label="The livery on Public Square">
-      <span>The</span>
+    <h1>
+      <span>The</span>{' '}
+      <span class="sr-only">livery</span>
       <svg viewBox={`-6 -6 ${x + 12} 220`} aria-hidden="true">
         {word.map(({ d, at }) => <path class="shade" transform={`translate(${at + 8} 8)`} d={d} />)}
         {word.map(({ d, at }) => <path class="letter" transform={`translate(${at} 0)`} d={d} />)}
-      </svg>
+      </svg>{' '}
       <span>on Public Square</span>
     </h1>
   </div>

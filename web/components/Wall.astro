@@ -6,7 +6,7 @@ interface Props {
 }
 ---
 
-<i class:list={['wall', Astro.props.of]}></i>
+<i class:list={['wall', Astro.props.of]} aria-hidden="true"></i>
 
 <style>
   .wall {
@@ -20,7 +20,13 @@ interface Props {
     background: var(--brick);
   }
   .frame {
-    background: var(--frame);
+    background: repeating-linear-gradient(
+      -45deg,
+      var(--frame),
+      var(--frame) 4px,
+      color-mix(in srgb, var(--ink) 18%, var(--frame)) 4px,
+      color-mix(in srgb, var(--ink) 18%, var(--frame)) 5.5px
+    );
   }
   .open {
     border-style: dashed;

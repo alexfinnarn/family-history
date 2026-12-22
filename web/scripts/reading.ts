@@ -1,5 +1,5 @@
 // Tells a chapter's stage which passage the reader has reached.
-export const narrow = matchMedia('(max-width: 60rem)');
+export const narrow = matchMedia('(width < 60rem)');
 
 export function onReading(passages: HTMLElement[], show: (passage: HTMLElement) => void) {
   let watcher: IntersectionObserver;
