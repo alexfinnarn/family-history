@@ -69,6 +69,8 @@ Mary Evelyn Lephart was born on March 26, 1928, in Brown Township to Frederick N
 
 The 1900 and 1910 censuses list Roy as a son of Barzilia Bankson in Greenville Township. Their household included Barzilia’s wife Penina, called Mina in the 1910 rural directory. In 1900, Barzilia reported that he had been born in Ohio in March 1857 and was farming. [1900 census](records/1900-census-bankson.jpg) · [1910 census](records/1910-census-bankson.jpg)
 
+Barzilia’s death certificate names his parents as Abraham Bankson and Sarah A. Hendrickson, who married in Darke County on November 9, 1852. Penina’s names hers as Henry B. Harris and Caroline Mearick. [Sources](sources.md#familysearch-originals-read-december-22-2026)
+
 In 1900, Mary O. was still at home with Henry and Alice Clawson in Brown Township. Fifty years later, Mary headed her own farm household there and Alice, now 92, lived with her. [1900 census](records/1900-census-clawson.jpg) · [1950 census](records/1950-census-lephart.jpg)
 
 Frederick grew up in Henry and Sarah J. Lephart’s household in Brown Township. The 1900 census gives Henry’s birthplace as Pennsylvania in 1843. The county history names his father as Augustus and traces his route from Hesse-Cassel to Baltimore aboard the *Henrietta* in 1836, then to Pennsylvania and Darke County. The voyage is known from the family’s account in that book. [1900 census](records/1900-census-lephart.jpg) · [County history](records/1900-darke-county-p258.jpg)
