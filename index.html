@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>How we got to Greenville</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@500;700;800&family=Public+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css">
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+<main class="page">
+  <section class="panel" aria-label="The story">
+    <h1>How we got to Greenville</h1>
+    <div id="stop" aria-live="polite">
+      <p class="year" id="year"></p>
+      <h2 id="title"></h2>
+      <p id="text"></p>
+    </div>
+    <div class="objects" id="objects"></div>
+    <details class="facts">
+      <summary>Who was where, and how we know</summary>
+      <ul id="facts"></ul>
+      <p class="key">
+        <span><i class="dot solid"></i>In a record or obituary</span>
+        <span><i class="dot ring"></i>The family's own account</span>
+        <span><i class="dot faint"></i>Memory or a best guess</span>
+      </p>
+    </details>
+  </section>
+  <section class="mapwrap" aria-label="Map">
+    <div id="map"></div>
+    <p id="mapnote" hidden></p>
+  </section>
+  <nav class="timeline" aria-label="Timeline">
+    <button type="button" id="play">Play</button>
+    <button type="button" id="prev" aria-label="Previous stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="track">
+      <input type="range" id="slider" min="0" step="1" value="0" aria-label="Year">
+      <div class="ticks" id="ticks"></div>
+    </div>
+    <button type="button" id="next" aria-label="Next stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </nav>
+</main>
+<dialog id="story" aria-labelledby="story-title">
+  <button type="button" class="close" id="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div id="story-body"></div>
+</dialog>
+<noscript>This page needs JavaScript. The same story is in story.md.</noscript>
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js"></script>
+<script src="data/site-data.js"></script>
+<script src="site/icons.js"></script>
+<script src="site/app.js"></script>
+</body>
+</html>

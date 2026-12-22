@@ -1,0 +1,192 @@
+{
+  "stops": [
+    {
+      "id": "roscommon", "year": "1839", "title": "A farm in Roscommon", "family": "finnarn", "zoom": 8.5,
+      "text": "Thomas Finnarn is born on New Year's Day near Elphin, in the west of Ireland. His mother, Bridget, dies when he is six weeks old. His father marries again, to Catherine McManus.",
+      "events": ["thomas-born"],
+      "items": [
+        { "id": "cottage", "icon": "cottage", "at": "elphin", "offset": [74, -58], "title": "The place nobody can find",
+          "text": ["The 1914 county history says Thomas was born near \"Noch Crow.\" We have not found a place in Ireland spelled that way.", "Someone in Ohio probably wrote down what they heard. It could be Knockroe, a name that turns up several times in Roscommon, or Knockcroghery, which sounds close. Nobody has proved either one."],
+          "crop": { "page": 525, "from": 322, "to": 466 }, "sources": ["darke-1914-finnarn"] }
+      ]
+    },
+    {
+      "id": "crossing", "year": "About 1845", "title": "Across the Atlantic", "family": "finnarn",
+      "text": "Catherine's three brothers are already in America, and they send for the family. She takes young Thomas from Dublin to Liverpool, then by ship to New Orleans. They spend the winter there while her brothers dig ditches.",
+      "events": ["thomas-sr-new-york", "thomas-dublin", "thomas-liverpool", "thomas-new-orleans"],
+      "legs": [["elphin", "new-york", "finnarn"], ["elphin", "dublin", "finnarn"], ["dublin", "liverpool", "finnarn"], ["liverpool", "new-orleans", "finnarn"]],
+      "items": [
+        { "id": "ship", "icon": "ship", "at": [42.5, -26], "title": "Seven and a half weeks at sea",
+          "text": ["The voyage from Liverpool to New Orleans took seven and a half weeks and ran into a heavy storm. Thomas was about six.", "Decades later, the storm still made it into the county history. The ship's name did not. New Orleans passenger lists from the 1840s might have it."],
+          "crop": { "page": 525, "from": 724, "to": 900 }, "sources": ["darke-1914-finnarn"] },
+        { "id": "letter", "icon": "letter", "at": "new-york", "offset": [-10, -70], "title": "The father who went ahead",
+          "text": ["Thomas's father, also named Thomas, sailed first. He meant to send for his wife and son once he was there.", "He died a few days after reaching New York. Catherine, a stepmother with no blood tie to the boy, brought him to America anyway."],
+          "crop": { "page": 525, "from": 508, "to": 724 }, "sources": ["darke-1914-finnarn"] }
+      ]
+    },
+    {
+      "id": "railroad", "year": "About 1846", "title": "Following the railroad", "family": "finnarn",
+      "text": "The family moves up to Morrow, Ohio, where Thomas first goes to school. His uncles build railroads, and the household moves whenever the line does. Branch Hill and Loveland are two of the stops.",
+      "events": ["thomas-morrow", "thomas-branch-hill", "thomas-loveland"],
+      "legs": [["new-orleans", "morrow", "finnarn"], ["morrow", "loveland", "finnarn"], ["loveland", "branch-hill", "finnarn"]],
+      "frame": ["morrow", "loveland", "branch-hill"],
+      "items": [
+        { "id": "bucket", "icon": "bucket", "at": "morrow", "offset": [-70, -62], "title": "Fifty cents a day",
+          "text": ["At fourteen, Thomas went to work as a water boy on the Zanesville Railroad, carrying drinking water to the men laying the line.", "Fifty cents a day was his first wage."],
+          "crop": { "page": 525, "from": 1164, "to": 1294 }, "sources": ["darke-1914-finnarn"] }
+      ]
+    },
+    {
+      "id": "south", "year": "About 1855", "title": "South, then back to Cincinnati", "family": "finnarn",
+      "text": "Still following the railroads, Thomas works for a contractor in Mississippi at sixteen. Then he spends a year in Cincinnati.",
+      "events": ["thomas-mississippi", "thomas-cincinnati"],
+      "legs": [["branch-hill", "mississippi", "finnarn"], ["mississippi", "cincinnati", "finnarn"]],
+      "items": [
+        { "id": "coins", "icon": "coins", "at": "mississippi", "offset": [72, -48], "title": "Twelve dollars a month",
+          "text": ["The Mississippi contractor paid Thomas twelve dollars a month, plus meals and a bed. The book does not name the town.", "The dates here are tight. He turned sixteen in January 1855, and by March 1856 he had also spent a year in Cincinnati. One of those numbers may be a little off."],
+          "crop": { "page": 525, "from": 1378, "to": 1512 }, "sources": ["darke-1914-finnarn"] }
+      ]
+    },
+    {
+      "id": "darke", "year": "1856", "title": "Darke County", "family": "finnarn", "zoom": 9.2,
+      "text": "On March 12, at seventeen, Thomas arrives in Darke County and hires on as a farmhand. The Finnarns have been here ever since.",
+      "events": ["thomas-darke-county"],
+      "legs": [["cincinnati", "darke-county", "finnarn"]],
+      "items": [
+        { "id": "pitchfork", "icon": "pitchfork", "at": "darke-county", "offset": [76, -50], "title": "The day he arrived",
+          "text": ["The book gives an exact date for his arrival: March 12, 1856. The job paid ten dollars a month and board, two dollars less than Mississippi.", "It also says he married on March 12, seven years later to the day. That may be a happy coincidence, or somebody's memory folding two dates into one. The marriage record would settle it."],
+          "crop": { "page": 525, "from": 1466, "to": 1644 }, "sources": ["darke-1914-finnarn"] }
+      ]
+    },
+    {
+      "id": "knee", "year": "1863", "title": "Thomas marries Elizabeth Knee", "family": "knee",
+      "text": "Elizabeth's family came from Pennsylvania by way of Germantown, Ohio, and settled on a farm in German Township. She has two children from an earlier marriage and land of her own. Theodore is born on the farm in 1866.",
+      "events": ["knee-pennsylvania", "knee-germantown", "knee-german-township", "thomas-elizabeth-married", "theodore-born"],
+      "legs": [["pennsylvania", "germantown", "knee"], ["germantown", "german-township", "knee"], ["darke-county", "german-township", "finnarn"]],
+      "items": [
+        { "id": "wagon", "icon": "wagon", "at": "pennsylvania", "offset": [-60, -62], "title": "The Knees of Pennsylvania",
+          "text": ["Elizabeth's parents were Henry and Christina (Harp) Knee. Their names were hiding in the same 1914 book, inside a sketch about another man: Samuel McCabe, who married Elizabeth's sister Sarah.", "Elizabeth's first husband was a McCabe too. The two sisters may have married two brothers, but nobody has shown that yet."],
+          "crop": { "page": 346, "from": 1240, "to": 1676 }, "sources": ["darke-1914-mccabe"] },
+        { "id": "deed", "icon": "deed", "at": "german-township", "offset": [-50, 66], "title": "Elizabeth's twenty-five acres",
+          "text": ["When they married, Thomas was renting land. Elizabeth owned twenty-five acres.", "Together they bought twenty-five more, then another fifty. The hundred-acre Finnarn farm started with hers."],
+          "crop": { "page": 525, "from": 1990, "to": 2214 }, "sources": ["darke-1914-finnarn"] }
+      ]
+    },
+    {
+      "id": "teacher", "year": "About 1887", "title": "Theodore teaches school", "family": "finnarn",
+      "text": "After a year of study in Lebanon, Theodore starts teaching country school in Neave Township at twenty-one. During those years he marries Mary Death, who also grew up in German Township.",
+      "events": ["theodore-lebanon", "theodore-neave", "theodore-mary-married"],
+      "legs": [["german-township", "lebanon", "finnarn"], ["lebanon", "neave-township", "finnarn"]],
+      "frame": ["german-township", "neave-township", "lebanon"],
+      "items": [
+        { "id": "bell", "icon": "bell", "at": "neave-township", "offset": [62, -66], "title": "A popular teacher",
+          "text": ["Theodore taught for six years, and the county history calls him one of the most popular instructors in the area.", "His own teacher in Lebanon went by \"Daddy\" Holbrook."],
+          "crop": { "page": 526, "from": 662, "to": 968 }, "sources": ["darke-1914-finnarn"] }
+      ]
+    },
+    {
+      "id": "fever", "year": "1893 to 1897", "title": "Into town, and a hard September", "family": "finnarn", "zoom": 13.2,
+      "text": "Theodore and Mary move into Greenville in 1893, where their son Ora is born. In 1897 Theodore joins the fire department. That September, scarlet fever reaches the house.",
+      "events": ["greenville-1893", "ora-born", "theodore-fireman", "tommy-died"],
+      "legs": [["neave-township", "greenville", "finnarn"]],
+      "items": [
+        { "id": "newspaper", "icon": "newspaper", "at": "greenville", "offset": [-92, -46], "title": "Little Tommy",
+          "text": ["Tommy was five. His brother Ora was sick at the same time, and Ora is the one everybody after him descends from.", "Tommy was named for his grandfather Thomas, the family says. Going by the paper's dates, he probably died on September 23. Holly found this notice through a library genealogy department."],
+          "clipping": { "heading": "Died From Scarlet Fever.", "body": "Tommy, the five-year-old son of Mr. and Mrs. Theo. Finnarn, of the Fire Department, died at 11:30 Thursday morning of scarlet fever. The funeral was held on Friday morning and was very private on account of the contagious nature of the disease. Another child of the couple is sick with the fever, but it is thought to be improving and out of danger. Mr. Finnarn and wife have the sympathy of all.", "credit": "The Democratic Advocate, Greenville, September 30, 1897" },
+          "sources": ["advocate-1897"] },
+        { "id": "helmet", "icon": "helmet", "at": "greenville", "offset": [66, -62], "title": "Theodore the fireman",
+          "text": ["Theodore served with the Greenville Fire Department from 1897 to 1904. He had barely started when he lost Tommy.", "Mary died in 1900, leaving him to raise Ora."],
+          "crop": { "page": 526, "from": 1058, "to": 1316 }, "sources": ["darke-1914-finnarn", "advocate-1897"] }
+      ]
+    },
+    {
+      "id": "livery", "year": "1904 to 1908", "title": "The livery on Public Square", "family": "finnarn", "zoom": 16.2, "center": "public-square",
+      "text": "Theodore leaves the fire department and buys a livery business, renting out horses and carriages. It starts on West Third Street, then moves to No. 20 Public Square in 1908. He has remarried by then, to Martha Harthan.",
+      "events": ["theodore-livery-third", "theodore-livery-square"],
+      "items": [
+        { "id": "buggy", "icon": "buggy", "at": "public-square", "offset": [92, -56], "title": "The most modern vehicles",
+          "text": ["The county history says Theodore's stable at No. 20 Public Square was \"fully equipped with the most modern vehicles.\"", "That was a brave thing to say about carriages in 1914, with the Model T already six years old. What became of the livery is an open question."],
+          "crop": { "page": 526, "from": 1318, "to": 1538 }, "sources": ["darke-1914-finnarn"] }
+      ]
+    },
+    {
+      "id": "book", "year": "1914 to 1918", "title": "The family gets into a book", "family": "finnarn", "zoom": 14.4,
+      "text": "A new county history prints four pages about Theodore and his father. Thomas, now 75, is retired on Front Street. Ora is in high school. He goes on to marry Georgia Reed, and their son Theodore Lincoln is born in 1918.",
+      "events": ["thomas-front-street", "theodore-west-fourth", "ora-high-school", "theodore-lincoln-born"],
+      "items": [
+        { "id": "history", "icon": "book", "at": "greenville", "offset": [-96, -40], "title": "How we know all this",
+          "text": ["Almost everything up to this point comes from one source: the 1914 History of Darke County. Thomas and Theodore were both alive, so the details most likely came from them.", "That makes it a family story written down, with the strengths and slips of any family story."],
+          "crop": { "page": 524, "from": 1286, "to": 1560 }, "sources": ["darke-1914-finnarn"] },
+        { "id": "anvil", "icon": "anvil", "at": "front-street", "offset": [-60, 46], "title": "Theodore's brothers and sisters",
+          "text": ["Theodore was one of six. Levi was a blacksmith in Greenville. Irvin died at twelve. Nina married Frank Kerst, Effie married Elmer Kester, and Harry was single in 1914.", "If you know a Kester cousin, this is the connection."],
+          "crop": { "page": 525, "from": 1686, "to": 2056 }, "sources": ["darke-1914-finnarn"] },
+        { "id": "nametag", "icon": "nametag", "at": "greenville", "offset": [78, -84], "title": "Where did \"Ora\" come from?",
+          "text": ["Turn the page from Theodore's sketch and the next one is Ora O. McClellan. He was born in German Township and served in the Greenville Fire Department at the same time as Theodore.", "Theodore's mother-in-law was a McClellan. Ora may have been named for this man, or for a relative they shared. It is only a hunch so far."],
+          "crop": { "page": 527, "from": 1230, "to": 1512 }, "sources": ["darke-1914-mcclellan", "darke-1914-finnarn"] }
+      ]
+    },
+    {
+      "id": "aberdeen", "year": "1922", "title": "Meanwhile, in Aberdeen", "family": "kelman", "zoom": 9,
+      "text": "Jeannie Kelman is born in Aberdeen, on Scotland's North Sea coast, to James and Isabelle Kelman.",
+      "events": ["jeannie-born"],
+      "items": [
+        { "id": "family-photo", "icon": "frame", "at": "aberdeen", "offset": [-82, -50], "title": "One of seven",
+          "text": ["Jeannie had six brothers and sisters: William, James, Nancy, Andy, Betty and Helen.", "Helen also ended up in the United States, and her 2005 obituary mentions Jeannie and her children in Greenville. Isabelle's maiden name was MacDonald."],
+          "sources": ["obit-jeannie-finnarn-2010", "obit-helen-post-2005"] }
+      ]
+    },
+    {
+      "id": "bankson-lephart", "year": "1924 to 1928", "title": "The Banksons and Lepharts", "family": "bankson", "zoom": 10,
+      "text": "Boyce Bankson, known as Chic, is born in 1924. Mary Evelyn Lephart is born in Brown Township in 1928 and grows up on a farm. Both families are in Darke County by now, but how they got here is not known yet.",
+      "events": ["boyce-born", "mary-evelyn-born", "mary-evelyn-woodington", "mary-evelyn-ansonia"],
+      "items": [
+        { "id": "song", "icon": "song", "at": "greenville", "offset": [-84, 26], "title": "Chic and the 5th Infantry Chorus",
+          "text": ["Chic served in the Second World War and sang in the 5th Infantry Chorus.", "His parents were Roy and Blanche Bankson, and that is as far back as this line goes for now."],
+          "sources": ["obit-boyce-bankson-2014"] },
+        { "id": "pail", "icon": "pail", "at": "brown-township", "offset": [84, -40], "title": "School in Woodington and Ansonia",
+          "text": ["Mary Evelyn went to school in Woodington, then Ansonia. The family says she was born in Woodington, while her obituary says Brown Township.", "Both could be right. Woodington sits on the township line. Her parents were Frederick and Mary Lephart."],
+          "sources": ["obit-mary-evelyn-bankson-2022"] }
+      ]
+    },
+    {
+      "id": "wedding", "year": "1945", "title": "A wedding in Aberdeen", "family": "kelman", "zoom": 11,
+      "text": "Ora's son, Theodore Lincoln, marries Jeannie in Aberdeen on May 12, 1945. The war in Europe has been over for four days.",
+      "events": ["theodore-lincoln-jeannie-married"],
+      "items": [
+        { "id": "rings", "icon": "rings", "at": "aberdeen", "offset": [82, -46], "title": "Four days after V-E Day",
+          "text": ["Germany's surrender took effect on May 8, 1945. Theodore and Jeannie were married that Saturday.", "How a farm-county Ohioan and an Aberdeen nurse met is a story someone in the family may still know. It is not written down here yet."],
+          "sources": ["obit-jeannie-finnarn-2010"] },
+        { "id": "nurse", "icon": "cap", "at": "aberdeen", "offset": [-84, -40], "title": "A nurse in wartime",
+          "text": ["Jeannie served in Britain's Nursing Corps during the war and worked as a nurse in England and Scotland.", "She kept nursing in Ohio, at Good Samaritan Hospital in Dayton."],
+          "sources": ["obit-jeannie-finnarn-2010"] }
+      ]
+    },
+    {
+      "id": "ohio", "year": "After 1945", "title": "Jeannie comes to Ohio", "family": "kelman",
+      "text": "A century after Thomas, another member of the family crosses the Atlantic for Darke County. Jeannie and Theodore farm, she nurses in Dayton, and they raise three children.",
+      "events": ["jeannie-ohio", "jeannie-dayton", "theodore-lincoln-neave"],
+      "pins": ["jeannie-ohio"],
+      "legs": [["aberdeen", "greenville", "kelman", "unsure"]],
+      "items": [
+        { "id": "trunk", "icon": "trunk", "at": [54, -38], "title": "The crossing we can't find",
+          "text": ["Jeannie came to Ohio some time after the May 1945 wedding. The ship, the port and the date are all missing, so the line on this map is a guess.", "Passenger lists for 1945 and 1946 are the place to look. A photo or a ticket stub in a drawer would be even better."],
+          "sources": ["obit-jeannie-finnarn-2010"] },
+        { "id": "wheat", "icon": "wheat", "at": "neave-township", "offset": [-70, 44], "title": "Speaking up for family farms",
+          "text": ["Theodore and Jeannie were active in the Farmers Union. They went to state and national conventions, and to Washington to lobby for family farmers.", "The family remembers their farm being in Neave Township, where Theodore's grandfather had taught school."],
+          "sources": ["obit-jeannie-finnarn-2010"] }
+      ]
+    },
+    {
+      "id": "together", "year": "2003 to 2022", "title": "All in one county", "family": "finnarn",
+      "text": "The lines came together when Theodore Ora Finnarn married Holly Bankson. Theodore Lincoln died in 2003, Jeannie in 2010, Chic in 2014 and Mary Evelyn in 2022. Roscommon, Aberdeen and Pennsylvania all led to the same few miles of Ohio.",
+      "events": ["jeannie-died", "boyce-died", "mary-evelyn-died"],
+      "pins": ["jeannie-died"],
+      "frame": ["elphin", "new-orleans", "aberdeen", "greenville"],
+      "items": [
+        { "id": "lantern", "icon": "lantern", "at": [36, -60], "title": "What we still want to know",
+          "text": ["Where did the Banksons and Lepharts come from? What ship brought Jeannie? When were Ora and Georgia born, and when did they marry?", "If you have a photo, a letter, a family Bible or just a story, it belongs here. Say who, where, roughly when, and how you know."],
+          "sources": [] }
+      ]
+    }
+  ]
+}

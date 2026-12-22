@@ -1,0 +1,68 @@
+# The story
+
+How the family got to Greenville, one line at a time. Anything uncertain is
+labeled, and [sources.md](sources.md) lists the records behind it.
+
+## The Finnarns: Roscommon to Darke County
+
+The Finnarn line did not drift into Greenville by accident in the twentieth century. It arrived in Darke County in 1856, in the person of a seventeen-year-old Irish immigrant who had already crossed the Atlantic as a small child, lost his father before the family even left Ireland, and spent his boyhood following railroad construction across Ohio. His son became a Greenville fireman and livery-stable proprietor on Public Square, and his grandson Ora — the boy who survived the scarlet fever that killed his brother Tommy in 1897 — carried the line forward. The names themselves tell the story in a loop: Thomas, Theodore, Ora, and then Theodore Ora again.
+
+### 1. Thomas Finnarn of County Roscommon (born 1839)
+
+*This section follows the family's own account, as printed in the [1914 county history](records/1914-darke-county-p525.jpg).*
+
+Thomas Finnarn was born January 1, 1839, on a farm near "Noch Crow," Elphin Parish, County Roscommon, Ireland (the exact place is still a puzzle), a son of Thomas and Bridget (Gannon) Finnarn. His mother died when he was six weeks old, and his father remarried, to Catherine McManus.
+
+The elder Thomas went ahead to the United States, intending to send for his wife and child, but died a few days after arriving in New York. Catherine's three brothers were living in Cincinnati, and they sent to Ireland for the rest of the family. Catherine and young Thomas traveled from Dublin to Liverpool, then took a boat for New Orleans — a voyage of seven and a half weeks, including a heavy storm.
+
+They spent their first winter in New Orleans, where the uncles were working a ditching job. When Thomas was about seven, the family moved to Warren County, Ohio, and settled at Morrow, where he got his first schooling. The uncles worked railroad construction, moving as the lines advanced, and at fourteen Thomas began work as a water boy on the Zanesville Railroad at fifty cents a day. The family lived at various Ohio points, including Branch Hill and Loveland; at sixteen he was working for a contractor in Mississippi for twelve dollars a month and board.
+
+After a year in Cincinnati, Thomas came to Darke County on March 12, 1856, and began farm work at ten dollars a month and board. On March 12, 1863 — exactly seven years later — he married, in German Township, Mrs. Elizabeth (Knee) McCabe, who had two children from her first marriage. Elizabeth owned twenty-five acres; together they added twenty-five more, then fifty more, building a hundred-acre farm.
+
+Elizabeth brought a pathway of her own. Her parents, [Henry and Christina (Harp) Knee](records/1914-darke-county-p346.jpg), came from Pennsylvania to Germantown, Ohio, and then to a farm in German Township. Her sister Sarah married Samuel B. McCabe of Neave Township; whether Elizabeth's first husband was one of his brothers is not known.
+
+Thomas and Elizabeth's children included Theodore (the subject of the 1914 sketch), Levi, a Greenville blacksmith, Irvin, who died at twelve, Nina, Effie, and Harry. Thomas retired to 608 Front Street in Greenville. The sketch notes he was reared Catholic, later connected with the Reformed denomination, voted for Douglas in his early years, and later supported the Prohibition party.
+
+### 2. Theodore Finnarn of Greenville (born 1866)
+
+Theodore Finnarn was born February 12, 1866, on the family farm in German Township. After common school and a year at Lebanon under "Daddy" Holbrook, he taught country school in Neave Township for six years, starting at twenty-one.
+
+While teaching, he married Mary E. Death of German Township, daughter of William and Mary (McClellan) Death. In 1893 the family moved into Greenville. In 1897 Theodore joined the Greenville fire department, serving until 1904 — the same year, 1897, that scarlet fever took his five-year-old son Tommy, probably on September 23. The [Democratic Advocate clipping](https://www.newspapers.com/image/654003507) Holly found adds that the couple's other child, Ora, was sick too but "improving and out of danger." (The paper does not name him; the 1914 history gives the couple only two children.) Mary died in 1900, leaving W. Ora, born in Greenville, as the surviving child; Ora was a Greenville high school student when the county history was published in 1914.
+
+After leaving the fire department, Theodore bought a livery business on West Third Street and in 1908 moved it to No. 20 Public Square, where the 1914 history describes it as fully equipped with the most modern vehicles. He remarried in 1907, to Martha L. Harthan of Greenville. The sketch closes with his fraternal memberships — Odd Fellows, Knights of Pythias, Improved Order of Red Men — and the family home at 226 West Fourth Street.
+
+### 3. Theodore Lincoln Finnarn and Jeannie Kelman
+
+Ora married Georgia Reed, and their son, Theodore Lincoln Finnarn, was born in 1918. He served in the Army Air Corps in the Second World War (no source on file yet), and the war brought a new pathway into the family.
+
+[Jeannie Kelman](https://darkejournalobituaries.blogspot.com/2010/02/) was born in Aberdeen, Scotland, on September 29, 1922, the daughter of James and Isabelle (MacDonald) Kelman. She served in Britain's wartime nursing corps. She and Theodore were married in Aberdeen on May 12, 1945, four days after V-E Day. How and when she crossed to Ohio is still to be found.
+
+In Ohio she worked as a registered nurse at Good Samaritan Hospital in Dayton, and she and Theodore were active for years in the Farmers Union, traveling to conventions and to Washington on behalf of family farmers. Theodore died on February 8, 2003, and Jeannie on January 30, 2010, in Greenville.
+
+### 4. The naming loop
+
+- **Thomas** (1839, Roscommon) — the immigrant boy.
+- **Theodore** (1866, German Township) — teacher, fireman, livery proprietor.
+- **Tommy** (died 1897, age five) — named, family tradition says, for his grandfather Thomas.
+- **William Ora** — printed as "W. Ora" in the 1914 sketch; Tommy's brother, the scarlet-fever survivor, Theodore Ora's grandfather. He married Georgia Reed; their son was Theodore Lincoln Finnarn.
+- **Theodore Ora Finnarn** — carrying both his grandfather's and great-grandfather's names.
+
+Where "Ora" itself came from is an open question. One lead: Ora O. McClellan, born in German Township, served in the Greenville fire department alongside Theodore, whose mother-in-law was born a McClellan. No family connection has been shown.
+
+### The path at a glance
+
+Elphin Parish, County Roscommon, Ireland → Dublin → Liverpool → New Orleans (7½-week crossing) → Morrow, Warren County, Ohio → Branch Hill / Loveland / railroad camps → Mississippi → Cincinnati → Darke County (1856) → German Township farm → Greenville (1893).
+
+Knee line: Pennsylvania → Germantown, Ohio → German Township, Darke County.
+
+Kelman line: Aberdeen, Scotland → Greenville (after May 1945).
+
+## The Banksons and the Lepharts
+
+*This part has barely been started. Here is what we have.*
+
+Boyce H. "Chic" Bankson was born May 18, 1924, the son of Roy and Blanche Bankson. He served in the Second World War and sang in the 5th Infantry Chorus. He died on August 28, 2014, in Versailles, and is buried in Old Teegarden Cemetery.
+
+Mary Evelyn Lephart was born March 26, 1928, in Brown Township, Darke County, the daughter of Frederick N. and Mary O. Lephart. She grew up on a farm and went to school in Woodington and Ansonia. She died on May 12, 2022, in Greenville.
+
+When the Banksons and Lepharts came to Darke County, and from where, is the biggest open question in this project.
