@@ -176,5 +176,4 @@ Useful for searching, but not proof of anything.
   inspected, stripped of living people's private details and SSNs, extracted
   into `archive/sources.json`, `archive/events.json`, and `archive/leads.json`,
   and deleted on Dec 22, 2026. Alex's Gmail also has record matches from
-  December 2015 and vital-record hints through 2023; a fuller tree export from
-  Holly/mother may still be available.
+  December 2015 and vital-record hints through 2023.

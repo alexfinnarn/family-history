@@ -153,15 +153,6 @@ Tracked in [archive/leads.json](archive/leads.json) (not yet shown on the map):
    opened yet.
 8. **Greenville city directories** for addresses between 1893 and 1920, and
    **fire department records** for Theodore.
-9. **Mother's / Holly's fuller Ancestry tree**, if there is a larger version
-   beyond the 20-person starter GEDCOM.
-
-## Ask the family
-
-- Holly: photos, documents, and what she has already found.
-- Theodore and Holly: Theodore Lincoln's service papers and the Neave Township
-  farm.
-- Permission to include photos or stories about living people.
 
 ## Housekeeping
 

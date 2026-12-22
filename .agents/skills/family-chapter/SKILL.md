@@ -22,8 +22,8 @@ Open the scan, not the summary of it. Zoom in until you can read every word.
 - Gather what the project already holds on the same people and years:
   `archive/people.json`, `archive/events.json`, `sources.md`, `research-log.md`,
   `story.md`, `narrative/stops.json`.
-- Read the ground rules in `README.md` for how each source may be shown. The 1914 book
-  pages can be shown in full. For the 1897 notice, show the words and link to the image.
+- Read the ground rules in `README.md`. Photos, scans, clippings, and book pages can be
+  embedded directly in chapters alongside source links and citations.
 
 **Done when** you can list the chapter's facts, each with the source it came from.
 
@@ -137,8 +137,9 @@ The livery's title is a stable as the map draws one.
 4. Excerpts from the 1914 book: `<PageCrop>`. Boxes are x, y, width, height on a page 1490
    units wide. A width of about 1020 fills the column and matches our type size.
 
-5. A source we may quote but not show: set its words line for line, as
-   `web/looks/livery/Notice.astro` does.
+5. For a short text clipping or excerpt you prefer to typeset rather than embed as a
+   scan: set its words line for line, as `web/looks/livery/Notice.astro` does, and link
+   to the original.
 
 Only put something in `web/components/` once two chapters use it. Links between
 chapters appear by themselves, in order of `starts`.

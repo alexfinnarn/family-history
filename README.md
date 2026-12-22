@@ -83,6 +83,6 @@ photos in the stories.
 Ground rules for anything family can open online:
 
 - No exact birth dates or other private details for living people.
-- Show the 1914 book pages in full. For obituaries, summarize and link. For the
-  1897 newspaper notice, show the words and link to the image.
+- Embed primary record scans, clippings, and photographs directly in chapters
+  alongside source links and citations.
 - Guesses should look different from documented facts.
