@@ -1,0 +1,129 @@
+---
+import { SURVEYS, YEARS } from './sheets';
+---
+
+<div class="stage" id="stage">
+  <div class="map" id="map" role="img" aria-label="Fire insurance map of downtown Greenville"></div>
+  <p class="credit">
+    <span data-for="old">Library of Congress</span>
+    <span data-for="today" hidden>
+      <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>, <a href="https://www.openmaptiles.org/">OpenMapTiles</a>, <a href="https://openfreemap.org">OpenFreeMap</a>
+    </span>
+  </p>
+  <div class="tools">
+    <div class="years" role="group" aria-label="Year of the map">
+      {
+        YEARS.map(year => (
+          <button type="button" data-moment={year} aria-pressed="false">
+            <small>{SURVEYS[year].month}</small> {year}
+          </button>
+        ))
+      }
+      <button type="button" data-moment="today" aria-pressed="false">Today</button>
+    </div>
+    <a class="closer" id="closer" href={SURVEYS['1910'].item} hidden>Look closer</a>
+  </div>
+</div>
+
+<style>
+  .stage {
+    display: none;
+    position: relative;
+    background: var(--sheet);
+  }
+  :global(.has-stage) .stage {
+    display: block;
+  }
+  .map {
+    position: absolute;
+    inset: 0;
+    font: inherit;
+  }
+  .credit {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin: 0;
+    padding: 0.1rem 0.5rem 0.2rem;
+    background: var(--sheet);
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+  .tools {
+    position: absolute;
+    inset: auto 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    padding: 0.6rem 1rem;
+    border-top: 2px solid var(--ink);
+    background: var(--sheet);
+  }
+  .years {
+    display: flex;
+    gap: 0.4rem;
+  }
+  /* The oval date stamp from the corner of every sheet. */
+  button {
+    min-height: 2.75rem;
+    padding: 0.1rem 1rem 0.2rem;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    background: none;
+    color: inherit;
+    font: 700 1.1rem/1 var(--book);
+    cursor: pointer;
+  }
+  button small {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 400;
+  }
+  button:hover {
+    border-color: var(--rule);
+  }
+  button[aria-pressed='true'] {
+    border-color: var(--ink);
+    background: var(--water);
+  }
+  .closer {
+    padding-block: 0.6rem;
+  }
+  @media (width < 60rem) {
+    .tools {
+      padding: 0.2rem 0.5rem;
+      flex-wrap: nowrap;
+      gap: 0.25rem;
+    }
+    .years {
+      gap: 0;
+    }
+    button {
+      padding-inline: 0.55rem;
+      font-size: 1rem;
+    }
+    .closer {
+      font-size: 1rem;
+      line-height: 1.1;
+      text-align: right;
+    }
+  }
+  @media (max-width: 23.5rem) {
+    button {
+      padding-inline: 0.3rem;
+      font-size: 0.9rem;
+    }
+    button small {
+      font-size: 0.75rem;
+    }
+    .closer {
+      font-size: 0.9rem;
+    }
+  }
+</style>
+
+<script>
+  import './stage';
+</script>

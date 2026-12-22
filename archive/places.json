@@ -16,7 +16,7 @@
   "woodington": {"name": "Woodington, Ohio", "lat": 40.1784, "lng": -84.6777, "pin": "town"},
   "ansonia": {"name": "Ansonia, Ohio", "lat": 40.2145, "lng": -84.6369, "pin": "town"},
   "greenville": {"name": "Greenville, Ohio", "lat": 40.1024, "lng": -84.6333, "pin": "town"},
-  "public-square": {"name": "20 Public Square, Greenville, Ohio", "lat": 40.1023, "lng": -84.6337, "pin": "street"},
+  "public-square": {"name": "20 Public Square, Greenville, Ohio", "lat": 40.10299, "lng": -84.63351, "pin": "address"},
   "front-street": {"name": "608 Front Street, Greenville, Ohio", "lat": 40.0957, "lng": -84.6271, "pin": "address"},
   "west-third": {"name": "West Third Street, Greenville, Ohio", "lat": 40.1024, "lng": -84.6333, "pin": "town", "unplaced": true},
   "west-fourth": {"name": "226 West Fourth Street, Greenville, Ohio", "lat": 40.1024, "lng": -84.6333, "pin": "town", "unplaced": true},

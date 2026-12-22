@@ -62,6 +62,11 @@ These leads stay off the map. See [the lead entries](archive/leads.json) for spe
   young and W. Ora, and the family email agrees.
 - **Tommy's death date.** The paper is dated Thursday, Sep 30, but reports a
   Thursday death and a Friday funeral, so probably Thursday, Sep 23.
+- **Tommy in the 1914 book.** Page 526 says Mary had two children, "one who died in
+  childhood; and W. Ora." It does not give Tommy's name.
+- **The private funeral.** The state's 1892 health law manual says scarlet fever must be
+  reported, but has no rule about funerals. Greenville's own board of health may have
+  had one; not checked.
 - **The middle name Ora.** Theodore Ora is probably named for his grandfather.
   That is a guess from the pattern, not something we have in writing.
 - **"Noch Crow."** That is how the 1914 book prints Thomas's birthplace.
@@ -69,7 +74,13 @@ These leads stay off the map. See [the lead entries](archive/leads.json) for spe
   [Elphin civil parish](https://www.townlands.ie/roscommon/elphin2/), only
   elsewhere in Roscommon. The nearest name on that list is Knockavurre.
   Knockcroghery is another candidate, on sound alone.
-- **The livery address.** Page 524 calls it "No. 20 Northeast Public Square."
+- **The livery address.** Page 524 calls it "No. 20 Northeast Public Square"
+  (the book misprints it "Spuare"). The 1910 Sanborn map shows a livery at 19–21,
+  on the north corner by the Fire Department, so the pin moved there. The map
+  does not name Theodore.
+- **The West Third Street livery.** The 1905 Sanborn map marks one livery on
+  West Third between Elm and Broadway, near No. 128. It is probably the one
+  Theodore bought from H. H. Davis, but no name is given.
 - **March 12, twice.** The sketch gives that date for both Thomas's 1856
   arrival and his 1863 wedding.
 - **1855–56 is crowded.** Mississippi at sixteen plus a year in Cincinnati
@@ -86,6 +97,9 @@ These leads stay off the map. See [the lead entries](archive/leads.json) for spe
 
 ## Open questions
 
+- When did Theodore give up the livery? By March 1920 the Sanborn map shows a
+  25-car garage at 19–21 Public Square. Greenville city directories and newspaper
+  ads from 1914 to 1920 could show whether he ran it.
 - Where did the Banksons and Lepharts come from, and when? Start with Roy and
   Blanche Bankson, and Frederick N. and Mary O. Lephart.
 - When were William Ora Finnarn and Georgia Reed born, married, and buried?

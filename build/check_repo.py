@@ -20,7 +20,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SSN_PATTERN = re.compile(r"\b\d{3}-\d{2}-\d{4}\b")
-TEXT_EXTS = {".json", ".md", ".js", ".html", ".py", ".css", ".yml", ".yaml"}
+TEXT_EXTS = {".json", ".md", ".js", ".html", ".py", ".css", ".yml", ".yaml", ".astro", ".mdx", ".ts", ".mjs"}
 MD_DOCS = ("README.md", "WORKFLOW.md", "story.md", "sources.md", "research-log.md")
 MD_LINK_RE = re.compile(r"\]\(([^)]+)\)")
 

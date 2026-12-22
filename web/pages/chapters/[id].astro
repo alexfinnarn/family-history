@@ -1,0 +1,28 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Chapter from '../../layouts/Chapter.astro';
+import LiveryTitle from '../../looks/livery/Title.astro';
+import LiveryStage from '../../looks/livery/Stage.astro';
+
+// A chapter gets a look of its own only when it has a source to take one from.
+// Any other chapter is a plain page of the book.
+const LOOKS = {
+  livery: { Title: LiveryTitle, Stage: LiveryStage },
+};
+
+export async function getStaticPaths() {
+  return (await getCollection('chapters')).map(chapter => ({ params: { id: chapter.id }, props: { chapter } }));
+}
+interface Props {
+  chapter: CollectionEntry<'chapters'>;
+}
+const { chapter } = Astro.props;
+const { Content } = await render(chapter);
+const look = Object.entries(LOOKS).find(([id]) => id === chapter.id)?.[1];
+---
+
+<Chapter chapter={chapter}>
+  {look && <look.Title slot="title">{chapter.data.description}</look.Title>}
+  {look && <look.Stage slot="stage" />}
+  <Content />
+</Chapter>

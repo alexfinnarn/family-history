@@ -1,0 +1,102 @@
+---
+// The title is drawn as the building itself: part brick, part frame, crossed
+// lines for a stable, and the house numbers along the street.
+//
+// The crossed lines break where "on Public Square" sits, as they do for lettering on
+// the map. LIVERY is lettered after the title of the 1910 Sanborn sheet. Letters are 200 high.
+const STEM = 'M-8 0H52Q44 6 44 18V182Q44 194 52 200H-8Q0 194 0 182V18Q0 6-8 0Z';
+const letters: [d: string, width: number][] = [
+  ['M-8 0H52Q44 6 44 18V160H70Q84 156 96 132V200H-8Q0 194 0 182V18Q0 6-8 0Z', 108],
+  [STEM, 66],
+  ['M-8 0H52Q44 6 44 18V112L58 156 72 112V18Q72 6 64 0H124Q116 6 116 18V122L86 200H30L0 122V18Q0 6-8 0Z', 136],
+  ['M-8 0H94V66Q84 42 70 38H44V80H56Q66 78 74 66V130Q66 118 56 116H44V162H70Q84 158 96 134V200H-8Q0 194 0 182V18Q0 6-8 0Z', 110],
+  ['M-8 0H86L110 22V84L92 104 110 124V182Q110 194 118 200H74Q66 194 66 182V132L56 120H44V182Q44 194 52 200H-8Q0 194 0 182V18Q0 6-8 0ZM44 36V86H58L66 78V44L58 36Z', 132],
+  ['M-8 0H52Q44 6 44 18V66L58 90 72 66V18Q72 6 64 0H124Q116 6 116 18V82L80 130V182Q80 194 88 200H28Q36 194 36 182V130L0 82V18Q0 6-8 0Z', 124],
+];
+let x = 10;
+const word = letters.map(([d, width]) => {
+  const at = x;
+  x += width;
+  return { d, at };
+});
+---
+
+<header class="plate" data-view="town" data-moment="1910">
+  <div class="building">
+    <svg class="stable" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 0 66 66M86 86 100 100M100 0 34 66M14 86 0 100" vector-effect="non-scaling-stroke"></path>
+    </svg>
+    <h1>
+      <span>The</span>{' '}
+      <span class="sr-only">livery</span>
+      <svg viewBox={`-6 -6 ${x + 12} 220`} aria-hidden="true">
+        {word.map(({ d, at }) => <path class="shade" transform={`translate(${at + 8} 8)`} d={d} />)}
+        {word.map(({ d, at }) => <path class="letter" transform={`translate(${at} 0)`} d={d} />)}
+      </svg>{' '}
+      <span>on Public Square</span>
+    </h1>
+  </div>
+  <p class="numbers" aria-hidden="true"><i>19</i><i>20</i><i>21</i></p>
+  <p class="lede"><slot /></p>
+</header>
+
+<style>
+  .plate {
+    padding-block: 1.5rem 3rem;
+  }
+  .building {
+    position: relative;
+    display: grid;
+    place-items: center;
+    padding: clamp(2rem, 6vw, 4.5rem) clamp(1rem, 4vw, 2.5rem);
+    border: 2px solid var(--ink);
+    background: linear-gradient(90deg, var(--brick) 58%, var(--frame) 58%);
+  }
+  .stable {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2;
+  }
+  h1 {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    display: grid;
+    justify-items: center;
+    gap: 0.6rem;
+    font-size: clamp(1.5rem, 1rem + 2vw, 2.25rem);
+    line-height: 1.1;
+    text-align: center;
+  }
+  h1 svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  .letter {
+    fill: var(--ink);
+    fill-rule: evenodd;
+    stroke: var(--sheet);
+    stroke-width: 7;
+    paint-order: stroke;
+    stroke-linejoin: round;
+  }
+  .shade {
+    fill: var(--ink);
+    fill-rule: evenodd;
+    stroke: var(--ink);
+    stroke-width: 3;
+  }
+  .numbers {
+    display: grid;
+    grid-template-columns: 29% 29% 42%;
+    text-align: center;
+    margin: 0.4rem 0 0;
+    font-size: 1.35rem;
+    line-height: 1;
+  }
+</style>

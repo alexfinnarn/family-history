@@ -1,0 +1,34 @@
+---
+// How sure we are, in the fire maps' own code: brick for a record or published
+// notice, frame for the family's account, outline for memory or our own working out.
+interface Props {
+  of: 'brick' | 'frame' | 'open';
+}
+---
+
+<i class:list={['wall', Astro.props.of]} aria-hidden="true"></i>
+
+<style>
+  .wall {
+    display: block;
+    width: 2.25rem;
+    height: 1.35rem;
+    margin-top: 0.3em;
+    border: 1.5px solid var(--ink);
+  }
+  .brick {
+    background: var(--brick);
+  }
+  .frame {
+    background: repeating-linear-gradient(
+      -45deg,
+      var(--frame),
+      var(--frame) 4px,
+      color-mix(in srgb, var(--ink) 18%, var(--frame)) 4px,
+      color-mix(in srgb, var(--ink) 18%, var(--frame)) 5.5px
+    );
+  }
+  .open {
+    border-style: dashed;
+  }
+</style>

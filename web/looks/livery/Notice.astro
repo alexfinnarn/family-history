@@ -1,0 +1,88 @@
+---
+// "Died From Scarlet Fever," The Democratic Advocate, September 30, 1897, page 3, line
+// for line. We show the words and link to the image; see README.md.
+const SOURCE = 'https://www.newspapers.com/image/654003507';
+const HEADING = 'Died From Scarlet Fever.';
+const LINES = [
+  'Tommy, the five-year-old son of',
+  'Mr. and Mrs. Theo. Finnarn, of the',
+  'Fire Department, died at 11:30 Thurs-',
+  'day morning of scarlet fever. The',
+  'funeral was held on Friday morning',
+  'and was very private on account',
+  'of the contagious nature of the dis-',
+  'ease. [Another child] of the couple',
+  'is sick with the fever, but it is',
+  'thought to be improving and out of',
+  'danger. Mr. Finnarn and wife have',
+  'the sympathy of all.',
+];
+const text = LINES.join(' ').replaceAll('- ', '').replace(/[[\]]/g, '');
+---
+
+<figure>
+  <blockquote class="spoken" cite={SOURCE}>{HEADING} {text}</blockquote>
+  <div class="column" aria-hidden="true">
+    <strong>{HEADING}</strong>
+    {
+      LINES.map(line => (
+        <span class="line">{line.split(/[[\]]/).map((part, i) => (i % 2 ? <mark>{part}</mark> : part))}</span>
+      ))
+    }
+  </div>
+  <figcaption>
+    The Democratic Advocate, September 30, 1897. The paper’s words, in our type.{' '}
+    <a href={SOURCE}>See the original</a>
+  </figcaption>
+</figure>
+
+<style>
+  figure {
+    position: relative;
+    margin: 1.4rem 0 1.6rem;
+    border-block: 1.5px solid var(--ink);
+  }
+  /* A newspaper column, as wide as its longest line needs. */
+  .column {
+    width: fit-content;
+    margin: 0 auto;
+    padding: 0.9em 1em;
+    border-inline: 1.5px solid var(--ink);
+    font-size: min(1em, 4.7cqi);
+    line-height: 1.38;
+  }
+  strong {
+    display: block;
+    margin-bottom: 0.25em;
+    text-align: center;
+  }
+  .line {
+    display: block;
+    text-align: justify;
+    text-align-last: justify;
+    white-space: nowrap;
+  }
+  .line:first-of-type {
+    padding-left: 1.4em;
+  }
+  .line:last-of-type {
+    text-align-last: left;
+  }
+  mark {
+    color: inherit;
+    background: var(--frame);
+  }
+  figcaption {
+    margin: 0;
+    padding-block: 0.5rem;
+    border-top: 1.5px solid var(--ink);
+  }
+  .spoken {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+</style>

@@ -1,0 +1,140 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import '../styles/base.css';
+import Ledger from '../components/Ledger.astro';
+import Viewer from '../components/Viewer.astro';
+
+interface Props {
+  chapter: CollectionEntry<'chapters'>;
+}
+const { chapter } = Astro.props;
+const { title, years, description } = chapter.data;
+const all = (await getCollection('chapters')).sort((a, b) => a.data.starts - b.data.starts);
+const here = all.findIndex(c => c.id === chapter.id);
+const nearby = [
+  { label: 'Before this', to: all[here - 1] },
+  { label: 'Next', to: all[here + 1] },
+].filter(({ to }) => to);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="description" content={description} />
+    <title>{title} | How we got to Greenville</title>
+  </head>
+  <body>
+    <main class="spread">
+      <div class="opening">
+        <p class="running-head"><span>{years}</span> How we got to Greenville</p>
+        <slot name="title">
+          <header class="plain">
+            <h1>{title}</h1>
+            <p class="lede">{description}</p>
+          </header>
+        </slot>
+      </div>
+      <slot name="stage" />
+      <article class="story">
+        <slot />
+        <Ledger chapter={chapter} />
+        {
+          nearby.length > 0 && (
+            <nav class="nearby" aria-label="Chapters">
+              {nearby.map(({ label, to }) => (
+                <p>
+                  {label}: <a href={`/chapters/${to.id}/`}>{to.data.title}</a>, {to.data.years}
+                </p>
+              ))}
+            </nav>
+          )
+        }
+      </article>
+    </main>
+    <Viewer />
+  </body>
+</html>
+
+<style>
+  .opening,
+  .story {
+    padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+    max-width: 44rem;
+    margin-inline: auto;
+  }
+  /* Printed sources fill the column at 1020 page units wide. This keeps our type the
+     same size as theirs at any width, down to what's comfortable on a phone. */
+  .story {
+    container-type: inline-size;
+  }
+  .story > :global(*) {
+    font-size: clamp(1.1rem, 3.7cqi, 1.5rem);
+    line-height: 1.42;
+  }
+  /* The top of a page in the 1914 history: number at the edge, title centered. */
+  .running-head {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 1rem;
+    margin: 0;
+    padding-block: 1.25rem 0;
+    font-size: 1.1rem;
+  }
+  .running-head span {
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  @media (max-width: 34rem) {
+    .running-head {
+      grid-template-columns: 1fr auto;
+      font-size: 1rem;
+    }
+  }
+  .plain {
+    padding-block: 3rem;
+    text-align: center;
+  }
+  .plain h1 {
+    margin: 0 0 1.5rem;
+    font-size: clamp(2.25rem, 1.5rem + 3vw, 3.5rem);
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+  .nearby {
+    padding-block: 1.5rem 4rem;
+    border-top: 1.5px solid var(--ink);
+  }
+  .nearby p {
+    margin: 0 0 0.5rem;
+  }
+  .spread :global(.stage) {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    height: 46svh;
+    border-block: 2px solid var(--ink);
+  }
+  @media (min-width: 60rem) {
+    :global(.has-stage) .spread {
+      display: grid;
+      grid-template: 'opening stage' auto 'story stage' 1fr / minmax(0, 11fr) minmax(0, 14fr);
+    }
+    .opening {
+      grid-area: opening;
+      width: 100%;
+    }
+    .story {
+      grid-area: story;
+      width: 100%;
+    }
+    .spread :global(.stage) {
+      grid-area: stage;
+      height: 100vh;
+      border-block: 0;
+      border-left: 2px solid var(--ink);
+    }
+  }
+</style>
