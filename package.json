@@ -1,0 +1,17 @@
+{
+  "name": "family-history",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "python3 build.py",
+    "check": "python3 build/check_repo.py",
+    "serve": "python3 -m http.server 8000",
+    "test:e2e": "playwright test",
+    "test": "npm run check && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

@@ -1,7 +1,8 @@
 # The records
 
 Every source behind the story, grouped by family. The `code` after each title
-is the ID used in [data/places.json](data/places.json).
+is the ID used in [archive/events.json](archive/events.json) and
+[archive/sources.json](archive/sources.json).
 
 ## Finnarn
 
@@ -54,6 +55,29 @@ Legacy.com / The Daily Advocate. Names her parents as Theodore L. and Jeannie
 Social Security index data, seen through AncientFaces. Janis's obituary
 supports it.
 
+**1910 U.S. Federal Census, Greenville Ward 1, Darke County, Ohio** ·
+`census-1910-finnarn`
+[Ancestry index](https://search.ancestry.com/cgi-bin/sse.dll?db=1910uscenindex&h=141021555)
+(APID `1,7884::141021555`). Surname indexed as "Finnan." Lists Theo (b. ~1866,
+OH), Martha (b. ~1874, OH), and William Ora (b. ~1896, OH). Extracted from the
+starter GEDCOM; original census image still to be saved.
+
+**Ohio Deaths, 1908–2007 (Ohio Dept. of Health), Theodore Finnarn** ·
+`oh-deaths-theodore-lincoln-2003`
+[Ancestry index](https://search.ancestry.com/cgi-bin/sse.dll?db=ohdeath93-98&h=7086951)
+(APID `1,5763::7086951`). Born Aug 7, 1918, Greenville, Darke County, OH; died
+Feb 8, 2003, Good Samaritan Hospital, Dayton, OH; last residence Greenville.
+
+**Social Security Death Index, Theodore Finnarn** · `ssdi-theodore-lincoln`
+[Ancestry index](https://search.ancestry.com/cgi-bin/sse.dll?db=ssdi&h=70011125)
+(APID `1,3693::70011125`). Matches Aug 7, 1918 – Feb 8, 2003, Greenville, Darke
+County, OH.
+
+**Ohio Obituary Index, Theodore Finnarn** · `oh-obit-index-theodore-lincoln`
+[Ancestry index](https://search.ancestry.com/cgi-bin/sse.dll?db=ohobit&h=1384586)
+(APID `1,1671::1384586`). Rutherford B. Hayes Presidential Center index; born
+Aug 7, 1918, died Feb 8, 2003, Dayton, OH.
+
 ## Knee
 
 **Samuel B. McCabe sketch, same 1914 volume, pp. 345–347** ·
@@ -76,6 +100,12 @@ Betty, and Helen. Buried in Greenville Cemetery.
 Matches her birth and death dates, with a last home in ZIP code 45331,
 Greenville. Seen through sortedbydate.com.
 
+**Dayton Daily News obituary index, Jeannie Finnarn, Feb 2, 2010** ·
+`ddn-obit-jeannie-2010`
+[Ancestry index](https://search.ancestry.com/cgi-bin/sse.dll?db=web-obituary&h=22287129)
+(APID `1,7545::22287129`). Lists death Jan 30, 2010, residence Greenville, OH,
+published Feb 2, 2010.
+
 **Helen (Kelman) Post obituary, Dec 2005** · `obit-helen-post-2005`
 Washington Times / Legacy.com. Jeannie's sister, who died Nov 22, 2005; names
 Jeannie and her children in Greenville.
@@ -86,6 +116,12 @@ Jeannie and her children in Greenville.
 Legacy.com / The Daily Advocate, Sep 2–3, 2014. Dates, parents, army service,
 and burial in Old Teegarden Cemetery, Route 49. He died at Versailles Health
 Care Center. The 5th Infantry Regiment Association roster also lists him.
+
+**1930 U.S. Federal Census, Brown Township, Darke County, Ohio** ·
+`census-1930-bankson`
+[Ancestry index](https://search.ancestry.com/cgi-bin/sse.dll?db=1930usfedcen&h=73050704)
+(APID `1,6224::73050704`). Roll 1788, Page 3A, ED 10, Image 1041.0. Lists Boyce
+Bankson (b. ~1925) in Brown Township. Original census image still to be saved.
 
 **Mary Evelyn (Lephart) Bankson obituary, May 2022** ·
 `obit-mary-evelyn-bankson-2022`
@@ -108,6 +144,9 @@ Useful for searching, but not proof of anything.
 - [LDS Genealogy copy of the 1914 book](https://ldsgenealogy.com/OH/History-of-Darke-County-Ohio-from-its-earliest-settlement-to-the-present-time-Volume-II.htm).
   AI-made text that warns of errors. Check anything from it against the page
   images.
-- "Finnarn Family Tree" on Ancestry. Alex's Gmail has record matches for it from
-  December 2015 and vital-record hints through 2023, plus 2018 "discoveries"
-  emails about Holly. The tree itself has not been opened.
+- "Finnarn Family Tree" on Ancestry. A 20-person starter GEDCOM export was
+  inspected, stripped of living people's private details and SSNs, extracted
+  into `archive/sources.json`, `archive/events.json`, and `archive/leads.json`,
+  and deleted on Dec 22, 2026. Alex's Gmail also has record matches from
+  December 2015 and vital-record hints through 2023; a fuller tree export from
+  Holly/mother may still be available.
