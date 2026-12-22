@@ -1,0 +1,94 @@
+{
+  "darke-1914-finnarn": {
+    "title": "History of Darke County, Ohio (1914), pp. 524–527",
+    "kind": "book",
+    "file": "records/1914-darke-county-p524.jpg",
+    "url": "https://archive.org/details/historydarkecou00unkngoog"
+  },
+  "darke-1914-mccabe": {
+    "title": "History of Darke County, Ohio (1914), pp. 345–347",
+    "kind": "book",
+    "file": "records/1914-darke-county-p346.jpg",
+    "url": "https://archive.org/details/historydarkecou00unkngoog"
+  },
+  "darke-1914-mcclellan": {
+    "title": "History of Darke County, Ohio (1914), pp. 527–529",
+    "kind": "book",
+    "file": "records/1914-darke-county-p527.jpg",
+    "url": "https://archive.org/details/historydarkecou00unkngoog"
+  },
+  "advocate-1897": {
+    "title": "The Democratic Advocate, Greenville, Sep 30, 1897",
+    "kind": "newspaper",
+    "file": "records/1897-democratic-advocate-tommy-finnarn.pdf",
+    "url": "https://www.newspapers.com/image/654003507"
+  },
+  "ohgenweb-2000": {
+    "title": "Family query by Shawn Finnarn Wilson, 2000",
+    "kind": "query"
+  },
+  "obit-jeannie-finnarn-2010": {
+    "title": "Jeannie Finnarn's obituary, 2010",
+    "kind": "newspaper",
+    "url": "https://darkejournalobituaries.blogspot.com/2010/02/"
+  },
+  "ssdi-jeannie-finnarn": {
+    "title": "Social Security Death Index",
+    "kind": "vital"
+  },
+  "obit-helen-post-2005": {
+    "title": "Helen Kelman Post's obituary, 2005",
+    "kind": "newspaper"
+  },
+  "obit-boyce-bankson-2014": {
+    "title": "Boyce Bankson's obituary, 2014",
+    "kind": "newspaper"
+  },
+  "obit-mary-evelyn-bankson-2022": {
+    "title": "Mary Evelyn Bankson's obituary, 2022",
+    "kind": "newspaper"
+  },
+  "census-1910-finnarn": {
+    "title": "1910 U.S. Federal Census, Greenville Ward 1, Darke County, Ohio",
+    "kind": "census",
+    "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=1910uscenindex&h=141021555",
+    "apid": "1,7884::141021555",
+    "note": "Surname indexed as 'Finnan.' Lists Theo (b. ~1866, OH), Martha (b. ~1874, OH), and William Ora (b. ~1896, OH). Original census image still to be saved."
+  },
+  "census-1930-bankson": {
+    "title": "1930 U.S. Federal Census, Brown Township, Darke County, Ohio",
+    "kind": "census",
+    "citation": "Roll 1788, Page 3A, ED 10, Image 1041.0",
+    "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=1930usfedcen&h=73050704",
+    "apid": "1,6224::73050704",
+    "note": "Boyce Bankson listed in Brown Township, Darke County, OH (b. ~1925). Original census image still to be saved to confirm full household."
+  },
+  "oh-deaths-theodore-lincoln-2003": {
+    "title": "Ohio Deaths, 1908–2007 (Ohio Dept. of Health), Theodore Finnarn",
+    "kind": "vital",
+    "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=ohdeath93-98&h=7086951",
+    "apid": "1,5763::7086951",
+    "note": "Born Aug 7, 1918, Greenville, Darke County, OH. Died Feb 8, 2003, Good Samaritan Hospital, Dayton, OH. Residence: Greenville, OH."
+  },
+  "ssdi-theodore-lincoln": {
+    "title": "Social Security Death Index, Theodore Finnarn",
+    "kind": "vital",
+    "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=ssdi&h=70011125",
+    "apid": "1,3693::70011125",
+    "note": "Born Aug 7, 1918. Died Feb 8, 2003. Last residence: Greenville, Darke County, OH."
+  },
+  "oh-obit-index-theodore-lincoln": {
+    "title": "Ohio Obituary Index (Rutherford B. Hayes Presidential Center), Theodore Finnarn",
+    "kind": "newspaper",
+    "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=ohobit&h=1384586",
+    "apid": "1,1671::1384586",
+    "note": "Born Aug 7, 1918. Died Feb 8, 2003, Dayton, OH."
+  },
+  "ddn-obit-jeannie-2010": {
+    "title": "Dayton Daily News obituary index, Jeannie Finnarn, Feb 2, 2010",
+    "kind": "newspaper",
+    "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=web-obituary&h=22287129",
+    "apid": "1,7545::22287129",
+    "note": "Died Jan 30, 2010. Residence: Greenville, OH. Published in Dayton Daily News, Feb 2, 2010."
+  }
+}

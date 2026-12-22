@@ -13,12 +13,38 @@ Working notes: what has been checked, what is weak, and what to look for next.
 - **The parents' generation.** The 2000 family query agrees with the family on
   names, places, and marriage. Its one slip is a birth year for Theodore Ora
   that looks swapped with Holly's.
+- **Starter Ancestry GEDCOM (Dec 22, 2026).** Extracted 6 primary-index
+  citations and unverified tree leads, then deleted the raw GEDCOM from
+  `private-records/` to avoid keeping living people's dates or SSNs around.
+  Notable confirmations:
+  - **1910 U.S. Census** (APID `1,7884::141021555`, indexed as "Finnan") places
+    William Ora (b. ~1896) in Theodore and Martha's household in Greenville
+    Ward 1 — the first contemporary primary record linking Ora to Theodore.
+  - **1930 U.S. Census** (APID `1,6224::73050704`, Roll 1788, p. 3A, ED 10)
+    places Boyce Bankson in Brown Township, Darke County.
+  - **Theodore Lincoln Finnarn** exact birth date (**Aug 7, 1918**, Greenville)
+    and death place (**Good Samaritan Hospital, Dayton**, Feb 8, 2003 — the
+    same hospital where Jeannie worked as a nurse) confirmed by Ohio Deaths
+    (APID `1,5763::7086951`), SSDI (`1,3693::70011125`), and Ohio Obituary Index
+    (`1,1671::1384586`).
 
 ## Handle with care
 
-- **Ora's place in the line.** The link from the 1914 "W. Ora" to William Ora
-  Finnarn, and from him to Theodore Lincoln, rests on family sources: the 2000
-  query and an April 2021 family email. No vital record has been found.
+- **Ora's place in the line.** The **1910 U.S. Census** (`census-1910-finnarn`)
+  now puts William Ora (b. ~1896) in Theodore Finnarn's household in Greenville
+  Ward 1, confirming the 1914 "W. Ora" link. The link from William Ora down to
+  Theodore Lincoln still rests on the 2000 query and family email; no vital
+  record (birth/marriage certificate) has been saved yet.
+- **Ancestry tree errors caught in starter GEDCOM** (logged in
+  [archive/leads.json](archive/leads.json)):
+  - **Peninnah E. Harris (b. 1861)** was attached as mother of Boyce Bankson
+    (b. 1924) — age 63, and Boyce's 2014 obituary names Blanche as his mother.
+    Barzilia & Peninnah are almost certainly Roy Bankson's parents instead.
+  - **Martha L. Harthan** (married Theodore in 1907) was attached as William
+    Ora's mother from the 1910 census; his mother was Mary E. (Death) Finnarn
+    (d. 1900).
+  - **Georgia Reed** appeared twice: once undated as `georgia reed` and once
+    as `Georgia Monna Reed` (b. 1897, Auburn, KS; d. 1989, Greenville, OH).
 - **The second sick child in 1897.** The newspaper does not name him. He is
   Ora by inference: the 1914 book gives the couple two children, one who died
   young and W. Ora, and the family email agrees.
@@ -58,26 +84,51 @@ Working notes: what has been checked, what is weak, and what to look for next.
 - Was Mary (McClellan) Death related to Ora O. McClellan? He was born in German
   Township and served in the Greenville fire department alongside Theodore.
 
+## Unverified leads from Ancestry tree
+
+Tracked in [archive/leads.json](archive/leads.json) (not yet shown on the map):
+
+- **William Ora Finnarn:** b. Jul 10, 1895 (Darke Co., OH), d. Oct 28, 1982
+  (Greenville, OH). APID `1824315293:1030:23175233`.
+- **Georgia Monna Reed:** b. Oct 12, 1897 (Auburn, Shawnee Co., KS), d. Nov 6,
+  1989 (Greenville, OH). APID `1475465295:1030:23175233`.
+- **Roy Bankson:** b. Sep 19, 1896 (Darke Co., OH), d. Jul 13, 1970 (Greenville,
+  OH). APIDs `591298523:1030:18009983`, `975656828:1030:20666274`.
+- **Barzilia Hendrickson Bankson** (b. Mar 23, 1857 OH, d. Nov 5, 1929 Darke
+  Co., OH) m. 1883 **Peninnah E. Harris** (b. Sep 15, 1861 OH, d. Oct 3, 1939
+  Greenville, OH). Children listed: Irvin (b. Aug 1883 OH), Virgil J (b. May 15,
+  1887 OH), Hazel C (b. ~1904 OH), Harold (b. Aug 5, 1907 OH, d. Dec 14, 2001
+  Bakersfield, CA). Roy (b. 1896) fits right in the 1887–1904 gap.
+- **Ray Harris & Caroline Merrick:** listed as parents of Peninnah E. Harris.
+
 ## Where to look next
 
-1. **Bankson and Lephart:** 1930–1950 censuses, then back a generation. This
-   adds the most to the map.
-2. **Ora:** WWI draft registration (exact birth date), 1900 census (should show
-   him at home with Theodore), and marriage to Georgia Reed.
-3. **Darke County births, marriages, and deaths, 1817–1911:**
+1. **Save original census images already found:**
+   - 1910 U.S. Census, Greenville Ward 1 (`1,7884::141021555`, indexed "Finnan").
+   - 1930 U.S. Census, Brown Township (`1,6224::73050704`, Roll 1788, p. 3A, ED 10).
+2. **Bankson and Lephart:** 1900/1910 censuses for Barzilia Bankson (confirm
+   Roy belongs there), Ohio death certificates for Barzilia (1929) and Peninnah
+   (1939), plus 1930–1950 censuses for Roy & Blanche Bankson and Frederick N. &
+   Mary O. Lephart.
+3. **Ora and Georgia:** WWI draft registration for Ora (verify Jul 10, 1895),
+   1900 census (should show Ora at home with Theodore), 1900–1920 censuses for
+   Georgia Monna Reed in Auburn, Shawnee County, KS, and Ohio marriage/death
+   records (1982, 1989).
+4. **Darke County births, marriages, and deaths, 1817–1911:**
    [FamilySearch catalog](https://www.familysearch.org/search/catalog/37784).
    Tommy (born about 1892, died 1897), Mary (Death) Finnarn (died 1900), and
    the 1863 marriage. Not searched yet.
-4. **Thomas and Theodore:** death certificates and obituaries.
-5. **Jeannie:** 1922 birth and 1945 marriage on ScotlandsPeople, then passenger
+5. **Thomas and Theodore:** death certificates and obituaries.
+6. **Jeannie:** 1922 birth and 1945 marriage on ScotlandsPeople, then passenger
    lists.
-6. **Thomas's baptism:**
+7. **Thomas's baptism:**
    [Elphin Catholic registers](https://registers.nli.ie/parishes/0556),
    1825–1843. The dates come from search results; the registers have not been
    opened yet.
-7. **Greenville city directories** for addresses between 1893 and 1920, and
+8. **Greenville city directories** for addresses between 1893 and 1920, and
    **fire department records** for Theodore.
-8. **The "Finnarn Family Tree" on Ancestry**, which may already hold more.
+9. **Mother's / Holly's fuller Ancestry tree**, if there is a larger version
+   beyond the 20-person starter GEDCOM.
 
 ## Ask the family
 

@@ -11,10 +11,14 @@ Darke County, Ohio.
 - **[The story](story.md)** — who everyone was and how they got here.
 - **[The records](sources.md)** — every source, what it shows, and where to
   see it.
-- **[Places by year](data/places.json)** — the data behind the map and
-  timeline.
+- **[The archive](archive/)** — canonical data for people, places, sources,
+  events, and open leads (behind the map and timeline).
+- **[Narrative stops](narrative/stops.json)** — the curated story map stops
+  and objects.
 - **[Research log](research-log.md)** — what has been checked, what is still
   unknown, and what to look for next.
+- **[Data & build workflow](WORKFLOW.md)** — how to drop in records, run the
+  two-phase build, and keep private details out of git.
 
 ## The families
 
@@ -54,12 +58,14 @@ to open the story behind it.
 
 To change it:
 
-- **`data/stops.json`** holds the stops: the text, the objects, and their
-  stories.
-- **`data/places.json`** holds who was where, and how we know.
-- Run `python3 build.py` after editing either one. It checks for mistakes and
-  updates the page.
+- **`archive/`** holds the canonical people, places, sources, events, and
+  unverified leads (Phase 1: `python3 build/build_archive.py` → `dist/archive.json`).
+- **`narrative/stops.json`** holds the story stops, objects, and copy (Phase 2:
+  `python3 build/build_site.py` → `site/site-data.js`).
+- Run **`python3 build.py`** to run both phases, check cross-references and
+  privacy rules, and update the page.
 - `site/` holds the page's design, drawings, and map behavior.
+- See [WORKFLOW.md](WORKFLOW.md) for adding new Ancestry exports or records.
 
 Ideas for later: a family tree that links each person to their places, and
 photos in the stories.

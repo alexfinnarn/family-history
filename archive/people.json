@@ -1,0 +1,163 @@
+{
+  "thomas-finnarn": {
+    "name": "Thomas Finnarn",
+    "family": "finnarn",
+    "parents": ["thomas-finnarn-sr", "bridget-gannon"],
+    "spouses": ["elizabeth-knee"],
+    "born": "1839",
+    "living": false
+  },
+  "thomas-finnarn-sr": {
+    "name": "Thomas Finnarn, the elder",
+    "family": "finnarn",
+    "spouses": ["bridget-gannon", "catherine-mcmanus"],
+    "living": false
+  },
+  "bridget-gannon": {
+    "name": "Bridget (Gannon) Finnarn",
+    "family": "finnarn",
+    "spouses": ["thomas-finnarn-sr"],
+    "died": "1839",
+    "living": false
+  },
+  "catherine-mcmanus": {
+    "name": "Catherine (McManus) Finnarn",
+    "family": "finnarn",
+    "spouses": ["thomas-finnarn-sr"],
+    "living": false
+  },
+  "elizabeth-knee": {
+    "name": "Elizabeth (Knee) Finnarn",
+    "family": "knee",
+    "parents": ["henry-knee", "christina-harp"],
+    "spouses": ["thomas-finnarn"],
+    "living": false
+  },
+  "henry-knee": {
+    "name": "Henry Knee",
+    "family": "knee",
+    "spouses": ["christina-harp"],
+    "living": false
+  },
+  "christina-harp": {
+    "name": "Christina (Harp) Knee",
+    "family": "knee",
+    "spouses": ["henry-knee"],
+    "living": false
+  },
+  "theodore-finnarn": {
+    "name": "Theodore Finnarn",
+    "family": "finnarn",
+    "parents": ["thomas-finnarn", "elizabeth-knee"],
+    "spouses": ["mary-death", "martha-harthan"],
+    "born": "1866",
+    "living": false
+  },
+  "mary-death": {
+    "name": "Mary E. (Death) Finnarn",
+    "family": "finnarn",
+    "spouses": ["theodore-finnarn"],
+    "died": "1900",
+    "living": false
+  },
+  "martha-harthan": {
+    "name": "Martha L. (Harthan) Finnarn",
+    "family": "finnarn",
+    "spouses": ["theodore-finnarn"],
+    "born": "1874",
+    "living": false
+  },
+  "tommy-finnarn": {
+    "name": "Tommy Finnarn",
+    "family": "finnarn",
+    "parents": ["theodore-finnarn", "mary-death"],
+    "born": "1892",
+    "died": "1897",
+    "living": false
+  },
+  "ora-finnarn": {
+    "name": "William Ora Finnarn",
+    "family": "finnarn",
+    "parents": ["theodore-finnarn", "mary-death"],
+    "spouses": ["georgia-reed"],
+    "living": false
+  },
+  "georgia-reed": {
+    "name": "Georgia (Reed) Finnarn",
+    "family": "finnarn",
+    "spouses": ["ora-finnarn"],
+    "living": false
+  },
+  "theodore-lincoln-finnarn": {
+    "name": "Theodore Lincoln Finnarn",
+    "family": "finnarn",
+    "parents": ["ora-finnarn", "georgia-reed"],
+    "spouses": ["jeannie-kelman"],
+    "born": "1918",
+    "died": "2003",
+    "living": false
+  },
+  "james-kelman": {
+    "name": "James Kelman",
+    "family": "kelman",
+    "spouses": ["isabelle-macdonald"],
+    "living": false
+  },
+  "isabelle-macdonald": {
+    "name": "Isabelle (MacDonald) Kelman",
+    "family": "kelman",
+    "spouses": ["james-kelman"],
+    "living": false
+  },
+  "jeannie-kelman": {
+    "name": "Jeannie (Kelman) Finnarn",
+    "family": "kelman",
+    "parents": ["james-kelman", "isabelle-macdonald"],
+    "spouses": ["theodore-lincoln-finnarn"],
+    "born": "1922",
+    "died": "2010",
+    "living": false
+  },
+  "roy-bankson": {
+    "name": "Roy Bankson",
+    "family": "bankson",
+    "spouses": ["blanche-bankson"],
+    "living": false
+  },
+  "blanche-bankson": {
+    "name": "Blanche Bankson",
+    "family": "bankson",
+    "spouses": ["roy-bankson"],
+    "living": false
+  },
+  "boyce-bankson": {
+    "name": "Boyce H. \"Chic\" Bankson",
+    "family": "bankson",
+    "parents": ["roy-bankson", "blanche-bankson"],
+    "spouses": ["mary-evelyn-lephart"],
+    "born": "1924",
+    "died": "2014",
+    "living": false
+  },
+  "frederick-lephart": {
+    "name": "Frederick N. Lephart",
+    "family": "lephart",
+    "spouses": ["mary-lephart"],
+    "living": false
+  },
+  "mary-lephart": {
+    "name": "Mary O. Lephart",
+    "family": "lephart",
+    "spouses": ["frederick-lephart"],
+    "living": false
+  },
+  "mary-evelyn-lephart": {
+    "name": "Mary Evelyn (Lephart) Bankson",
+    "family": "lephart",
+    "parents": ["frederick-lephart", "mary-lephart"],
+    "spouses": ["boyce-bankson"],
+    "born": "1928",
+    "died": "2022",
+    "living": false
+  }
+}

@@ -1,0 +1,101 @@
+"""Phase 2: Combine dist/archive.json and narrative/stops.json into site/site-data.js.
+
+Usage:
+    python3 build/build_site.py
+"""
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+ARCHIVE_PATH = ROOT / "dist" / "archive.json"
+STOPS_PATH = ROOT / "narrative" / "stops.json"
+ICONS_PATH = ROOT / "site" / "icons.js"
+OUT_PATH = ROOT / "site" / "site-data.js"
+
+
+def load_icon_names():
+    if not ICONS_PATH.exists():
+        return set()
+    text = ICONS_PATH.read_text(encoding="utf-8")
+    return set(re.findall(r"^\s+([a-z0-9_-]+):\s*`", text, flags=re.MULTILINE))
+
+
+def main():
+    if not ARCHIVE_PATH.exists():
+        sys.exit(
+            "Missing dist/archive.json. Run Phase 1 first:\n"
+            "  python3 build/build_archive.py"
+        )
+
+    archive = json.loads(ARCHIVE_PATH.read_text(encoding="utf-8"))
+    stops = json.loads(STOPS_PATH.read_text(encoding="utf-8"))["stops"]
+
+    people = archive["people"]
+    places = archive["places"]
+    sources = archive["sources"]
+    events = archive["events"]
+    events_by_id = {e["id"]: e for e in events}
+
+    problems = []
+    icon_names = load_icon_names()
+
+    def need(kind, key, table, where):
+        if key not in table:
+            problems.append(f"{where}: unknown {kind} '{key}'")
+
+    shown = set()
+    item_ids = set()
+    for stop in stops:
+        sid = stop["id"]
+        for eid in stop.get("events", []):
+            need("event", eid, events_by_id, sid)
+            shown.add(eid)
+        for eid in stop.get("pins", []):
+            need("event", eid, events_by_id, sid)
+        for leg in stop.get("legs", []):
+            for pid in leg[:2]:
+                need("place", pid, places, sid)
+        for pid in stop.get("frame", []):
+            need("place", pid, places, sid)
+        for item in stop.get("items", []):
+            iid = item["id"]
+            if iid in item_ids:
+                problems.append(f"{sid}: item id '{iid}' used twice")
+            item_ids.add(iid)
+            if isinstance(item.get("at"), str):
+                need("place", item["at"], places, iid)
+            if icon_names and item.get("icon") not in icon_names:
+                problems.append(f"{iid}: unknown icon '{item.get('icon')}' (not in site/icons.js)")
+            for src_id in item.get("sources", []):
+                need("source", src_id, sources, iid)
+            if "crop" in item:
+                page = ROOT / f"records/1914-darke-county-p{item['crop']['page']}.jpg"
+                if not page.exists():
+                    problems.append(f"{iid}: missing {page.name}")
+
+    if problems:
+        sys.exit("\n".join(problems))
+
+    payload = {
+        "people": people,
+        "places": places,
+        "sources": sources,
+        "events": events,
+        "stops": stops,
+    }
+    out = "// Made by build/build_site.py. Edit archive/ or narrative/ instead.\nwindow.FAMILY = "
+    out += json.dumps(payload, ensure_ascii=False) + ";\n"
+    OUT_PATH.write_text(out, encoding="utf-8")
+
+    archive_only = len(events_by_id) - len(shown)
+    print(
+        f"Site built -> {OUT_PATH.relative_to(ROOT)}: "
+        f"{len(stops)} stops, {len(shown)} mapped events "
+        f"({archive_only} archive-only), {len(item_ids)} objects"
+    )
+
+
+if __name__ == "__main__":
+    main()

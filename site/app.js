@@ -174,21 +174,17 @@
 
   function clearMarkers() { markers.forEach(m => m.remove()); markers = []; }
 
-  // Streets whose exact house we could not place. They stay in the list but get no pin.
-  const UNPLACED = ["west-third", "west-fourth"];
-  const FLIP = ["branch-hill", "german-township", "dublin", "morrow", "new-york", "brown-township"];
-
   function addPins(stop) {
     const spots = new Map();
     (stop.pins || stop.events).forEach(id => {
-      if (UNPLACED.includes(byId[id].place)) return;
+      if (places[byId[id].place].unplaced) return;
       const e = byId[id], key = at(e.place).join(), level = sure(e.confidence), was = spots.get(key);
       if (!was || rank[level] > rank[was.level]) spots.set(key, { place: e.place, level, family: people[e.people[0]].family });
     });
     spots.forEach(({ place, level, family }) => {
       const pin = el("div", { className: "pin" }, el("i", { className: `dot ${level}` }));
       if (places[place].pin !== "state") pin.append(el("b", { textContent: label(place) }));
-      if (FLIP.includes(place) && !(small.matches && place === "new-york")) pin.classList.add("flip");
+      if (places[place].labelFlip && !(small.matches && place === "new-york")) pin.classList.add("flip");
       pin.style.setProperty("--line", `var(--${family})`);
       markers.push(new maplibregl.Marker({ element: pin }).setLngLat(at(place)).addTo(map));
     });

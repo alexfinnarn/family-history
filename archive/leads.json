@@ -1,0 +1,67 @@
+[
+  {
+    "id": "lead-ora-dates",
+    "family": "finnarn",
+    "kind": "vital-lead",
+    "status": "open",
+    "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
+    "apid": "1824315293:1030:23175233",
+    "summary": "William Ora Finnarn — born 1895-07-10 (Darke County, OH), died 1982-10-28 (Greenville, Darke County, OH).",
+    "verify_with": "WWI draft registration card, 1900 U.S. Census, and Ohio Death Index (1982)."
+  },
+  {
+    "id": "lead-georgia-monna-reed",
+    "family": "finnarn",
+    "kind": "vital-lead",
+    "status": "open",
+    "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
+    "apid": "1475465295:1030:23175233",
+    "summary": "Georgia Monna Reed — born 1897-10-12 (Auburn, Shawnee County, Kansas), died 1989-11-06 (Greenville, Darke County, OH).",
+    "warning": "Duplicated in the starter GEDCOM as two separate records: 'georgia reed' (linked as mother of Theodore Lincoln) and 'Georgia Monna Reed' (with dates). Merge once verified.",
+    "verify_with": "1900–1940 U.S. Censuses (Shawnee County, KS and Darke County, OH), marriage record, and Ohio Death Index (1989)."
+  },
+  {
+    "id": "lead-roy-bankson",
+    "family": "bankson",
+    "kind": "vital-lead",
+    "status": "open",
+    "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
+    "apids": ["591298523:1030:18009983", "975656828:1030:20666274"],
+    "summary": "Roy Bankson — born 1896-09-19 (Darke County, OH), died 1970-07-13 (Greenville, Darke County, OH).",
+    "verify_with": "WWI draft registration card, 1900–1940 U.S. Censuses, and Ohio Death Index (1970)."
+  },
+  {
+    "id": "lead-barzilia-peninnah-bankson",
+    "family": "bankson",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
+    "apids": [
+      "981117577:1030:20666274",
+      "591297696:1030:18009983",
+      "1140129884:1030:20666274"
+    ],
+    "summary": "Barzilia Hendrickson Bankson (b. 1857-03-23 OH, d. 1929-11-05 Darke County, OH) married 1883 Peninnah E. Harris (b. 1861-09-15 OH, d. 1939-10-03 Greenville, OH). Listed children: Irvin (b. Aug 1883 OH), Virgil J (b. 1887-05-15 OH), Hazel C (b. abt 1904 OH), and Harold (b. 1907-08-05 OH, d. 2001-12-14 Bakersfield, Kern County, CA).",
+    "warning": "Tree error: GEDCOM attached Peninnah E. Harris (b. 1861) as mother of Boyce Bankson (b. 1924) — she would have been 63, and Boyce's 2014 obituary names Blanche as his mother. Barzilia & Peninnah are very likely Roy Bankson's parents (Boyce's grandparents), with Roy (b. 1896) falling in the 1887–1904 gap.",
+    "verify_with": "1900 and 1910 U.S. Censuses for Barzilia Bankson in Darke County, plus Ohio Death Certificates (1929 and 1939)."
+  },
+  {
+    "id": "lead-harris-merrick",
+    "family": "bankson",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
+    "apids": ["1997360767:1030:20666274", "1997358002:1030:20666274"],
+    "summary": "Ray Harris and Caroline Merrick listed as parents of Peninnah E. Harris (b. 1861 OH).",
+    "verify_with": "Peninnah's 1939 Ohio Death Certificate and 1870/1880 U.S. Censuses."
+  },
+  {
+    "id": "lead-martha-harthan-mislink",
+    "family": "finnarn",
+    "kind": "tree-error",
+    "status": "resolved-in-archive",
+    "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
+    "summary": "Tree error: GEDCOM attached stepmother Martha L. Harthan (married Theodore Finnarn in 1907) as William Ora's mother based on the 1910 census household.",
+    "note": "Archive correctly keeps Mary E. (Death) Finnarn (d. 1900) as William Ora's mother."
+  }
+]
