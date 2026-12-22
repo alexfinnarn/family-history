@@ -1,4 +1,4 @@
-gst# Research Plan: Evening Up the Bankson, Lephart, and Kelman Lines
+# Research Plan: Evening Up the Bankson, Lephart, and Kelman Lines
 
 ## Goal and handoff status
 
