@@ -60,6 +60,9 @@ We learned this from Tommy Finnarn's death notice. As its own chapter it was one
 with a new line highlighted at each scroll. As a passage in his father's chapter, it
 explains the years around it.
 
+The planned chapters, and what each still needs, are in `WORKFLOW.md`. Keep that table
+current as sources turn up and chapters are built.
+
 **Done when** you can list the passages with a different thing to look at for most of
 them. Show that list to the user before building.
 

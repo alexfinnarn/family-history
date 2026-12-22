@@ -81,6 +81,23 @@ To make a chapter, follow
 [.claude/skills/family-chapter/SKILL.md](.claude/skills/family-chapter/SKILL.md), from
 reading the source to testing the page. In Claude Code, `/family-chapter` starts it.
 
+### Planned chapters
+
+In the order to make them. Each has to pass the skill's test for being substantial
+enough (step 3) before it is built. Any that falls short is combined with a neighbor.
+The stops are ids in `narrative/stops.json` whose story the chapter takes over.
+
+| Chapter | Takes over | Have | Still need |
+|---|---|---|---|
+| **The livery on Public Square**, 1893–1920 (built) | `fever`, `livery`, `book` | Four fire maps, 1897 notice, 1914 book | City directories, 1914–1920, for when Theodore gave it up |
+| **Thomas: Ireland, the railroads, and the farm**, 1839–1893 | `roscommon`, `crossing`, `railroad`, `south`, `darke`, `knee`, `teacher` | 1914 book | Passenger list, a period railroad map, a county atlas naming landowners |
+| **The Banksons and the Lepharts**, 1919–1940 | `juanita`, `bankson-lephart`, `brown` | Census indexes, obituaries to summarize and link | Images of the census pages; 1900 and 1910 censuses; a period map of Woodington and Ansonia |
+| **Aberdeen, the war, and the chorus**, 1922–1946 | `aberdeen`, `wedding`, `chorus` | Obituaries, 5th Infantry Chorus site | Birth and marriage records from ScotlandsPeople; permission to show the chorus photos |
+| **One family in Darke County**, from 1945 | `ohio`, `homecoming`, `together` | Obituaries | Family photographs and stories; care with living people's details |
+
+Once these are built, the chapters replace the story map as the front page. Until then,
+link the two so readers can get from one to the other.
+
 ## Local Server & Testing
 
 Serve the site locally over HTTP (needed as the project grows beyond a single file):

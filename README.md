@@ -74,7 +74,8 @@ To change it:
 The story is moving to longer, scrolling chapters built with
 [Astro](https://astro.build), in `web/`. The first one is the livery on Public
 Square (1893 to 1920). It runs beside the story map for now. See
-[WORKFLOW.md](WORKFLOW.md#the-new-chapters).
+[WORKFLOW.md](WORKFLOW.md#the-new-chapters), which also lists the
+[planned chapters](WORKFLOW.md#planned-chapters).
 
 Ideas for later: a family tree that links each person to their places, and
 photos in the stories.
