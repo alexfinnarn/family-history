@@ -35,6 +35,8 @@ After leaving the fire department, Theodore bought a livery business on West Thi
 
 Ora married Georgia Reed, and their son, Theodore Lincoln Finnarn, was born in 1918. He served in the Army Air Corps in the Second World War (no source on file yet), and the war brought a new pathway into the family.
 
+Ora and Georgia’s marriage did not last. The 1930 census lists Georgia Finnarn as divorced and living in Troy, Ohio, with her widowed mother, Eva Reed, and several siblings. The divorce record has not been found yet. [Sources](sources.md#familysearch-originals-read-december-22-2026)
+
 [Jeannie Kelman](https://darkejournalobituaries.blogspot.com/2010/02/) was born in Aberdeen, Scotland, on September 29, 1922, the daughter of James and Isabelle (MacDonald) Kelman. She served in Britain's wartime nursing corps. She and Theodore were married in Aberdeen on May 12, 1945, four days after V-E Day. How and when she crossed to Ohio is still to be found.
 
 In Ohio she worked as a registered nurse at Good Samaritan Hospital in Dayton, and she and Theodore were active for years in the Farmers Union, traveling to conventions and to Washington on behalf of family farmers. Theodore died on February 8, 2003, and Jeannie on January 30, 2010, in Greenville.

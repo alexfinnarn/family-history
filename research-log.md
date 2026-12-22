@@ -352,7 +352,8 @@ all 18 with links and planned file names.
 - Were Alice (Dunham) Clawson’s parents Henry and Sarah J. Dunham?
 - Were Frank L. and Gertrude Robbins of Ansonia Blanche’s parents? When did Augustus Lephart first appear
   in Darke County records, and can the account of his crossing be verified?
-- When and where did William Ora Finnarn and Georgia Reed marry?
+- When and where did William Ora Finnarn and Georgia Reed marry, and when did
+  they divorce? The 1930 census lists Georgia as divorced.
 - When and how did Jeannie cross to Ohio after the May 1945 wedding?
 - Who was Elizabeth Knee's first husband? He was a McCabe, possibly a brother
   of her sister's husband, Samuel.

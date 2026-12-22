@@ -38,6 +38,7 @@ See the [research log](../../research-log.md) for prior searches and the [source
 - [ ] **Hendrickson and Harris parents** (`lead-hendrickson-parents`, `lead-henry-harris-parents`). Look for probate papers or death records naming Sarah Ann and Henry as children.
 - [ ] **Reed and Riggin** (`lead-reed-riggin`). Read the original [1850 Wayne Township page](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-6KZ) and the 1880 Riggin household in Auburn, Kansas.
 - [ ] **Ora Finnarn and Georgia Reed’s marriage** (`lead-georgia-monna-reed`), before August 1918.
+- [ ] **Ora and Georgia’s divorce case** (`lead-georgia-monna-reed`), about 1918 to April 1930. Ask the clerks of courts in Darke and Miami Counties, or Garst, to check their indexes. The case file may give the date and place of the marriage. So far the only evidence is the [1930 census](https://www.familysearch.org/ark:/61903/3:1:33S7-9RC2-QYT).
 - [ ] **Mary O. Clawson’s 1887 birth register entry.** Only the [index](https://www.familysearch.org/ark:/61903/1:1:X6NF-3Z3) has been seen.
 - [ ] **File the 18 scans** listed under [Scans to file later](#scans-to-file-later).
 
