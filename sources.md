@@ -128,6 +128,17 @@ Bankson (b. ~1925) in Brown Township. Original census image still to be saved.
 Legacy.com / The Daily Advocate, May 16–21, 2022 (Zechar Bailey Funeral Home).
 Dates, parents, and schools.
 
+**[Chic’s funeral home notice](https://www.tributefuneralhomes.com/obituaries/boyce-h-chic-bankson)** and
+**[Juanita’s funeral home notice](https://www.reichardfh.com/obituaries/mary-roberson)** ·
+`obit-boyce-bankson-2014` and `obit-juanita-2016`.
+Each names the other. Juanita’s gives Blanche’s maiden name. Its header and text disagree on Juanita’s birth day, so only the year is used.
+
+**[1940 Brown Township census index](https://ldsgenealogy.com/OH/1940-Census-Brown-Township-in-Darke-County-OH.htm)** ·
+`brown-1940`. Alphabetical transcription under Bankon and Lephart. Ages and the other names in the township support the matches. Original schedules still needed for household relationships and roads.
+
+**[5th Infantry Regiment Association](https://classic.bobcat.ws/5th-infantry-chorus.html)** ·
+`fifth-chorus`. Photo captions identify Boyce twice. The tour and audio listings describe the ensemble. No individual performance or recording is attributed to Boyce here.
+
 ## Possibly related
 
 **Ora O. McClellan sketch, same 1914 volume, pp. 527–529** ·

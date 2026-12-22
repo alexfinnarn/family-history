@@ -36,14 +36,12 @@
     "kind": "family-lead",
     "status": "open",
     "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
-    "apids": [
-      "981117577:1030:20666274",
-      "591297696:1030:18009983",
-      "1140129884:1030:20666274"
-    ],
+    "apids": ["981117577:1030:20666274", "591297696:1030:18009983", "1140129884:1030:20666274"],
     "summary": "Barzilia Hendrickson Bankson (b. 1857-03-23 OH, d. 1929-11-05 Darke County, OH) married 1883 Peninnah E. Harris (b. 1861-09-15 OH, d. 1939-10-03 Greenville, OH). Listed children: Irvin (b. Aug 1883 OH), Virgil J (b. 1887-05-15 OH), Hazel C (b. abt 1904 OH), and Harold (b. 1907-08-05 OH, d. 2001-12-14 Bakersfield, Kern County, CA).",
     "warning": "Tree error: GEDCOM attached Peninnah E. Harris (b. 1861) as mother of Boyce Bankson (b. 1924) — she would have been 63, and Boyce's 2014 obituary names Blanche as his mother. Barzilia & Peninnah are very likely Roy Bankson's parents (Boyce's grandparents), with Roy (b. 1896) falling in the 1887–1904 gap.",
-    "verify_with": "1900 and 1910 U.S. Censuses for Barzilia Bankson in Darke County, plus Ohio Death Certificates (1929 and 1939)."
+    "verify_with": "1900 and 1910 U.S. Censuses for Barzilia Bankson in Darke County, plus Ohio Death Certificates (1929 and 1939).",
+    "directory": "https://ldsgenealogy.com/OH/books/Robinsons-Darke-County-Ohio-rural-directory-1910-part-25.htm",
+    "evidence": "Greenville Township, section 19, lists Brazillian (Mina) Bankson with Irvin, Virgil, Charles, Roy, Hazel and Harold. Strong sibling match. Check scan, census relationships and Roy’s marriage application before identifying Mina or linking generations."
   },
   {
     "id": "lead-harris-merrick",
@@ -63,5 +61,50 @@
     "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
     "summary": "Tree error: GEDCOM attached stepmother Martha L. Harthan (married Theodore Finnarn in 1907) as William Ora's mother based on the 1910 census household.",
     "note": "Archive correctly keeps Mary E. (Death) Finnarn (d. 1900) as William Ora's mother."
+  },
+  {
+    "id": "lead-clawson",
+    "family": "lephart",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "https://ancestors.familysearch.org/en/KC4B-15G/mary-othello-clawson-1887-1968",
+    "summary": "Mary Othello Clawson, possibly born 1887 in Brown Township to Henry A. Clawson and Alice Ann Dunham. Profile lists Frederick Napoleon Lephart, marriage 20 April 1905 in Darke County and daughter Mary Evelyn. Cemetery derivative https://peoplelegacy.com/mary_othello_clawson_lephart-4t1i54 gives 1888 instead.",
+    "verify_with": "Darke County marriage application and return, county birth register, original 1930 and 1940 households."
+  },
+  {
+    "id": "lead-section-28",
+    "family": "lephart",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "https://ldsgenealogy.com/OH/books/Robinsons-Darke-County-Ohio-rural-directory-1910-part-20.htm",
+    "summary": "Brown Township section 28 lists F M Lephart, Mary O, Virginia and owner H A Clawson. Section 33 lists Henry A and Alice A Clawson. Initial M conflicts with N. Land tenure does not establish kinship.",
+    "verify_with": "Compare printed page to OCR, 1910 census and section 28 deeds."
+  },
+  {
+    "id": "lead-henry-lephart",
+    "family": "lephart",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "https://ldsgenealogy.com/OH/books/A-Biographical-history-of-Darke-County-Ohio-compendium-of-national-biography-part-32.htm",
+    "summary": "1900 biography of Henry Lephart and Sarah J. Moyer lists a musical son Fred N. who passed the Boxwell exam in 1900. Same initials and township do not establish that he was Mary Evelyn’s father.",
+    "verify_with": "Look for both parents on Frederick’s 1905 marriage application and possible 1948 Ohio death certificate. Check Henry’s probate for married children and addresses."
+  },
+  {
+    "id": "lead-henrietta",
+    "family": "lephart",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "https://ldsgenealogy.com/OH/books/A-Biographical-history-of-Darke-County-Ohio-compendium-of-national-biography-part-31.htm",
+    "summary": "1900 biography names Henry’s father Augustus, from Hesse-Cassel, aboard Henrietta to Baltimore in 1836, then James River canal work, Pennsylvania and Darke County about 1849. Names Katherine Estella Strukoff from near Hanover and son Henry born 1843 in Somerset County, PA.",
+    "verify_with": "First resolve lead-henry-lephart. Check Baltimore passenger lists under Lepphardt and Liephardt, 1850 Ohio census, Pennsylvania baptism and naturalization records. Residence durations in biography need reconciliation."
+  },
+  {
+    "id": "lead-robbins",
+    "family": "bankson",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "obit-juanita-2016",
+    "summary": "Identify Blanche Robbins’s parents and check Roy’s parents in the same record.",
+    "verify_with": "Search Darke and adjacent counties for Roy Bankson and Blanche Robbins marriage application, starting before Juanita’s 1919 birth. Compare with 1920 household."
   }
 ]

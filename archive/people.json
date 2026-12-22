@@ -125,7 +125,7 @@
     "living": false
   },
   "blanche-bankson": {
-    "name": "Blanche Bankson",
+    "name": "Blanche (Robbins) Bankson",
     "family": "bankson",
     "spouses": ["roy-bankson"],
     "living": false
@@ -158,6 +158,14 @@
     "spouses": ["boyce-bankson"],
     "born": "1928",
     "died": "2022",
+    "living": false
+  },
+  "juanita-bankson": {
+    "name": "Mary Juanita (Bankson) Roberson",
+    "family": "bankson",
+    "parents": ["roy-bankson", "blanche-bankson"],
+    "born": "1919",
+    "died": "2016",
     "living": false
   }
 }

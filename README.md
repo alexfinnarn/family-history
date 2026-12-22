@@ -27,8 +27,8 @@ Darke County, Ohio.
 | Finnarn | County Roscommon, Ireland, 1839 | Well covered to 1914, thinner after |
 | Knee | Pennsylvania, then Germantown, Ohio | One source |
 | Kelman | Aberdeen, Scotland, 1922 | One main source |
-| Bankson | Darke County, 1924 | Just started |
-| Lephart | Brown Township, Darke County, 1928 | Just started |
+| Bankson | Darke County, 1919 | Juanita, Chic, and the chorus in Europe |
+| Lephart | Brown Township, Darke County, 1928 | Mary Evelyn’s school years and the 1940 index |
 
 ## How sure are we?
 
@@ -51,6 +51,8 @@ things to include are who, where, roughly when, and how you know.
 
 Open `index.html` in a browser. Double-clicking the file works, though the map
 and lettering need an internet connection.
+
+Choose both sides or follow one family at a time. Both timelines end in Darke County. On a hosted site, copy the address at any stop to share that chapter and branch.
 
 Move through the years with the slider, the arrows, or Play, and the map flies
 to wherever the family was. Click an object, on the map or in the side panel,

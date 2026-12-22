@@ -28,6 +28,18 @@ Working notes: what has been checked, what is weak, and what to look for next.
     (APID `1,5763::7086951`), SSDI (`1,3693::70011125`), and Ohio Obituary Index
     (`1,1671::1384586`).
 
+## Bankson and Lephart Christmas timeline
+
+The [source notes](sources.md) document Blanche Robbins through Juanita’s obituary and Chic’s identification of his sister. The 1940 Brown Township transcription has **Bankon** and **Evelyn Lephart**. The matching names, ages and township support the identifications. Check original pages before making claims about households or proximity. The 5th Infantry association identifies Chic in two photographs. Its concert itinerary and recordings belong to the group.
+
+### The missing generation
+
+These leads stay off the map. See [the lead entries](archive/leads.json) for spelling variants and verification steps.
+
+1. **Frederick’s marriage application** could settle both sides of the Lephart question. The [Clawson profile](https://ancestors.familysearch.org/en/KC4B-15G/mary-othello-clawson-1887-1968) suggests April 20, 1905. Check for Henry Lephart and Sarah J. Moyer as his parents and Henry A. Clawson and Alice Ann Dunham as hers. The [1910 directory](https://ldsgenealogy.com/OH/books/Robinsons-Darke-County-Ohio-rural-directory-1910-part-20.htm) associates a Lephart family with Clawson land, but the transcription reads F **M**, not N. Mary’s birth year also conflicts across derivative sources.
+2. **A possible second crossing.** A [1900 biography](https://ldsgenealogy.com/OH/books/A-Biographical-history-of-Darke-County-Ohio-compendium-of-national-biography-part-31.htm) traces Augustus Lephart from Hesse-Cassel to Baltimore on the *Henrietta* in 1836. It describes canal work, a Pennsylvania home and a move to Darke County around 1849. His son Henry made bricks for local schools. The [continuation](https://ldsgenealogy.com/OH/books/A-Biographical-history-of-Darke-County-Ohio-compendium-of-national-biography-part-32.htm) names a musically gifted son Fred N. Establish his identity before treating this as Mary Evelyn’s ancestry.
+3. **Roy and Blanche’s marriage application** could identify both of their parents. The [Greenville Township directory](https://ldsgenealogy.com/OH/books/Robinsons-Darke-County-Ohio-rural-directory-1910-part-25.htm) places Roy alongside four siblings from the starter tree and a fifth name, Charles. The adults appear as Brazillian and Mina. Verify the scan and census before equating them with Barzilia and Peninnah.
+
 ## Handle with care
 
 - **Ora's place in the line.** The **1910 U.S. Census** (`census-1910-finnarn`)
