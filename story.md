@@ -59,10 +59,20 @@ Kelman line: Aberdeen, Scotland → Greenville (after May 1945).
 
 ## The Banksons and the Lepharts
 
-*This part has barely been started. Here is what we have.*
+### Two names in Brown Township
 
-Boyce H. "Chic" Bankson was born May 18, 1924, the son of Roy and Blanche Bankson. He served in the Second World War and sang in the 5th Infantry Chorus. He died on August 28, 2014, in Versailles, and is buried in Old Teegarden Cemetery.
+The first clue to Blanche Bankson’s maiden name came from her son’s obituary. It named a sister, Juanita Roberson. [Juanita’s own obituary](https://www.reichardfh.com/obituaries/mary-roberson) takes us back to Darke County in 1919, when she was born to Roy and Blanche **Robbins** Bankson. Her brother Boyce arrived in 1924. His family called him Chic.
 
-Mary Evelyn Lephart was born March 26, 1928, in Brown Township, Darke County, the daughter of Frederick N. and Mary O. Lephart. She grew up on a farm and went to school in Woodington and Ansonia. She died on May 12, 2022, in Greenville.
+Mary Evelyn Lephart was born on March 26, 1928, in Brown Township to Frederick N. and Mary O. Lephart. She grew up on a farm and attended school in Woodington and Ansonia. By 1930, the census puts Chic in Brown Township too.
 
-When the Banksons and Lepharts came to Darke County, and from where, is the biggest open question in this project.
+In the [1940 township index](https://ldsgenealogy.com/OH/1940-Census-Brown-Township-in-Darke-County-OH.htm), look under Evelyn Lephart and Boyce Bankon. A missing letter hides nearly a whole family. Roy, Blanche, Helen and Wayne all appear under Bankon. The index can put the two families in the same township, but it can’t tell us when Chic and Mary Evelyn met.
+
+### Third row, third from the right
+
+While Jeannie and Theodore were getting married in Scotland in 1945, another story was unfolding in Europe. After combat, Chic sang with the 5th Infantry Chorus. The regiment’s [photographs and recordings](https://classic.bobcat.ws/5th-infantry-chorus.html) give us two chances to spot him. In the chorus photo he’s third from the right in the third row. At the 2002 reunion he’s third from the left. The regiment lists the music the chorus recorded. We don’t know which tracks include his voice.
+
+Back in Ohio, Chic managed A&P stores in Greenville and Dayton and ran Chic’s Chuck Wagon Catering. [His obituary](https://www.tributefuneralhomes.com/obituaries/boyce-h-chic-bankson) remembers a fisherman and Reds fan. He and Mary Evelyn had been married for 68 years when he died in Versailles on August 28, 2014. He is buried in Old Teegarden Cemetery. Mary Evelyn died in Greenville on May 12, 2022.
+
+### One family in Darke County
+
+Chic belonged to the Darke County Farmers Union, as did Jeannie and Theodore Lincoln. Whether they ever shared a meeting is a mystery. What they did share were grandchildren. Holly, one of Chic and Mary Evelyn’s three daughters, married Jeannie and Theodore Lincoln’s son Theodore Ora Finnarn.

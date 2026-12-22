@@ -1,5 +1,6 @@
 (() => {
-  const { people, places, sources, events, stops } = window.FAMILY;
+  const { people, places, sources, events, stops: allStops } = window.FAMILY;
+  let stops = allStops;
   const byId = Object.fromEntries(events.map(e => [e.id, e]));
   const $ = id => document.getElementById(id);
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
@@ -241,7 +242,14 @@
     $("prev").disabled = index === 0;
     $("next").disabled = index === stops.length - 1;
     [...$("ticks").children].forEach((t, i) => i === index ? t.setAttribute("aria-current", "step") : t.removeAttribute("aria-current"));
-    history.replaceState(null, "", `#${stop.id}`);
+    const url = new URL(location.href);
+    const branch = $("branch").value;
+    if (url.protocol !== "file:") {
+      if (branch === "all") url.searchParams.delete("side");
+      else url.searchParams.set("side", branch);
+    }
+    url.hash = stop.id;
+    history.replaceState(null, "", url);
     if (ready) moveMap(stop, index, forward);
   }
   function stopPlaying() { clearTimeout(playing); playing = null; $("play").textContent = "Play"; }
@@ -261,21 +269,32 @@
   const step = by => { stopPlaying(); show(current + by); };
   $("prev").onclick = () => step(-1);
   $("next").onclick = () => step(1);
-  $("slider").max = stops.length - 1;
   $("slider").oninput = e => { stopPlaying(); show(+e.target.value); };
   addEventListener("keydown", e => {
-    if ($("story").open || e.target.closest("input, #map, summary")) return;
+    if ($("story").open || e.target.closest("input, select, #map, summary")) return;
     if (e.key === "ArrowRight") step(1);
     if (e.key === "ArrowLeft") step(-1);
   });
-  addEventListener("hashchange", () => { const i = stops.findIndex(s => `#${s.id}` === location.hash); if (i >= 0) show(i); });
-  stops.forEach((s, i) => {
-    const t = el("button", { type: "button", tabIndex: -1, textContent: s.year.startsWith("After") ? "Later" : s.year.match(/\d{4}/)[0], title: s.title, onclick: () => step(i - current) });
-    t.style.left = `${i / (stops.length - 1) * 100}%`;
-    $("ticks").append(t);
-  });
-
-  show(Math.max(0, stops.findIndex(s => `#${s.id}` === location.hash)), true);
+  function timeline(branch, hash = "") {
+    stopPlaying();
+    const side = s => ["bankson", "lephart"].includes(s.family) ? "bankson" : "finnarn";
+    stops = allStops.filter(s => branch === "all" || s.shared || side(s) === branch);
+    const index = stops.findIndex(s => `#${s.id}` === hash);
+    if (index < 0 && branch !== "all" && hash) return timeline("all", hash);
+    $("branch").value = branch;
+    $("slider").max = stops.length - 1;
+    $("ticks").replaceChildren(...stops.map((s, i) => {
+      const t = el("button", { type: "button", tabIndex: -1, textContent: s.year.startsWith("After") ? "Later" : s.year.match(/\d{4}/)[0], title: s.title, onclick: () => step(i - current) });
+      t.style.left = `${i / (stops.length - 1) * 100}%`;
+      return t;
+    }));
+    current = -1;
+    show(Math.max(0, index), true);
+  }
+  $("branch").onchange = e => timeline(e.target.value);
+  addEventListener("hashchange", () => timeline($("branch").value, location.hash));
+  const sideParam = new URLSearchParams(location.search).get("side");
+  timeline(["bankson", "finnarn"].includes(sideParam) ? sideParam : "all", location.hash);
 
   // ---------- start the map ----------
   // Tint a plain modern map like an old county atlas, and drop what the family never saw.

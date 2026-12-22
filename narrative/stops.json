@@ -126,6 +126,16 @@
       ]
     },
     {
+      "id": "juanita", "year": "1919", "title": "The sister who gave us a name", "family": "bankson", "zoom": 9,
+      "text": "In Darke County, Roy and Blanche Bankson welcome a daughter, Juanita. In 1924 comes her brother Boyce. The family calls him Chic. Decades later, it takes both siblings to tell us their mother’s name.",
+      "events": ["juanita-born"],
+      "items": [
+        { "id": "siblings", "icon": "nametag", "at": "darke-county", "offset": [74, -54], "title": "Finding Blanche Robbins",
+          "text": ["Chic’s obituary calls his parents Roy and Blanche Bankson. Farther down the page is the clue we need, a sister named Juanita Roberson.", "Juanita’s obituary names her brother too, spelling his nickname Chick. And beside Blanche’s name, it gives us one more word. Robbins."],
+          "sources": ["obit-boyce-bankson-2014", "obit-juanita-2016"] }
+      ]
+    },
+    {
       "id": "aberdeen", "year": "1922", "title": "Meanwhile, in Aberdeen", "family": "kelman", "zoom": 9,
       "text": "Jeannie Kelman is born in Aberdeen, on Scotland's North Sea coast, to James and Isabelle Kelman.",
       "events": ["jeannie-born"],
@@ -136,16 +146,24 @@
       ]
     },
     {
-      "id": "bankson-lephart", "year": "1924 to 1928", "title": "The Banksons and Lepharts", "family": "bankson", "zoom": 10,
-      "text": "Boyce Bankson, known as Chic, is born in 1924. Mary Evelyn Lephart is born in Brown Township in 1928 and grows up on a farm. Both families are in Darke County by now, but how they got here is not known yet.",
-      "events": ["boyce-born", "mary-evelyn-born", "mary-evelyn-woodington", "mary-evelyn-ansonia"],
+      "id": "bankson-lephart", "year": "1924 to 1930", "title": "From Woodington to Ansonia", "family": "lephart", "zoom": 10,
+      "text": "Mary Evelyn Lephart is born in Brown Township and grows up on a farm. Her school days take her to Woodington and Ansonia. The 1930 census puts Chic in the same township.",
+      "events": ["boyce-born", "mary-evelyn-born", "boyce-1930-census", "mary-evelyn-woodington", "mary-evelyn-ansonia"],
+      "pins": ["mary-evelyn-born", "mary-evelyn-woodington", "mary-evelyn-ansonia"],
       "items": [
-        { "id": "song", "icon": "song", "at": "greenville", "offset": [-84, 26], "title": "Chic and the 5th Infantry Chorus",
-          "text": ["Chic served in the Second World War and sang in the 5th Infantry Chorus.", "His parents were Roy and Blanche Bankson, and that is as far back as this line goes for now."],
-          "sources": ["obit-boyce-bankson-2014"] },
-        { "id": "pail", "icon": "pail", "at": "brown-township", "offset": [84, -40], "title": "School in Woodington and Ansonia",
-          "text": ["Mary Evelyn went to school in Woodington, then Ansonia. The family says she was born in Woodington, while her obituary says Brown Township.", "Both could be right. Woodington sits on the township line. Her parents were Frederick and Mary Lephart."],
-          "sources": ["obit-mary-evelyn-bankson-2022"] }
+        { "id": "pail", "icon": "pail", "at": "brown-township", "offset": [-76, -50], "title": "Two answers to one question",
+          "text": ["Where was Mary Evelyn born? The family remembers Woodington. Her obituary says Brown Township. The village sits on the township line, so both answers could fit.", "Her parents were Frederick N. and Mary O. Lephart. In the 1940 census index we’ll find their daughter under her middle name."],
+          "sources": ["obit-mary-evelyn-bankson-2022", "brown-1940"] }
+      ]
+    },
+    {
+      "id": "brown", "year": "1940", "title": "Looking for Evelyn and Boyce", "family": "lephart", "zoom": 10,
+      "text": "Open the Brown Township census index and try to find Mary and Chic. Their entries use different names. Look instead for Evelyn Lephart and Boyce Bankon, with the S missing. Both entries are in Brown Township.",
+      "events": ["lephart-1940", "bankson-1940"],
+      "items": [
+        { "id": "census", "icon": "book", "at": "brown-township", "offset": [74, -54], "title": "How close were they?",
+          "text": ["Fred N. and Mary O. appear among the Lepharts. Under Bankon, there’s a whole run of familiar names, including Roy, Blanche, Helen, Wayne and Boyce.", "Someone put this index in alphabetical order. It brings the names together but leaves out the roads between their houses. We still don’t know when the two first met."],
+          "sources": ["brown-1940", "census-1930-bankson", "obit-boyce-bankson-2014"] }
       ]
     },
     {
@@ -154,11 +172,21 @@
       "events": ["theodore-lincoln-jeannie-married"],
       "items": [
         { "id": "rings", "icon": "rings", "at": "aberdeen", "offset": [82, -46], "title": "Four days after V-E Day",
-          "text": ["Germany's surrender took effect on May 8, 1945. Theodore and Jeannie were married that Saturday.", "How a farm-county Ohioan and an Aberdeen nurse met is a story someone in the family may still know. It is not written down here yet."],
+          "text": ["Germany's surrender took effect on May 8, 1945. Theodore and Jeannie were married that Saturday.", "The wedding date survived in Jeannie’s obituary. How a young man from Greenville met a nurse from Aberdeen is still a mystery."],
           "sources": ["obit-jeannie-finnarn-2010"] },
         { "id": "nurse", "icon": "cap", "at": "aberdeen", "offset": [-84, -40], "title": "A nurse in wartime",
           "text": ["Jeannie served in Britain's Nursing Corps during the war and worked as a nurse in England and Scotland.", "She kept nursing in Ohio, at Good Samaritan Hospital in Dayton."],
           "sources": ["obit-jeannie-finnarn-2010"] }
+      ]
+    },
+    {
+      "id": "chorus", "year": "1945 to 1946", "title": "Chic sings his way across Europe", "family": "bankson",
+      "text": "After combat, Chic takes the stage with the 5th Infantry Chorus. The soldiers sing without instruments. Between V-E Day and their last concert in Augsburg, Germany, the chorus gives 110 major performances.",
+      "events": ["chic-chorus"], "frame": ["aberdeen", "europe"],
+      "items": [
+        { "id": "song", "icon": "song", "at": "europe", "offset": [-46, 0], "title": "Find Chic in the third row",
+          "text": ["Follow the regiment’s link below. In the chorus picture, count three names in from the right in the third row. Then find the 2002 reunion picture. This time he’s third from the left.", "Scroll down for the chorus recordings, including “Glory to God in the Highest.” We don’t know which recordings include Chic or which concerts he sang. The map shows the region where the group toured."],
+          "sources": ["fifth-chorus", "obit-boyce-bankson-2014"] }
       ]
     },
     {
@@ -169,7 +197,7 @@
       "legs": [["aberdeen", "greenville", "kelman", "unsure"]],
       "items": [
         { "id": "trunk", "icon": "trunk", "at": [54, -38], "title": "The crossing we can't find",
-          "text": ["Jeannie came to Ohio some time after the May 1945 wedding. The ship, the port and the date are all missing, so the line on this map is a guess.", "Passenger lists for 1945 and 1946 are the place to look. A photo or a ticket stub in a drawer would be even better."],
+          "text": ["Jeannie came to Ohio some time after the May 1945 wedding. The ship, the port and the date are all missing, so the line on this map is a guess.", "For Thomas we know the length of the voyage down to half a week. For Jeannie, a century closer to us, we don’t even know the year."],
           "sources": ["obit-jeannie-finnarn-2010"] },
         { "id": "wheat", "icon": "wheat", "at": "neave-township", "offset": [-70, 44], "title": "Speaking up for family farms",
           "text": ["Theodore and Jeannie were active in the Farmers Union. They went to state and national conventions, and to Washington to lobby for family farmers.", "The family remembers their farm being in Neave Township, where Theodore's grandfather had taught school."],
@@ -177,15 +205,24 @@
       ]
     },
     {
-      "id": "together", "year": "2003 to 2022", "title": "All in one county", "family": "finnarn",
-      "text": "The lines came together when Theodore Ora Finnarn married Holly Bankson. Theodore Lincoln died in 2003, Jeannie in 2010, Chic in 2014 and Mary Evelyn in 2022. Roscommon, Aberdeen and Pennsylvania all led to the same few miles of Ohio.",
-      "events": ["jeannie-died", "boyce-died", "mary-evelyn-died"],
-      "pins": ["jeannie-died"],
-      "frame": ["elphin", "new-orleans", "aberdeen", "greenville"],
+      "id": "homecoming", "year": "After 1945", "title": "Chic’s Chuck Wagon", "family": "bankson",
+      "text": "Back in Ohio, Chic manages A&P stores in Greenville and Dayton. Later, he puts his nickname on a catering business. By the time he dies in 2014, he and Mary Evelyn have been married for 68 years.",
+      "events": ["chic-work"], "frame": ["greenville", "dayton", "brown-township"],
       "items": [
-        { "id": "lantern", "icon": "lantern", "at": [36, -60], "title": "What we still want to know",
-          "text": ["Where did the Banksons and Lepharts come from? What ship brought Jeannie? When were Ora and Georgia born, and when did they marry?", "If you have a photo, a letter, a family Bible or just a story, it belongs here. Say who, where, roughly when, and how you know."],
-          "sources": [] }
+        { "id": "chuck-wagon", "icon": "frame", "at": "greenville", "offset": [72, -48], "title": "A name on the family table",
+          "text": ["There was Chic’s Chuck Wagon Catering, a job with Fuller Brush and a real estate business called Arrowhead Realty. Away from work, Chic loved fishing and the Cincinnati Reds.", "He and Mary Evelyn raised three daughters. One of them, Holly, would bring the Bankson and Finnarn names together."],
+          "sources": ["obit-boyce-bankson-2014"] }
+      ]
+    },
+    {
+      "id": "together", "year": "2003 to 2022", "title": "One family in Darke County", "family": "finnarn", "shared": true,
+      "text": "Holly Bankson, daughter of Chic and Mary Evelyn, married Theodore Ora Finnarn, son of Jeannie and Theodore Lincoln. That’s how a nurse from Aberdeen and a singer from Brown Township became grandparents to the same children.",
+      "events": ["theodore-lincoln-died", "jeannie-died", "boyce-died", "mary-evelyn-died"],
+      "pins": ["jeannie-died"], "frame": ["brown-township", "greenville", "neave-township"],
+      "items": [
+        { "id": "lantern", "icon": "lantern", "at": "greenville", "offset": [-70, -50], "title": "For our family this Christmas",
+          "text": ["There’s a small detail in the stories we have about both families. Chic belonged to the Darke County Farmers Union. Jeannie and Theodore belonged too. We don’t know if they ever sat in the same meeting.", "We lost Theodore Lincoln in 2003, Jeannie in 2010, Chic in 2014 and Mary Evelyn in 2022. This Christmas, here’s a way to visit the places they knew and hear the music one of them carried home. Merry Christmas."],
+          "sources": ["obit-boyce-bankson-2014", "obit-jeannie-finnarn-2010", "ohgenweb-2000", "obit-mary-evelyn-bankson-2022", "fifth-chorus"] }
       ]
     }
   ]

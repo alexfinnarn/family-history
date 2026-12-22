@@ -30,7 +30,7 @@
   "obit-jeannie-finnarn-2010": {
     "title": "Jeannie Finnarn's obituary, 2010",
     "kind": "newspaper",
-    "url": "https://darkejournalobituaries.blogspot.com/2010/02/"
+    "url": "https://darkejournalobituaries.blogspot.com/2010/02/jeannie-finnarn-january-30-2010.html"
   },
   "ssdi-jeannie-finnarn": {
     "title": "Social Security Death Index",
@@ -42,7 +42,9 @@
   },
   "obit-boyce-bankson-2014": {
     "title": "Boyce Bankson's obituary, 2014",
-    "kind": "newspaper"
+    "kind": "newspaper",
+    "url": "https://www.tributefuneralhomes.com/obituaries/boyce-h-chic-bankson",
+    "note": "Names sister Juanita Roberson, wife Mary E. Lephart, their 68 years of marriage, and daughter Holly (Ted) Finnarn. Describes European service, jobs and Farmers Union membership."
   },
   "obit-mary-evelyn-bankson-2022": {
     "title": "Mary Evelyn Bankson's obituary, 2022",
@@ -90,5 +92,23 @@
     "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=web-obituary&h=22287129",
     "apid": "1,7545::22287129",
     "note": "Died Jan 30, 2010. Residence: Greenville, OH. Published in Dayton Daily News, Feb 2, 2010."
+  },
+  "obit-juanita-2016": {
+    "title": "Juanita Roberson’s obituary, Reichard Funeral Home, 2016",
+    "kind": "newspaper",
+    "url": "https://www.reichardfh.com/obituaries/mary-roberson",
+    "note": "Names Roy and Blanche (Robbins) Bankson and brother Chick. Header and text disagree on the October birth day. Use year only."
+  },
+  "brown-1940": {
+    "title": "1940 census index, Brown Township",
+    "kind": "census",
+    "url": "https://ldsgenealogy.com/OH/1940-Census-Brown-Township-in-Darke-County-OH.htm",
+    "note": "Alphabetical transcription. Look under Bankon and Lephart. No household groupings or street addresses established."
+  },
+  "fifth-chorus": {
+    "title": "5th Infantry Regiment Association • Photos and recordings",
+    "kind": "military",
+    "url": "https://classic.bobcat.ws/5th-infantry-chorus.html",
+    "note": "Names Boyce Bankson in row three and in the 2002 reunion caption. Concert history applies to the group."
   }
 }

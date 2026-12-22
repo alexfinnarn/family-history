@@ -125,3 +125,34 @@ test('has no horizontal overflow and captures review screenshots', async ({ page
 
   assertNoRuntimeErrors(page);
 });
+
+test('each family has a shareable timeline with a common ending', async ({ page }) => {
+  await page.goto('/');
+  const branch = page.locator('#branch');
+  await branch.selectOption('bankson');
+  await expect(page).toHaveURL(/side=bankson#juanita$/);
+  await page.reload();
+  await expect(branch).toHaveValue('bankson');
+  await page.locator('#objects button').first().click();
+  await expect(page.locator('#story-body')).toContainText('Robbins');
+  await page.locator('#close').click();
+  for (const id of ['bankson-lephart', 'brown', 'chorus', 'homecoming', 'together']) {
+    await page.locator('#next').click();
+    await expect(page).toHaveURL(new RegExp('#' + id + '$'));
+    if (id === 'chorus') {
+      await page.locator('#objects button').click();
+      await expect(page.locator('#story-body a').first()).toHaveAttribute('href', /5th-infantry-chorus/);
+      await page.locator('#close').click();
+    }
+  }
+  await expect(page.locator('#next')).toBeDisabled();
+  await branch.selectOption('finnarn');
+  await expect(page).toHaveURL(/side=finnarn#roscommon$/);
+  await page.locator('#slider').press('End');
+  await expect(page).toHaveURL(/#together$/);
+  await page.locator('#prev').click();
+  await expect(page).toHaveURL(/#ohio$/);
+  await branch.selectOption('all');
+  await expect(page).toHaveURL(/\/#roscommon$/);
+  assertNoRuntimeErrors(page);
+});

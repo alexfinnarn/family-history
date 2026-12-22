@@ -26,7 +26,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* The panel takes the tint of the family it is about, like a plat in an atlas. */
 .panel { padding: 1.5rem 1.75rem 2rem; overflow-y: auto; background: var(--tint); transition: background-color .6s; border-right: 2px solid var(--ink); }
-h1 { margin: 0 0 2rem; font: 500 1rem/1.3 var(--display); }
+h1 { margin: 0 0 .5rem; font: 500 1rem/1.3 var(--display); }
+#branch { max-width: 100%; font: 600 1rem var(--body); color: var(--ink); border: 1px solid var(--line); border-radius: .45rem; padding: .45rem; background: #ffffff96; margin-bottom: 1rem; }
 .year { margin: 0; font: 800 clamp(2rem, 3.3vw, 2.9rem)/1.05 var(--display); letter-spacing: -.015em; color: var(--line); }
 h2 { margin: .5rem 0 .75rem; font: 700 1.4rem/1.25 var(--display); text-wrap: balance; }
 #text { margin: 0; }
@@ -98,12 +99,14 @@ figcaption { margin-top: .5rem; font-size: .9375rem; color: var(--soft); }
 #story-body .sources { margin-top: 1.5rem; font-size: .9375rem; }
 .sources a, figcaption a { color: var(--kelman); }
 
-@media (max-width: 1100px) { .ticks button:not([aria-current]) { visibility: hidden; } }
+@media (max-width: 1250px) { .ticks button:not([aria-current]) { visibility: hidden; } }
 @media (max-width: 760px) {
-  .page { grid-template: 44% minmax(0, 1fr) auto / minmax(0, 1fr); }
+  .page { grid-template: 40% minmax(0, 1fr) auto / minmax(0, 1fr); }
   .mapwrap { grid-row: 1; }
   .panel { grid-row: 2; padding: 1rem 1.25rem 1.5rem; border: 0; border-top: 2px solid var(--ink); }
   h1 { margin-bottom: .6rem; font-size: .9375rem; }
+  #branch { margin-bottom: .65rem; }
+  .objects { margin-top: .65rem; }
   .thing { width: 60px; height: 60px; }
   .pin b { font-size: .8rem; line-height: 1.05; white-space: normal; width: min-content; }
   .pin.flip b { text-align: right; }
