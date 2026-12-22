@@ -127,18 +127,50 @@ published Feb 2, 2010.
 Washington Times / Legacy.com. Jeannie's sister, who died Nov 22, 2005; names
 Jeannie and her children in Greenville.
 
+**1950 U.S. Census, Greenville, ED 19-32, sheet 74, lines 16–18** ·
+`census-1950-finnarn`. Jeannie, born in Scotland, is listed as Ora W.
+Finnarn’s daughter-in-law. Theodore L. is listed as Ora’s son and ran a taxi
+service. [Full National Archives sheet](https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157389/43290879-Ohio-157389-0027.jpg).
+
+![1950 census excerpt naming Ora W., Theodore L. and Jeannie Finnarn](records/1950-census-finnarn.jpg)
+
 ## Bankson and Lephart
+
+**1850 U.S. Census, Washington Township, Darke County, Ohio** ·
+`census-1850-lephart` and `census-1850-moyer`. M432 roll 674.
+[Page 453A, family 184](records/1850-census-lephart.jpg) places farmer
+Augustus Lephart and seven-year-old Henry in the same household.
+[Page 446B, family 93](records/1850-census-moyer.jpg) records seven-year-old
+Sarah J. Moyer with Michael and Margaret Moyer. The 1900 family biography
+identifies the parent links. [Digitized census roll](https://archive.org/details/populationschedu0674unix/page/n425/mode/1up).
+
+<details>
+<summary>1850 Washington Township census images</summary>
+
+![1850 census page listing Augustus and Henry Lephart](records/1850-census-lephart.jpg)
+![1850 census page listing Michael, Margaret and Sarah J. Moyer](records/1850-census-moyer.jpg)
+
+</details>
 
 **Boyce H. "Chic" Bankson obituary, Sep 2014** · `obit-boyce-bankson-2014`
 Legacy.com / The Daily Advocate, Sep 2–3, 2014. Dates, parents, army service,
 and burial in Old Teegarden Cemetery, Route 49. He died at Versailles Health
 Care Center. The 5th Infantry Regiment Association roster also lists him.
 
-**1930 U.S. Federal Census, Brown Township, Darke County, Ohio** ·
-`census-1930-bankson`
-[Ancestry index](https://search.ancestry.com/cgi-bin/sse.dll?db=1930usfedcen&h=73050704)
-(APID `1,6224::73050704`). Roll 1788, Page 3A, ED 10, Image 1041.0. Lists Boyce
-Bankson (b. ~1925) in Brown Township. Original census image still to be saved.
+**1930 U.S. Census, Brown Township, ED 19-10** · `census-1930-bankson`
+and `census-1930-lephart`. T626 roll 1788. [Sheet 3A, household 63](records/1930-census-bankson.jpg)
+lists Boyce and Juanita with Roy and Blanche E. Bankson. Roy and Blanche
+reported ages 22 and 20 at first marriage, respectively.
+[Sheet 2A, household 31](records/1930-census-lephart.jpg) lists Mary E., age
+two, with Fred N. and Mary O. Lephart. [Digitized census roll](https://archive.org/details/ohiocensus00reel1788/page/n1037/mode/1up).
+
+<details>
+<summary>1930 Brown Township census images</summary>
+
+![1930 census page listing Roy, Blanche, Juanita and Boyce Bankson](records/1930-census-bankson.jpg)
+![1930 census page listing Fred N., Mary O. and Mary E. Lephart](records/1930-census-lephart.jpg)
+
+</details>
 
 **Mary Evelyn (Lephart) Bankson obituary, May 2022** ·
 `obit-mary-evelyn-bankson-2022`
@@ -152,6 +184,90 @@ Each names the other. Juanita’s gives Blanche’s maiden name. Its header and 
 
 **[1940 Brown Township census index](https://ldsgenealogy.com/OH/1940-Census-Brown-Township-in-Darke-County-OH.htm)** ·
 `brown-1940`. Alphabetical transcription under Bankon and Lephart. Ages and the other names in the township support the matches. Original schedules still needed for household relationships and roads.
+
+**1900 U.S. Census, Brown Township, ED 50, sheets 9B and 10B** ·
+`census-1900-clawson` and `census-1900-lephart`.
+[Sheet 9B, family 46](records/1900-census-clawson.jpg) lists Mary O. in the
+household of Henry and Alice A. Clauson.
+[Sheet 10B, family 67](records/1900-census-lephart.jpg) lists Frederick as
+Henry Lephart’s son in the household with Sarah J. [Digitized census roll](https://archive.org/details/12thcensusofpopu1261unit/page/n704/mode/1up).
+
+<details>
+<summary>1900 Brown Township census images</summary>
+
+![1900 census page listing Henry, Alice A. and Mary O. Clauson](records/1900-census-clawson.jpg)
+![1900 census page listing Henry, Sarah J. and Frederick Lephart](records/1900-census-lephart.jpg)
+
+</details>
+
+**1900 and 1910 U.S. censuses, Greenville Township west precinct** ·
+`census-1900-bankson`, `census-1910-bankson` and `census-1910-bankson-cont`. The
+[1900 sheet, ED 55, sheet 2A](records/1900-census-bankson.jpg) records Roy as
+Barzilia’s son. Penina appears as Barzilia’s wife of 17 years. In 1910 the
+same household spans [ED 80, sheet 4A](records/1910-census-bankson.jpg)
+and [sheet 4B](records/1910-census-bankson-cont.jpg), with Roy again marked as
+a son. [1900 roll](https://archive.org/details/12thcensusofpopu1262unit/page/n41/mode/1up) ·
+[1910 roll](https://archive.org/details/13thcensus1910po1163unit/page/n980/mode/1up).
+
+<details>
+<summary>1900 and 1910 Greenville Township census images</summary>
+
+![1900 census page listing Barzilia, Penina and Roy Bankson](records/1900-census-bankson.jpg)
+![1910 census sheet 4A begins the Bankson household](records/1910-census-bankson.jpg)
+![1910 census sheet 4B continues the Bankson household and lists Roy](records/1910-census-bankson-cont.jpg)
+
+</details>
+
+**1950 U.S. Census, Brown Township, ED 19-12, sheet 8, lines 17–18** ·
+`census-1950-lephart`. Mary O. Lephart, 62, headed a farm household. Alice A.
+Clawson, 92, is listed as her mother. Both women were widowed and born in
+Ohio. [Full National Archives sheet](https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157369/43290879-Ohio-157369-0009.jpg).
+
+![1950 census excerpt naming Mary O. Lephart and her mother Alice A. Clawson](records/1950-census-lephart.jpg)
+
+**1950 U.S. Census, Brown Township, ED 19-12, sheet 14, lines 21–22** ·
+`census-1950-roy-bankson`. Roy Bankson was 53 and working as a farm helper.
+Blanche E. was 51. [Full National Archives sheet](https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157369/43290879-Ohio-157369-0015.jpg).
+
+![1950 census excerpt naming Roy and Blanche E. Bankson](records/1950-census-roy-bankson.jpg)
+
+**1950 U.S. Census, Greenville, ED 19-22, sheet 77, lines 10–11** ·
+`census-1950-boyce-bankson`. Boyce H. Bankson and Mary E. were married and
+working as a grocery salesman and restaurant waitress. [Full National Archives sheet](https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157379/43290879-Ohio-157379-0027.jpg).
+
+![1950 census excerpt naming Boyce H. and Mary E. Bankson](records/1950-census-boyce-bankson.jpg)
+
+**Robinson’s Darke County rural directory (1910)** ·
+`darke-directory-1910-bankson` and `darke-directory-1910-lephart`.
+[Greenville Township p. 333](records/1910-darke-rural-directory-p333.jpg)
+groups Roy with Brazillian (Mina) Bankson in section 19. Brown Township lists
+[Henry A. and Alice A. Clawson in section 33](records/1910-darke-rural-directory-p287.jpg)
+and [F M Lephart with Mary O. and Virginia in section 28](records/1910-darke-rural-directory-p289.jpg).
+The Lephart entry names H. A. Clawson as landowner. [Digitized directory](https://archive.org/details/robinsonsdarkeco00robi).
+
+<details>
+<summary>1910 rural directory page scans</summary>
+
+![Page 333 of the directory with the Bankson entry](records/1910-darke-rural-directory-p333.jpg)
+![Page 287 of the directory with the Clawson entry](records/1910-darke-rural-directory-p287.jpg)
+![Page 289 of the directory with the Lephart entry](records/1910-darke-rural-directory-p289.jpg)
+
+</details>
+
+**The Farm Journal Rural Directory of Darke County, Ohio (1916)** ·
+`darke-directory-1916-bankson`. Page 25 lists Roy Bankson as a farmhand
+boarding on rural route D, road 16 in Greenville Township.
+[Digitized directory](https://archive.org/details/farmjournalrural00unse_0/page/n56/mode/1up).
+
+![1916 farm directory page listing Roy Bankson](records/1916-darke-farm-directory-p25.jpg)
+
+**Henry Lephart sketch, A Biographical History of Darke County, Ohio (1900)** ·
+`darke-1900-lephart`. See [258](records/1900-darke-county-p258.jpg),
+[259](records/1900-darke-county-p259.jpg), [260](records/1900-darke-county-p260.jpg)
+and [261](records/1900-darke-county-p261.jpg). The sketch names Augustus
+Lephart as Henry’s father, Sarah J. Moyer as Henry’s wife, and Fred N. among
+their children. The story of Augustus traveling to Baltimore in 1836 aboard
+the *Henrietta* is the account printed in the biography. [Digitized volume](https://archive.org/details/biographicalhist00chi/page/n259/mode/1up).
 
 **[5th Infantry Regiment Association](https://classic.bobcat.ws/5th-infantry-chorus.html)** ·
 `fifth-chorus`. Photo captions identify Boyce twice. The tour and audio listings describe the ensemble. No individual performance or recording is attributed to Boyce here.

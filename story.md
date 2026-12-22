@@ -39,6 +39,8 @@ Ora married Georgia Reed, and their son, Theodore Lincoln Finnarn, was born in 1
 
 In Ohio she worked as a registered nurse at Good Samaritan Hospital in Dayton, and she and Theodore were active for years in the Farmers Union, traveling to conventions and to Washington on behalf of family farmers. Theodore died on February 8, 2003, and Jeannie on January 30, 2010, in Greenville.
 
+In April 1950, Jeannie and Theodore lived in Greenville with Theodore’s father, Ora. Theodore was running a taxi service. [1950 census excerpt](records/1950-census-finnarn.jpg)
+
 ### 4. The naming loop
 
 - **Thomas** (1839, Roscommon) — the immigrant boy.
@@ -65,13 +67,23 @@ The first clue to Blanche Bankson’s maiden name came from her son’s obituary
 
 Mary Evelyn Lephart was born on March 26, 1928, in Brown Township to Frederick N. and Mary O. Lephart. She grew up on a farm and attended school in Woodington and Ansonia. By 1930, the census puts Chic in Brown Township too.
 
+The 1900 and 1910 censuses list Roy as a son of Barzilia Bankson in Greenville Township. Their household included Barzilia’s wife Penina, called Mina in the 1910 rural directory. In 1900, Barzilia reported that he had been born in Ohio in March 1857 and was farming. [1900 census](records/1900-census-bankson.jpg) · [1910 census](records/1910-census-bankson.jpg)
+
+In 1900, Mary O. was still at home with Henry and Alice Clawson in Brown Township. Fifty years later, Mary headed her own farm household there and Alice, now 92, lived with her. [1900 census](records/1900-census-clawson.jpg) · [1950 census](records/1950-census-lephart.jpg)
+
+Frederick grew up in Henry and Sarah J. Lephart’s household in Brown Township. The 1900 census gives Henry’s birthplace as Pennsylvania in 1843. The county history names his father as Augustus and traces his route from Hesse-Cassel to Baltimore aboard the *Henrietta* in 1836, then to Pennsylvania and Darke County. The voyage is known from the family’s account in that book. [1900 census](records/1900-census-lephart.jpg) · [County history](records/1900-darke-county-p258.jpg)
+
+By 1850, Henry was seven and living in Washington Township with Augustus. In another household in the same township, the census counted seven-year-old Sarah J. Moyer with Michael and Margaret Moyer, whom the county history names as her parents. [Lephart household](records/1850-census-lephart.jpg) · [Moyer household](records/1850-census-moyer.jpg)
+
 In the [1940 township index](https://ldsgenealogy.com/OH/1940-Census-Brown-Township-in-Darke-County-OH.htm), look under Evelyn Lephart and Boyce Bankon. A missing letter hides nearly a whole family. Roy, Blanche, Helen and Wayne all appear under Bankon. The index can put the two families in the same township, but it can’t tell us when Chic and Mary Evelyn met.
 
 ### Third row, third from the right
 
 While Jeannie and Theodore were getting married in Scotland in 1945, another story was unfolding in Europe. After combat, Chic sang with the 5th Infantry Chorus. The regiment’s [photographs and recordings](https://classic.bobcat.ws/5th-infantry-chorus.html) give us two chances to spot him. In the chorus photo he’s third from the right in the third row. At the 2002 reunion he’s third from the left. The regiment lists the music the chorus recorded. We don’t know which tracks include his voice.
 
-Back in Ohio, Chic managed A&P stores in Greenville and Dayton and ran Chic’s Chuck Wagon Catering. [His obituary](https://www.tributefuneralhomes.com/obituaries/boyce-h-chic-bankson) remembers a fisherman and Reds fan. He and Mary Evelyn had been married for 68 years when he died in Versailles on August 28, 2014. He is buried in Old Teegarden Cemetery. Mary Evelyn died in Greenville on May 12, 2022.
+In 1950, Chic was selling groceries and Mary Evelyn was waiting tables in Greenville. [1950 census excerpt](records/1950-census-boyce-bankson.jpg)
+
+Chic managed A&P stores in Greenville and Dayton and ran Chic’s Chuck Wagon Catering. [His obituary](https://www.tributefuneralhomes.com/obituaries/boyce-h-chic-bankson) remembers a fisherman and Reds fan. He and Mary Evelyn had been married for 68 years when he died in Versailles on August 28, 2014. He is buried in Old Teegarden Cemetery. Mary Evelyn died in Greenville on May 12, 2022.
 
 ### One family in Darke County
 

@@ -28,20 +28,21 @@
     "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
     "apids": ["591298523:1030:18009983", "975656828:1030:20666274"],
     "summary": "Roy Bankson — born 1896-09-19 (Darke County, OH), died 1970-07-13 (Greenville, Darke County, OH).",
+    "evidence": "The 1900 census gives August 1896 in Ohio. Leave the exact date and county of birth open. The 1930 and 1950 censuses confirm the family and residence.",
     "verify_with": "WWI draft registration card, 1900–1940 U.S. Censuses, and Ohio Death Index (1970)."
   },
   {
     "id": "lead-barzilia-peninnah-bankson",
     "family": "bankson",
     "kind": "family-lead",
-    "status": "open",
+    "status": "resolved-in-archive",
     "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
     "apids": ["981117577:1030:20666274", "591297696:1030:18009983", "1140129884:1030:20666274"],
     "summary": "Barzilia Hendrickson Bankson (b. 1857-03-23 OH, d. 1929-11-05 Darke County, OH) married 1883 Peninnah E. Harris (b. 1861-09-15 OH, d. 1939-10-03 Greenville, OH). Listed children: Irvin (b. Aug 1883 OH), Virgil J (b. 1887-05-15 OH), Hazel C (b. abt 1904 OH), and Harold (b. 1907-08-05 OH, d. 2001-12-14 Bakersfield, Kern County, CA).",
     "warning": "Tree error: GEDCOM attached Peninnah E. Harris (b. 1861) as mother of Boyce Bankson (b. 1924) — she would have been 63, and Boyce's 2014 obituary names Blanche as his mother. Barzilia & Peninnah are very likely Roy Bankson's parents (Boyce's grandparents), with Roy (b. 1896) falling in the 1887–1904 gap.",
     "verify_with": "1900 and 1910 U.S. Censuses for Barzilia Bankson in Darke County, plus Ohio Death Certificates (1929 and 1939).",
     "directory": "https://ldsgenealogy.com/OH/books/Robinsons-Darke-County-Ohio-rural-directory-1910-part-25.htm",
-    "evidence": "Greenville Township, section 19, lists Brazillian (Mina) Bankson with Irvin, Virgil, Charles, Roy, Hazel and Harold. Strong sibling match. Check scan, census relationships and Roy’s marriage application before identifying Mina or linking generations."
+    "evidence": "The original 1900 and 1910 schedules list Roy as Barzilia’s son. Both place Penina in the household as wife. Her identification as Roy’s mother is inferred from the 1900 report of a 17-year marriage and the household links. The 1910 directory calls her Mina. The 1900 census gives May 1863 for Penina, so her dates and maiden name still need vital records."
   },
   {
     "id": "lead-harris-merrick",
@@ -68,8 +69,9 @@
     "kind": "family-lead",
     "status": "open",
     "origin": "https://ancestors.familysearch.org/en/KC4B-15G/mary-othello-clawson-1887-1968",
-    "summary": "Mary Othello Clawson, possibly born 1887 in Brown Township to Henry A. Clawson and Alice Ann Dunham. Profile lists Frederick Napoleon Lephart, marriage 20 April 1905 in Darke County and daughter Mary Evelyn. Cemetery derivative https://peoplelegacy.com/mary_othello_clawson_lephart-4t1i54 gives 1888 instead.",
-    "verify_with": "Darke County marriage application and return, county birth register, original 1930 and 1940 households."
+    "summary": "Mary Othello Clawson, possibly born 24 June 1887 in Brown Township to Henry A. Clawson and Alice Ann Dunham. Profile lists Frederick Napoleon Lephart, marriage 20 April 1905 in Darke County and daughter Mary Evelyn. Cemetery derivative https://peoplelegacy.com/mary_othello_clawson_lephart-4t1i54 gives 1888 instead.",
+    "evidence": "The 1900 Brown Township census lists Mary O. as daughter of Henry Clauson and Alice A. and gives June 1888 and age 12. The 1950 census names Alice A. Clawson as Mary's mother. The parent links are in the archive. Alice’s maiden surname, Mary's exact birth date, and the marriage date still need vital records.",
+    "verify_with": "For the Darke County marriage application and return, start with FHL film 1030776 (DGS 004017448), which contains other marriages from late 1904 and mid-1905. For the birth register, check Clawson and Clauson in 1887 and 1888, including unnamed female entries under Henry and Alice. FHL film 1030768 (DGS 004017441) is a starting reel. The exact entries and pages still need to be located."
   },
   {
     "id": "lead-section-28",
@@ -78,16 +80,17 @@
     "status": "open",
     "origin": "https://ldsgenealogy.com/OH/books/Robinsons-Darke-County-Ohio-rural-directory-1910-part-20.htm",
     "summary": "Brown Township section 28 lists F M Lephart, Mary O, Virginia and owner H A Clawson. Section 33 lists Henry A and Alice A Clawson. Initial M conflicts with N. Land tenure does not establish kinship.",
+    "evidence": "The original 1910 directory really prints F M. The 1930 original census gives Fred N. with wife Mary O. and daughter Mary E. The land tenure remains a separate question.",
     "verify_with": "Compare printed page to OCR, 1910 census and section 28 deeds."
   },
   {
     "id": "lead-henry-lephart",
     "family": "lephart",
     "kind": "family-lead",
-    "status": "open",
+    "status": "resolved-in-archive",
     "origin": "https://ldsgenealogy.com/OH/books/A-Biographical-history-of-Darke-County-Ohio-compendium-of-national-biography-part-32.htm",
     "summary": "1900 biography of Henry Lephart and Sarah J. Moyer lists a musical son Fred N. who passed the Boxwell exam in 1900. Same initials and township do not establish that he was Mary Evelyn’s father.",
-    "verify_with": "Look for both parents on Frederick’s 1905 marriage application and possible 1948 Ohio death certificate. Check Henry’s probate for married children and addresses."
+    "evidence": "The 1900 Brown Township census lists Frederick, born September 1882 in Ohio, as Henry’s son in the household with Sarah J. The county biography names Fred N. as their son and gives Sarah’s maiden name Moyer. The 1930 Fred N. matches Frederick’s age and birthplace, the parents’ birthplaces, and Brown Township. The 1905 marriage and death certificate would add independent checks."
   },
   {
     "id": "lead-henrietta",
@@ -96,7 +99,8 @@
     "status": "open",
     "origin": "https://ldsgenealogy.com/OH/books/A-Biographical-history-of-Darke-County-Ohio-compendium-of-national-biography-part-31.htm",
     "summary": "1900 biography names Henry’s father Augustus, from Hesse-Cassel, aboard Henrietta to Baltimore in 1836, then James River canal work, Pennsylvania and Darke County about 1849. Names Katherine Estella Strukoff from near Hanover and son Henry born 1843 in Somerset County, PA.",
-    "verify_with": "First resolve lead-henry-lephart. Check Baltimore passenger lists under Lepphardt and Liephardt, 1850 Ohio census, Pennsylvania baptism and naturalization records. Residence durations in biography need reconciliation."
+    "evidence": "Original biography pages 258–261 and the 1850 Washington Township census are saved. The census places Augustus and seven-year-old Henry in the same household. The biography specifies the relationship and describes the crossing. The 1850 birthplace column uses ditto marks inconsistent with later records. The voyage and earlier residences remain open.",
+    "verify_with": "Check Baltimore passenger lists under Lepphardt and Liephardt, as well as Pennsylvania baptism and naturalization records. Residence durations in the biography need reconciliation."
   },
   {
     "id": "lead-robbins",
@@ -105,6 +109,17 @@
     "status": "open",
     "origin": "obit-juanita-2016",
     "summary": "Identify Blanche Robbins’s parents and check Roy’s parents in the same record.",
-    "verify_with": "Search Darke and adjacent counties for Roy Bankson and Blanche Robbins marriage application, starting before Juanita’s 1919 birth. Compare with 1920 household."
+    "evidence": "The 1930 census lists Roy and Blanche E. Bankson as married, with ages at first marriage of 22 and 20. Roy's approximate 1896 birth and Juanita's reported 1919 birth make late 1918 through 1919 a priority search window. The 1916 rural directory lists Roy as a farmhand boarding in Greenville Township and gives no spouse's name.",
+    "verify_with": "Search the Darke County bride and groom indexes starting in late 1918 through 1919, then widen to 1917–1920 and neighboring counties if needed. Try Blanch(e) E. Rob(b)ins. The memorial biography of Doyle Bankson uses Blanche Elmerta Robbins, a search variant. Obtain the original application and return and compare with the 1920 household."
+  },
+  {
+    "id": "lead-jeannie-kelman-birth",
+    "family": "kelman",
+    "kind": "vital-lead",
+    "status": "open",
+    "origin": "Scotland’s People statutory birth index, search result transcribed by a family researcher",
+    "summary": "KELMAN, JEANIE, female, 1922, Rubislaw registration district, reference 168 / 3 / 799.",
+    "evidence": "The name, year and Aberdeen district are consistent with Jeannie’s reported birth. The original image has yet to be obtained because the researcher could not buy credits.",
+    "verify_with": "Read Scotland’s People birth entry 1922/168-3/799. Compare the exact birth date and the parents’ names, then transcribe the birth address, father’s occupation and date and place of the parents’ marriage."
   }
 ]

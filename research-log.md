@@ -28,30 +28,118 @@ Working notes: what has been checked, what is weak, and what to look for next.
     (APID `1,5763::7086951`), SSDI (`1,3693::70011125`), and Ohio Obituary Index
     (`1,1671::1384586`).
 
-## Bankson and Lephart Christmas timeline
+## Bankson, Lephart, and Kelman research, December 2026
 
-The [source notes](sources.md) document Blanche Robbins through Juanita’s obituary and Chic’s identification of his sister. The 1940 Brown Township transcription has **Bankon** and **Evelyn Lephart**. The matching names, ages and township support the identifications. Check original pages before making claims about households or proximity. The 5th Infantry association identifies Chic in two photographs. Its concert itinerary and recordings belong to the group.
+- **Bankson.** The original [1900 west precinct schedule](records/1900-census-bankson.jpg)
+  and [1910 sheets 4A](records/1910-census-bankson.jpg) and [4B](records/1910-census-bankson-cont.jpg)
+  list Roy as Barzilia’s son. Penina appears as Barzilia’s wife. The 1900
+  schedule reports 17 years of marriage, which supports identifying her as
+  Roy’s mother by inference. The [1910 directory](records/1910-darke-rural-directory-p333.jpg)
+  calls her Mina and groups the same children. The 1900 entries of August
+  1896 for Roy and May 1863 for Penina conflict with the starter tree. Roy’s
+  exact birth date, Penina’s maiden surname and birth details, and Blanche’s
+  parents remain open.
+- **Lephart.** The [1900 census](records/1900-census-lephart.jpg) lists
+  Frederick with Henry and Sarah J. Lephart in Brown Township. The
+  [1930 sheet](records/1930-census-lephart.jpg) puts Mary E., age two, with
+  Fred N. and Mary O. Frederick’s age, birthplace, parents’ birthplaces and
+  township match across the records. The [1900 biography](records/1900-darke-county-p258.jpg)
+  identifies Henry’s father as Augustus, gives Sarah’s maiden name as Moyer,
+  and names the couple’s son Fred N. The story of the *Henrietta* is attributed
+  to the biography pending a passenger record.
+- **Washington Township, 1850.** The [original census](records/1850-census-lephart.jpg)
+  places Augustus Lephart and seven-year-old Henry in the same Darke County
+  household. The census lists the other adult as a woman whose name appears
+  to read Menna, age 25. Her identity remains open. The repeated birthplace
+  marks on the Lephart lines disagree with later accounts. In the
+  [Moyer household](records/1850-census-moyer.jpg), Sarah J., seven, appears
+  with Michael and Margaret Moyer. The 1900 biography identifies them as her
+  parents and gives Margaret’s maiden name as Etter.
+- **Clawson.** The [1900 census](records/1900-census-clawson.jpg) lists Mary O.
+  as daughter in Henry and Alice A. Clauson’s household. The [1950 schedule](records/1950-census-lephart.jpg)
+  explicitly identifies Alice A. Clawson as Mary O. Lephart’s mother. The
+  original [1910 directory](records/1910-darke-rural-directory-p289.jpg) prints
+  F M Lephart with Mary O. and Virginia on H. A. Clawson’s land. The names
+  and location support the identification with Fred N. The tenancy record
+  gives no relationship. The 1900 census records June 1888 and age 12 for
+  Mary O. The tree gives June 1887. The birth register and 1905 marriage
+  application are still needed for the exact date and Alice’s maiden surname.
+- **1930 and 1950.** The [1930 Bankson sheet](records/1930-census-bankson.jpg)
+  names Boyce and Juanita in Roy and Blanche’s household. It is sheet 3A,
+  scan n1039 in the Internet Archive copy of T626 roll 1788. In 1950,
+  [Roy and Blanche](records/1950-census-roy-bankson.jpg) were still in Brown
+  Township and [Boyce and Mary Evelyn](records/1950-census-boyce-bankson.jpg)
+  were working in Greenville. The original 1940 household sheets remain open.
+- **Kelman.** The [1950 Greenville schedule](records/1950-census-finnarn.jpg)
+  puts Scotland-born Jeannie in Ora Finnarn’s household as his daughter-in-law.
+  Theodore Lincoln appears as Ora’s son and was running a taxi service. This
+  places Jeannie in Ohio by April 1950. The crossing date and the Neave Township
+  farm remain undocumented. The statutory registers require sign-in and paid
+  credits for images. Jeannie’s 1922 Aberdeen birth entry is the first Scottish
+  image to obtain. [Scotland’s People birth search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-births).
 
-### The missing generation
+The [source notes](sources.md) list the original records inspected and
+[the leads](archive/leads.json) track the remaining questions.
 
-These leads stay off the map. See [the lead entries](archive/leads.json) for spelling variants and verification steps.
+## Darke County vital-record follow-up, December 2026
 
-1. **Frederick’s marriage application** could settle both sides of the Lephart question. The [Clawson profile](https://ancestors.familysearch.org/en/KC4B-15G/mary-othello-clawson-1887-1968) suggests April 20, 1905. Check for Henry Lephart and Sarah J. Moyer as his parents and Henry A. Clawson and Alice Ann Dunham as hers. The [1910 directory](https://ldsgenealogy.com/OH/books/Robinsons-Darke-County-Ohio-rural-directory-1910-part-20.htm) associates a Lephart family with Clawson land, but the transcription reads F **M**, not N. Mary’s birth year also conflicts across derivative sources.
-2. **A possible second crossing.** A [1900 biography](https://ldsgenealogy.com/OH/books/A-Biographical-history-of-Darke-County-Ohio-compendium-of-national-biography-part-31.htm) traces Augustus Lephart from Hesse-Cassel to Baltimore on the *Henrietta* in 1836. It describes canal work, a Pennsylvania home and a move to Darke County around 1849. His son Henry made bricks for local schools. The [continuation](https://ldsgenealogy.com/OH/books/A-Biographical-history-of-Darke-County-Ohio-compendium-of-national-biography-part-32.htm) names a musically gifted son Fred N. Establish his identity before treating this as Mary Evelyn’s ancestry.
-3. **Roy and Blanche’s marriage application** could identify both of their parents. The [Greenville Township directory](https://ldsgenealogy.com/OH/books/Robinsons-Darke-County-Ohio-rural-directory-1910-part-25.htm) places Roy alongside four siblings from the starter tree and a fifth name, Charles. The adults appear as Brazillian and Mina. Verify the scan and census before equating them with Barzilia and Peninnah.
+- **Roy Bankson and Blanche Robbins, marriage.** The [1930 census](records/1930-census-bankson.jpg)
+  gives ages 22 and 20 at first marriage. Roy’s reported 1896 birth year and
+  Juanita’s reported 1919 birth make late 1918 through 1919 the first window
+  to check. The [1916 directory](records/1916-darke-farm-directory-p25.jpg)
+  places Roy in Greenville Township as a boarding farmhand. The entry gives
+  no spouse’s name. Searches by both names and spelling variants returned no
+  matching vital entry on the open web. The digitized [*Kindling* scrapbook
+  extracts](https://occgs.com/projects/rescue/locations/ohio/DARKE%20CO._OH_VITAL%20RECORDS.pdf#page=7)
+  yielded no match in the searchable text. The county search portal did not
+  advance past its disclaimer. The Darke County marriage index and original
+  applications still need to be checked. Start with the bride and groom
+  indexes, widening to 1917–1920 and neighboring counties if needed.
+  [Darke County 1911–1950 marriage catalog](https://www.familysearch.org/en/search/catalog/4244355).
+- **Frederick N. Lephart and Mary O. Clawson, marriage.** The public family
+  profile gives April 20, 1905 in Darke County. Indexed county marriages from
+  November 1904 and June 1905 point to film 1030776, digital folder
+  004017448. The couple’s application and return were inaccessible during
+  this pass. [Family profile](https://ancestors.familysearch.org/en/KC4B-15G/mary-othello-clawson-1887-1968),
+  [November 1904 reference](https://www.werelate.org/wiki/Family%3AOrval_Horlacher_and_Maud_Pierce_%281%29),
+  [June 1905 reference](https://www.wikitree.com/wiki/Barga-60).
+- **Mary O. Clawson, birth.** Search the county register for Brown Township
+  in 1887 and 1888, checking Clawson and Clauson as well as unnamed female
+  entries with parents Henry and Alice. The [family profile](https://ancestors.familysearch.org/en/KC4B-15G/mary-othello-clawson-1887-1968)
+  gives June 24, 1887 and lists an attached county birth index source under
+  the child’s surname alone. The [1900 census](records/1900-census-clawson.jpg)
+  records June 1888. Start with film 1030768, digital folder 004017441, and
+  check the adjacent reel if needed. The birth entry and Alice’s maiden
+  surname still need the original image. [County records catalog](https://www.familysearch.org/search/catalog/37784),
+  [Ohio History Connection birth register guide](https://ohiohistory.libguides.com/vital/birthrecords).
+
+The [Darke County Genealogical Society](https://www.dcogen.org/) at Garst
+lists county birth microfilms and the 1911–1950 marriage films. It takes
+short lookup requests at [genealogy@garstmuseum.org](mailto:genealogy@garstmuseum.org).
+[Wright State Special Collections](https://libraries.wright.edu/special-collections-and-archives/genealogy-resources)
+holds Darke County marriage films through 1911 and birth microfilms.
+
+## Scottish birth index follow-up, December 2026
+
+A family researcher found a candidate [statutory birth index](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-births)
+entry for Jeannie under **KELMAN, JEANIE**, female, 1922, Rubislaw, reference
+**168 / 3 / 799**. They could not buy credits to view the image. The
+[research handoff](plans/active/bankson-lephart-kelman-research.md) and
+`lead-jeannie-kelman-birth` preserve the exact lookup. The original register
+entry is needed to confirm the date, address and parents’ details.
 
 ## Handle with care
 
-- **Ora's place in the line.** The **1910 U.S. Census** (`census-1910-finnarn`)
-  now puts William Ora (b. ~1896) in Theodore Finnarn's household in Greenville
-  Ward 1, confirming the 1914 "W. Ora" link. The link from William Ora down to
-  Theodore Lincoln still rests on the 2000 query and family email; no vital
-  record (birth/marriage certificate) has been saved yet.
+- **Ora's place in the line.** The 1910 census index places William Ora in
+  Theodore Finnarn’s household in Greenville Ward 1, consistent with the 1914
+  book’s “W. Ora” reference. The original 1950 schedule names Theodore Lincoln
+  as Ora’s son and Jeannie as his daughter-in-law.
 - **Ancestry tree errors caught in starter GEDCOM** (logged in
   [archive/leads.json](archive/leads.json)):
   - **Peninnah E. Harris (b. 1861)** was attached as mother of Boyce Bankson
     (b. 1924) — age 63, and Boyce's 2014 obituary names Blanche as his mother.
-    Barzilia & Peninnah are almost certainly Roy Bankson's parents instead.
+    The 1900 and 1910 censuses name Roy as Barzilia’s son and place Penina in
+    the household as Barzilia’s wife.
   - **Martha L. Harthan** (married Theodore in 1907) was attached as William
     Ora's mother from the 1910 census; his mother was Mary E. (Death) Finnarn
     (d. 1900).
@@ -100,8 +188,8 @@ These leads stay off the map. See [the lead entries](archive/leads.json) for spe
 - When did Theodore give up the livery? By March 1920 the Sanborn map shows a
   25-car garage at 19–21 Public Square. Greenville city directories and newspaper
   ads from 1914 to 1920 could show whether he ran it.
-- Where did the Banksons and Lepharts come from, and when? Start with Roy and
-  Blanche Bankson, and Frederick N. and Mary O. Lephart.
+- Who were Blanche Robbins’s parents? When did Augustus Lephart first appear
+  in Darke County records, and can the account of his crossing be verified?
 - When were William Ora Finnarn and Georgia Reed born, married, and buried?
 - When and how did Jeannie cross to Ohio after the May 1945 wedding?
 - Who was Elizabeth Knee's first husband? He was a McCabe, possibly a brother
@@ -131,11 +219,10 @@ Tracked in [archive/leads.json](archive/leads.json) (not yet shown on the map):
 
 1. **Save original census images already found:**
    - 1910 U.S. Census, Greenville Ward 1 (`1,7884::141021555`, indexed "Finnan").
-   - 1930 U.S. Census, Brown Township (`1,6224::73050704`, Roll 1788, p. 3A, ED 10).
-2. **Bankson and Lephart:** 1900/1910 censuses for Barzilia Bankson (confirm
-   Roy belongs there), Ohio death certificates for Barzilia (1929) and Peninnah
-   (1939), plus 1930–1950 censuses for Roy & Blanche Bankson and Frederick N. &
-   Mary O. Lephart.
+2. **Bankson and Lephart:** Marriage applications for Roy Bankson and Blanche
+   Robbins and for Frederick N. Lephart and Mary O. Clawson. Check the Ohio
+   death certificates for Barzilia (1929), Penina (1939), and Frederick
+   (possibly 1948). Locate the original 1940 schedules.
 3. **Ora and Georgia:** WWI draft registration for Ora (verify Jul 10, 1895),
    1900 census (should show Ora at home with Theodore), 1900–1920 censuses for
    Georgia Monna Reed in Auburn, Shawnee County, KS, and Ohio marriage/death

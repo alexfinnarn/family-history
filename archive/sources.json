@@ -17,6 +17,38 @@
     "file": "records/1914-darke-county-p527.jpg",
     "url": "https://archive.org/details/historydarkecou00unkngoog"
   },
+  "darke-1900-lephart": {
+    "title": "A Biographical History of Darke County, Ohio (1900), Henry Lephart sketch",
+    "kind": "book",
+    "citation": "Lewis Publishing Company, pp. 258–261",
+    "file": "records/1900-darke-county-p258.jpg",
+    "url": "https://archive.org/details/biographicalhist00chi/page/n259/mode/1up",
+    "note": "The sketch names Henry's father Augustus, his wife Sarah J. Moyer and their son Fred N. Its account of Augustus's 1836 crossing is a family account published decades later."
+  },
+  "darke-directory-1910-bankson": {
+    "title": "Robinson’s Darke County rural directory (1910), Bankson entry",
+    "kind": "directory",
+    "citation": "Greenville Township, p. 333, section 19",
+    "file": "records/1910-darke-rural-directory-p333.jpg",
+    "url": "https://archive.org/details/robinsonsdarkeco00robi/page/n340/mode/1up",
+    "note": "The printed entry groups Roy with Brazillian (Mina) Bankson and Irvin, Virgil, Charles, Hazel and Harold. It gives no explicit relationships."
+  },
+  "darke-directory-1910-lephart": {
+    "title": "Robinson’s Darke County rural directory (1910), Lephart and Clawson entries",
+    "kind": "directory",
+    "citation": "Brown Township, pp. 287 and 289",
+    "file": "records/1910-darke-rural-directory-p289.jpg",
+    "url": "https://archive.org/details/robinsonsdarkeco00robi/page/n296/mode/1up",
+    "note": "The page prints F M Lephart with Mary O. and Virginia in section 28, on land owned by H. A. Clawson. Page 287 lists Henry A. and Alice A. Clawson separately in section 33."
+  },
+  "darke-directory-1916-bankson": {
+    "title": "The Farm Journal Rural Directory of Darke County, Ohio (1916), Roy Bankson entry",
+    "kind": "directory",
+    "citation": "Farmers' directory, p. 25",
+    "file": "records/1916-darke-farm-directory-p25.jpg",
+    "url": "https://archive.org/details/farmjournalrural00unse_0/page/n56/mode/1up",
+    "note": "Lists Roy Bankson as a farmhand boarding on rural route D out of Greenville, on road 16 in Greenville Township. The entry gives no spouse's name."
+  },
   "advocate-1897": {
     "title": "The Democratic Advocate, Greenville, Sep 30, 1897",
     "kind": "newspaper",
@@ -58,12 +90,77 @@
     "note": "Surname indexed as 'Finnan.' Lists Theo (b. ~1866, OH), Martha (b. ~1874, OH), and William Ora (b. ~1896, OH). Original census image still to be saved."
   },
   "census-1930-bankson": {
-    "title": "1930 U.S. Federal Census, Brown Township, Darke County, Ohio",
+    "title": "1930 U.S. Census, Roy and Blanche Bankson household",
     "kind": "census",
-    "citation": "Roll 1788, Page 3A, ED 10, Image 1041.0",
-    "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=1930usfedcen&h=73050704",
+    "citation": "Brown Township, Darke County, Ohio, T626 roll 1788, ED 19-10, sheet 3A, household 63, lines 30–36",
+    "file": "records/1930-census-bankson.jpg",
+    "url": "https://archive.org/details/ohiocensus00reel1788/page/n1039/mode/1up",
     "apid": "1,6224::73050704",
-    "note": "Boyce Bankson listed in Brown Township, Darke County, OH (b. ~1925). Original census image still to be saved to confirm full household."
+    "note": "Boyce, age five, and Juanita, age ten, are listed as son and daughter in Roy and Blanche E. Bankson's household. Roy was a farmer. Roy and Blanche reported ages 22 and 20, respectively, at first marriage."
+  },
+  "census-1930-lephart": {
+    "title": "1930 U.S. Census, Fred N. and Mary O. Lephart household",
+    "kind": "census",
+    "citation": "Brown Township, Darke County, Ohio, T626 roll 1788, ED 19-10, sheet 2A, household 31, lines 15–21",
+    "file": "records/1930-census-lephart.jpg",
+    "url": "https://archive.org/details/ohiocensus00reel1788/page/n1037/mode/1up",
+    "note": "Mary E., age two, is a daughter in the household of farmer Fred N. Lephart and his wife Mary O. Fred was 47, born in Ohio, with a father born in Pennsylvania and a mother born in Ohio."
+  },
+  "census-1900-bankson": {
+    "title": "1900 U.S. Census, Bankson household in Greenville Township",
+    "kind": "census",
+    "citation": "Greenville Township west precinct, Darke County, Ohio, T623 roll 1262, ED 55, sheet 2A, family 26, lines 30–36",
+    "file": "records/1900-census-bankson.jpg",
+    "url": "https://archive.org/details/12thcensusofpopu1262unit/page/n41/mode/1up",
+    "note": "Lists farmer Barzilia Bankson as head, Penina as wife, and Roy as son. Barzilia reported birth in Ohio in March 1857. The sheet reports Roy's birth in August 1896 and Penina's in May 1863, both in Ohio. Those months or years differ from the starter tree."
+  },
+  "census-1850-lephart": {
+    "title": "1850 U.S. Census, Augustus and Henry Lephart household",
+    "kind": "census",
+    "citation": "Washington Township, Darke County, Ohio, M432 roll 674, page 453A, family 184, lines 29–34",
+    "file": "records/1850-census-lephart.jpg",
+    "url": "https://archive.org/details/populationschedu0674unix/page/n425/mode/1up",
+    "note": "Augustus Lephart, 30, was a farmer. Henry Lephart, seven, appears in the same household. The 1850 schedule gives no relationships and the dittoed birthplaces conflict with later accounts. The 1900 biography identifies Augustus as Henry's father."
+  },
+  "census-1850-moyer": {
+    "title": "1850 U.S. Census, Michael, Margaret, and Sarah J. Moyer household",
+    "kind": "census",
+    "citation": "Washington Township, Darke County, Ohio, M432 roll 674, page 446B, family 93, lines 2–10",
+    "file": "records/1850-census-moyer.jpg",
+    "url": "https://archive.org/details/populationschedu0674unix/page/n412/mode/1up",
+    "note": "The schedule lists seven-year-old Sarah J. Moyer in the household of farmer Michael Moyer and Margaret Moyer. The 1900 biography identifies them as her parents and gives Margaret's maiden name as Etter."
+  },
+  "census-1900-lephart": {
+    "title": "1900 U.S. Census, Henry and Sarah Lephart household",
+    "kind": "census",
+    "citation": "Brown Township, Darke County, Ohio, T623 roll 1261, ED 50, sheet 10B, family 67, lines 78–82",
+    "file": "records/1900-census-lephart.jpg",
+    "url": "https://archive.org/details/12thcensusofpopu1261unit/page/n706/mode/1up",
+    "note": "Henry, a farmer born in Pennsylvania in July 1843 to German-born parents, is listed with his Ohio-born wife Sarah J. Their Ohio-born son Frederick is listed as 17, born in September 1882."
+  },
+  "census-1900-clawson": {
+    "title": "1900 U.S. Census, Henry and Alice A. Clawson household",
+    "kind": "census",
+    "citation": "Brown Township, Darke County, Ohio, T623 roll 1261, ED 50, sheet 9B, family 46, lines 72–76",
+    "file": "records/1900-census-clawson.jpg",
+    "url": "https://archive.org/details/12thcensusofpopu1261unit/page/n704/mode/1up",
+    "note": "The surname reads Clauson. Henry and Alice A. are listed as head and wife, and Mary O. as daughter. The sheet gives Henry January 1863, Alice February 1858, and Mary June 1888 and age 12. Mary's exact date still needs a birth register."
+  },
+  "census-1910-bankson": {
+    "title": "1910 U.S. Census, Barzilia and Penina E. Bankson household",
+    "kind": "census",
+    "citation": "Greenville Township west precinct, Darke County, Ohio, T624 roll 1163, ED 80, sheet 4A, lines 48–50",
+    "file": "records/1910-census-bankson.jpg",
+    "url": "https://archive.org/details/13thcensus1910po1163unit/page/n980/mode/1up",
+    "note": "Names Barzilia and Penina E. in the household that continues on sheet 4B. The same year's directory calls them Brazillian and Mina."
+  },
+  "census-1910-bankson-cont": {
+    "title": "1910 U.S. Census, Bankson household continuation",
+    "kind": "census",
+    "citation": "Greenville Township west precinct, Darke County, Ohio, T624 roll 1163, ED 80, sheet 4B, lines 51–55",
+    "file": "records/1910-census-bankson-cont.jpg",
+    "url": "https://archive.org/details/13thcensus1910po1163unit/page/n981/mode/1up",
+    "note": "Continues the household begun on sheet 4A. Roy appears as a son of the head, alongside Virgil, Charles, Hazel, and Harold."
   },
   "oh-deaths-theodore-lincoln-2003": {
     "title": "Ohio Deaths, 1908–2007 (Ohio Dept. of Health), Theodore Finnarn",
@@ -104,6 +201,38 @@
     "kind": "census",
     "url": "https://ldsgenealogy.com/OH/1940-Census-Brown-Township-in-Darke-County-OH.htm",
     "note": "Alphabetical transcription. Look under Bankon and Lephart. No household groupings or street addresses established."
+  },
+  "census-1950-lephart": {
+    "title": "1950 U.S. Census, Mary O. Lephart and Alice A. Clawson",
+    "kind": "census",
+    "citation": "Brown Township, Darke County, Ohio, ED 19-12, sheet 8, household 59, lines 17–18",
+    "file": "records/1950-census-lephart.jpg",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157369/43290879-Ohio-157369-0009.jpg",
+    "note": "Original schedule excerpt. Mary O., age 62, headed the household. Alice A. Clawson, age 92, is explicitly listed as her mother. Both were widowed and reported born in Ohio."
+  },
+  "census-1950-roy-bankson": {
+    "title": "1950 U.S. Census, Roy and Blanche E. Bankson",
+    "kind": "census",
+    "citation": "Brown Township, Darke County, Ohio, ED 19-12, sheet 14, household 108, lines 21–22",
+    "file": "records/1950-census-roy-bankson.jpg",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157369/43290879-Ohio-157369-0015.jpg",
+    "note": "Original schedule excerpt. Roy, 53, and his wife Blanche E., 51, both reported birth in Ohio. Roy worked as a farm helper."
+  },
+  "census-1950-boyce-bankson": {
+    "title": "1950 U.S. Census, Boyce H. and Mary E. Bankson",
+    "kind": "census",
+    "citation": "Greenville, Darke County, Ohio, ED 19-22, sheet 77, household 247, lines 10–11",
+    "file": "records/1950-census-boyce-bankson.jpg",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157379/43290879-Ohio-157379-0027.jpg",
+    "note": "Original schedule excerpt. Boyce H., 25, was a retail grocery salesman. His wife Mary E., 22, worked as a restaurant waitress."
+  },
+  "census-1950-finnarn": {
+    "title": "1950 U.S. Census, Ora W., Theodore L., and Jeannie Finnarn",
+    "kind": "census",
+    "citation": "Greenville, Darke County, Ohio, ED 19-32, sheet 74, household 132, lines 16–18",
+    "file": "records/1950-census-finnarn.jpg",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157389/43290879-Ohio-157389-0027.jpg",
+    "note": "Original schedule excerpt. Theodore L., 31, was the son of household head Ora W. Jeannie, 27, was listed as Ora's daughter-in-law and reported birth in Scotland. Theodore ran a taxi service."
   },
   "fifth-chorus": {
     "title": "5th Infantry Regiment Association • Photos and recordings",

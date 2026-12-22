@@ -118,10 +118,25 @@
     "died": "2010",
     "living": false
   },
+  "barzilia-bankson": {
+    "name": "Barzilia Bankson",
+    "family": "bankson",
+    "spouses": ["penina-bankson"],
+    "born": "1857",
+    "living": false
+  },
+  "penina-bankson": {
+    "name": "Penina (Mina) Bankson",
+    "family": "bankson",
+    "spouses": ["barzilia-bankson"],
+    "living": false
+  },
   "roy-bankson": {
     "name": "Roy Bankson",
     "family": "bankson",
+    "parents": ["barzilia-bankson", "penina-bankson"],
     "spouses": ["blanche-bankson"],
+    "born": "1896",
     "living": false
   },
   "blanche-bankson": {
@@ -139,16 +154,67 @@
     "died": "2014",
     "living": false
   },
+  "augustus-lephart": {
+    "name": "Augustus Lephart",
+    "family": "lephart",
+    "born": "1818",
+    "living": false
+  },
+  "henry-lephart": {
+    "name": "Henry Lephart",
+    "family": "lephart",
+    "parents": ["augustus-lephart"],
+    "spouses": ["sarah-moyer-lephart"],
+    "born": "1843",
+    "living": false
+  },
+  "michael-moyer": {
+    "name": "Michael Moyer",
+    "family": "lephart",
+    "spouses": ["margaret-moyer"],
+    "living": false
+  },
+  "margaret-moyer": {
+    "name": "Margaret (Etter) Moyer",
+    "family": "lephart",
+    "spouses": ["michael-moyer"],
+    "living": false
+  },
+  "sarah-moyer-lephart": {
+    "name": "Sarah J. (Moyer) Lephart",
+    "family": "lephart",
+    "parents": ["michael-moyer", "margaret-moyer"],
+    "spouses": ["henry-lephart"],
+    "born": "1843",
+    "living": false
+  },
   "frederick-lephart": {
     "name": "Frederick N. Lephart",
     "family": "lephart",
+    "parents": ["henry-lephart", "sarah-moyer-lephart"],
     "spouses": ["mary-lephart"],
+    "born": "1882",
     "living": false
   },
   "mary-lephart": {
     "name": "Mary O. Lephart",
     "family": "lephart",
+    "parents": ["henry-clawson", "alice-clawson"],
     "spouses": ["frederick-lephart"],
+    "living": false
+  },
+  "henry-clawson": {
+    "name": "Henry A. Clawson",
+    "family": "lephart",
+    "spouses": ["alice-clawson"],
+    "born": "1863",
+    "living": false
+  },
+  "alice-clawson": {
+    "name": "Alice A. Clawson",
+    "family": "lephart",
+    "spouses": ["henry-clawson"],
+    "born": "1858",
     "living": false
   },
   "mary-evelyn-lephart": {
