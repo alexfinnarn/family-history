@@ -16,7 +16,8 @@ See the pages: [524](records/1914-darke-county-p524.jpg),
 Archive.org (scan leaves 556–559). Library record:
 [HathiTrust](https://catalog.hathitrust.org/Record/008652127).
 Thomas's childhood in Ireland, the crossing, the railroad years, and Theodore's
-life up to 1914. It is the family's own account, given decades later. Edited by
+life up to 1914. Page 526 names Mary E. Death's parents, William and Mary
+(McClellan) Death. It is the family's own account, given decades later. Edited by
 Frazer E. Wilson; Hobart Publishing Company, Milford, Ohio.
 
 **"Died From Scarlet Fever," The Democratic Advocate, Greenville, Sep 30, 1897,
@@ -265,12 +266,41 @@ boarding on rural route D, road 16 in Greenville Township.
 `darke-1900-lephart`. See [258](records/1900-darke-county-p258.jpg),
 [259](records/1900-darke-county-p259.jpg), [260](records/1900-darke-county-p260.jpg)
 and [261](records/1900-darke-county-p261.jpg). The sketch names Augustus
-Lephart as Henry’s father, Sarah J. Moyer as Henry’s wife, and Fred N. among
-their children. The story of Augustus traveling to Baltimore in 1836 aboard
+Lephart and Katherine Estella Strukoff as Henry’s parents, Sarah J. Moyer as
+Henry’s wife, Michael and Margaret (Etter) Moyer as her parents, and Fred N.
+among Henry and Sarah’s children. The story of Augustus traveling to Baltimore in 1836 aboard
 the *Henrietta* is the account printed in the biography. [Digitized volume](https://archive.org/details/biographicalhist00chi/page/n259/mode/1up).
 
 **[5th Infantry Regiment Association](https://classic.bobcat.ws/5th-infantry-chorus.html)** ·
 `fifth-chorus`. Photo captions identify Boyce twice. The tour and audio listings describe the ensemble. No individual performance or recording is attributed to Boyce here.
+
+### FamilySearch originals read December 22, 2026
+
+These page images were read on FamilySearch, which needs a free sign-in. No copies
+are in `records/` yet. The [research log](research-log.md#familysearch-lookups-december-22-2026)
+has the index-only entries and the searches that found nothing.
+
+**Bankson and Harris**
+
+- **[Death certificate of Brazil H. Bankson, Nov 5, 1929](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-9DFC)** · `death-barzilia-bankson-1929`. Greenville Township, Darke County, Ohio, Ohio Deaths 1908–1953, 1929, image 252 of 3,530. Born March 23, 1857 in Washington Township. Names father Abraham Bankson, born in Ohio, and mother Sarah A. Hendrickson, born in Washington Township. Informant Irvin Bankson.
+- **[Marriage of Abraham Bankson and Sarah Ann Hendrickson, Nov 9, 1852](https://www.familysearch.org/ark:/61903/3:1:9392-S537-N4)** · `marriage-bankson-hendrickson-1852`. Darke County, Ohio, marriage records 1852–1861, image 20 of 243, entry 155. License and marriage on the same day.
+- **[1860 U.S. Census, Martin Brady household](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBS8-9X3W)** · `census-1860-brady`. Washington Township, Darke County, Ohio, page 146, dwelling 1048, family 1067. Lists Brazill, 3, with Martin Brady and Sarah J., 27. Brazill and Jane Hendrickson are in the next dwelling. The schedule gives no relationships.
+- **[Death certificate of Penina Elizabeth Bankson, Oct 3, 1939](https://www.familysearch.org/ark:/61903/3:1:33SQ-G5W2-HVY)** · `death-penina-bankson-1939`. Greenville, Darke County, Ohio, file no. 59176, Ohio Deaths 1908–1953, 1939. Aged 78 years and 18 days, which gives September 15, 1861. Names father Henry B. Harris and mother Caroline Mearick, both born in Ohio. The 1900 census gives May 1863 and an Indiana-born father.
+
+**Lephart, Clawson and Dunham**
+
+- **[Marriage of Frederick M. Lephart and Mary O. Clawson, Apr 20, 1905](https://www.familysearch.org/ark:/61903/3:1:9392-S5W3-B9)** · `marriage-lephart-clawson-1905`. Darke County, Ohio, marriage records 1904–1906, volume L, page 130. The application names Henry Lephart and Sarah J. Royer (Moyer in other records), and Henry A. Clawson and Alice A., whose surname is hard to read. Mary was 17 on June 24, 1904, which gives 1887.
+- **[Marriage of Henry A. Clawson and Alice A. Dunham, May 16, 1886](https://www.familysearch.org/ark:/61903/3:1:S3HY-DYQY-6X)** · `marriage-clawson-dunham-1886`. Darke County, Ohio, marriage records 1882–1886, volume F, page 547, no. 1629. License issued May 11. The entry names no parents.
+- **[Death certificate of Harry A. Clawson, May 16, 1930](https://www.familysearch.org/ark:/61903/3:1:S3HY-6DQ3-GM)** · `death-henry-clawson-1930`. Brown Township, Darke County, Ohio, registered no. 12, Ohio Deaths 1908–1953, 1930, image 2,724 of 3,446. Born January 5, 1862 in Brown Township. Names father Aaron Clawson, born in New Jersey, and mother Rachael Fisher. The informant was Mrs. H. A. Clawson. The 1900 census gives January 1863.
+- **[Marriage of Aaron Clawson and Mrs. Rachel Cole, Jan 17, 1861](https://www.familysearch.org/ark:/61903/3:1:9392-S53Q-DF)** · `marriage-clawson-cole-1861`. Darke County, Ohio, marriage records 1861–1866, volume B, page 9. “Mrs.” shows an earlier marriage, which accounts for Cole here and Fisher on Henry Clawson’s death certificate.
+- **[1850 U.S. Census, Aaron Clawson household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-N2W)** · `census-1850-clawson`. Washington Township, Darke County, Ohio, dwelling 86, family 86. Aaron Clawson, 37, farmer, born in New Jersey, with D., 38, and children. This predates the marriage to Rachel. The household continues on the next page.
+
+**Reed (Finnarn side)**
+
+- **[1930 U.S. Census, Leslie Reed household](https://www.familysearch.org/ark:/61903/3:1:33S7-9RC2-QYT)** · `census-1930-reed`. Troy, Miami County, Ohio, ED 55-6, household 97, lines 3–11. Georgia Finnarn, 33, divorced, born in Kansas, is listed as sister of the head. Eva Reed, 60, widowed, is his mother.
+- **[1900 U.S. Census, Abraham L. Reed household](https://www.familysearch.org/ark:/61903/3:1:S3HY-DCRW-HP1)** · `census-1900-reed`. Auburn Township, Shawnee County, Kansas, ED 130, sheet 10A. Abraham L. Reed, born November 1862 in Ohio, and Eva B., married 10 years. Daughter Monna B. was born October 1897, which fits Georgia Monna Reed.
+- **[1910 U.S. Census, Lincoln Reed household](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRKQ-9QSJ)** · `census-1910-reed`. Wayne Township, Darke County, Ohio, ED 104, sheet 9B. Lincoln (indexed Linlov) and Eva Reed with Pearl L. and Lena M. The household continues on the next page, where the index lists Georgie M., 12.
+- **[Death certificate of Abraham Lincoln Reed, Aug 18, 1926](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPVM-1B)** · `death-abraham-lincoln-reed-1926`. Wayne Township, Darke County, Ohio, file no. 53526, Ohio Deaths 1908–1953, 1926, image 109 of 3,418. Born November 19, 1863 in Versailles. Names father Findlay Reed and mother Hulda. The informant was Mrs. A. L. Reed. The 1900 census gives November 1862.
 
 ## Possibly related
 

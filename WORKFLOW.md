@@ -92,7 +92,7 @@ The stops are ids in `narrative/stops.json` whose story the chapter takes over.
 |---|---|---|---|
 | **The livery on Public Square**, 1893–1920 (built) | `fever`, `livery`, `book` | Four fire maps, 1897 notice, 1914 book | City directories, 1914–1920, for when Theodore gave it up |
 | **Thomas: Ireland, the railroads, and the farm**, 1839–1893 | `roscommon`, `crossing`, `railroad`, `south`, `darke`, `knee`, `teacher` | 1914 book | Passenger list, a period railroad map, a county atlas naming landowners |
-| **The Banksons and the Lepharts**, 1843–1950 | `juanita`, `bankson-lephart`, `brown` | Census sheets from 1850, 1900, 1910, 1930 and 1950, 1910 directory, 1900 Lephart biography | Marriage applications, original 1940 sheets, and a period map of Woodington and Ansonia |
+| **The Banksons and the Lepharts**, 1843–1950 | `juanita`, `bankson-lephart`, `brown` | Census sheets from 1850, 1900, 1910, 1930 and 1950, 1910 directory, 1900 Lephart biography | Roy and Blanche’s marriage application, original 1940 sheets, and a period map of Woodington and Ansonia |
 | **Aberdeen, the war, and the chorus**, 1922–1946 | `aberdeen`, `wedding`, `chorus` | Obituaries, 5th Infantry Chorus site | Birth and marriage records from Scotland’s People |
 | **One family in Darke County**, from 1945 | `ohio`, `homecoming`, `together` | Obituaries and 1950 Greenville census sheets | Jeannie’s crossing and the dates of the Neave Township farm |
 

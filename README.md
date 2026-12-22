@@ -27,7 +27,7 @@ Darke County, Ohio.
 | Finnarn | County Roscommon, Ireland, 1839 | Well covered to 1914, thinner after |
 | Knee | Pennsylvania, then Germantown, Ohio | One source |
 | Kelman | Aberdeen, Scotland, 1922 (obituary) | Jeannie in Greenville by the 1950 census |
-| Bankson | Ohio, 1857 (reported in the 1900 census) | Roy’s Greenville Township household in 1900 and 1910 |
+| Bankson | Darke County, 1852 (marriage of Barzilia’s parents) | Barzilia’s and Penina’s parents named. Blanche Robbins’s are still open. |
 | Lephart | Pennsylvania, 1843 (reported in the 1900 census) | Two households in Darke County by 1850. The biography recounts Augustus’s 1836 crossing. |
 
 ## How sure are we?

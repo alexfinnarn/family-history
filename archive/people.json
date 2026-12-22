@@ -56,8 +56,21 @@
   "mary-death": {
     "name": "Mary E. (Death) Finnarn",
     "family": "finnarn",
+    "parents": ["william-death", "mary-mcclellan-death"],
     "spouses": ["theodore-finnarn"],
     "died": "1900",
+    "living": false
+  },
+  "william-death": {
+    "name": "William Death",
+    "family": "finnarn",
+    "spouses": ["mary-mcclellan-death"],
+    "living": false
+  },
+  "mary-mcclellan-death": {
+    "name": "Mary (McClellan) Death",
+    "family": "finnarn",
+    "spouses": ["william-death"],
     "living": false
   },
   "martha-harthan": {
@@ -85,7 +98,9 @@
   "georgia-reed": {
     "name": "Georgia (Reed) Finnarn",
     "family": "finnarn",
+    "parents": ["abraham-lincoln-reed", "eva-reed"],
     "spouses": ["ora-finnarn"],
+    "born": "1897",
     "living": false
   },
   "theodore-lincoln-finnarn": {
@@ -121,14 +136,19 @@
   "barzilia-bankson": {
     "name": "Barzilia Bankson",
     "family": "bankson",
+    "parents": ["abraham-bankson", "sarah-hendrickson"],
     "spouses": ["penina-bankson"],
     "born": "1857",
+    "died": "1929",
     "living": false
   },
   "penina-bankson": {
-    "name": "Penina (Mina) Bankson",
+    "name": "Penina (Harris) Bankson, called Mina",
     "family": "bankson",
+    "parents": ["henry-harris", "caroline-mearick"],
     "spouses": ["barzilia-bankson"],
+    "born": "1861",
+    "died": "1939",
     "living": false
   },
   "roy-bankson": {
@@ -157,13 +177,22 @@
   "augustus-lephart": {
     "name": "Augustus Lephart",
     "family": "lephart",
+    "spouses": ["katherine-strukoff"],
     "born": "1818",
+    "living": false
+  },
+  "katherine-strukoff": {
+    "name": "Katherine Estella (Strukoff) Lephart",
+    "family": "lephart",
+    "spouses": ["augustus-lephart"],
+    "born": "1814",
+    "died": "1886",
     "living": false
   },
   "henry-lephart": {
     "name": "Henry Lephart",
     "family": "lephart",
-    "parents": ["augustus-lephart"],
+    "parents": ["augustus-lephart", "katherine-strukoff"],
     "spouses": ["sarah-moyer-lephart"],
     "born": "1843",
     "living": false
@@ -172,6 +201,8 @@
     "name": "Michael Moyer",
     "family": "lephart",
     "spouses": ["margaret-moyer"],
+    "born": "1812",
+    "died": "1865",
     "living": false
   },
   "margaret-moyer": {
@@ -197,21 +228,24 @@
     "living": false
   },
   "mary-lephart": {
-    "name": "Mary O. Lephart",
+    "name": "Mary O. (Clawson) Lephart",
     "family": "lephart",
     "parents": ["henry-clawson", "alice-clawson"],
     "spouses": ["frederick-lephart"],
+    "born": "1887",
     "living": false
   },
   "henry-clawson": {
     "name": "Henry A. Clawson",
     "family": "lephart",
+    "parents": ["aaron-clawson", "rachel-fisher"],
     "spouses": ["alice-clawson"],
-    "born": "1863",
+    "born": "1862",
+    "died": "1930",
     "living": false
   },
   "alice-clawson": {
-    "name": "Alice A. Clawson",
+    "name": "Alice A. (Dunham) Clawson",
     "family": "lephart",
     "spouses": ["henry-clawson"],
     "born": "1858",
@@ -232,6 +266,59 @@
     "parents": ["roy-bankson", "blanche-bankson"],
     "born": "1919",
     "died": "2016",
+    "living": false
+  },
+  "abraham-bankson": {
+    "name": "Abraham Bankson",
+    "family": "bankson",
+    "spouses": ["sarah-hendrickson"],
+    "living": false
+  },
+  "sarah-hendrickson": {
+    "name": "Sarah Ann (Hendrickson) Bankson",
+    "family": "bankson",
+    "spouses": ["abraham-bankson"],
+    "born": "1833",
+    "living": false
+  },
+  "henry-harris": {
+    "name": "Henry B. Harris",
+    "family": "bankson",
+    "spouses": ["caroline-mearick"],
+    "living": false
+  },
+  "caroline-mearick": {
+    "name": "Caroline (Mearick) Harris",
+    "family": "bankson",
+    "spouses": ["henry-harris"],
+    "living": false
+  },
+  "aaron-clawson": {
+    "name": "Aaron Clawson",
+    "family": "lephart",
+    "spouses": ["rachel-fisher"],
+    "born": "1813",
+    "living": false
+  },
+  "rachel-fisher": {
+    "name": "Rachel (Fisher) Clawson",
+    "family": "lephart",
+    "spouses": ["aaron-clawson"],
+    "living": false
+  },
+  "abraham-lincoln-reed": {
+    "name": "Abraham Lincoln Reed",
+    "family": "finnarn",
+    "spouses": ["eva-reed"],
+    "born": "1862",
+    "died": "1926",
+    "living": false
+  },
+  "eva-reed": {
+    "name": "Eva B. Reed",
+    "family": "finnarn",
+    "spouses": ["abraham-lincoln-reed"],
+    "born": "1869",
     "living": false
   }
 }
