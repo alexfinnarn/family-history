@@ -54,8 +54,8 @@
       "legs": [["cincinnati", "darke-county", "finnarn"]],
       "items": [
         { "id": "pitchfork", "icon": "pitchfork", "at": "darke-county", "offset": [76, -50], "title": "The day he arrived",
-          "text": ["The book gives an exact date for his arrival: March 12, 1856. The job paid ten dollars a month and board, two dollars less than Mississippi.", "It also says he married on March 12, seven years later to the day. That may be a happy coincidence, or somebody's memory folding two dates into one. The marriage record would settle it."],
-          "crop": { "page": 525, "from": 1466, "to": 1644 }, "sources": ["darke-1914-finnarn"] }
+          "text": ["The book gives an exact date for his arrival: March 12, 1856. The job paid ten dollars a month and board, two dollars less than Mississippi.", "It also says he married on March 12, seven years later to the day. Darke County's marriage book confirms the March 12, 1863 wedding date."],
+          "crop": { "page": 525, "from": 1466, "to": 1644 }, "sources": ["darke-1914-finnarn", "marriage-finnarn-mccabe-1863"] }
       ]
     },
     {
@@ -65,8 +65,8 @@
       "legs": [["pennsylvania", "germantown", "knee"], ["germantown", "german-township", "knee"], ["darke-county", "german-township", "finnarn"]],
       "items": [
         { "id": "wagon", "icon": "wagon", "at": "pennsylvania", "offset": [-60, -62], "title": "The Knees of Pennsylvania",
-          "text": ["Elizabeth's parents were Henry and Christina (Harp) Knee. Their names were hiding in the same 1914 book, inside a sketch about another man: Samuel McCabe, who married Elizabeth's sister Sarah.", "Elizabeth's first husband was a McCabe too. The two sisters may have married two brothers, but nobody has shown that yet."],
-          "crop": { "page": 346, "from": 1240, "to": 1676 }, "sources": ["darke-1914-mccabe"] },
+          "text": ["Elizabeth's parents were Henry and Christina (Harp) Knee. Their names were hiding in the same 1914 book, inside a sketch about another man: Samuel McCabe, who married Elizabeth's sister Sarah.", "Elizabeth's first husband was a McCabe too. She and John McCabe took out a marriage license in August 1852, when she was 16. By July 1855 he had died. John and Samuel may have been brothers, but nobody has shown that yet."],
+          "crop": { "page": 346, "from": 1240, "to": 1676 }, "sources": ["darke-1914-mccabe", "license-mccabe-knee-1852", "probate-john-mccabe-1855"] },
         { "id": "deed", "icon": "deed", "at": "german-township", "offset": [-50, 66], "title": "Elizabeth's twenty-five acres",
           "text": ["When they married, Thomas was renting land. Elizabeth owned twenty-five acres.", "Together they bought twenty-five more, then another fifty. The hundred-acre Finnarn farm started with hers."],
           "crop": { "page": 525, "from": 1990, "to": 2214 }, "sources": ["darke-1914-finnarn"] }
@@ -190,15 +190,15 @@
       ]
     },
     {
-      "id": "ohio", "year": "After 1945", "title": "Jeannie comes to Ohio", "family": "kelman",
+      "id": "ohio", "year": "1946", "title": "Jeannie comes to Ohio", "family": "kelman",
       "text": "A century after Thomas, another member of the family crosses the Atlantic for Darke County. Jeannie and Theodore farm, she nurses in Dayton, and they raise three children.",
       "events": ["jeannie-ohio", "jeannie-dayton", "theodore-lincoln-neave"],
       "pins": ["jeannie-ohio"],
-      "legs": [["aberdeen", "greenville", "kelman", "unsure"]],
+      "legs": [["aberdeen", "greenville", "kelman"]],
       "items": [
-        { "id": "trunk", "icon": "trunk", "at": [54, -38], "title": "The crossing we can't find",
-          "text": ["Jeannie came to Ohio some time after the May 1945 wedding. The ship, the port and the date are all missing, so the line on this map is a guess.", "For Thomas we know the length of the voyage down to half a week. For Jeannie, a century closer to us, we don’t even know the year."],
-          "sources": ["obit-jeannie-finnarn-2010"] },
+        { "id": "trunk", "icon": "trunk", "at": [54, -38], "title": "Aboard the Queen Mary",
+          "text": ["In February 1946, nine months after the wedding, Jeannie crossed the Atlantic on the Queen Mary. She was 23. The passenger list says she was coming from 17 Palmerston Road, Aberdeen, to join Theodore in Greenville.", "The list doesn’t say how she got from Aberdeen to the ship, or from New York to Ohio, so the line on this map goes straight across."],
+          "sources": ["passenger-jeannie-1946", "obit-jeannie-finnarn-2010"] },
         { "id": "wheat", "icon": "wheat", "at": "neave-township", "offset": [-70, 44], "title": "Speaking up for family farms",
           "text": ["Theodore and Jeannie were active in the Farmers Union. They went to state and national conventions, and to Washington to lobby for family farmers.", "The family remembers their farm being in Neave Township, where Theodore's grandfather had taught school."],
           "sources": ["obit-jeannie-finnarn-2010"] }

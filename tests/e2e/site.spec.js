@@ -51,6 +51,7 @@ test('walks every stop, opens every object dialog, and verifies images load', as
 
     const factCount = await page.locator('#facts li').count();
     expect(factCount, `stop ${i} should have facts listed`).toBeGreaterThan(0);
+    await expect(page.locator('#facts')).not.toContainText('NaN');
 
     const objectButtons = page.locator('#objects button');
     const objectCount = await objectButtons.count();

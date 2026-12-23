@@ -30,19 +30,24 @@
     "name": "Elizabeth (Knee) Finnarn",
     "family": "knee",
     "parents": ["henry-knee", "christina-harp"],
-    "spouses": ["thomas-finnarn"],
+    "spouses": ["john-mccabe", "thomas-finnarn"],
+    "born": "1835",
+    "died": "1921",
     "living": false
   },
   "henry-knee": {
     "name": "Henry Knee",
     "family": "knee",
     "spouses": ["christina-harp"],
+    "born": "1803",
+    "died": "1858",
     "living": false
   },
   "christina-harp": {
     "name": "Christina (Harp) Knee",
     "family": "knee",
     "spouses": ["henry-knee"],
+    "born": "1811",
     "living": false
   },
   "theodore-finnarn": {
@@ -51,6 +56,7 @@
     "parents": ["thomas-finnarn", "elizabeth-knee"],
     "spouses": ["mary-death", "martha-harthan"],
     "born": "1866",
+    "died": "1949",
     "living": false
   },
   "mary-death": {
@@ -70,7 +76,10 @@
   "mary-mcclellan-death": {
     "name": "Mary (McClellan) Death",
     "family": "finnarn",
+    "parents": ["william-mcclellan", "sarah-moore"],
     "spouses": ["william-death"],
+    "born": "1842",
+    "died": "1911",
     "living": false
   },
   "martha-harthan": {
@@ -93,6 +102,7 @@
     "family": "finnarn",
     "parents": ["theodore-finnarn", "mary-death"],
     "spouses": ["georgia-reed"],
+    "born": "1895",
     "living": false
   },
   "georgia-reed": {
@@ -143,7 +153,7 @@
     "living": false
   },
   "penina-bankson": {
-    "name": "Penina (Harris) Bankson, called Mina",
+    "name": "Penina (Harris) Bankson, called Nina",
     "family": "bankson",
     "parents": ["henry-harris", "caroline-mearick"],
     "spouses": ["barzilia-bankson"],
@@ -162,7 +172,9 @@
   "blanche-bankson": {
     "name": "Blanche (Robbins) Bankson",
     "family": "bankson",
+    "parents": ["lewis-robbins", "gertrude-fifer"],
     "spouses": ["roy-bankson"],
+    "born": "1898",
     "living": false
   },
   "boyce-bankson": {
@@ -247,6 +259,7 @@
   "alice-clawson": {
     "name": "Alice A. (Dunham) Clawson",
     "family": "lephart",
+    "parents": ["henry-dunham", "sarah-martin"],
     "spouses": ["henry-clawson"],
     "born": "1858",
     "living": false
@@ -272,6 +285,7 @@
     "name": "Abraham Bankson",
     "family": "bankson",
     "spouses": ["sarah-hendrickson"],
+    "born": "1831",
     "living": false
   },
   "sarah-hendrickson": {
@@ -285,6 +299,7 @@
     "name": "Henry B. Harris",
     "family": "bankson",
     "spouses": ["caroline-mearick"],
+    "died": "1900",
     "living": false
   },
   "caroline-mearick": {
@@ -309,16 +324,198 @@
   "abraham-lincoln-reed": {
     "name": "Abraham Lincoln Reed",
     "family": "finnarn",
+    "parents": ["finley-reed", "alice-brandon"],
     "spouses": ["eva-reed"],
     "born": "1862",
     "died": "1926",
     "living": false
   },
   "eva-reed": {
-    "name": "Eva B. Reed",
+    "name": "Eva B. (Riggin) Reed",
     "family": "finnarn",
+    "parents": ["albert-riggin", "clara-knowles"],
     "spouses": ["abraham-lincoln-reed"],
     "born": "1869",
+    "living": false
+  },
+  "lewis-robbins": {
+    "name": "Frank Lewis Robbins",
+    "family": "bankson",
+    "parents": ["william-robbins", "mollie-copeland"],
+    "spouses": ["gertrude-fifer"],
+    "born": "1875",
+    "living": false
+  },
+  "gertrude-fifer": {
+    "name": "Gertrude (Fifer) Robbins",
+    "family": "bankson",
+    "parents": ["joseph-fifer", "sarah-jane-cole"],
+    "spouses": ["lewis-robbins"],
+    "living": false
+  },
+  "william-robbins": {
+    "name": "William L. Robbins",
+    "family": "bankson",
+    "parents": ["levi-robbins", "elizabeth-robbins"],
+    "spouses": ["mollie-copeland"],
+    "born": "1850",
+    "died": "1922",
+    "living": false
+  },
+  "mollie-copeland": {
+    "name": "Mary E. “Mollie” (Copeland) Robbins",
+    "family": "bankson",
+    "parents": ["willis-copeland", "catherine-roush"],
+    "spouses": ["william-robbins"],
+    "born": "1856",
+    "died": "1938",
+    "living": false
+  },
+  "levi-robbins": {
+    "name": "Levi M. Robbins",
+    "family": "bankson",
+    "spouses": ["elizabeth-robbins"],
+    "born": "1800",
+    "living": false
+  },
+  "elizabeth-robbins": {
+    "name": "Elizabeth Robbins",
+    "family": "bankson",
+    "spouses": ["levi-robbins"],
+    "born": "1812",
+    "living": false
+  },
+  "willis-copeland": {
+    "name": "Willis Copeland",
+    "family": "bankson",
+    "spouses": ["catherine-roush"],
+    "living": false
+  },
+  "catherine-roush": {
+    "name": "Catherine (Roush) Copeland",
+    "family": "bankson",
+    "spouses": ["willis-copeland"],
+    "living": false
+  },
+  "joseph-fifer": {
+    "name": "Joseph Fifer",
+    "family": "bankson",
+    "parents": ["jacob-fifer", "rebecca-waggoner"],
+    "spouses": ["sarah-jane-cole"],
+    "born": "1837",
+    "died": "1915",
+    "living": false
+  },
+  "sarah-jane-cole": {
+    "name": "Sarah Jane (Cole) Fifer",
+    "family": "bankson",
+    "parents": ["asa-cole", "rachel-fisher-cole"],
+    "spouses": ["joseph-fifer"],
+    "born": "1845",
+    "died": "1924",
+    "living": false
+  },
+  "jacob-fifer": {
+    "name": "Jacob Fifer",
+    "family": "bankson",
+    "spouses": ["rebecca-waggoner"],
+    "living": false
+  },
+  "rebecca-waggoner": {
+    "name": "Rebecca (Waggoner) Fifer",
+    "family": "bankson",
+    "spouses": ["jacob-fifer"],
+    "living": false
+  },
+  "asa-cole": {
+    "name": "Asa Cole",
+    "family": "bankson",
+    "spouses": ["rachel-fisher-cole"],
+    "living": false
+  },
+  "rachel-fisher-cole": {
+    "name": "Rachel (Fisher) Cole",
+    "family": "bankson",
+    "spouses": ["asa-cole"],
+    "living": false
+  },
+  "henry-dunham": {
+    "name": "Henry Dunham",
+    "family": "lephart",
+    "parents": ["james-dunham"],
+    "spouses": ["sarah-martin"],
+    "living": false
+  },
+  "sarah-martin": {
+    "name": "Sarah Jane (Martin) Dunham",
+    "family": "lephart",
+    "parents": ["john-martin"],
+    "spouses": ["henry-dunham"],
+    "living": false
+  },
+  "james-dunham": {
+    "name": "James Dunham",
+    "family": "lephart",
+    "living": false
+  },
+  "john-martin": {
+    "name": "John Martin",
+    "family": "lephart",
+    "living": false
+  },
+  "finley-reed": {
+    "name": "Finley R. Reed",
+    "family": "finnarn",
+    "spouses": ["alice-brandon"],
+    "born": "1828",
+    "living": false
+  },
+  "alice-brandon": {
+    "name": "Alice (Brandon) Reed",
+    "family": "finnarn",
+    "spouses": ["finley-reed"],
+    "born": "1830",
+    "living": false
+  },
+  "albert-riggin": {
+    "name": "Albert W. Riggin",
+    "family": "finnarn",
+    "spouses": ["clara-knowles"],
+    "born": "1841",
+    "living": false
+  },
+  "clara-knowles": {
+    "name": "Clara (Knowles) Riggin",
+    "family": "finnarn",
+    "parents": ["clarissa-knowles"],
+    "spouses": ["albert-riggin"],
+    "born": "1851",
+    "living": false
+  },
+  "clarissa-knowles": {
+    "name": "Clarissa Knowles",
+    "family": "finnarn",
+    "born": "1820",
+    "living": false
+  },
+  "john-mccabe": {
+    "name": "John McCabe",
+    "family": "knee",
+    "spouses": ["elizabeth-knee"],
+    "died": "1855",
+    "living": false
+  },
+  "william-mcclellan": {
+    "name": "William D. McClellan",
+    "family": "finnarn",
+    "spouses": ["sarah-moore"],
+    "born": "1809",
+    "living": false
+  },
+  "sarah-moore": {
+    "name": "Sarah (Moore) McClellan",
+    "family": "finnarn",
+    "spouses": ["william-mcclellan"],
     "living": false
   }
 }

@@ -288,6 +288,317 @@ all 18 with links and planned file names.
   from August 26, 1918 to December 17, 1918. Died July 13, 1970
   ([VA index](https://www.familysearch.org/ark:/61903/1:1:QP8H-SD8B)).
 
+## Second FamilySearch pass, December 22, 2026
+
+**Read** means the original page image was read. **Transcript** means only
+FamilySearch’s machine transcription of the page was read. **Index** means only
+the index entry was seen. No scans have been saved.
+
+The [full-text search](https://www.familysearch.org/en/search/full-text) reads
+pages the name index misses, including Darke County marriage books after 1911 and
+probate case files.
+
+### Blanche Robbins’s parents
+
+- **Read:** [1919 marriage record, no. 1553](https://www.familysearch.org/ark:/61903/3:1:3QHJ-L3BT-N3PV). Roy
+  Bankson and Blanche Robbins applied and married on January 6, 1919. Blanche, of
+  Woodington, was 20 on July 6, 1918, and born in Brown Township. Her parents are
+  F. L. Robbins and Gertrude Fifer. Roy was 22 on September 19, 1918. His parents
+  are B. H. Bankson and Nina E. Harris. Minister Benj. Bowman. **This resolves
+  `lead-robbins`.** Found by full-text search for Bankson and Robbins.
+- **Read:** [1898 marriage, no. 1101, page 366](https://www.familysearch.org/ark:/61903/3:1:9392-SP3J-7Z). Lewis
+  Robbins and Gertie Fifer, licensed February 12 and married February 15, 1898.
+- **Read:** [birth register, 1874–1875, page 284, no. 729](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRYW-SRTG).
+  Lewis F. Robbins, January 27, 1875, son of W. L. Robbins and Mollie Copeland,
+  Brown Township. The [1900 index](https://www.familysearch.org/ark:/61903/1:1:MMZH-GL2) gives Frank L. a birth date of January 1875, so F. L., Frank L. and
+  Lewis F. are one man.
+- **Read:** [1874 marriage, no. 441, page 147](https://www.familysearch.org/ark:/61903/3:1:9392-SPXB-F). W. L.
+  Robbins and Mollie Copeland, May 7, 1874. Mollie was 17, and her father gave
+  consent.
+
+### Robbins and Copeland before 1875
+
+- **Read:** [1922 death certificate](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPVM-V4W) for William L.
+  Robbins, file 36167. Born July 2, 1850 in Fletcher, died June 11, 1922. Father
+  Levi “Roblin”. Mother Elizabeth, surname hard to read, probably Whorton.
+  Informant Chas. Robbins.
+- **Read:** [1850 census](https://www.familysearch.org/ark:/61903/3:1:S3HY-6X73-FR7), Brown Township, Miami
+  County, dwelling 1677, October 2, 1850. Levi M. Robbins, 50, farmer, born in
+  Ohio, Elizabeth, 38, born in Pennsylvania, Joseph, 18, Mary F., 16, Clementina,
+  14, and Wm. L. D., 3 months.
+- **Index:** Levi and Elizabeth’s marriage in Montgomery County appears twice, as
+  [May 11, 1830, Whorton](https://www.familysearch.org/ark:/61903/1:1:XZYB-8MK) and
+  [May 4, 1831, Wharton](https://www.familysearch.org/ark:/61903/1:1:XD2X-TZN).
+- **Read:** [1938 death certificate](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-7DPJ) for Mary E.
+  Robbins, file 45567. Born September 30, 1856 in Mifflintown, Pennsylvania, died
+  August 15, 1938. Husband William Robbins, parents Willis Copeland and Catherine
+  Roush.
+- **Index:** [1880](https://www.familysearch.org/ark:/61903/1:1:MZ17-J6V), Willis Copeland, born about 1829 in
+  Pennsylvania, in Lima, Ohio. No 1850 entry looked for yet.
+
+### Fifer and Cole
+
+- **Read:** [Joseph Fifer’s estate petition](https://www.familysearch.org/ark:/61903/3:1:3QHN-R3BC-8WS1), sworn in
+  March 1925. The heirs include daughter Mrs. Gertrude Robbins of Woodington and
+  widow Sarah J. The year of death is hard to read on the form.
+- **Read:** [1924 death certificate](https://www.familysearch.org/ark:/61903/3:1:33S7-9PFF-9K5B) for Sarah Jane
+  Fifer, file 54010. Born January 7, 1845 in Coletown, died October 27, 1924.
+  Husband Joseph Fifer, father Asa Cole, mother Rachel with no surname given.
+  Informant Asa Fifer.
+- **Read:** [1865 marriage, page 593](https://www.familysearch.org/ark:/61903/3:1:9392-S53W-NV). Joseph Fifer and
+  Sarah Jane Cole, October 3, 1865.
+- **Read:** [1840 marriage, page 10](https://www.familysearch.org/ark:/61903/3:1:9392-S53W-LS). Asa Cole and
+  Rachel Fisher, September 13, 1840, by Hugh Martin, J.P.
+- **Read:** [1850 census](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-F4R), Greenville Township,
+  dwelling 238. Asa Cole, farmer, born in New Jersey, Rachel, 28, and Mary E., 8.
+  Sarah Jane Cole, 5, is at the top of the
+  [next page](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2JV), also read.
+- **Read:** [1915 death certificate](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPK3-S92C) for Joseph Fifer,
+  file 21383. Born May 2, 1837 in Woodington, died April 12, 1915. Father Jacob
+  Fifer, born in North Carolina, mother Rebecca Waggoner, born in Kentucky.
+  Informant Eugene Fifer.
+- **Read:** [1860 census](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBS8-9DGH), Brown Township, page 18.
+  Jacob Fifer, born in North Carolina, and Rebecca, born in Kentucky, with
+  Barbary E., Joseph and John M. Ages from the
+  [index](https://www.familysearch.org/ark:/61903/1:1:MCGX-PBB): Jacob and Rebecca 58, Joseph 23.
+- **Index:** Jacob Fifer in Brown Township in
+  [1840](https://www.familysearch.org/ark:/61903/1:1:XHYV-S1R). Graves: Jacob, July 11, 1801 to October 17,
+  1887 ([Find a Grave](https://www.familysearch.org/ark:/61903/1:1:QVKW-259M)), and Rebecca, November 20, 1801 to February 21, 1875
+  ([Find a Grave](https://www.familysearch.org/ark:/61903/1:1:QV2M-1WBC)). **Not found:** the family in 1850, in one search for
+  Joseph and one for Rebecca.
+- **Read:** [1860 census](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBS8-98Q4), Greenville Township, page
+  21. Rachel Cole, 39, with Sarah J., 15, and Martha A., 6.
+- **Index:** Asa Cole died May 29, 1857 ([Find a Grave](https://www.familysearch.org/ark:/61903/1:1:QVVB-13QT)). Two
+  other daughters’ death entries name their parents as Asa Cole and Rachel
+  Fisher: [Martha A. Westfall-Knierim](https://www.familysearch.org/ark:/61903/1:1:X692-75B) and
+  [Mary Elizabeth Spitler](https://www.familysearch.org/ark:/61903/1:1:X8RJ-4NG).
+
+### Ora Finnarn and Georgia Reed
+
+- **Read:** [Ora’s WWI draft card](https://www.familysearch.org/ark:/61903/3:1:33SQ-G1D4-68B), June 5, 1917. William Ora
+  Finnarn, 211 S. Broadway, Greenville, born July 10, 1895 in Greenville, laborer,
+  **single**. Theodore Lincoln was born August 7, 1918, so Ora and Georgia
+  probably married between those dates.
+- **Read:** [Georgia’s sister’s marriage, no. 1556](https://www.familysearch.org/ark:/61903/3:1:3QHJ-L3BT-N3FL), January 11,
+  1919. Bernice Lee Reed of Versailles, born in Topeka, names her parents as A. L.
+  Reed and Eva Riggin. This confirms Eva’s maiden name.
+- **Read:** [Theodore Finnarn’s 1949 death certificate](https://www.familysearch.org/ark:/61903/3:1:S3HT-68L7-MQN).
+  Born February 12, 1866 in Darke County, died December 12, 1949. Father Thomas
+  Finnarn, mother Elizabeth Knee, informant Ora Finnarn.
+- **Transcript:** Theodore signed as treasurer for
+  [taxes of December 1925 and June 1926](https://www.familysearch.org/ark:/61903/3:1:3QHN-13BC-83ZR), so he was
+  probably Darke County treasurer. A [Miami County estate account filed about 1928–1929](https://www.familysearch.org/ark:/61903/3:1:3QS7-89Q2-C37L)
+  confirms it: “Theo. Finnarn, Co. Treas. of Darke County.”
+- **Index:** Ora’s [1895 birth register entry](https://www.familysearch.org/ark:/61903/1:1:X6XN-D8Z) names his parents as
+  Theo Finnarn and Elizabeth Death. Mary E. was probably Mary Elizabeth.
+- **Not found in Darke County, late December 1917 to September 1918 (transcripts):**
+  every page of the marriage film from no. 1255 (December 26, 1917) to about no.
+  1482 (September 1918), images 12 to 134 of
+  [film 107909663](https://www.familysearch.org/ark:/61903/3:1:3QHJ-23BT-NQKX).
+  I checked the machine transcripts for Finnarn, Reed, Riggin and Georgia, not each
+  image, so a badly misread name could still be there.
+- **Not viewable online:** Darke County marriages before December 26, 1917 are on
+  Roll 16, [film 107909662](https://www.familysearch.org/en/search/catalog/4244355).
+  FamilySearch says it does not have permission to share it. The best remaining
+  window is June 5 to December 26, 1917.
+- **No divorce or marriage found by search:** the record index for Ora Finnarn with
+  Georgia Reed has no marriage. Full-text searches in Darke County for `Finnarn`
+  with `divorce` gave nothing, and `Finnarn` with `Georgia` gave 8 pages, none a
+  marriage or divorce. `Finnarn` in Wayne County, Indiana gave no marriage.
+  In Miami County, `Finnarn` gave estate accounts only.
+- **Transcript:** the [1960 estate of Georgia’s brother Leslie V. Reed](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q2-696P-7),
+  Miami County, paid Lena R. Caldwell, Pearl Harmon, **Georgia Finnarn**, Vernon,
+  Albert and W. William Reed, and Bernice L. Jarrett. Georgia was still using the
+  name Finnarn 30 years after the 1930 census listed her as divorced.
+
+### Reed and Riggin
+
+- **Read:** [1850 Wayne Township page](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-6KZ), September 4, 1850,
+  dwelling 8, lines 12–17. Allen Reed, 67, farmer, born in Pennsylvania; Mary, 54,
+  born in Kentucky; Finley, 22, farmer; Hulda, 23; and two Jerome women of 19 and
+  20, all born in Ohio. The Brandons lived next door in dwelling 7.
+- **The 1926 certificate has Abraham Reed’s mother wrong.** She was Alice Brandon,
+  not Hulda. Hulda was very probably his father’s sister. The evidence:
+  - **Read:** [1850 marriage, p. 214](https://www.familysearch.org/ark:/61903/3:1:9392-S53Q-29). Solomon Young and
+    **Miss** Huldah Reed, November 28, 1850, by Richard Brandon, minister.
+  - **Read:** [1852 marriage no. 122](https://www.familysearch.org/ark:/61903/3:1:9392-S53W-ST). Finley R. Reed and
+    Alice Brandon, licensed October 2 and married October 3, 1852, by Abr. R. Doty.
+  - **Read:** [1880 census, Wayne Township](https://www.familysearch.org/ark:/61903/3:1:33S7-9YBJ-68P), June 15, 1880,
+    p. 25. F. R. Reed, 51, farmer; Allice, 50; Jerusia, 25; Susanna, 21; Margaret,
+    19; **Abraham, 17, son, laborer**; Andrew, 15; Mariah B., 13; Sarah B., 12; Nellie M.,
+    9; George A., 5. F. R.’s parents were born in Pennsylvania and Kentucky, like
+    Allen and Mary in 1850.
+  - **Index:** Finley Robert Reed, June 17, 1828 to November 28, 1904
+    ([Find a Grave](https://www.familysearch.org/ark:/61903/1:1:QVVL-PDMW)); Alice Brandon Reed, May 19, 1830 to January 1,
+    1911 ([Find a Grave](https://www.familysearch.org/ark:/61903/1:1:QVVL-PDMM)). Abraham L. is in the same cemetery,
+    Greenlawn in Versailles.
+- **Index, candidate only:** [Aelsey Brandon](https://www.familysearch.org/ark:/61903/1:1:MX3R-KD4), 20, was with James, 50, and
+  Jane, 45, both born in Virginia, in Wayne Township in 1850. The 1880 census says
+  Alice’s parents were born in Kentucky, so this may be another family.
+- **Read:** [1880 census, Auburn, Kansas](https://www.familysearch.org/ark:/61903/3:1:33S7-9YB6-SG2V), dwelling 101. A. W. Riggin,
+  39, farmer, born in Ohio, father born in Delaware, mother in Maryland; Clara, 29;
+  Sherman L., 12; **Eva B., 11**; Oliver L., 8; Walter C., 5; Emmet R., 3; Albert C., 5
+  months; mother-in-law Clarrissa Knowles, 60, born in Ohio. So Clara was born
+  Knowles.
+- **Read:** [1850 census, Deer Creek Township, Pickaway County, Ohio](https://www.familysearch.org/ark:/61903/3:1:S3HT-67C9-MB9), dwelling 35.
+  Nehemiah Riggin, 39, farmer, born in Delaware; Sarah, 37, born in Maryland; Marcus,
+  13; **Albert, 9**; Sanford, 7; Millard F., 6; Milton, 1. This is probably Eva’s father:
+  the age and both parents’ birthplaces match, and the
+  [1870 index](https://www.familysearch.org/ark:/61903/1:1:MCJB-BZN) puts a Millard Riggin, 25, with Clara and Eva in Auburn.
+- **Index:** in [1900](https://www.familysearch.org/ark:/61903/1:1:MMYL-KY9) Albert W. Riggins, born February 1841, married about
+  1867, had wife Clara J., daughter **Monnah M.**, 14, and mother-in-law Clarry Knowles,
+  82. Georgia Monna Reed was probably named after this aunt.
+- **Not found:** Clara Knowles with her mother in 1850.
+
+### Abraham Bankson, bound out at two
+
+- **Read:** Abraham Bankson v. John S. Hiller, administrator of Benjamin Murphy,
+  Darke County Common Pleas, August term 1853, pages [532–533](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNM5) and
+  [534–535](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNSH). **Transcript:** [page 536](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YFYG).
+  - On December 25, 1833 the Greenville Township trustees, James Devor, John Hunter
+    and Henry D. Williams, bound “Abraham Bankson a poor boy” to Benjamin Murphy to
+    learn farming. The term was 18 years, 4 months and 5 days, until he turned 21.
+  - Murphy was to teach him to read, write and cipher, and at the end give him a new
+    Bible and two suits of clothes. Abraham served the full term and never got the
+    suits, so he sued Murphy’s estate. A jury awarded him $58.75.
+  - The text says the term ended on the thirteenth of April 1852, but the length
+    given runs to April 30 (“thirteenth” may be a misreading of “thirtieth” in
+    cursive, which would match Dec 25, 1833 + 18 years, 4 months and 5 days to
+    the exact day). Either way he was born in **April 1831**. The cemetery
+    index says May 30, 1831.
+  - He married Sarah Ann Hendrickson in 1852, the year the term ended.
+  - The transcript names no parents. The trustees acting for a two-year-old suggests
+    he was orphaned or his family could not support him. That is an inference.
+
+- **Read:** [1850 census, Greenville Township](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2JV), dwelling 244, family 250.
+  Benjamin Murphey, 69, and Margaret, 70, both born in Pennsylvania, with **Abraham
+  Banxston, 18**, born in Ohio. This is the 1850 entry that earlier searches missed,
+  and it puts him in the home of the man he was bound to.
+- **Read:** [1830 census, Greenville Township](https://www.familysearch.org/ark:/61903/3:1:33S7-9YB3-RZW), page 5. **Edward Bankson** is the only
+  Bankson household indexed in the county. It held two men aged 20–29, one woman
+  aged 15–19, and no children. The line before it is Abraham Wills. One of the
+  trustees who bound the boy out, Henry D. Williams, is five lines below. Edward
+  is the best candidate for Abraham’s father, but nothing seen says so.
+- **Index:** an Edward Bankson married [Margaret Turnpaw on May 7, 1829 in Warren County, Ohio](https://www.familysearch.org/ark:/61903/1:1:XZP8-X8N).
+  They would fit the young couple of 1830. [Bethany Bankson](https://www.familysearch.org/ark:/61903/1:1:ZZGX-KKPZ) married Philip Smith in
+  Darke County on August 9, 1832; how they fit is unknown.
+- **Not found:** a full-text search for “Edward Bankson” in Darke County gave
+  nothing local. The original indenture and the 1833 trustees’ book may survive
+  offline.
+
+### Alice Dunham’s parents
+
+- **Read:** the [1914 county history biography of John H. Dunham](https://archive.org/details/historydarkecou00unkngoog/page/174/mode/1up),
+  volume 2, pages 174–175, first found as a [FamilySearch transcript](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-F7L3-5), names the children of Henry Dunham and Sarah Jane Martin:
+  “Alice A., who is the wife of Harry A. Clawson of Brown township,” John H., Jennie
+  R., and one who died in infancy. This answers the question of Alice’s parents.
+  - Jennie was Clawson’s first wife; he married Alice after Jennie died.
+  - Henry was a carpenter and millwright, son of James Dunham, who kept a tavern at
+    Ansonia. Henry fell ill in Civil War service and died. Sarah later married John
+    Westfall, matching the 1870 index.
+  - Sarah Jane’s father was John Martin, born in Pennsylvania, of Greenville Township.
+
+### Hendrickson and Harris
+
+- **Transcript:** Barzilla Hendrickson is in the [Darke County death register index for 1875](https://www.familysearch.org/ark:/61903/3:1:33S7-9RYW-S27P).
+  Full-text searches for Barzilla, for Hendrickson with Bankson, and for Hendrickson
+  with Brady and heirs found no Darke County probate papers.
+- **Read:** [Bankson and Harris marriage no. 195, p. 65](https://www.familysearch.org/ark:/61903/3:1:S3HY-DYQ1-6S). B. H. Bankson and
+  Penina E. Harris, licensed and married October 5, 1882. The starter tree said 1883.
+- **Read:** [declination in the estate of Henry B. Harris](https://www.familysearch.org/ark:/61903/3:1:3QHN-G3YN-4P9L), case no. 8524, August 25,
+  1900. Signed by widow Caroline Harris and next of kin Ida Jessup, Rachel Dixon, Ray
+  Harris, Pearl Harris, Kit Cox, **Nina Bankson**, Cora Bryson and Martha Clark. Ray
+  Harris was therefore Nina’s brother, not her father. **Transcript:** the
+  [court entry](https://www.familysearch.org/ark:/61903/3:1:3QHN-R3YN-4L5K) says Henry died about August 6, 1900 in Greenville Township
+  without a will.
+- **Transcript:** [Elva Bankson’s 1903 marriage](https://www.familysearch.org/ark:/61903/3:1:9392-S535-4B) to M. M. Lytle names Brazil Bankson and
+  Penina Harris, another daughter to add to the family.
+- **Index:** Henry Blanchard Harris’s [grave](https://www.familysearch.org/ark:/61903/1:1:QVGX-Z5PV) gives March 20, 1835 to August 6, 1900.
+- **Not proof:** the [1879 estate of a Nathaniel Harris](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-ZSFD-C) left children aged 1 to 14, so he
+  was a younger man. No record found names Henry B. Harris’s parents or Sarah Ann
+  Hendrickson’s parents.
+
+### Finnarn, Knee and Death
+
+- **Read:** [John McCabe and Elizabeth Knee, no. 91](https://www.familysearch.org/ark:/61903/3:1:9392-S537-PZ). License issued August 10, 1852. The
+  space for the wedding return is blank, so this proves the license, not the wedding day.
+  It names her first husband.
+- **Read:** [Thomas Finnarn and Mrs. Elizabeth McCabe, p. 267](https://www.familysearch.org/ark:/61903/3:1:9392-S53W-3F). Licensed and married
+  March 12, 1863 by a justice of the peace.
+- **Read:** [William Death and Mary A. McClellan, p. 197](https://www.familysearch.org/ark:/61903/3:1:9392-S53H-XX). Licensed August 15 and
+  married August 16, 1862 by Justice Joseph Burgess.
+- **Read:** [1850 census, German Township, dwelling 193](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2DD), December 4, 1850. Henry Knee, 47,
+  farmer, born in Pennsylvania, with $2,650 in land; Christina, 39, Pennsylvania; Cyrus,
+  18; Jacob, 16; Elizabeth, 14; Sarah, 11; and George Knee, 85, born in Maryland. George
+  is probably Henry’s father, but the 1850 census gives no relationships.
+- **Read:** [1880 census, German Township, p. 35](https://www.familysearch.org/ark:/61903/3:1:33S7-9YBL-63R). Thomas Finnarn, 40, farmer, he and both
+  parents born in Ireland; Elizabeth, 44; Theodore, 14; Levi, 12; Irvin, 10; Niney, 8; and
+  Effie, 5. **Index:** Harry, 1, is on the next page.
+- **Read:** [Elizabeth Finnarn’s death certificate, 1921](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-9LXG). Born December 15, 1835 in Darke
+  County; died September 9, 1921 in Greenville. Parents Henry Knee and Christina Harp;
+  widow of Thomas. Her son Theo gave the information.
+- **Read:** [1880 census, German Township, dwelling 224](https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBL-6XL). William Death, 38, farmer; Mary A.,
+  38, whose parents were **both born in Delaware**; George, 15; Elizabeth, 14; Elmer, 12;
+  Marilla, 10; Raymond, 4; and Durbin, 1. **Index:** [1870](https://www.familysearch.org/ark:/61903/1:1:M6K5-PJY), the couple both 28.
+- **Read:** [1850 census, German Township, December 5, 1850](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-NZN). William D. McClellan, 41,
+  blacksmith, born in Delaware; Sarah, 33 or 32, Delaware; Henry, 14 or 11; Hannah J., 6;
+  and William, 4 (dwelling 226). Three houses on, Mary A. McClellan, 8, lived with the
+  farmer David Ketring (dwelling 229).
+- **Read:** [Mary Death’s death certificate, 1911](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPJR-S2C). A widow, born January 7, 1842 in Darke
+  County; died February 21, 1911 at Greenville. Parents **William D. McClellan and Sarah
+  Moore**; her son Delroy gave the information. He put both of her parents’ births in
+  Pennsylvania, but the 1850 and 1880 censuses both say Delaware. The certificate, the age
+  and the shared 1850 page identify the blacksmith’s household as hers.
+- **Read:** Darke County probate journals.
+  - [July 23, 1855, p. 492](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G996-KW8D): Henry Knee appointed administrator of John McCabe, deceased.
+  - [January 2, 1857, p. 140](https://www.familysearch.org/ark:/61903/3:1:3QS7-8996-K4ZJ): Elizabeth McCabe appointed guardian of John McCabe’s children,
+    William Henry, three the previous March 30, and Sarah Amanda, two the previous October
+    20. Henry Knee was her surety.
+  - [August 18, 1858, p. 408](https://www.familysearch.org/ark:/61903/3:1:3QS7-L996-KW1B): Christina, widow of Henry Knee, declined to administer his estate
+    and Reuben Lowry was appointed.
+  - [October 5, 1865, p. 196](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-ZZNS): **Thomas Finnarn became a United States citizen.** The entry
+    calls him a native of Ireland, more than 23 years old. It does not say when or where he
+    landed.
+- **Transcript:** Lowry then petitioned [to sell Henry Knee’s land](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-Z9N2-F), naming Jacob Knee and
+  others. No page found lists all the heirs. No estate for George Knee was found.
+- **Index:** graves at New Madison for Henry V. Knee, [September 19, 1803 to August 8, 1858](https://www.familysearch.org/ark:/61903/1:1:QVKW-Y7R4);
+  Christena Harp Knee, [July 28, 1811 to March 13, 1900](https://www.familysearch.org/ark:/61903/1:1:QVKW-Y7RW); and George Knee,
+  [1765 to 1851](https://www.familysearch.org/ark:/61903/1:1:63YW-BJ3Z). George Knee is also indexed in Darke County in 1820 and 1830, with a land
+  entry on December 5, 1819.
+- **Index, probably not ours:** the only Death household indexed in Darke County in 1850 is
+  William Death, 55, of [Wayne Township](https://www.familysearch.org/ark:/61903/1:1:MX3R-T9Z). No eight-year-old William is with him, so
+  William Death’s parents are still unknown.
+- **Index:** Thomas Finnarn’s death in 1920 has two dates, [April 14](https://www.familysearch.org/ark:/61903/1:1:VK57-84B) in the Ohio death index and
+  [October 15](https://www.familysearch.org/ark:/61903/1:1:QK1F-49SC) in the cemetery index. His certificate has not been read.
+- **Index:** Cyrus Knee and Jacob Knee heading their own houses in 1860. No indexed entry
+  for Thomas Finnarn in Darke County in 1860 or 1870 under the usual spelling.
+
+### Jeannie’s crossing
+
+- **Read:** [Queen Mary passenger list](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94V-Q3TG), page 52, group
+  2-H, no. 32. Jeannie Finnarn, 23, British, of 17 Palmerston Road, Aberdeen,
+  dependent of Pfc. Theodore L. Finnarn, US Army, South Broadway, Greenville. The
+  list gives an approximate sailing date of February 3, 1946. The film is labelled
+  February 10, 1946, which is probably the New York arrival. This answers how and
+  when she crossed. The Palmerston Road address may help find the Kelmans in
+  Aberdeen records.
+- **Transcript:** Theodore and Jeannie returned to New York on the
+  [SS United States in 1952](https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-K46G) with their family.
+
+### A link between the Banksons and Lepharts
+
+Rachel Fisher appears to be an ancestor of both Boyce Bankson and Mary Evelyn
+Lephart. She married Asa Cole in 1840 and, as Mrs. Rachel Cole, Aaron Clawson in
+1861. Henry Clawson’s death certificate calls his mother Rachael Fisher.
+
+- Boyce: Rachel, Sarah Jane (Cole) Fifer, Gertrude (Fifer) Robbins, Blanche, Boyce.
+- Mary Evelyn: Rachel, Henry Clawson, Mary O. (Clawson) Lephart, Mary Evelyn.
+
+That makes them half second cousins once removed. The 1840 marriage, the 1860
+household and the 1861 marriage of Mrs. Rachel Cole fit one woman. No single
+record names both husbands, so the identity is **inferred**. Another Rachel Cole
+married Levi Aydelotte in 1857 (index), so she is not the widow of 1860.
+
 ## Handle with care
 
 - **Ora's place in the line.** The 1910 census index places William Ora in
@@ -348,15 +659,18 @@ all 18 with links and planned file names.
 - When did Theodore give up the livery? By March 1920 the Sanborn map shows a
   25-car garage at 19–21 Public Square. Greenville city directories and newspaper
   ads from 1914 to 1920 could show whether he ran it.
-- Who were the parents of Abraham Bankson (died 1859)?
-- Were Alice (Dunham) Clawson’s parents Henry and Sarah J. Dunham?
-- Were Frank L. and Gertrude Robbins of Ansonia Blanche’s parents? When did Augustus Lephart first appear
-  in Darke County records, and can the account of his crossing be verified?
-- When and where did William Ora Finnarn and Georgia Reed marry, and when did
-  they divorce? The 1930 census lists Georgia as divorced.
-- When and how did Jeannie cross to Ohio after the May 1945 wedding?
-- Who was Elizabeth Knee's first husband? He was a McCabe, possibly a brother
-  of her sister's husband, Samuel.
+- Who were the parents of Abraham Bankson (born 1831), and why did the township bind him
+  out in 1833? Edward Bankson and Margaret Turnpaw are candidates.
+- Were Barzilla and Jane Hendrickson the parents of Sarah Ann, and Nathaniel and Penina
+  Harris the parents of Henry B.?
+- Were Allen and Mary Reed the parents of Finley, Nehemiah and Sarah Riggin the parents of
+  Albert, and George Knee the father of Henry? Each fits, but no record says so.
+- Who were William Death’s parents, and Alice Brandon’s?
+- When did Augustus Lephart first appear in Darke County records, and can the account of
+  his crossing be verified?
+- When and where did William Ora Finnarn and Georgia Reed marry, and when did they divorce?
+  He was single on June 5, 1917. The 1930 census lists Georgia as divorced.
+- Was John McCabe, Elizabeth Knee’s first husband, a brother of Samuel B. McCabe?
 - Where in Pennsylvania did the Knee and Harp families come from?
 - Was Mary (McClellan) Death related to Ora O. McClellan? He was born in German
   Township and served in the Greenville fire department alongside Theodore.
@@ -373,7 +687,7 @@ Tracked in [archive/leads.json](archive/leads.json) (not yet shown on the map):
   OH). APIDs `591298523:1030:18009983`, `975656828:1030:20666274`.
 - **Barzilia Hendrickson Bankson** (b. Mar 23, 1857 OH, d. Nov 5, 1929 Darke
   Co., OH) m. 1883 **Peninnah E. Harris** (b. Sep 15, 1861 OH, d. Oct 3, 1939
-  Greenville, OH). Children listed: Irvin (b. Aug 1883 OH), Virgil J (b. May 15,
+  Greenville, OH). The marriage record says October 5, 1882. Children listed: Irvin (b. Aug 1883 OH), Virgil J (b. May 15,
   1887 OH), Hazel C (b. ~1904 OH), Harold (b. Aug 5, 1907 OH, d. Dec 14, 2001
   Bakersfield, CA). Roy (b. 1896) fits right in the 1887–1904 gap.
 - **Ray Harris & Caroline Merrick:** listed as parents of Peninnah E. Harris. The
@@ -383,18 +697,17 @@ Tracked in [archive/leads.json](archive/leads.json) (not yet shown on the map):
 
 1. **Save original census images already found:**
    - 1910 U.S. Census, Greenville Ward 1 (`1,7884::141021555`, indexed "Finnan").
-2. **Bankson and Lephart:** Marriage application for Roy Bankson and Blanche
-   Robbins, Alice Clawson’s 1962 death certificate, and Frederick Lephart’s
-   death certificate (about 1948). Locate the original 1940 schedules.
-3. **Ora and Georgia:** marriage record, WWI draft registration for Ora (verify
-   Jul 10, 1895), and the 1900 census (should show Ora at home with Theodore).
+2. **Bankson and Lephart:** Alice Clawson’s 1962 death certificate and Frederick
+   Lephart’s death certificate (about 1948). Locate the original 1940 schedules.
+3. **Ora and Georgia:** marriage record, June 5 to December 26, 1917, and the divorce
+   case.
+   Also the 1900 census (should show Ora at home with Theodore).
 4. **Darke County births, marriages, and deaths, 1817–1911:**
    [FamilySearch catalog](https://www.familysearch.org/search/catalog/37784).
-   Tommy (born about 1892, died 1897), Mary (Death) Finnarn (died 1900), and
-   the 1863 marriage. Not searched yet.
-5. **Thomas and Theodore:** death certificates and obituaries.
-6. **Jeannie:** 1922 birth and 1945 marriage on ScotlandsPeople, then passenger
-   lists.
+   Tommy (born about 1892, died 1897) and Mary (Death) Finnarn (died 1900). Not
+   searched yet.
+5. **Thomas:** 1920 death certificate and obituaries for him and Theodore.
+6. **Jeannie:** 1922 birth and 1945 marriage on ScotlandsPeople.
 7. **Thomas's baptism:**
    [Elphin Catholic registers](https://registers.nli.ie/parishes/0556),
    1825–1843. The dates come from search results; the registers have not been

@@ -40,5 +40,11 @@
     "lat": 40.0395,
     "lng": -84.2033,
     "pin": "area"
+  },
+  "fletcher": {
+    "name": "Fletcher, Miami County, Ohio",
+    "lat": 40.1448,
+    "lng": -84.1111,
+    "pin": "town"
   }
 }

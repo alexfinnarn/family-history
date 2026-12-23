@@ -7,7 +7,8 @@
     "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
     "apid": "1824315293:1030:23175233",
     "summary": "William Ora Finnarn — born 1895-07-10 (Darke County, OH), died 1982-10-28 (Greenville, Darke County, OH).",
-    "verify_with": "WWI draft registration card, 1900 U.S. Census, and Ohio Death Index (1982)."
+    "verify_with": "1982 Ohio death certificate.",
+    "evidence": "The 1917 draft card, read in the original, gives July 10, 1895 in Greenville and says he was single. The death date has been seen only in an index."
   },
   {
     "id": "lead-georgia-monna-reed",
@@ -18,8 +19,8 @@
     "apid": "1475465295:1030:23175233",
     "summary": "Georgia Monna Reed — born 1897-10-12 (Auburn, Shawnee County, Kansas), died 1989-11-06 (Greenville, Darke County, OH).",
     "warning": "Duplicated in the starter GEDCOM as two separate records: 'georgia reed' (linked as mother of Theodore Lincoln) and 'Georgia Monna Reed' (with dates). Merge once verified.",
-    "verify_with": "The marriage record with Ora Finnarn, the divorce case file (about 1918 to April 1930, Darke or Miami County), the 1989 death certificate, and the next page of the 1910 Wayne Township schedule.",
-    "evidence": "The 1930 census places Georgia Finnarn with mother Eva Reed. The 1900 census lists Monna B., born October 1897, with Abraham L. and Eva B. Reed in Auburn Township. These support merging the two tree records. The Ohio death index gives October 12, 1897 and November 6, 1989."
+    "verify_with": "Darke County marriages from June 5 to December 26, 1917, which FamilySearch does not show online. The divorce case, about 1918 to April 1930, in Darke or Miami County.",
+    "evidence": "The 1930 census places Georgia Finnarn with mother Eva Reed. The 1900 census lists Monna B., born October 1897, with Abraham L. and Eva B. Reed in Auburn Township. These support merging the two tree records. The Ohio death index gives October 12, 1897 and November 6, 1989. Ora was single on June 5, 1917 and Theodore Lincoln was born August 7, 1918. No marriage appears in the transcripts of the Darke County film from December 26, 1917 to September 1918. No divorce was found by search. A 1960 estate account, seen as a transcript, still calls her Georgia Finnarn."
   },
   {
     "id": "lead-roy-bankson",
@@ -29,7 +30,7 @@
     "origin": "Ancestry Family Trees GEDCOM (extracted and deleted 2026-12-22)",
     "apids": ["591298523:1030:18009983", "975656828:1030:20666274"],
     "summary": "Roy Bankson — born 1896-09-19 (Darke County, OH), died 1970-07-13 (Greenville, Darke County, OH).",
-    "evidence": "The 1900 census gives August 1896 in Ohio. Leave the exact date and county of birth open. The 1930 and 1950 censuses confirm the family and residence. The 1930 census also marks Roy as a World War veteran, so a service record should exist alongside a draft card. World War service, draft and VA index entries give September 19, 1896, with service from August 26 to December 17, 1918 and death on July 13, 1970. The images have not been read.",
+    "evidence": "The 1900 census gives August 1896 in Ohio. The 1930 and 1950 censuses confirm the family and residence. The 1930 census also marks Roy as a World War veteran, so a service record should exist alongside a draft card. World War service, draft and VA index entries give September 19, 1896, with service from August 26 to December 17, 1918 and death on July 13, 1970. The images have not been read. The 1919 marriage record, read in the original, says he was 22 on September 19, 1918 and names his parents as B. H. Bankson and Nina E. Harris.",
     "verify_with": "WWI draft registration card, Ohio’s printed roster of World War soldiers, the 1920 and 1940 U.S. Censuses, and Ohio Death Index (1970)."
   },
   {
@@ -43,7 +44,7 @@
     "warning": "Tree error: GEDCOM attached Peninnah E. Harris (b. 1861) as mother of Boyce Bankson (b. 1924) — she would have been 63, and Boyce's 2014 obituary names Blanche as his mother. Barzilia & Peninnah are very likely Roy Bankson's parents (Boyce's grandparents), with Roy (b. 1896) falling in the 1887–1904 gap.",
     "verify_with": "1900 and 1910 U.S. Censuses for Barzilia Bankson in Darke County, plus Ohio Death Certificates (1929 and 1939).",
     "directory": "https://ldsgenealogy.com/OH/books/Robinsons-Darke-County-Ohio-rural-directory-1910-part-25.htm",
-    "evidence": "The original 1900 and 1910 schedules list Roy as Barzilia’s son. Both place Penina in the household as wife. Her identification as Roy’s mother is inferred from the 1900 report of a 17-year marriage and the household links. The 1910 directory calls her Mina. The 1900 census gives May 1863 for Penina, so her dates and maiden name still need vital records."
+    "evidence": "The original 1900 and 1910 schedules list Roy as Barzilia’s son and Penina as his wife, and Roy’s 1919 marriage record explicitly names B. H. Bankson and Nina E. Harris as his parents. The 1929 and 1939 death certificates confirm their vital dates and parents, and the 1882 marriage record gives October 5, 1882, not 1883. The 1910 directory calls her Mina."
   },
   {
     "id": "lead-harris-merrick",
@@ -109,11 +110,11 @@
     "id": "lead-robbins",
     "family": "bankson",
     "kind": "family-lead",
-    "status": "open",
+    "status": "resolved-in-archive",
     "origin": "obit-juanita-2016",
-    "summary": "Identify Blanche Robbins’s parents and check Roy’s parents in the same record.",
-    "evidence": "The 1930 census lists Roy and Blanche E. Bankson as married, with ages at first marriage of 22 and 20. Roy's approximate 1896 birth and Juanita's reported 1919 birth make late 1918 through 1919 a priority search window. The 1916 rural directory lists Roy as a farmhand boarding in Greenville Township and gives no spouse's name. The 1930 census lists both of Blanche’s parents as born in Ohio. A Russel Robbins, 38, appears on the same 1930 sheet at household 68. No relationship to Blanche is shown. Index entries give a candidate: Blanche, born July 1898, daughter of Frank L. and Gertrude Robbins of Ansonia in 1900 and Greenville in 1910. A Find a Grave entry for Blanche Elmerta Robbins Bankson gives July 6, 1898. The 1910 entries use the initial A. No record yet ties this Blanche to Roy.",
-    "verify_with": "Search the Darke County bride and groom indexes starting in late 1918 through 1919, then widen to 1917–1920 and neighboring counties if needed. Try Blanch(e) E. Rob(b)ins. The memorial biography of Doyle Bankson uses Blanche Elmerta Robbins, a search variant. Obtain the original application and return and compare with the 1920 household."
+    "summary": "Blanche Robbins’s parents were Frank Lewis Robbins and Gertrude Fifer.",
+    "evidence": "The 1919 marriage record names F. L. Robbins and Gertrude Fifer as Blanche’s parents, and B. H. Bankson and Nina E. Harris as Roy’s. Lewis F. Robbins’s 1875 birth entry, the 1898 marriage and Joseph Fifer’s estate take both lines back.",
+    "verify_with": "Nothing further is needed for the parents."
   },
   {
     "id": "lead-jeannie-kelman-birth",
@@ -139,21 +140,21 @@
     "id": "lead-clawson-parents",
     "family": "lephart",
     "kind": "family-lead",
-    "status": "open",
+    "status": "resolved-in-archive",
     "origin": "census-1900-clawson",
-    "summary": "Identify Alice A. (Dunham) Clawson’s parents, probably Henry and Sarah J. Dunham. Henry Clawson’s parents are resolved as Aaron Clawson and Rachel Fisher.",
-    "evidence": "The 1886 marriage entry confirms the surname Dunham. The 1860 Greenville Township census lists Allis A. Dunham, 3, with Henry, a miller, and Sarah J. The 1870 index puts Alice, 12, with John and Sarah J. Westfall. A 1946 death entry for John H. Dunham names Henry Dunham and Sarah Martin. No record seen names Alice’s own parents. The 1850 index lists Henry, 18, with James and Anna Dunham.",
-    "verify_with": "Alice’s 1962 Ohio death certificate and obituary, Henry Dunham’s 1864 estate or guardianship papers, and Sarah’s marriage to John Westfall."
+    "summary": "Alice A. (Dunham) Clawson’s parents were Henry Dunham and Sarah Jane Martin.",
+    "evidence": "The 1914 county history, pages 174–175, names Alice A., wife of Harry A. Clawson, as their child. The 1860 census lists her at three with Henry and Sarah J. The 1870 index puts her with Sarah and John Westfall, whom the book names as Sarah’s second husband.",
+    "verify_with": "Alice’s 1962 Ohio death certificate would add an independent check."
   },
   {
     "id": "lead-death-mcclellan",
     "family": "finnarn",
     "kind": "family-lead",
-    "status": "open",
+    "status": "resolved-in-archive",
     "origin": "darke-1914-finnarn",
-    "summary": "Find a contemporary record of William Death and Mary McClellan, named as Mary E. (Death) Finnarn’s parents in the 1914 county history.",
-    "evidence": "Page 526 says Mary E. was born in German Township and names both parents. It gives no dates for them.",
-    "verify_with": "1850–1880 U.S. Censuses for German and Washington Townships, Darke County, and Darke County marriage records."
+    "summary": "William Death and Mary A. McClellan married August 16, 1862. Mary’s parents were William D. McClellan and Sarah Moore. William’s parents are still unknown.",
+    "evidence": "Read in the original: the 1862 marriage, the 1880 census, Mary’s 1911 death certificate and the 1850 McClellan household. A cemetery index gives William December 1, 1841 to April 4, 1905.",
+    "verify_with": "For William’s parents, see lead-william-death-parents."
   },
   {
     "id": "lead-hendrickson-parents",
@@ -162,7 +163,7 @@
     "status": "open",
     "origin": "https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-XBB",
     "summary": "Barzilla and Jane Hendrickson are probably the parents of Sarah Ann (Hendrickson) Bankson.",
-    "evidence": "The 1850 Washington Township census, read in the original, lists Barzilla, 46, born in New Jersey, Jane, 45, and Sarah, 16. The same couple lived next door to Sarah and young Barzilia in 1860. Neither census states relationships. A death index entry for Mary Jane Donney names Barzilla Hendrickson and Jane Vantilburg as parents.",
+    "evidence": "The 1850 Washington Township census, read in the original, lists Barzilla, 46, born in New Jersey, Jane, 45, and Sarah, 16. The same couple lived next door to Sarah and young Barzilia in 1860. Neither census states relationships. A death index entry for Mary Jane Donney names Barzilla Hendrickson and Jane Vantilburg as parents. Full-text searches found no probate papers. A transcript lists Barzilla in the 1875 death register index.",
     "verify_with": "Barzilla Hendrickson’s probate (reported death 1875) and Sarah’s death record (reported 1893)."
   },
   {
@@ -171,9 +172,9 @@
     "kind": "family-lead",
     "status": "open",
     "origin": "https://www.familysearch.org/ark:/61903/1:1:QVVB-13QK",
-    "summary": "Identify Abraham Bankson’s parents. A cemetery index gives May 30, 1831 to September 28, 1859, Sharpeye Cemetery.",
-    "evidence": "No 1850 census entry was found in Darke County under Bankson or Abram.",
-    "verify_with": "1850 census with spelling variants and neighboring counties, and Darke County probate for 1859–1860."
+    "summary": "Identify Abraham Bankson’s parents. He was born in April 1831 and bound out by the Greenville Township trustees on December 25, 1833.",
+    "evidence": "The 1853 court record names no parents. Edward Bankson headed the only Bankson household indexed in Darke County in 1830, a young couple with no children, in Greenville Township. An index entry has an Edward Bankson marrying Margaret Turnpaw in Warren County on May 7, 1829. They are candidates only. A cemetery index gives Abraham May 30, 1831 to September 28, 1859.",
+    "verify_with": "The 1833 indenture, the Greenville Township trustees’ book, and probate or guardianship papers for Edward or Margaret Bankson, 1830–1835."
   },
   {
     "id": "lead-henry-harris-parents",
@@ -182,17 +183,57 @@
     "status": "open",
     "origin": "https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-JQN",
     "summary": "Nathaniel and Penina Harris are probably the parents of Henry B. Harris.",
-    "evidence": "The 1850 Greenville Township census, read in the original, lists Henry, 15, with Nathaniel and Penina, both 45 and born in North Carolina. A cemetery index gives Henry Blanchard Harris a birth date of March 20, 1835. The repeated name Penina fits, but no record links them directly.",
-    "verify_with": "Henry’s 1900 death record and Nathaniel Harris’s probate."
+    "evidence": "The 1850 Greenville Township census, read in the original, lists Henry, 15, with Nathaniel and Penina, both 45 and born in North Carolina. A cemetery index gives Henry Blanchard Harris a birth date of March 20, 1835. The repeated name Penina fits, but no record links them directly. Henry’s 1900 estate papers name his widow and children but not his parents. The Nathaniel Harris whose estate was settled in 1879 was a younger man.",
+    "verify_with": "Nathaniel or Penina Harris’s probate and the 1900 county death register."
   },
   {
     "id": "lead-reed-riggin",
     "family": "finnarn",
     "kind": "family-lead",
     "status": "open",
-    "origin": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GPVM-1B",
-    "summary": "Take the Reed and Riggin lines back. Abraham Lincoln Reed’s parents were Findlay and Hulda Reed. Eva’s maiden name is indexed as Riggin.",
-    "evidence": "The 1926 death certificate names Findlay and Hulda, both born in Versailles. The 1850 Wayne Township index lists Finley, 22, and Hulda, 23, with Allen and Mary Reed. The 1880 index lists Eva B. with A. W. and Clara Riggin in Auburn, Kansas.",
-    "verify_with": "The original 1850 and 1880 census pages, and Finley and Hulda’s marriage record."
+    "origin": "https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-6KZ",
+    "summary": "Prove the generation before Finley Reed, Alice Brandon and Albert Riggin.",
+    "evidence": "Abraham Lincoln Reed’s parents were Finley R. Reed and Alice Brandon, not Hulda, and Eva’s were Albert W. and Clara (Knowles) Riggin. Finley’s parents were probably Allen Reed, born in Pennsylvania, and Mary, born in Kentucky. He was with them in 1850, and the 1880 census gives his parents those birthplaces. Albert’s were probably Nehemiah and Sarah Riggin of Deer Creek Township, Pickaway County, Ohio in 1850, who match on age and birthplaces. An index entry puts an Aelsey Brandon, 20, with James and Jane Brandon in Wayne Township in 1850, but they were born in Virginia and Alice’s parents in Kentucky.",
+    "verify_with": "Allen Reed’s and Nehemiah Riggin’s probate, and death records for Finley (1904), Alice (1911) and Albert."
+  },
+  {
+    "id": "lead-rachel-fisher",
+    "family": "bankson",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "https://www.familysearch.org/ark:/61903/3:1:9392-S53W-LS",
+    "summary": "Rachel (Fisher) Cole and Rachel (Fisher) Clawson were very probably one woman, which would make Boyce Bankson and Mary Evelyn Lephart half second cousins once removed.",
+    "evidence": "Asa Cole married Rachel Fisher in 1840. In 1860 Rachel Cole headed a household with no husband. In January 1861 Mrs. Rachel Cole married Aaron Clawson, and their son’s death certificate names his mother as Rachael Fisher. No single record names both husbands, so the archive keeps two entries.",
+    "verify_with": "Asa Cole’s estate or guardianship papers after 1857, and Rachel Clawson’s death or probate record."
+  },
+  {
+    "id": "lead-george-knee",
+    "family": "knee",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2DD",
+    "summary": "George Knee, born about 1765 in Maryland, was probably Henry Knee’s father.",
+    "evidence": "He was 85 and living in Henry’s household in 1850. The schedule gives no relationships. Index entries put a George Knee in Darke County in 1820 and 1830, and a cemetery index gives 1765–1851.",
+    "verify_with": "George Knee’s will or estate, about 1851, and Darke County deeds."
+  },
+  {
+    "id": "lead-william-death-parents",
+    "family": "finnarn",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBL-6XL",
+    "summary": "Identify the parents of William Death, born about 1841 in Ohio.",
+    "evidence": "The 1880 census says both parents were born in Ohio. The only Death household indexed in Darke County in 1850 is William, 55, born in Pennsylvania, in Wayne Township, with no boy of the right age.",
+    "verify_with": "His Civil War service and pension file, and his 1905 death register entry."
+  },
+  {
+    "id": "lead-robbins-whorton",
+    "family": "bankson",
+    "kind": "family-lead",
+    "status": "open",
+    "origin": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GPVM-V4W",
+    "summary": "Elizabeth, wife of Levi M. Robbins, was probably born Whorton.",
+    "evidence": "Index entries have a Levi Robbins marrying Elizabeth Whorton or Wharton in Montgomery County, Ohio in 1830 or 1831. The surname on their son’s 1922 certificate is hard to read.",
+    "verify_with": "The original Montgomery County marriage entry."
   }
 ]
