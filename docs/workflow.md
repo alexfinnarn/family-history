@@ -86,9 +86,12 @@ The [research skill](../.agents/skills/family-research/SKILL.md) covers where to
 - `web/pages/index.astro` — the contents page. A new chapter lists itself there, in order of the year it starts.
 - `web/content/chapters/*.mdx` — one file per chapter: the prose, plus the events, sources and guesses it relies on.
 - `web/components/Source.astro` — links words in the story to the page they rest on.
+- `web/components/PaneStage.astro` — the stage for a chapter that moves between a map of a journey and other things. `web/lib/routes.ts` and the chapter's `routes.ts` say what the map shows.
+- `web/components/Mount.astro` — an empty place for a record or photograph we don't have. It shows the scan by itself once the source lists one in `files`.
 - `web/looks/<id>/` — what makes one chapter look like its source: its title, and the stage beside the story.
 - `web/looks/livery/sheets.ts` — lines the old fire maps up with today's streets, and names the views a chapter's scenes can move to.
 - `web/tools/cut_papers.mjs` — cuts excerpts and engravings out of the scans.
+- `web/tools/cut_grain.mjs` — makes the paper every page is printed on, from the blank margins of a page in `research/records/`.
 - `web/tools/fetch_sheets.mjs` — downloads the map crops again if `web/looks/livery/sheet-crops.json` changes.
 - `web/tools/shoot_chapter.mjs` — photographs every passage on desktop and phone.
 

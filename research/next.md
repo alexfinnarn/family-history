@@ -61,6 +61,15 @@ Image credits can’t be bought until then. The free index searches can go ahead
 - Augustus and Henry Lephart in 1860, 1870 and 1880, and whether Augustus’s wife is called Katherine. The woman in the 1850 household is listed as 25.
 - The section 28 deeds and Henry Lephart’s probate. `lead-section-28`
 
+## To ask the family for
+
+The first three have an empty place waiting in a chapter.
+
+- A photograph of Jeannie in uniform, or any from the war years.
+- Chic’s Chuck Wagon: a picture, a menu or a sign.
+- Anything from the Farmers Union: a photograph, a program or a badge.
+- Theodore Lincoln’s service papers or discharge. We only have the family’s word for the Air Corps.
+
 ## Copies to save
 
 - The obituaries and the 2000 query. We only have links, or in some cases just a citation.
@@ -72,7 +81,11 @@ These were read on FamilySearch on December 22, 2026. The links need a signed-in
 
 After saving one, put it in `records/`, add it to `files` for its source in [archive/sources.json](archive/sources.json), and delete its row. The Hendrickson, Harris and Dunham census pages have no source entry yet. Check FamilySearch’s terms before publishing any copies.
 
-The built Bankson and Lephart chapter is waiting on three of them: the 1853 court record, the 1861 Clawson and Cole marriage, and the 1919 Bankson and Robbins marriage.
+The built chapters are waiting on these first:
+
+- **Thomas:** the 1850 Knee census, the 1863 marriage and the 1865 naturalization. Each appears in its empty mount as soon as it is listed in `files`.
+- **Aberdeen:** Ora’s 1917 draft card, the 1930 Reed census and the 1946 passenger list, which do the same.
+- **The Banksons and the Lepharts:** the 1853 court record, the 1861 Clawson and Cole marriage, and the 1919 Bankson and Robbins marriage.
 
 | Planned file in `records/` | Page | Used by |
 |---|---|---|

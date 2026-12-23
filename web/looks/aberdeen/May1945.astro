@@ -1,0 +1,99 @@
+---
+// The month on a page of our own, since what matters is how close the two days are.
+const blanks = 2; // May 1, 1945 was a Tuesday.
+const days = Array.from({ length: 31 }, (_, i) => i + 1);
+const NOTES: Record<number, string> = { 8: 'V-E Day', 12: 'Wedding' };
+const cells = [...Array<null>(blanks).fill(null), ...days, ...Array<null>(2).fill(null)];
+const weeks = Array.from({ length: cells.length / 7 }, (_, w) => cells.slice(w * 7, w * 7 + 7));
+---
+
+<figure>
+  <table>
+    <caption>May 1945</caption>
+    <thead>
+      <tr>{['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'].map(d => <th scope="col"><abbr title={d}>{d[0]}</abbr></th>)}</tr>
+    </thead>
+    <tbody>
+      {weeks.map(week => <tr>{week.map(d => <td class:list={{ victory: d === 8, wedding: d === 12 }}>{d}{d && NOTES[d] && <small>{NOTES[d]}</small>}</td>)}</tr>)}
+    </tbody>
+  </table>
+  <figcaption>Our own calendar. Blue, underlined, is V-E Day and pink, boxed, is the wedding, a date from Jeannie’s obituary.</figcaption>
+</figure>
+
+<style>
+  figure {
+    margin: 0;
+    text-align: center;
+  }
+  table {
+    width: min(100%, 34rem, (100cqh - 6rem) * 1.15);
+    min-width: min(100%, 17rem);
+    margin-inline: auto;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+  caption {
+    padding-bottom: 0.4em;
+    font-size: clamp(1.1rem, 7cqh, 2.4rem);
+    font-weight: 700;
+    line-height: 1.1;
+  }
+  th,
+  td {
+    border: 1.5px solid var(--ink);
+    font-size: clamp(0.8rem, 3.6cqh, 1.35rem);
+    line-height: 1.1;
+  }
+  th {
+    padding: 0.2em;
+    border-inline: 0;
+    border-top: 0;
+    font-weight: 400;
+  }
+  abbr {
+    text-decoration: none;
+  }
+  td {
+    position: relative;
+    height: clamp(1.9rem, 12.5cqh, 4.6rem);
+    padding: 0.2em 0.1em;
+    vertical-align: top;
+  }
+  small {
+    display: block;
+    margin-top: 0.15em;
+    font-size: clamp(0.6rem, 1.9cqh, 0.8rem);
+    font-weight: 700;
+    line-height: 1.05;
+    overflow-wrap: normal;
+  }
+  .victory {
+    background: var(--water);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 0.15em;
+  }
+  .wedding {
+    background: var(--brick);
+    font-weight: 700;
+    box-shadow: inset 0 0 0 2px var(--ink);
+  }
+  /* Too narrow for words in the squares. Keep them for screen readers; the caption explains the marks. */
+  @media (width < 60rem) {
+    small {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+  @media (width < 60rem) and (height < 30rem) {
+    td {
+      height: auto;
+    }
+  }
+</style>

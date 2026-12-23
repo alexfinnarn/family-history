@@ -38,7 +38,7 @@ async function streets(): Promise<StyleSpecification> {
     style.layers = style.layers.filter(l => !/shield|airport|aeroway|transit|boundary|ice|glacier|poi/.test(l.id));
     for (const layer of style.layers) {
       const paint = ((layer as { paint?: Record<string, unknown> }).paint ??= {});
-      if (layer.id === 'background') paint['background-color'] = color('sheet');
+      if (layer.id === 'background') paint['background-color'] = color('leaf');
       if (layer.type === 'fill' && /water/.test(layer.id)) paint['fill-color'] = color('water');
       if (layer.type === 'fill' && /building/.test(layer.id)) paint['fill-color'] = '#dfdfd6';
       if (layer.type === 'symbol') paint['text-color'] = color('ink');
@@ -138,7 +138,7 @@ function start(style: StyleSpecification) {
     map.addSource('stable', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     const ink = color('ink');
     const layers: LayerSpecification[] = [
-      { id: 'old-paper', type: 'fill', source: 'old-paper', paint: { 'fill-color': color('sheet'), 'fill-opacity-transition': fade() } },
+      { id: 'old-paper', type: 'fill', source: 'old-paper', paint: { 'fill-color': color('leaf'), 'fill-opacity-transition': fade() } },
       { id: 'stable-fill', type: 'fill', source: 'stable', filter: ['!', ['has', 'cross']], paint: { 'fill-color': color('brick'), 'fill-opacity': 0, 'fill-opacity-transition': fade() } },
       { id: 'stable-cross', type: 'line', source: 'stable', filter: ['has', 'cross'], paint: { 'line-color': ink, 'line-width': 1.5, 'line-opacity': 0 } },
       { id: 'stable', type: 'line', source: 'stable', filter: ['!', ['has', 'cross']], layout: { 'line-join': 'miter' }, paint: { 'line-color': ink, 'line-width': narrow.matches ? 3 : 4.5 } },

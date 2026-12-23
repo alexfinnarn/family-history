@@ -1,0 +1,127 @@
+---
+// What the right-hand side shows when a passage isn't about the map.
+import { getEntry } from 'astro:content';
+import Mount from '../../components/Mount.astro';
+import PageCrop from '../../components/PageCrop.astro';
+import Plate from '../../components/Plate.astro';
+import { openPage } from '../../lib/scans';
+import p346 from '../../../research/records/1914-darke-county-p346.jpg';
+import p525 from '../../../research/records/1914-darke-county-p525.jpg';
+import p526 from '../../../research/records/1914-darke-county-p526.jpg';
+import howe from '../../../research/records/1886-howe-broadway-greenville.jpg';
+import Acres from './Acres.astro';
+import plates from './plates.json';
+
+export const PANES = ['noch-crow', 'water-boy', 'square', 'elizabeth', 'wedding', 'citizen', 'acres', 'teacher'] as const;
+export type PaneName = (typeof PANES)[number];
+interface Props {
+  name: PaneName;
+}
+const { name } = Astro.props;
+const history = (await getEntry('sources', 'darke-1914-finnarn'))!.data.url;
+const mccabe = (await getEntry('sources', 'darke-1914-mccabe'))!.data.url;
+const square = openPage(howe, 'Page 531, Historical Collections of Ohio, by Henry Howe', (await getEntry('sources', 'howe-broadway-1886'))!.data.url);
+---
+
+{
+  name === 'noch-crow' && (
+    <PageCrop
+      image={p525}
+      page={525}
+      box={[184, 332, 1030, 176]}
+      marks={[[532, 334, 290, 40]]}
+      words="was born on a farm near Noch Crow, Elphin Parish, County Roscommon, Ireland, January 1, 1839, a son of Thomas and Bridget (Gannon) Finnarn. His mother died when he was six weeks old, and his father married Miss Catherine Mc-"
+      original={history}
+    />
+  )
+}
+{
+  name === 'water-boy' && (
+    <PageCrop
+      image={p525}
+      page={525}
+      box={[188, 1163, 1030, 132]}
+      marks={[[196, 1251, 288, 40]]}
+      words="vanced, and when he was fourteen years of age Thomas Finnarn began his labors as a water boy, his first wages being fifty cents a day, on the Zanesville Railroad. The family re-"
+      original={history}
+    />
+  )
+}
+{
+  name === 'square' && (
+    <figure class="engraving">
+      <Plate
+        name="square-1846"
+        box={plates['square-1846'].box}
+        open={square}
+        alt="Greenville’s Public Square: a square brick courthouse with a small steeple, a row of shops, a rider on a dirt street and a tavern sign"
+      />
+      <figcaption>
+        The Public Square, Greenville, drawn by Henry Howe in 1846. <a {...square}>See the whole page</a>
+      </figcaption>
+    </figure>
+  )
+}
+{
+  name === 'elizabeth' && (
+    <PageCrop
+      image={p346}
+      page={346}
+      box={[308, 1546, 1030, 132]}
+      marks={[[872, 1592, 458, 40], [314, 1636, 138, 40]]}
+      words="agriculturist. He and his wife had five children: John, Silas and Jacob, who are all deceased; Elizabeth, who married Mr. Finnarn, and Sarah, who married Mr. McCabe. Mr. and Mrs."
+      original={mccabe}
+    />
+  )
+}
+{name === 'elizabeth' && <Mount source="census-1850-knee" title="The Knee household in the 1850 census" shape={2.2} />}
+{name === 'wedding' && <Mount source="marriage-finnarn-mccabe-1863" title="Thomas and Elizabeth in the county marriage book, March 12, 1863" />}
+{name === 'citizen' && <Mount source="naturalization-thomas-finnarn-1865" title="Thomas becomes a citizen, October 5, 1865" shape={2} />}
+{
+  name === 'citizen' && (
+    <PageCrop
+      image={p526}
+      page={526}
+      box={[250, 487, 1030, 88]}
+      marks={[[1104, 488, 170, 40], [256, 532, 146, 40]]}
+      words="duty. In his early years he was a democrat and voted for Douglas, but for some years he has supported the Prohibition"
+      original={history}
+    />
+  )
+}
+{name === 'acres' && <Acres />}
+{
+  name === 'acres' && (
+    <PageCrop
+      image={p525}
+      page={525}
+      box={[188, 2036, 1030, 132]}
+      marks={[[486, 2037, 730, 40], [196, 2081, 172, 40]]}
+      words="in renting land. His wife, however, owned a tract of twenty five acres, to which they later added by purchase twenty-five acres, and finally bought fifty acres more. Through thrift and"
+      original={history}
+    />
+  )
+}
+{
+  name === 'teacher' && (
+    <PageCrop
+      image={p526}
+      page={526}
+      box={[250, 749, 1030, 220]}
+      marks={[[900, 750, 334, 40]]}
+      words="he for one year attended school under “Daddy” Holbrook, at Lebanon. At the age of twenty-one years he adopted the vocation of educator and began to teach country school in Neave township, and during the next six years was known as one of the most popular instructors of this section. While thus"
+      original={history}
+    />
+  )
+}
+
+<style>
+  .engraving {
+    margin: 0;
+    text-align: center;
+  }
+  figcaption {
+    margin-top: 0.7rem;
+    text-wrap: balance;
+  }
+</style>

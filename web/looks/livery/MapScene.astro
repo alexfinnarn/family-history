@@ -5,6 +5,7 @@ import { SURVEYS, VIEWS, type Moment, type ViewName } from './sheets';
 
 interface Props {
   title: string;
+  turn: string;
   /** Where the map goes while this is being read. */
   view: ViewName;
   moment?: Moment;
@@ -13,12 +14,12 @@ interface Props {
   /** Something to show in place of the map. */
   media?: MediaName;
 }
-const { title, view, moment = VIEWS[view].year, media, still = moment !== 'today' && !media } = Astro.props;
+const { title, turn, view, moment = VIEWS[view].year, media, still = moment !== 'today' && !media } = Astro.props;
 const year = VIEWS[view].year;
 const part = view === 'third' ? 'third' : 'square';
 ---
 
-<Scene title={title} data-view={view} data-moment={moment} data-media={media}>
+<Scene title={title} turn={turn} data-view={view} data-moment={moment} data-media={media}>
   <slot />
   {media && <div class="beside"><Media name={media} /></div>}
   {

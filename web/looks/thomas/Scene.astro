@@ -1,0 +1,19 @@
+---
+import PaneScene from '../../components/PaneScene.astro';
+import { drawRoutes } from '../../lib/routes';
+import Pane, { type PaneName } from './Pane.astro';
+import { LEGS, VIEWS, type ViewName } from './routes';
+
+interface Props {
+  title: string;
+  /** Names what comes after this passage, at the foot of the page on a phone. */
+  turn: string;
+  /** What the stage shows while this is read: the map, or something laid over it. */
+  view?: ViewName;
+  media?: PaneName;
+}
+const { title, turn, view, media } = Astro.props;
+const drawn = view ? (await drawRoutes({ [view]: VIEWS[view] }, LEGS))[view] : undefined;
+---
+
+<PaneScene title={title} turn={turn} view={view} media={media} drawn={drawn} Pane={Pane}><slot /></PaneScene>

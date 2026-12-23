@@ -2,7 +2,8 @@ const { test, expect } = require('@playwright/test');
 
 // On a phone the story and the pictures take turns: each passage is a full screen of
 // words, then its picture.
-for (const id of ['livery', 'bankson-lephart']) {
+const FIRST = { livery: 'broadway', 'bankson-lephart': 'bound', thomas: 'noch-crow', aberdeen: 'ora', family: 'taxi' };
+for (const [id, first] of Object.entries(FIRST)) {
   test.describe(id, () => {
     test.beforeEach(async ({ page }) => {
       await page.route(url => url.hostname !== '127.0.0.1', route => route.abort());
@@ -40,10 +41,24 @@ for (const id of ['livery', 'bankson-lephart']) {
       }
     });
 
+    test('the foot of each page says what the next one shows', async ({ page }) => {
+      const scenes = page.locator('.scene');
+      for (let i = 0; i < (await scenes.count()); i++) {
+        const turn = scenes.nth(i).locator('.turn');
+        await expect(turn).not.toBeEmpty();
+        // Clear of the last line of the words above it.
+        const gap = await turn.evaluate(t => {
+          const words = [...t.parentElement.querySelectorAll('p:not(.turn)')].filter(p => p.offsetParent);
+          return t.getBoundingClientRect().top - Math.max(...words.map(p => p.getBoundingClientRect().bottom));
+        });
+        expect(gap, `words ${i}`).toBeGreaterThan(8);
+      }
+    });
+
     test('a link the keyboard reaches is never left under the words', async ({ page }) => {
-      const scene = page.locator(id === 'livery' ? '[data-media="broadway"]' : '[data-paper="bound"]');
+      const scene = page.locator(`.scene:is([data-media="${first}"], [data-paper="${first}"])`);
       await scene.evaluate(s => scrollTo(0, s.getBoundingClientRect().top + scrollY + s.clientHeight - innerHeight));
-      await expect.poll(() => shown(page)).toBe(id === 'livery' ? 'broadway' : 'bound');
+      await expect.poll(() => shown(page)).toBe(first);
       expect(await touching(page)).toBe(0);
       await page.keyboard.press('Tab'); // So the next focus counts as the keyboard's.
       await page.locator('#stage [data-shown] a').first().focus();

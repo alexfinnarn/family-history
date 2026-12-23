@@ -62,14 +62,15 @@ A map showing a stable at an address doesn't prove whose it was. Say what the do
 
 Every chapter shares one frame: story on one side, a **stage** beside it holding the source. As the reader reaches each passage, the stage shows the part it is about.
 
-On a phone the two sides take turns: each passage's words fill the screen, then its picture does. `web/layouts/Chapter.astro` does this for every chapter. The words come first, because a picture with no story yet confused readers. They can't be seen together, so write "This is Broadway", never "beside this" or "above".
+On a phone the two sides take turns: each passage's words fill the screen, then its picture does. `web/layouts/Chapter.astro` does this for every chapter. The words come first, because a picture with no story yet confused readers. The foot of each page names what comes next, as old books did, so give every `<Scene>` a `turn` of two to six words (“The fire map, 1898”). They can't be seen together, so write "This is Broadway", never "beside this" or "above".
 
 Choose the stage by asking what the document is good for:
 
 - **Many versions of one place:** move between them, like the livery's maps.
-- **A journey:** follow the route on a map from the time.
+- **A journey:** follow the route on a map from the time. Until we have one, `web/components/PaneStage.astro` draws the route on a plain map, dashed where the source doesn't say how they traveled. See `web/looks/thomas/`.
 - **Several papers or photographs:** change from one to the next as the story reaches them.
 - **A single short document:** show it on the stage while its passage is read, like Tommy's notice, then go back to the map. See `Media.astro` in `web/looks/livery/`.
+- **A record or photograph we don't have yet:** keep its place with `web/components/Mount.astro`, an empty album mount. Say what goes there. Given a source, it links to the original and shows our scan by itself once one is saved. Use a few, not a chapter of them, and list what's wanted in `research/next.md`.
 - **No document yet:** no stage and no special look. Leave the chapter out of `LOOKS` and it becomes a plain page of the book.
 
 Match the mood too. Tommy's notice stands alone, with no picture.
@@ -81,7 +82,7 @@ The same in every chapter: Libre Caslon Text (chosen by comparing 13 typefaces w
 Different in each: how the title is drawn, the stage, and a color or two from the source. The livery's title is a stable as the map draws one.
 
 - **Never fake a document.** No made-up telegrams or imitation forms. If we set a source's words in our own type, say so and link to the original.
-- **No fake aging:** no stains, torn edges, or sepia. The real scans do that.
+- **Real paper, no fake aging.** Every page is printed on the grain of a real one, page 531 of Howe, cut by `web/tools/cut_grain.mjs`. The picture's side is a shade darker (`--leaf`) so the two read as two pages. Don't add stains, torn edges or sepia. The real scans do that.
 - **Keep rules above and below every excerpt**, so readers can see where the source's words stop and ours start.
 - **Mark one phrase per excerpt.** More than that and the marking means nothing.
 - **Excerpts open the full page** when selected, with a visible link saying so.

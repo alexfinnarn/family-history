@@ -5,13 +5,14 @@ import type { PaperName } from './papers';
 
 interface Props {
   title: string;
+  turn: string;
   /** What the stage shows while this is being read. */
   paper: PaperName;
 }
-const { title, paper } = Astro.props;
+const { title, turn, paper } = Astro.props;
 ---
 
-<Scene title={title} data-paper={paper}>
+<Scene title={title} turn={turn} data-paper={paper}>
   <div class="told"><slot /></div>
   <div class="still"><Paper name={paper} /></div>
 </Scene>

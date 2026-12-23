@@ -1,0 +1,72 @@
+---
+// Both lines of the family, coming down to the couple that joins them.
+const lines = [
+  ['Thomas Finnarn and Elizabeth Knee', 'Theodore Finnarn and Mary Death', 'Ora Finnarn and Georgia Reed', 'Theodore Lincoln Finnarn and Jeannie Kelman'],
+  ['Abraham Bankson and Sarah Ann Hendrickson', 'Barzilia Bankson and Penina Harris', 'Roy Bankson and Blanche Robbins', 'Chic Bankson and Mary Evelyn Lephart'],
+];
+---
+
+<figure>
+  <div class="tree">
+    {lines.map(line => <ol>{line.map(pair => <li>{pair}</li>)}</ol>)}
+    <p>Theodore Ora Finnarn and Holly Bankson</p>
+  </div>
+  <figcaption>Our chart. Each couple’s child is in the box below, with that child’s partner.</figcaption>
+</figure>
+
+<style>
+  figure {
+    margin: 0;
+    text-align: center;
+  }
+  .tree {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1rem;
+    font-size: clamp(0.72rem, min(3.5cqi, 2.9cqh), 1.25rem);
+    line-height: 1.25;
+  }
+  ol {
+    display: grid;
+    grid-row: 1 / span 4;
+    grid-template-rows: subgrid;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li,
+  p {
+    position: relative;
+    display: grid;
+    place-items: center;
+    margin: 0 0 1.1em;
+    padding: 0.5em;
+    border: 1.5px solid var(--ink);
+    text-indent: 0;
+    text-wrap: balance;
+  }
+  ol:nth-of-type(1) li {
+    background: var(--frame);
+  }
+  ol:nth-of-type(2) li {
+    background: var(--brick);
+  }
+  li::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: calc(100% + 1.5px);
+    height: 1.1em;
+    border-left: 1.5px solid var(--ink);
+  }
+  p {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 0.8em;
+    background: var(--water);
+    font-weight: 700;
+  }
+  figcaption {
+    text-wrap: balance;
+  }
+</style>

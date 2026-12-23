@@ -1,0 +1,58 @@
+---
+// His name between the sea and the farm, with a railroad through the middle, drawn the way
+// a map draws one.
+---
+
+<header class="plate" data-view="whole">
+  <h1 aria-label="Thomas: Ireland, the railroads, and the farm">
+    <span class="name">Thomas</span>
+    <span class="track" aria-hidden="true"></span>
+    <span class="rest"><i>Ireland,</i>{' '}<i>the railroads,</i>{' '}<i>and the farm</i></span>
+  </h1>
+  <p class="lede"><slot /></p>
+</header>
+
+<style>
+  .plate {
+    padding-block: 1.5rem 3rem;
+  }
+  h1 {
+    margin: 0;
+    border: 2px solid var(--ink);
+    line-height: 1.05;
+    text-align: center;
+  }
+  .name {
+    display: block;
+    padding: 0.35em 0.1em 0.45em;
+    background: var(--water);
+    font-size: clamp(3.5rem, 2rem + 6.5vw, 6.5rem);
+  }
+  .track {
+    display: block;
+    height: 1.5rem;
+    border-block: 2px solid var(--ink);
+    background:
+      linear-gradient(var(--ink), var(--ink)) 0 50% / 100% 3px no-repeat,
+      repeating-linear-gradient(90deg, transparent 0 0.55rem, var(--ink) 0.55rem calc(0.55rem + 3px)) 0 50% / 100% 0.8rem no-repeat,
+      var(--sheet);
+  }
+  .rest {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    font-size: clamp(0.95rem, 0.6rem + 1.1vw, 1.35rem);
+  }
+  i {
+    padding: 0.7em 0.2em 0.85em;
+    font-style: normal;
+  }
+  i:first-child {
+    background: var(--water);
+  }
+  i:nth-child(2) {
+    border-inline: 2px solid var(--ink);
+  }
+  i:last-child {
+    background: var(--frame);
+  }
+</style>

@@ -105,6 +105,8 @@ const nearby = [
     top: 0;
     z-index: 1;
     height: 100svh;
+    --sheet: var(--leaf);
+    background: var(--grain) var(--sheet);
   }
   /* On a phone the story and the pictures take turns. The picture holds still behind,
      full screen. Each passage's words cover it, then end in a clear window onto it. The
@@ -122,7 +124,7 @@ const nearby = [
     :global(.has-stage) .story > :global(*) {
       margin-inline: calc(-1 * var(--gutter));
       padding-inline: var(--gutter);
-      background: var(--sheet);
+      background: var(--grain) var(--sheet);
       pointer-events: auto;
     }
     :global(.has-stage) .story > :global(.scene) {
@@ -135,13 +137,17 @@ const nearby = [
       background: none;
       pointer-events: none;
     }
-    /* The page behind the words. It also stops taps reaching the picture it covers. */
+    /* The page behind the words. It also stops taps reaching the picture it covers. Its foot
+       curls and drops a shadow, so it reads as a page lifting off the picture under it. */
     :global(.has-stage) .story > :global(.scene)::after {
       content: '';
       position: absolute;
       inset: 0;
       z-index: -1;
-      background: var(--sheet);
+      background:
+        linear-gradient(to top, rgb(var(--shade) / 0.26), rgb(var(--shade) / 0.06) 1.1rem, transparent 3rem),
+        var(--grain) var(--sheet);
+      box-shadow: 0 0 1.75rem rgb(var(--shade) / 0.5), 0 0 2px rgb(var(--shade) / 0.6);
       pointer-events: auto;
     }
     /* The story starts right under the title. */
@@ -155,6 +161,8 @@ const nearby = [
   }
   @media (min-width: 60rem) {
     :global(.has-stage) .spread {
+      /* The page falls away into the fold beside the stage. */
+      background: linear-gradient(90deg, transparent, rgb(var(--shade) / 0.16)) calc(44% - 2.24rem) 0 / 4rem 100% no-repeat;
       display: grid;
       grid-template: 'opening stage' auto 'story stage' 1fr / minmax(0, 11fr) minmax(0, 14fr);
     }
@@ -169,7 +177,15 @@ const nearby = [
     .spread :global(.stage) {
       grid-area: stage;
       height: 100vh;
-      border-left: 2px solid var(--ink);
+    }
+    .spread :global(.stage)::after {
+      content: '';
+      position: absolute;
+      inset: 0 auto 0 0;
+      z-index: 5;
+      width: 5rem;
+      background: linear-gradient(90deg, rgb(var(--shade) / 0.42), rgb(var(--shade) / 0.12) 1.4rem, transparent);
+      pointer-events: none;
     }
   }
 </style>

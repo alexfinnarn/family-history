@@ -1,4 +1,4 @@
-import type { ImageMetadata } from 'astro';
+import type { Crop } from '../../components/Excerpt.astro';
 import boxes from './crops.json';
 import census1850Lephart from '../../../research/records/1850-census-lephart.jpg';
 import census1850Moyer from '../../../research/records/1850-census-moyer.jpg';
@@ -13,19 +13,6 @@ import census1950Lephart from '../../../research/records/1950-census-lephart.jpg
 import census1950Roy from '../../../research/records/1950-census-roy-bankson.jpg';
 
 export type CropName = keyof typeof boxes;
-interface Crop {
-  /** The scan this was cut from, opened when the excerpt is selected. */
-  scan: ImageMetadata;
-  /** The source id in research/archive/sources.json, for linking to the original. */
-  source: string;
-  title: string;
-  /** What the excerpt says, for anyone who can’t see it. */
-  words: string;
-  label?: string;
-  /** How wide to show it beside its neighbors, from 0 to 1. */
-  share?: number;
-}
-
 export const CROPS: Record<CropName, Crop> = {
   'lephart-1850': {
     scan: census1850Lephart,

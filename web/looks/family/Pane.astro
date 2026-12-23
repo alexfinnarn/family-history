@@ -1,0 +1,25 @@
+---
+// What the right-hand side shows when a passage isn't about the map.
+import Excerpt from '../../components/Excerpt.astro';
+import Mount from '../../components/Mount.astro';
+import finnarn1950 from '../../../research/records/1950-census-finnarn.jpg';
+import BanksonExcerpt from '../bankson-lephart/Excerpt.astro';
+import cuts from './crops.json';
+import Lines from './Lines.astro';
+
+export const PANES = ['taxi', 'grocery', 'wagon', 'union', 'lines'] as const;
+export type PaneName = (typeof PANES)[number];
+interface Props {
+  name: PaneName;
+}
+const { name } = Astro.props;
+const page = { scan: finnarn1950, source: 'census-1950-finnarn', title: 'Greenville, April 1950' };
+---
+
+{name === 'taxi' && <Excerpt {...page} name="finnarn-1950" cut={cuts['finnarn-1950']} words="Ora W. Finnarn, head, 54, separated, Ohio; Theodore L., son, 31, married, Ohio; Jeannie, daughter-in-law, 27, married, Scotland" />}
+{name === 'taxi' && <Excerpt {...page} name="taxi-1950" cut={cuts['taxi-1950']} share={0.7} words="Runs taxi service, taxi service" label="Theodore’s work, from the same line" />}
+{name === 'grocery' && <BanksonExcerpt name="bankson-1950" />}
+{name === 'grocery' && <BanksonExcerpt name="jobs-1950" />}
+{name === 'wagon' && <Mount title="Chic’s Chuck Wagon">If anyone has a picture of the wagon, a menu or a sign, it goes here.</Mount>}
+{name === 'union' && <Mount title="A Farmers Union meeting">A photograph, a program or a convention badge would go here.</Mount>}
+{name === 'lines' && <Lines />}

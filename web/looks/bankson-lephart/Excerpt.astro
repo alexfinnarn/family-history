@@ -1,7 +1,6 @@
 ---
-// A piece of a scan, cut by web/tools/cut_papers.mjs, that opens the whole page.
-import { getEntry } from 'astro:content';
-import { openPage } from '../../lib/scans';
+// One of this chapter's excerpts, by name.
+import Excerpt from '../../components/Excerpt.astro';
 import boxes from './crops.json';
 import { CROPS, type CropName } from './papers';
 
@@ -9,72 +8,6 @@ interface Props {
   name: CropName;
 }
 const { name } = Astro.props;
-const { scan, source, title, words, label, share = 1 } = CROPS[name];
-const entry = await getEntry('sources', source);
-if (!entry) throw new Error(`No source is called “${source}”.`);
-const { box, marks, phone = box[2] } = boxes[name] as { box: number[]; marks: number[][]; phone?: number };
-const [x, y, w, h] = box;
-const pct = (n: number) => `${n * 100}%`;
-const open = openPage(scan, title, entry.data.url);
 ---
 
-<figure style={`--share: ${share}`}>
-  <a
-    class="excerpt"
-    {...open}
-    style={`--shape: ${w} / ${h}; --phone-shape: ${phone} / ${h}; --phone-wide: ${pct(w / phone)}`}
-  >
-    <span class="whole" style={`aspect-ratio: ${w} / ${h}`}>
-      <img src={`/papers/${name}.webp`} width={w} height={h} alt={`${title}: ${words}`} />
-      {
-        marks.map(([mx, my, mw, mh]) => (
-          <i class="mark" style={`left:${pct((mx - x) / w)};top:${pct((my - y) / h)};width:${pct(mw / w)};height:${pct(mh / h)}`} />
-        ))
-      }
-    </span>
-  </a>
-  {label && <figcaption>{label}. <a {...open} aria-label={`See the whole page: ${title}`}>See the whole page</a></figcaption>}
-</figure>
-
-<style>
-  figure {
-    width: calc(var(--share) * 100%);
-    margin: 0;
-  }
-  .excerpt {
-    position: relative;
-    display: block;
-    overflow: hidden;
-    aspect-ratio: var(--shape);
-    border: 1.5px solid var(--ink);
-    background: var(--sheet);
-  }
-  .whole {
-    position: absolute;
-    inset: 0 0 auto;
-    display: block;
-  }
-  img {
-    display: block;
-    width: 100%;
-    height: 100%;
-  }
-  .mark {
-    position: absolute;
-    background: var(--frame);
-    mix-blend-mode: multiply;
-  }
-  figcaption {
-    margin-top: 0.3rem;
-    line-height: 1.3;
-  }
-  @media (width < 60rem) {
-    .excerpt {
-      aspect-ratio: var(--phone-shape);
-    }
-    .whole {
-      right: auto;
-      width: var(--phone-wide);
-    }
-  }
-</style>
+<Excerpt name={name} cut={boxes[name] as { box: number[]; marks: number[][]; phone?: number }} {...CROPS[name]} />
