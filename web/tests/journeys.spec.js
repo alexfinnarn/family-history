@@ -151,6 +151,18 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
         await expect(still).toBeVisible();
         expect((await still.boundingBox()).height).toBeGreaterThan(40);
       }
+      const clipped = await page.evaluate(() =>
+        [...document.querySelectorAll('.still svg')].flatMap(svg => {
+          const box = svg.getBoundingClientRect();
+          return [...svg.querySelectorAll('text')]
+            .filter(t => {
+              const tb = t.getBoundingClientRect();
+              return tb.left < box.left - 1 || tb.right > box.right + 1 || tb.top < box.top - 1 || tb.bottom > box.bottom + 1;
+            })
+            .map(t => t.textContent);
+        }),
+      );
+      expect(clipped).toEqual([]);
       expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
     });
   });

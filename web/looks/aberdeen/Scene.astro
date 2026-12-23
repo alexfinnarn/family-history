@@ -1,6 +1,5 @@
 ---
-import Scene from '../../components/Scene.astro';
-import RouteStill from '../../components/RouteStill.astro';
+import PaneScene from '../../components/PaneScene.astro';
 import { drawRoutes } from '../../lib/routes';
 import Pane, { type PaneName } from './Pane.astro';
 import { LEGS, VIEWS, type ViewName } from './routes';
@@ -14,23 +13,7 @@ interface Props {
   media?: PaneName;
 }
 const { title, turn, view, media } = Astro.props;
-const views = await drawRoutes(VIEWS, LEGS);
+const drawn = view ? (await drawRoutes({ [view]: VIEWS[view] }, LEGS))[view] : undefined;
 ---
 
-<Scene title={title} turn={turn} data-view={view} data-media={media}>
-  <div class="told"><slot /></div>
-  <div class="still">
-    {media && <Pane name={media} />}
-    {view && <RouteStill view={views[view]} />}
-  </div>
-</Scene>
-
-<style>
-  /* The stage takes over from these when it can run. */
-  .still {
-    margin-top: 1.5rem;
-  }
-  :global(.has-stage) .still {
-    display: none;
-  }
-</style>
+<PaneScene title={title} turn={turn} view={view} media={media} drawn={drawn} Pane={Pane}><slot /></PaneScene>

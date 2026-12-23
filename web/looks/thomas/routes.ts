@@ -5,7 +5,7 @@ export const LEGS = {
   father: { from: 'elphin', to: 'new-york', via: [[-11, 54.6], [-35, 50], [-58, 42.5]], guess: true },
   dublin: { from: 'elphin', to: 'dublin' },
   liverpool: { from: 'dublin', to: 'liverpool' },
-  ocean: { from: 'liverpool', to: 'new-orleans', via: [[-4.8, 53.6], [-6, 51.5], [-14, 47], [-42, 33.5], [-68, 26.8], [-78.6, 26.6], [-80.2, 24.6], [-83.5, 24.4], [-88.8, 28.6]] },
+  ocean: { from: 'liverpool', to: 'new-orleans', via: [[-4.8, 53.6], [-6, 51.5], [-14, 47], [-42, 33.5], [-68, 26.8], [-78.6, 26.6], [-80.2, 24.6], [-83.5, 24.4], [-88.8, 28.6]], guess: true },
   loveland: { from: 'morrow', to: 'loveland' },
   branch: { from: 'loveland', to: 'branch-hill' },
   south: { from: 'branch-hill', to: 'mississippi', guess: true },
@@ -44,7 +44,7 @@ export const VIEWS = {
     places: { elphin: 'top', 'new-orleans': 'bottom', 'darke-county': 'top' },
     past: ['dublin', 'liverpool'],
     now: ['ocean', 'inland'],
-    label: 'Elphin to Darke County, about 1845 to 1856. The dashed line stands for ten years of moving around.',
+    label: 'Elphin to Darke County, about 1845 to 1856. Dashed where the book gives the stops, not the way between.',
   },
 } satisfies Record<string, View>;
 export type ViewName = keyof typeof VIEWS;

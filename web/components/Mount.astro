@@ -30,7 +30,7 @@ const open = image && openPage(image, entry!.data.title, entry!.data.url);
         <Image src={image} width={1200} alt={`Scan: ${entry!.data.title}`} />
       </a>
       <figcaption>
-        {name}. <a {...open}>See the whole page</a>
+        {name}. <a {...open} aria-label={`See the whole page: ${name}`}>See the whole page</a>
       </figcaption>
     </figure>
   ) : (
@@ -40,7 +40,7 @@ const open = image && openPage(image, entry!.data.title, entry!.data.url);
         <p>
           <strong>{name}</strong>
           <span><slot>{source ? 'We’ve read this page, but haven’t saved a copy yet.' : 'We don’t have this yet.'}</slot></span>
-          {entry?.data.url && <a href={entry.data.url}>See the original</a>}
+          {entry?.data.url && <a href={entry.data.url} aria-label={`See the original: ${name}`}>See the original</a>}
         </p>
       </div>
     </figure>

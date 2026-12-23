@@ -8,6 +8,8 @@ interface Props {
 const { box: [w, s, e, n], dots, lines, label } = Astro.props.view;
 const squash = Math.cos((((s + n) / 2) * Math.PI) / 180);
 const WIDE = 600;
+const PAD_X = 56;
+const PAD_Y = 36;
 const scale = WIDE / ((e - w) * squash);
 const tall = Math.round((n - s) * scale);
 const at = ([lng, lat]: Point) => [((lng - w) * squash * scale).toFixed(1), ((n - lat) * scale).toFixed(1)];
@@ -15,7 +17,7 @@ const TEXT = { left: [-14, 6, 'end'], right: [14, 6, 'start'], top: [0, -14, 'mi
 ---
 
 <figure>
-  <svg viewBox={`0 0 ${WIDE} ${tall}`} role="img" aria-label={label}>
+  <svg viewBox={`${-PAD_X} ${-PAD_Y} ${WIDE + 2 * PAD_X} ${tall + 2 * PAD_Y}`} role="img" aria-label={label}>
     {lines.map(l => <polyline class:list={{ now: l.now, guess: l.guess }} points={l.points.map(p => at(p).join(',')).join(' ')} />)}
     {
       dots.map(({ name, at: point, side }) => {

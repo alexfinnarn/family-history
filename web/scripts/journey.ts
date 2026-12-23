@@ -16,19 +16,17 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const color = (name: string) => getComputedStyle(root).getPropertyValue(`--${name}`).trim();
 
 /** Only the coast, rivers and borders. Without them the route still draws on bare paper. */
-async function land(): Promise<StyleSpecification> {
-  const bare: StyleSpecification = { version: 8, sources: {}, layers: [] };
+async function land(): Promise<{ source: string; spec: StyleSpecification['sources'][string]; layers: LayerSpecification[] } | null> {
   try {
     const reply = await fetch('https://tiles.openfreemap.org/styles/positron', { signal: AbortSignal.timeout(4000) });
-    if (!reply.ok) return bare;
-    const { sources, glyphs } = (await reply.json()) as StyleSpecification;
+    if (!reply.ok) return null;
+    const { sources } = (await reply.json()) as StyleSpecification;
     const [source] = Object.entries(sources).find(([, s]) => s.type === 'vector') ?? [];
-    if (!source) return bare;
+    if (!source) return null;
     const [ink, water] = [color('ink'), color('water')];
     return {
-      version: 8,
-      glyphs,
-      sources: { [source]: sources[source] },
+      source,
+      spec: sources[source],
       // No background, so the page's own paper is the land.
       layers: [
         { id: 'water', type: 'fill', source, 'source-layer': 'water', paint: { 'fill-color': water, 'fill-opacity': 0.85, 'fill-antialias': false } },
@@ -45,7 +43,7 @@ async function land(): Promise<StyleSpecification> {
       ],
     };
   } catch {
-    return bare;
+    return null;
   }
 }
 
@@ -63,7 +61,9 @@ function upTo(points: Point[], share: number): Point[] {
   return line;
 }
 
-function start(style: StyleSpecification) {
+const basemap = land();
+
+function start() {
   root.classList.add('has-stage');
   const first = document.querySelector<HTMLElement>('[data-view]')?.dataset.view ?? Object.keys(views)[0];
   let view = views[first];
@@ -82,7 +82,7 @@ function start(style: StyleSpecification) {
   };
   const map = new maplibregl.Map({
     container: box,
-    style,
+    style: { version: 8, sources: {}, layers: [] },
     bounds: [[view.box[0], view.box[1]], [view.box[2], view.box[3]]],
     interactive: false,
     attributionControl: false, // Credited in .credit.
@@ -156,6 +156,11 @@ function start(style: StyleSpecification) {
     map.addLayer({ id: 'edge', type: 'line', source: 'route', filter: ['all', ['get', 'now'], ['!', ['get', 'guess']]], layout, paint: { 'line-color': sheet, 'line-width': 7.5 } });
     map.addLayer({ id: 'now', type: 'line', source: 'route', filter: ['all', ['get', 'now'], ['!', ['get', 'guess']]], layout, paint: { 'line-color': route, 'line-width': 4 } });
     map.addLayer({ id: 'guess', type: 'line', source: 'route', filter: ['all', ['get', 'now'], ['get', 'guess']], paint: { 'line-color': route, 'line-width': 3.5, 'line-dasharray': [2.2, 1.6] } });
+    basemap.then(base => {
+      if (!base || map.getSource(base.source)) return;
+      map.addSource(base.source, base.spec);
+      for (const layer of base.layers) map.addLayer(layer, 'past');
+    });
     showView(first);
     stage.dataset.ready = '';
 
@@ -172,9 +177,9 @@ function start(style: StyleSpecification) {
   });
 }
 
-land()
-  .then(start)
-  .catch(error => {
-    console.warn('The moving map could not start; showing still pictures instead.', error);
-    root.classList.remove('has-stage');
-  });
+try {
+  start();
+} catch (error) {
+  console.warn('The moving map could not start; showing still pictures instead.', error);
+  root.classList.remove('has-stage');
+}

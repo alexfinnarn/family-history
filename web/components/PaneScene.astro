@@ -1,0 +1,35 @@
+---
+import type { Drawn } from '../lib/routes';
+import RouteStill from './RouteStill.astro';
+import Scene from './Scene.astro';
+
+interface Props {
+  title: string;
+  /** Names what comes after this passage, at the foot of the page on a phone. */
+  turn: string;
+  /** What the stage shows while this is read: the map, or something laid over it. */
+  view?: string;
+  media?: string;
+  drawn?: Drawn;
+  Pane: (props: any) => any;
+}
+const { title, turn, view, media, drawn, Pane } = Astro.props;
+---
+
+<Scene title={title} turn={turn} data-view={view} data-media={media}>
+  <div class="told"><slot /></div>
+  <div class="still">
+    {media && <Pane name={media} />}
+    {drawn && <RouteStill view={drawn} />}
+  </div>
+</Scene>
+
+<style>
+  /* The stage takes over from these when it can run. */
+  .still {
+    margin-top: 1.5rem;
+  }
+  :global(.has-stage) .still {
+    display: none;
+  }
+</style>

@@ -63,7 +63,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 ## To ask the family for
 
-Each of these has an empty place waiting in a chapter.
+The first three have an empty place waiting in a chapter.
 
 - A photograph of Jeannie in uniform, or any from the war years.
 - Chic’s Chuck Wagon: a picture, a menu or a sign.
