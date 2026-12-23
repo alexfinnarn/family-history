@@ -24,11 +24,11 @@ Darke County, Ohio.
 
 | Family | Where the trail starts | How far along |
 |---|---|---|
-| Finnarn | County Roscommon, Ireland, 1839 | Well covered to 1914, thinner after |
-| Knee | Pennsylvania, then Germantown, Ohio | One source |
-| Kelman | Aberdeen, Scotland, 1922 (obituary) | Jeannie in Greenville by the 1950 census |
-| Bankson | Darke County, 1852 (marriage of Barzilia’s parents) | Barzilia’s and Penina’s parents named. Blanche Robbins’s are still open. |
-| Lephart | Pennsylvania, 1843 (reported in the 1900 census) | Two households in Darke County by 1850. The biography recounts Augustus’s 1836 crossing. |
+| Finnarn | County Roscommon, Ireland, 1839 | Well covered to 1914, thinner after. The Reed, Riggin and McClellan lines reach 1850 or earlier. |
+| Knee | Pennsylvania, then Germantown, Ohio | In German Township by 1850, with court and vital records |
+| Kelman | Aberdeen, Scotland, 1922 (obituary) | Jeannie crossed on the Queen Mary in February 1946. Earlier records wait on Scotland’s People. |
+| Bankson | Darke County, 1833 (Abraham bound out at two) | Blanche Robbins’s line goes back past 1850. Abraham’s parents are still open. |
+| Lephart | Pennsylvania, 1843 (reported in the 1900 census) | Two households in Darke County by 1850. The biography recounts Augustus’s 1836 crossing. Alice Dunham’s parents named. |
 
 ## How sure are we?
 
