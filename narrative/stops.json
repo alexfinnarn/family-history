@@ -54,8 +54,8 @@
       "legs": [["cincinnati", "darke-county", "finnarn"]],
       "items": [
         { "id": "pitchfork", "icon": "pitchfork", "at": "darke-county", "offset": [76, -50], "title": "The day he arrived",
-          "text": ["The book gives an exact date for his arrival: March 12, 1856. The job paid ten dollars a month and board, two dollars less than Mississippi.", "It also says he married on March 12, seven years later to the day. That may be a happy coincidence, or somebody's memory folding two dates into one. The marriage record would settle it."],
-          "crop": { "page": 525, "from": 1466, "to": 1644 }, "sources": ["darke-1914-finnarn"] }
+          "text": ["The book gives an exact date for his arrival: March 12, 1856. The job paid ten dollars a month and board, two dollars less than Mississippi.", "It also says he married on March 12, seven years later to the day. Darke County's marriage book confirms the March 12, 1863 wedding date."],
+          "crop": { "page": 525, "from": 1466, "to": 1644 }, "sources": ["darke-1914-finnarn", "marriage-finnarn-mccabe-1863"] }
       ]
     },
     {

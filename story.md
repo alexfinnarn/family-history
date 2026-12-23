@@ -37,7 +37,7 @@ After leaving the fire department, Theodore bought a livery business on West Thi
 
 Ora married Georgia Reed, and their son, Theodore Lincoln Finnarn, was born in 1918. He served in the Army Air Corps in the Second World War (no source on file yet), and the war brought a new pathway into the family.
 
-Ora and Georgia’s marriage did not last. The 1930 census lists Georgia Finnarn as divorced and living in Troy, Ohio, with her widowed mother, Eva Reed, and several siblings. Neither their marriage nor their divorce record has been found yet. Ora told the draft board he was single on June 5, 1917, and Theodore Lincoln was born on August 7, 1918, so they probably married between those dates. [Sources](sources.md#familysearch-originals-read-december-22-2026)
+Ora and Georgia’s marriage did not last. The 1930 census lists Georgia Finnarn as divorced and living in Troy, Ohio, with her widowed mother, Eva Reed, and several siblings. Neither their marriage nor their divorce record has been found yet. Ora told the draft board he was single on June 5, 1917, and Theodore Lincoln was born on August 7, 1918, so they probably married between those dates. [Sources (first pass)](sources.md#familysearch-originals-read-december-22-2026) · [second pass](sources.md#second-pass-december-22-2026)
 
 Georgia was born in Kansas. Her father, Abraham Lincoln Reed, grew up in Wayne Township, Darke County, a son of Finley Reed and Alice Brandon, who married there on October 3, 1852. His death certificate calls his mother Hulda, but the marriage books and the 1880 census show that was a mistake. Hulda was probably Finley's sister. Georgia's mother was Eva Riggin. In 1880 Eva was 11 and living in Auburn, Kansas, with her parents, Albert and Clara Riggin, and her grandmother Clarissa Knowles. [Sources](sources.md#second-pass-december-22-2026)
 
@@ -85,7 +85,7 @@ Mary Evelyn Lephart was born on March 26, 1928, in Brown Township to Frederick N
 
 The 1900 and 1910 censuses list Roy as a son of Barzilia Bankson in Greenville Township. Their household included Barzilia’s wife Penina, called Mina in the 1910 rural directory. In 1900, Barzilia reported that he had been born in Ohio in March 1857 and was farming. [1900 census](records/1900-census-bankson.jpg) · [1910 census](records/1910-census-bankson.jpg)
 
-Barzilia’s death certificate names his parents as Abraham Bankson and Sarah A. Hendrickson, who married in Darke County on November 9, 1852. Penina’s names hers as Henry B. Harris and Caroline Mearick. Barzilia and Penina married on October 5, 1882. Records also call her Nina and Mina. [Sources](sources.md#familysearch-originals-read-december-22-2026)
+Barzilia’s death certificate names his parents as Abraham Bankson and Sarah A. Hendrickson, who married in Darke County on November 9, 1852. Penina’s names hers as Henry B. Harris and Caroline Mearick. Barzilia and Penina married on October 5, 1882. Records also call her Nina and Mina. [Sources (first pass)](sources.md#familysearch-originals-read-december-22-2026) · [second pass](sources.md#second-pass-december-22-2026)
 
 ### A poor boy and two suits of clothes
 

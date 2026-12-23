@@ -12,7 +12,7 @@
 
   // ---------- words ----------
   const MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
-  const day = d => { const [y, m, dd] = d.split("-"); return m ? `${MONTHS[m - 1]} ${+dd}, ${y}` : y; };
+  const day = d => { const [y, m, dd] = d.split("-"); return m ? `${MONTHS[m - 1]}${dd ? ` ${+dd},` : ""} ${y}` : y; };
   function when(e) {
     if (!e.from) return "Date unknown";
     const span = e.to ? `${day(e.from)} to ${day(e.to)}` : day(e.from);

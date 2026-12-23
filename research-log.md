@@ -462,7 +462,9 @@ probate case files.
     Bible and two suits of clothes. Abraham served the full term and never got the
     suits, so he sued Murphy’s estate. A jury awarded him $58.75.
   - The text says the term ended on the thirteenth of April 1852, but the length
-    given runs to April 30. Either way he was born in **April 1831**. The cemetery
+    given runs to April 30 (“thirteenth” may be a misreading of “thirtieth” in
+    cursive, which would match Dec 25, 1833 + 18 years, 4 months and 5 days to
+    the exact day). Either way he was born in **April 1831**. The cemetery
     index says May 30, 1831.
   - He married Sarah Ann Hendrickson in 1852, the year the term ended.
   - The transcript names no parents. The trustees acting for a two-year-old suggests
@@ -518,8 +520,8 @@ probate case files.
 
 ### Finnarn, Knee and Death
 
-- **Read:** [John McCabe and Elizabeth Knee, no. 91](https://www.familysearch.org/ark:/61903/3:1:9392-S537-PZ). Licence issued August 10, 1852. The
-  space for the wedding return is blank, so this proves the licence, not the wedding day.
+- **Read:** [John McCabe and Elizabeth Knee, no. 91](https://www.familysearch.org/ark:/61903/3:1:9392-S537-PZ). License issued August 10, 1852. The
+  space for the wedding return is blank, so this proves the license, not the wedding day.
   It names her first husband.
 - **Read:** [Thomas Finnarn and Mrs. Elizabeth McCabe, p. 267](https://www.familysearch.org/ark:/61903/3:1:9392-S53W-3F). Licensed and married
   March 12, 1863 by a justice of the peace.
