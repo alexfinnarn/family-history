@@ -4,6 +4,7 @@ import {
   BEARING, CROPS, METERS_PER_PIXEL, SURVEYS, VIEWS, YEARS,
   outline, place, type Moment, type View, type ViewName, type Year,
 } from './sheets';
+import { at } from '../../lib/site';
 import { narrow, onReading } from '../../scripts/reading';
 
 const root = document.documentElement;
@@ -80,7 +81,7 @@ function start(style: StyleSpecification) {
     return (['sheet', 'third', 'square'] as const).map(part => {
       const id = `${year}-${part}`;
       if (!map.getSource(id)) {
-        map.addSource(id, { type: 'image', url: `/sheets/${id}.webp`, coordinates: outline(year, CROPS[year][part]) });
+        map.addSource(id, { type: 'image', url: at(`/sheets/${id}.webp`), coordinates: outline(year, CROPS[year][part]) });
         map.addLayer(
           { id, type: 'raster', source: id, paint: { 'raster-opacity': 0, 'raster-opacity-transition': fade(), 'raster-fade-duration': 0 } },
           'stable-fill',

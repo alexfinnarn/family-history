@@ -17,3 +17,7 @@ test-results/
 
 # Python cache.
 __pycache__/
+
+# The trailer’s music isn’t ours, and its videos are too big. Both are kept in Google Drive.
+web/trailer/theme.mp3
+web/trailer/*.mp4

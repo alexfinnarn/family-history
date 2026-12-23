@@ -3,6 +3,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import Page from './Page.astro';
 import Ledger from '../components/Ledger.astro';
 import Viewer from '../components/Viewer.astro';
+import { at } from '../lib/site';
 
 interface Props {
   chapter: CollectionEntry<'chapters'>;
@@ -20,7 +21,7 @@ const nearby = [
 <Page title={`${title} | How we got to Greenville`} description={description}>
   <main class="spread">
     <div class="opening">
-      <p class="running-head"><span>{years}</span> <a href="/">How we got to Greenville</a></p>
+      <p class="running-head"><span>{years}</span> <a href={at('/')}>How we got to Greenville</a></p>
       <slot name="title">
         <header class="plain">
           <h1>{title}</h1>
@@ -36,11 +37,11 @@ const nearby = [
         {
           nearby.map(({ label, to }) => (
             <p>
-              {label}: <a href={`/chapters/${to.id}/`}>{to.data.title}</a>, {to.data.years}
+              {label}: <a href={at(`/chapters/${to.id}/`)}>{to.data.title}</a>, {to.data.years}
             </p>
           ))
         }
-        <p><a href="/">All the chapters</a></p>
+        <p><a href={at('/')}>All the chapters</a></p>
       </nav>
     </article>
   </main>

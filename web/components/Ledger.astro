@@ -14,15 +14,18 @@ const cite = async (refs: typeof sources): Promise<Cited[]> => (await getEntries
 
 const wall = (confidence: string): 'brick' | 'frame' | 'open' =>
   confidence === 'record' || confidence === 'published' ? 'brick' : confidence === 'family account' ? 'frame' : 'open';
-const WALL_LABEL: Record<'brick' | 'frame' | 'open', string> = {
-  brick: 'Documented record',
-  frame: 'Family account',
-  open: 'Memory or guess',
+const evidence: Record<string, string> = {
+  record: 'Documented record',
+  published: 'Published account',
+  'family account': 'Family account',
+  'family memory': 'Family memory',
+  inferred: 'Inferred from records',
 };
 const names = new Intl.ListFormat('en');
 const rows = await Promise.all(
   (await getEntries(events)).map(async ({ data }) => ({
     wall: wall(data.confidence),
+    label: evidence[data.confidence],
     what: data.event,
     who: names.format((await getEntries(data.people)).map(p => p.data.name)),
     when: when(data),
@@ -59,7 +62,7 @@ const others = await cite(sources.filter(({ id }) => !placed.has(id)));
         <li>
           <Wall of={row.wall} />
           <div>
-            <span class="sr-only">{WALL_LABEL[row.wall]}: </span><strong>{row.what}</strong>
+            <span class="evidence">{row.label}</span><span class="sr-only">: </span><strong>{row.what}</strong>
             <p>{[row.who, row.when, row.where].filter(Boolean).join('. ')}.</p>
             {row.note && <p class="note">{row.note}</p>}
             <Origins of={row.from} />
@@ -72,7 +75,7 @@ const others = await cite(sources.filter(({ id }) => !placed.has(id)));
         <li>
           <Wall of="open" />
           <div>
-            <span class="sr-only">{WALL_LABEL.open}: </span><strong>{claim}</strong>
+            <span class="evidence">Unconfirmed</span><span class="sr-only">: </span><strong>{claim}</strong>
             <p>{why}</p>
             <Origins of={from} />
           </div>
@@ -91,6 +94,11 @@ const others = await cite(sources.filter(({ id }) => !placed.has(id)));
 </section>
 
 <style>
+  .evidence {
+    display: block;
+    font-size: 0.85em;
+    font-style: italic;
+  }
   .ledger {
     padding-block: 3rem 5rem;
   }

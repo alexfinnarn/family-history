@@ -118,9 +118,9 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The Banksons and the Lepharts');
   const ledger = page.locator('.ledger');
   await expect(ledger.locator('.facts > li')).toHaveCount(35);
-  await expect(ledger.locator('.facts')).toContainText('Documented record:');
-  await expect(ledger.locator('.facts')).toContainText('Family account:');
-  await expect(ledger.locator('.facts')).toContainText('Memory or guess:');
+  await expect(ledger.locator('.facts')).toContainText('Documented record');
+  await expect(ledger.locator('.facts')).toContainText('Family account');
+  await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
   await expect(ledger).toContainText('No single record names both husbands');
   // Each fact and guess is linked to where it was found, not to a list at the end.
   await expect(ledger.locator('.facts > li:not(:has(.origins a))')).toHaveCount(0);

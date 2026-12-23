@@ -125,9 +125,14 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
     test('facts and guesses are all listed', async ({ page }) => {
       await page.goto(PAGE);
       const facts = page.locator('.ledger .facts');
-      await expect(facts).toContainText('Documented record:');
-      await expect(facts).toContainText('Memory or guess:');
+      await expect(facts).toContainText('Documented record');
+      await expect(facts).toContainText('Unconfirmed');
       expect(await page.locator('.scene a.source').count()).toBeGreaterThan(8);
+      if (id === 'aberdeen') {
+        for (const label of ['Documented record', 'Published account', 'Family account', 'Family memory', 'Inferred from records', 'Unconfirmed']) {
+          await expect(facts.getByText(label, { exact: true }).first()).toBeVisible();
+        }
+      }
       const details = await facts.locator('p').allTextContents();
       expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
       const notes = await facts.locator('.note').allTextContents();

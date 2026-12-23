@@ -1,5 +1,6 @@
 ---
 // A piece of a scan, cut by web/tools/cut_papers.mjs, that opens the whole page.
+import { at } from '../lib/site';
 import type { ImageMetadata } from 'astro';
 import { getEntry } from 'astro:content';
 import { openPage } from '../lib/scans';
@@ -37,7 +38,7 @@ const open = openPage(scan, title, entry.data.url);
     style={`--shape: ${w} / ${h}; --phone-shape: ${phone} / ${h}; --phone-wide: ${pct(w / phone)}`}
   >
     <span class="whole" style={`aspect-ratio: ${w} / ${h}`}>
-      <img src={`/papers/${name}.webp`} width={w} height={h} alt={`${title}: ${words}`} />
+      <img src={at(`/papers/${name}.webp`)} width={w} height={h} alt={`${title}: ${words}`} />
       {
         marks.map(([mx, my, mw, mh]) => (
           <i class="mark" style={`left:${pct((mx - x) / w)};top:${pct((my - y) / h)};width:${pct(mw / w)};height:${pct(mh / h)}`} />

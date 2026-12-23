@@ -20,7 +20,7 @@
     "summary": "Georgia Monna Reed — born 1897-10-12 (Auburn, Shawnee County, Kansas), died 1989-11-06 (Greenville, Darke County, OH).",
     "warning": "Duplicated in the starter GEDCOM as two separate records: 'georgia reed' (linked as mother of Theodore Lincoln) and 'Georgia Monna Reed' (with dates). Merge once verified.",
     "verify_with": "Darke County marriages from June 5 to December 26, 1917, which FamilySearch does not show online. The divorce case, about 1918 to April 1930, in Darke or Miami County.",
-    "evidence": "The 1930 census places Georgia Finnarn with mother Eva Reed. The 1900 census lists Monna B., born October 1897, with Abraham L. and Eva B. Reed in Auburn Township. These support merging the two tree records. The Ohio death index gives October 12, 1897 and November 6, 1989. Ora was single on June 5, 1917 and Theodore Lincoln was born August 7, 1918. No marriage appears in the transcripts of the Darke County film from December 26, 1917 to September 1918. No divorce was found by search. A 1960 estate account, seen as a transcript, still calls her Georgia Finnarn."
+    "evidence": "The 1930 census places Georgia Finnarn with mother Eva Reed. The 1900 census lists Monna B., born October 1897, with Abraham L. and Eva B. Reed in Auburn Township. These support merging the two tree records. The Ohio death index gives October 12, 1897 and November 6, 1989. Ora was single on June 5, 1917 and the indexes give Theodore Lincoln’s birth as August 7, 1918. No marriage appears in the transcripts of the Darke County film from December 26, 1917 to September 1918. No divorce was found by search. A 1960 estate account, seen as a transcript, still calls her Georgia Finnarn."
   },
   {
     "id": "lead-roy-bankson",
@@ -235,5 +235,32 @@
     "summary": "Elizabeth, wife of Levi M. Robbins, was probably born Whorton.",
     "evidence": "Index entries have a Levi Robbins marrying Elizabeth Whorton or Wharton in Montgomery County, Ohio in 1830 or 1831. The surname on their son’s 1922 certificate is hard to read.",
     "verify_with": "The original Montgomery County marriage entry."
+  },
+  {
+    "id": "lead-finnan-1910",
+    "family": "finnarn",
+    "kind": "record-lead",
+    "status": "open",
+    "origin": "census-1910-finnarn",
+    "summary": "Theo, Martha and William Ora may be the Finnan household in Greenville Ward 1.",
+    "verify_with": "Inspect the original 1910 sheet for names and relationships."
+  },
+  {
+    "id": "lead-brown-1940",
+    "family": "bankson",
+    "kind": "record-lead",
+    "status": "open",
+    "origin": "brown-1940",
+    "summary": "Boyce Bankon and Evelyn Lephart may be Chic and Mary Evelyn. The alphabetical transcription cannot establish households or roads.",
+    "verify_with": "Read the Brown Township schedules against both 1930 households."
+  },
+  {
+    "id": "lead-theodore-lincoln-vitals",
+    "family": "finnarn",
+    "kind": "record-lead",
+    "status": "open",
+    "origin": "oh-deaths-theodore-lincoln-2003",
+    "summary": "The Ohio death index reports birth on August 7, 1918 and death at Good Samaritan in Dayton. The family query gives 1918 and Jeannie’s obituary gives his death date.",
+    "verify_with": "Check the birth entry for parents and date and the death certificate for location."
   }
 ]
