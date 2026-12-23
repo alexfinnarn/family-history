@@ -2,6 +2,8 @@
 // The contents page. A new chapter lists itself here, in the order it is told.
 import { getCollection } from 'astro:content';
 import Page from '../layouts/Page.astro';
+import Trailer from '../components/Trailer.astro';
+import { at } from '../lib/site';
 
 const chapters = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
 const description =
@@ -13,6 +15,7 @@ const description =
     <header>
       <h1>How we got to Greenville</h1>
       <p class="lede">{description}</p>
+      <Trailer />
     </header>
     <nav aria-labelledby="contents">
       <h2 id="contents">Contents</h2>
@@ -23,7 +26,7 @@ const description =
               <p class="years">{data.years}</p>
               <div>
                 <h3>
-                  <a href={`/chapters/${id}/`}>{data.title}</a>
+                  <a href={at(`/chapters/${id}/`)}>{data.title}</a>
                 </h3>
                 <p>{data.description}</p>
               </div>
@@ -35,7 +38,7 @@ const description =
       <div class="entry">
         <p class="years">On a map</p>
         <div>
-          <h3><a href="/story-map/index.html">The story map</a></h3>
+          <h3><a href={at('/story-map/index.html')}>The story map</a></h3>
           <p>Both sides of the family, place by place, until everyone is in Darke County.</p>
         </div>
       </div>

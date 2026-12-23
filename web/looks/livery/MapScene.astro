@@ -1,5 +1,6 @@
 ---
 import Scene from '../../components/Scene.astro';
+import { at } from '../../lib/site';
 import Media, { type MediaName } from './Media.astro';
 import { SURVEYS, VIEWS, type Moment, type ViewName } from './sheets';
 
@@ -25,7 +26,7 @@ const part = view === 'third' ? 'third' : 'square';
   {
     still && (
       <figure class="still">
-        <img src={`/sheets/${year}-${part}.webp`} alt="" loading="lazy" />
+        <img src={at(`/sheets/${year}-${part}.webp`)} alt="" loading="lazy" />
         <figcaption>
           <a href={SURVEYS[year].item}>Sanborn map, {SURVEYS[year].month} {year}</a>
         </figcaption>

@@ -56,3 +56,14 @@ test('the front page fits small screens and passes the accessibility check', asy
     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
   }
 });
+
+test('the trailer loads Vimeo only when it is played', async ({ page }) => {
+  const asked = [];
+  page.on('request', r => r.url().includes('vimeo') && asked.push(r.url()));
+  await page.goto('/');
+  const link = page.getByRole('link', { name: 'Watch the trailer' });
+  await expect(link).toHaveAttribute('href', 'https://vimeo.com/1257689880');
+  expect(asked).toEqual([]);
+  await link.click();
+  await expect(page.locator('iframe.trailer')).toHaveAttribute('src', /player\.vimeo\.com\/video\/1257689880\?.*dnt=1/);
+});

@@ -1,0 +1,65 @@
+---
+// The trailer made by web/trailer/. Vimeo's player loads only when someone presses play,
+// so reading the page tells Vimeo nothing.
+import { Image } from 'astro:assets';
+import poster from '../trailer/poster.webp';
+
+const VIDEO = '1257689880';
+---
+
+<a class="trailer" href={`https://vimeo.com/${VIDEO}`} data-video={VIDEO}>
+  <Image src={poster} alt="" loading="eager" decoding="sync" />
+  <span>Watch the trailer</span>
+</a>
+
+<script>
+  document.querySelector<HTMLAnchorElement>('.trailer')?.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+    event.preventDefault();
+    const link = event.currentTarget as HTMLAnchorElement;
+    const player = document.createElement('iframe');
+    player.className = 'trailer';
+    player.title = 'The trailer for How we got to Greenville';
+    player.allow = 'autoplay; fullscreen; picture-in-picture';
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    player.src = `https://player.vimeo.com/video/${link.dataset.video}?autoplay=1&dnt=1`;
+    link.replaceWith(player);
+    player.focus();
+  });
+</script>
+
+<style is:global>
+  .trailer {
+    display: block;
+    width: 100%;
+    max-width: 48rem;
+    margin-top: clamp(2rem, 5vw, 3rem);
+    border: 0;
+  }
+  .trailer img,
+  iframe.trailer {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #000;
+  }
+  /* Under the picture, so it never covers the title's last line on a phone. */
+  .trailer span {
+    display: block;
+    padding: 0.55rem 1rem;
+    color: var(--ink);
+    background: var(--frame);
+    font-weight: 700;
+  }
+  .trailer span::before {
+    content: '';
+    display: inline-block;
+    margin-right: 0.6em;
+    border-block: 0.38em solid transparent;
+    border-left: 0.62em solid;
+  }
+  .trailer:hover span {
+    background: var(--water);
+  }
+</style>

@@ -1,6 +1,8 @@
 ---
 // An engraving from a book of the time, printed on our page. It opens the whole scanned
 // page. Set --plate-height on something around it when height is short.
+import { at } from '../lib/site';
+
 interface Props {
   /** A name from a plates.json, cut by web/tools/cut_papers.mjs. */
   name: string;
@@ -14,7 +16,7 @@ const [, , w, h] = box;
 ---
 
 <a class="plate" {...open} style={`--shape: ${w} / ${h}`}>
-  <img src={`/papers/${name}.webp`} width={w} height={h} alt={alt} />
+  <img src={at(`/papers/${name}.webp`)} width={w} height={h} alt={alt} />
 </a>
 
 <style>

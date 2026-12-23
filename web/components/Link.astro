@@ -1,0 +1,8 @@
+---
+// A link in a chapter's own text, to another page of the site or out of it.
+import { at } from '../lib/site';
+
+const { href, ...rest } = Astro.props;
+---
+
+<a href={href?.startsWith('/') ? at(href) : href} {...rest}><slot /></a>

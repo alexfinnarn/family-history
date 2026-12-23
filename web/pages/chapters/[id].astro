@@ -1,6 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Chapter from '../../layouts/Chapter.astro';
+import Link from '../../components/Link.astro';
 import LiveryTitle from '../../looks/livery/Title.astro';
 import LiveryStage from '../../looks/livery/Stage.astro';
 import BanksonLephartTitle from '../../looks/bankson-lephart/Title.astro';
@@ -36,5 +37,5 @@ const look = Object.entries(LOOKS).find(([id]) => id === chapter.id)?.[1];
 <Chapter chapter={chapter}>
   {look && <look.Title slot="title">{chapter.data.description}</look.Title>}
   {look && <look.Stage slot="stage" />}
-  <Content />
+  <Content components={{ a: Link }} />
 </Chapter>
