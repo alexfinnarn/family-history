@@ -10,8 +10,12 @@ const PASSAGES = [
   ['Sixty-six acres', 'farms'],
   ['Roy, farm hand', 'roy'],
   ['Household 31, household 63', 'visits'],
-  ['Two husbands, one Rachel?', 'rachels'],
+  ['“Fire control”', 'soldier'],
+  ['“Germans Give Directions”', 'letter'],
+  ['Gunskirchen', 'campaigns'],
+  ['Augsburg, 14 Sept 45', 'drawing'],
   ['Groceries and a waitress', 'greenville'],
+  ['Two husbands, one Rachel?', 'rachels'],
   ['What we don’t know', 'township'],
 ];
 
@@ -113,19 +117,24 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
   await page.goto(PAGE);
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The Banksons and the Lepharts');
   const ledger = page.locator('.ledger');
-  await expect(ledger.locator('.facts > li')).toHaveCount(27);
+  await expect(ledger.locator('.facts > li')).toHaveCount(35);
   await expect(ledger.locator('.facts')).toContainText('Documented record:');
   await expect(ledger.locator('.facts')).toContainText('Family account:');
   await expect(ledger.locator('.facts')).toContainText('Memory or guess:');
   await expect(ledger).toContainText('No single record names both husbands');
   // Each fact and guess is linked to where it was found, not to a list at the end.
   await expect(ledger.locator('.facts > li:not(:has(.origins a))')).toHaveCount(0);
+  // No leading period from events with empty people, and no leaked story-map pin notes.
+  const details = await ledger.locator('.facts p').allTextContents();
+  expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
+  const notes = await ledger.locator('.facts .note').allTextContents();
+  expect(notes.filter(t => /\bpin\b/i.test(t))).toEqual([]);
 });
 
 test('words in the story open the page they rest on', async ({ page }) => {
   await offline(page);
   await page.goto(PAGE);
-  await expect(page.locator('.scene a.source')).toHaveCount(24);
+  await expect(page.locator('.scene a.source')).toHaveCount(32);
   await expect(page.getByRole('link', { name: 'he marries Sarah Ann Hendrickson' })).toHaveAttribute('href', /familysearch\.org\/ark/);
   const link = page.getByRole('link', { name: 'marry in 1863' });
   await link.click();

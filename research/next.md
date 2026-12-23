@@ -29,7 +29,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 - When and where did Ora Finnarn and Georgia Reed marry, and when did they divorce? The best window left for the marriage is June 5 to December 26, 1917. `lead-georgia-monna-reed`
 - When did Augustus Lephart first appear in Darke County records, and can his 1836 crossing on the *Henrietta* be verified? `lead-henrietta`
 - Where was Thomas Finnarn before his 1863 marriage? He was not found in the 1850 or 1860 census.
-- When did Theodore give up the livery? By March 1920 the Sanborn map shows a 25-car garage at 19–21 Public Square. City directories and newspaper ads from 1914 to 1920 could show whether he ran it.
+- When did Theodore give up the livery, and did he run the garage that replaced it by March 1920? A 2021 column calls it Finnarn Garage by 1949. City directories and newspaper ads from 1914 on could show when that started, and whether Theodore Lincoln’s taxis ran from it.
 - Was John McCabe, Elizabeth Knee’s first husband, a brother of Samuel B. McCabe?
 - Where in Pennsylvania did the Knee and Harp families come from?
 - Was Mary (McClellan) Death related to Ora O. McClellan? He was born in German Township and served in the Greenville fire department alongside Theodore.
@@ -43,9 +43,11 @@ Image credits can’t be bought until then. The free index searches can go ahead
 - Thomas’s 1920 death certificate, and obituaries for Thomas and Theodore. Two indexes give Thomas different death dates.
 - Ora’s 1982 Ohio death certificate. `lead-ora-dates`
 - Thomas’s baptism in the [Elphin Catholic registers](https://registers.nli.ie/parishes/0556), 1825–1843. The dates come from search results. The registers have not been opened yet.
+- Theodore Lincoln’s notice in the *Daily Advocate*, [February 12, 2003](https://www.newspapers.com/newspage/651762834/). A search result says it gives his address as 211 S. Broadway, the address on Ora’s 1917 draft card. The site blocked us from opening the page.
+- Theodore Lincoln’s enlistment record in the National Archives database. We’ve only seen it summed up.
 - Greenville city directories from 1893 to 1920, and fire department records for Theodore.
 - The *Queen Mary*’s exact arrival date in February 1946.
-- Anything that places the Neave Township farm and dates it.
+- Ora Finnarn’s deeds in Neave Township, about 1929 to 1941, to place and date the farms the family says he bought.
 
 **Bankson**
 
@@ -67,13 +69,18 @@ The first three have an empty place waiting in a chapter.
 
 - A photograph of Jeannie in uniform, or any from the war years.
 - Chic’s Chuck Wagon: a picture, a menu or a sign.
+- From Holly: did Chic write “Very Dull Day,” which newspaper printed his letter, and did he ever speak of Gunskirchen?
+- Chic and Mary Evelyn’s marriage record, most likely April to August 1946.
 - Anything from the Farmers Union: a photograph, a program or a badge.
-- Theodore Lincoln’s service papers or discharge. We only have the family’s word for the Air Corps.
+- From Ted: did Theodore Lincoln run the taxis by radio, and from the garage on the square? Which farms did Orie buy, and when?
+- When the recording of Mary Evelyn was made, and who is asking the questions.
+- Any of the old livery or garage before it came down.
 
 ## Copies to save
 
 - The obituaries and the 2000 query. We only have links, or in some cases just a citation.
 - The 60 pages below.
+- Theodore Lincoln’s [photograph](https://americanarchive.iwm.org.uk/archive/person/theodore-l-finnarn) at the American Air Museum, which has a place waiting in the Aberdeen chapter. Check the museum’s terms first.
 
 ### Scans to save
 

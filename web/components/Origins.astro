@@ -1,21 +1,29 @@
 ---
-// Where a fact was found: each source by name, linked to the archive that holds it.
+// Where a fact was found: each source by name, linked to the archive that holds it,
+// or to our own copy when the family is the only place it came from.
 import type { CollectionEntry } from 'astro:content';
+import { openPage, scan } from '../lib/scans';
 
 interface Props {
   of: CollectionEntry<'sources'>['data'][];
   label?: boolean;
 }
-const { of: sources, label = true } = Astro.props;
+const { of, label = true } = Astro.props;
+const sources = await Promise.all(
+  of.map(async ({ title, url, files }) => {
+    const image = url ? undefined : await scan(files[0]?.path);
+    return { title, link: image ? openPage(image, title) : url && { href: url } };
+  }),
+);
 ---
 
 {
   sources.length > 0 && (
     <ul class="origins" aria-label="Sources">
-      {sources.map(({ title, url }) => (
+      {sources.map(({ title, link }) => (
         <li>
           {label && 'From '}
-          {url ? <a href={url}>{title}</a> : title}
+          {link ? <a {...link}>{title}</a> : title}
         </li>
       ))}
     </ul>

@@ -40,8 +40,8 @@ const chapters = defineCollection({
   schema: z.object({
     title: z.string(),
     years: z.string(),
-    /** The year the chapter opens in, which puts the chapters in order. */
-    starts: z.number(),
+    /** Its place in the story: the Finnarn side, then the Bankson side, then both together. */
+    order: z.number(),
     description: z.string(),
     events: z.array(reference('events')),
     /** What we worked out ourselves, and why. */

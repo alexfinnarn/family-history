@@ -36,7 +36,8 @@ for (const [id, first] of Object.entries(FIRST)) {
         await expect.poll(() => shown(page), `words ${i}`).toBe(wanted[i]);
         expect(await touching(page), `words ${i}`).toBe(0);
         await scenes.nth(i).evaluate(s => scrollTo(0, s.getBoundingClientRect().bottom + scrollY - innerHeight));
-        expect(await touching(page), `picture ${i}`).toBe(1);
+        // The stage stops being inert just after the scroll, so this can take a moment.
+        await expect.poll(() => touching(page), `picture ${i}`).toBe(1);
         expect(await shown(page)).toBe(wanted[i]);
       }
     });

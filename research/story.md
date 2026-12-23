@@ -32,19 +32,23 @@ While teaching, he married Mary E. Death of German Township, daughter of William
 
 After leaving the fire department, Theodore bought a livery business on West Third Street and in 1908 moved it to No. 20 Public Square, where the 1914 history describes it as fully equipped with the most modern vehicles. He remarried in 1907, to Martha L. Harthan of Greenville. The sketch closes with his fraternal memberships — Odd Fellows, Knights of Pythias, Improved Order of Red Men — and the family home at 226 West Fourth Street. Theodore died in Greenville on December 12, 1949.
 
+By 1920 a garage stood where the livery had been. A [2021 newspaper column](https://www.dailyadvocate.com/2021/10/27/season-of-spooks-settles-in-darke-county/), retelling a local ghost story, says Theodore opposed automobiles, and that by his death the livery had become Finnarn Garage. The old building was pulled down, and in 2006 a [law office at 421 Public Square](https://moteassociates.com/web/images/building_design.htm) was finished for his great-grandson, Theodore Ora Finnarn.
+
 ### 3. Theodore Lincoln Finnarn and Jeannie Kelman
 
-Ora married Georgia Reed, and their son, Theodore Lincoln Finnarn, was born in 1918. He served in the Army Air Corps in the Second World War (no source on file yet), and the war brought a new pathway into the family.
+Ora married Georgia Reed, and their son, Theodore Lincoln Finnarn, was born in 1918. The war brought a new pathway into the family.
+
+Theodore enlisted on October 27, 1941, after working as a welder. By July 1943 he was a staff sergeant and gunner in the 329th Squadron of the 93rd Bomb Group, on Lt. Howard Freese’s B-24 crew. A roster of the crew gives his home as Greenville, Ohio. The group’s reports put him over San Pancrazio, Messina, Comiso, Villa San Giovanni and Rome between July 2 and July 19. On August 1 the crew took off for the oil refineries at Ploesti, Romania. The report on their plane says “Immediately after take off - gas leak. Bombs jettisoned,” and they turned back. Eleven of the group’s 37 planes are listed as missing that day. [Saved page](records/1943-sortie-report-ploesti.jpg). [Reports](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=626) · [Roster](https://www.scribd.com/document/199777609/Roster-of-Halverson-Project-No-63-crews)
 
 Ora and Georgia’s marriage did not last. The 1930 census lists Georgia Finnarn as divorced and living in Troy, Ohio, with her widowed mother, Eva Reed, and several siblings. Neither their marriage nor their divorce record has been found yet. Ora told the draft board he was single on June 5, 1917, and Theodore Lincoln was born on August 7, 1918, so they probably married between those dates. Sources: [census and marriages](sources.md#reed-brandon-and-riggin) · [draft card](sources.md#finnarn)
 
 Georgia was born in Kansas. Her father, Abraham Lincoln Reed, grew up in Wayne Township, Darke County, a son of Finley Reed and Alice Brandon, who married there on October 3, 1852. His death certificate calls his mother Hulda, but the marriage books and the 1880 census show that was a mistake. Hulda was probably Finley's sister. Georgia's mother was Eva Riggin. In 1880 Eva was 11 and living in Auburn, Kansas, with her parents, Albert and Clara Riggin, and her grandmother Clarissa Knowles. [Sources](sources.md#reed-brandon-and-riggin)
 
-[Jeannie Kelman](https://darkejournalobituaries.blogspot.com/2010/02/) was born in Aberdeen, Scotland, on September 29, 1922, the daughter of James and Isabelle (MacDonald) Kelman. She served in Britain's wartime nursing corps. She and Theodore were married in Aberdeen on May 12, 1945, four days after V-E Day. She crossed in February 1946 on the *Queen Mary*. The passenger list gives her last address as 17 Palmerston Road, Aberdeen, and says she was joining Theodore in Greenville. [Passenger list](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94V-Q3TG)
+[Jeannie Kelman](https://darkejournalobituaries.blogspot.com/2010/02/) was born in Aberdeen, Scotland, on September 29, 1922, the daughter of James and Isabelle (MacDonald) Kelman. She served in Britain's wartime nursing corps. The family says she and Theodore met at a dance. They were married in Aberdeen on May 12, 1945, four days after V-E Day. She crossed in February 1946 on the *Queen Mary*. The passenger list gives her last address as 17 Palmerston Road, Aberdeen, and says she was joining Theodore in Greenville. [Passenger list](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94V-Q3TG)
 
 In Ohio she worked as a registered nurse at Good Samaritan Hospital in Dayton, and she and Theodore were active for years in the Farmers Union, traveling to conventions and to Washington on behalf of family farmers. Theodore died on February 8, 2003, and Jeannie on January 30, 2010, in Greenville.
 
-In April 1950, Jeannie and Theodore lived in Greenville with Theodore’s father, Ora. Theodore was running a taxi service. [1950 census excerpt](records/1950-census-finnarn.jpg)
+In April 1950, Jeannie and Theodore lived in Greenville with Theodore’s father, Ora. Theodore was running a taxi service. The family says he ran it by radio, with a system he knew from the war, and that Ora, called Orie, had bought farms in Neave Township during the Depression. Both are **family memory** and still to be checked. [1950 census excerpt](records/1950-census-finnarn.jpg)
 
 ### 4. The naming loop
 
@@ -70,7 +74,7 @@ Kelman line: Aberdeen, Scotland → *Queen Mary* → Greenville (February 1946).
 
 ### Two names in Brown Township
 
-The first clue to Blanche Bankson’s maiden name came from her son’s obituary. It named a sister, Juanita Roberson. [Juanita’s own obituary](https://www.reichardfh.com/obituaries/mary-roberson) takes us back to Darke County in 1919, when she was born to Roy and Blanche **Robbins** Bankson. Her brother Boyce arrived in 1924. His family called him Chic.
+The first clue to Blanche Bankson’s maiden name came from her son’s obituary. It named a sister, Juanita Roberson. [Juanita’s own obituary](https://www.reichardfh.com/obituaries/mary-roberson) takes us back to Darke County in 1919, when she was born to Roy and Blanche **Robbins** Bankson. Her brother Boyce was born in Woodington in 1924. His family called him Chic.
 
 Roy and Blanche married on January 6, 1919. Their application names her parents as F. L. Robbins and Gertrude Fifer of Woodington. Both sides of Blanche’s family go back past 1850:
 
@@ -104,11 +108,11 @@ Frederick grew up in Henry and Sarah J. Lephart’s household in Brown Township.
 
 By 1850, Henry was seven and living in Washington Township with Augustus. In another household in the same township, the census counted seven-year-old Sarah J. Moyer with Michael and Margaret Moyer, whom the county history names as her parents. [Lephart household](records/1850-census-lephart.jpg) · [Moyer household](records/1850-census-moyer.jpg)
 
-In the [1940 township index](https://ldsgenealogy.com/OH/1940-Census-Brown-Township-in-Darke-County-OH.htm), look under Evelyn Lephart and Boyce Bankon. A missing letter hides nearly a whole family. Roy, Blanche, Helen and Wayne all appear under Bankon. The index can put the two families in the same township, but it can’t tell us when Chic and Mary Evelyn met.
+In the [1940 township index](https://ldsgenealogy.com/OH/1940-Census-Brown-Township-in-Darke-County-OH.htm), look under Evelyn Lephart and Boyce Bankon. A missing letter hides nearly a whole family. Roy, Blanche, Helen and Wayne all appear under Bankon. The index can put the two families in the same township, but Mary Evelyn could. In a [family recording](records/12b-meet-chic_Selection.mp3) she says Chic came to Rosalie Childers’s birthday party with his sister Helen and went out with Mary Evelyn’s sister Elaine for a couple of years, until he went into the service. Elaine lost interest, and when he started coming to see Mary Evelyn, told her, “You go with him and let him down easy.” “So I let him down easy,” she says. “I married him.”
 
 ### Third row, third from the right
 
-While Jeannie and Theodore were getting married in Scotland in 1945, another story was unfolding in Europe. After combat, Chic sang with the 5th Infantry Chorus. The regiment’s [photographs and recordings](https://classic.bobcat.ws/5th-infantry-chorus.html) give us two chances to spot him. In the chorus photo he’s third from the right in the third row. At the 2002 reunion he’s third from the left. The regiment lists the music the chorus recorded. We don’t know which tracks include his voice.
+While Jeannie and Theodore were getting married in Scotland in 1945, another story was unfolding in Europe. Chic was a corporal in the Cannon Company of the 5th Infantry Regiment, 71st Division. [His discharge paper](records/1946-discharge-boyce-bankson.jpg) calls him a fire control instrument operator, and the family says he spotted targets for the guns. That spring [a newspaper printed his letter home](records/1945-clipping-boyce-bankson.jpg) about asking German soldiers for directions. In early May his division reached the concentration camp at Gunskirchen, Austria. We don’t know whether he was there. He used to joke: “Once I called in fire that landed behind me instead of the target, I knew I had to get out of there.” After combat, he sang with the 5th Infantry Chorus. The regiment’s [photographs and recordings](https://classic.bobcat.ws/5th-infantry-chorus.html) give us two chances to spot him. In the chorus photo he’s third from the right in the third row. At the 2002 reunion he’s third from the left. The regiment lists the music the chorus recorded. We don’t know which tracks include his voice.
 
 In 1950, Chic was selling groceries and Mary Evelyn was waiting tables in Greenville. [1950 census excerpt](records/1950-census-boyce-bankson.jpg)
 

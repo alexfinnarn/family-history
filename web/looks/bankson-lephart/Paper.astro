@@ -33,4 +33,9 @@ const fit = `--tall: ${height(false) + drawn}; --tall-phone: ${height(true) + dr
     display: grid;
     gap: 0.8rem;
   }
+  /* A portrait stands in the middle of the page. */
+  .paper:is([data-name='soldier'], [data-name='drawing']) :global(figure) {
+    margin-inline: auto;
+    text-align: center;
+  }
 </style>

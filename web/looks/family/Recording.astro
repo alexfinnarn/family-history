@@ -1,0 +1,34 @@
+---
+// Mary Evelyn's own telling. It opens at the start of the story and stops at the end of it;
+// the player still reaches the rest of the recording.
+import story from '../../../research/records/12b-meet-chic_Selection.mp3?url';
+---
+
+<figure>
+  <blockquote>“So I let him down easy. I married him.”</blockquote>
+  <audio controls preload="metadata" src={`${story}#t=2,82.5`} aria-label="Mary Evelyn Bankson tells how she and Chic met"></audio>
+  <figcaption>Mary Evelyn Bankson tells it herself. About a minute and a half.</figcaption>
+</figure>
+
+<style>
+  figure {
+    text-align: center;
+  }
+  blockquote {
+    margin: 0;
+    padding: 1.25rem 0;
+    border-block: 1.5px solid var(--ink);
+    font-size: clamp(1.3rem, 7cqi, 2rem);
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  audio {
+    display: block;
+    width: 100%;
+    margin: 1.25rem 0 0.6rem;
+  }
+  figcaption {
+    font-style: italic;
+    line-height: 1.3;
+  }
+</style>

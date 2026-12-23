@@ -166,7 +166,11 @@ function start() {
 
     onReading([...document.querySelectorAll<HTMLElement>('[data-view], [data-media]')], passage => {
       const { media, view: next } = passage.dataset;
-      for (const pane of panes) pane.toggleAttribute('data-shown', pane.dataset.pane === media);
+      for (const pane of panes) {
+        const shown = pane.dataset.pane === media;
+        pane.toggleAttribute('data-shown', shown);
+        if (!shown) pane.querySelectorAll('audio').forEach(a => a.pause());
+      }
       for (const part of under) part.inert = !!media;
       if (next && next !== stage.dataset.view) showView(next, passage.querySelector('.turn') ?? passage);
     });

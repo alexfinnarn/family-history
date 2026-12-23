@@ -12,5 +12,12 @@
   "bankson-1950": {"file": "1950-census-boyce-bankson.jpg", "box": [310, 178, 650, 60], "marks": []},
   "jobs-1950": {"file": "1950-census-boyce-bankson.jpg", "box": [1370, 178, 480, 60], "marks": []},
   "lephart-1950": {"file": "1950-census-lephart.jpg", "box": [330, 200, 720, 66], "marks": []},
-  "roy-1950": {"file": "1950-census-roy-bankson.jpg", "box": [315, 192, 700, 62], "marks": []}
+  "roy-1950": {"file": "1950-census-roy-bankson.jpg", "box": [315, 192, 700, 62], "marks": []},
+  "chic-photo": {"file": "boyce-bankson-in-uniform.jpg", "box": [0, 0, 940, 1573], "marks": []},
+  "chic-job": {"file": "1946-discharge-boyce-bankson.jpg", "box": [345, 992, 985, 100], "marks": []},
+  "clipping-head": {"file": "1945-clipping-boyce-bankson.jpg", "box": [72, 228, 575, 80], "marks": []},
+  "clipping-letter": {"file": "1945-clipping-boyce-bankson.jpg", "box": [72, 1648, 575, 212], "marks": []},
+  "chic-campaigns": {"file": "1946-discharge-boyce-bankson.jpg", "box": [345, 1095, 800, 140], "marks": []},
+  "chic-overseas": {"file": "1946-discharge-boyce-bankson.jpg", "box": [1393, 1478, 1040, 145], "marks": []},
+  "chic-drawing": {"file": "1945-drawing-boyce-bankson.jpg", "box": [0, 0, 3064, 4080], "marks": []}
 }

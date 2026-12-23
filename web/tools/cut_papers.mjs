@@ -19,6 +19,7 @@ for (const [name, { file, box }] of Object.entries(crops)) {
   const [left, top, width, height] = box;
   const { size } = await sharp(`research/records/${file}`)
     .extract({ left, top, width, height })
+    .resize({ width: 1400, withoutEnlargement: true })
     .webp({ quality: 82 })
     .toFile(`${OUT}/${name}.webp`);
   console.log(`${name}: ${width} × ${height}, ${Math.round(size / 1024)} KB`);

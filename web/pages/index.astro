@@ -1,9 +1,9 @@
 ---
-// The contents page. A new chapter lists itself here, in order of the year it starts.
+// The contents page. A new chapter lists itself here, in the order it is told.
 import { getCollection } from 'astro:content';
 import Page from '../layouts/Page.astro';
 
-const chapters = (await getCollection('chapters')).sort((a, b) => a.data.starts - b.data.starts);
+const chapters = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
 const description =
   'The Finnarn, Knee, Kelman, Bankson and Lephart families, and the records that show how they came to Darke County, Ohio.';
 ---

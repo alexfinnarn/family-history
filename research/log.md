@@ -246,6 +246,44 @@ That makes them half second cousins once removed. The 1840 marriage, the 1860 ho
 - **One 1850 page, both families?** The last line of the [Moyer sheet](records/1850-census-moyer.jpg) is Barzillai Hendrickson, dwelling 98, probably Sarah Ann (Hendrickson) Bankson’s father.
 - **1930 households.** The census taker numbered the [Lepharts](records/1930-census-lephart.jpg) 31, Henry and Alice Clawson 32, and the [Banksons](records/1930-census-bankson.jpg) 63, in the same district. That is the order of visits, not a distance.
 
+## The grandfathers’ war, and the livery lot, December 23, 2026
+
+Alex wrote down what the family says about Theodore Lincoln, Chic, and the livery lot, and each part was checked against what is online. How Theodore’s service ended is something his son knows and isn’t part of this story, which is about how everyone got to Greenville. Don’t research it.
+
+### Theodore Lincoln in the 93rd Bomb Group
+
+- **Read:** six [sortie reports](sources.md#finnarn), 329th Squadron, Lt. Freese, each listing S/Sgt. Finnarn. [July 2](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=30), San Pancrazio, gunner. [July 5](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=90), Messina, left waist. [July 9](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=194), Comiso, right waist. [July 12](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=288), Villa San Giovanni, left waist. [July 19](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=538), Rome, left waist. [August 1](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=626), Ploesti, left waist, gas leak after takeoff, bombs jettisoned.
+- **Who he is.** The reports give a surname only. The [Ploesti roster](https://www.scribd.com/document/199777609/Roster-of-Halverson-Project-No-63-crews) has Theodore L. Finnarn, S/Sgt, Greenville, Ohio, on Freese’s crew. [Hardwick Skies](https://hardwickskies.com/vault/airmen/theodore-finnarn) sums up an enlistment record that fits: born 1918, Darke County. Its own list of his missions leaves out July 5 and August 1.
+- **Photograph:** the American Air Museum has [one under his name](https://americanarchive.iwm.org.uk/archive/person/theodore-l-finnarn), cut from the group’s unit history. Alex says it looks like him. The full page it came from was not found, because the museum’s old link now goes to another picture.
+
+### Chic
+
+- His [obituary](https://www.tributefuneralhomes.com/obituaries/boyce-h-chic-bankson) confirms active combat and the chorus. It doesn’t name his company. His discharge paper does, below.
+- The [chorus history](https://classic.bobcat.ws/5th-infantry-chorus.html) says it began at Fort Benning on September 1, 1944, before the regiment went overseas. We don’t know when Chic joined.
+
+### Chic’s war papers
+
+Holly sent these to the family for Veterans Day 2026, and Alex photographed the drawing on December 23. The originals are in `private-records/from-holly-veterans-day-2026/`, which isn’t in git, because the photograph of the drawing records where it was taken. The copies in `records/` don’t.
+
+- **[Discharge paper](records/1946-discharge-boyce-bankson.jpg), April 14, 1946.** Corporal, Cannon Company, 5th Infantry Regiment, 71st Division, fire control instrument operator. That fits the family’s story that he spotted for the guns, but doesn’t say it. Born in Woodington, not Greenville as the family remembered. Overseas February 6, 1945 to March 29, 1946. No wounds.
+- **[Clipping](records/1945-clipping-boyce-bankson.jpg).** Part of a letter to his mother, and the poem “Very Dull Day.” No newspaper name, date or author for the poem. One search for the poem’s title found no other copy.
+- **[Photograph](records/boyce-bankson-in-uniform.jpg)** in uniform, undated, and an **[ink portrait](records/1945-drawing-boyce-bankson.jpg)** marked Augsburg, September 14, 1945, with initials that look like W.K.P.
+- **A page on the liberation of Gunskirchen**, kept only with the originals because it is the Holocaust Museum’s text. The [museum’s page](https://encyclopedia.ushmm.org/content/en/article/the-71st-infantry-division) credits the 71st Division. Nothing here puts Chic or his company at the camp.
+- **Wedding year.** He was single on April 14, 1946, and his obituary counts 68 years of marriage by August 28, 2014. So they most likely married between those dates in 1946.
+
+### How the couples met, the taxis, and the farms
+
+- **Recording:** [Mary Evelyn telling how she met Chic](records/12b-meet-chic_Selection.mp3), 2 minutes 26 seconds. Transcribed with speech recognition on Alex’s Mac and not yet checked by ear. It opens in the family chapter and runs to 1:22. The rest is about their marriage and her daughters. She says she and her sister Elaine met Chic at Rosalie Childers’s birthday party, where he came with his sister Helen. Chic’s obituary has a sister Helen. No obituary for Elaine or Rosalie turned up in one search each, so the spellings are as heard. Elaine isn’t on the 1950 Lephart lines, and Mary Evelyn was the youngest in 1930, so Elaine was probably born after that. Alex says everyone in the story has died.
+- **From Alex, December 23:** Jeannie and Theodore met at a dance. His father says Theodore ran the taxis with a radio system from the war, and that Ora, called Orie, bought farms in Neave Township during the Depression. Alex grew up on one of them. He wants to check the last two with his father. An [earlier family email](#material-kept-outside-the-archive) spells the nickname “Orrie”.
+
+### The livery lot
+
+- **The date to use is 1904**, when the 1914 history has Theodore buying his first livery. A marker on the office is said to have an earlier date, and nobody knows where it came from. The chapter doesn’t use it.
+
+- **Read:** the [2021 *Daily Advocate* column](https://web.archive.org/web/2022/https://www.dailyadvocate.com/2021/10/27/season-of-spooks-settles-in-darke-county/), in an archived copy. It puts the law office where the livery stood, and says the livery had become Finnarn Garage by 1949. It adapts a book of ghost stories, so it needs a second source.
+- **Read:** the [architect’s list](https://moteassociates.com/web/images/building_design.htm). The office at 421 Public Square was finished in 2006.
+- **On the map:** a building at that corner today falls inside the outline of the 1910 livery. Street maps put 421 about 20 meters from the middle of it, which is about as close as address points get.
+
 ## Handle with care
 
 - **Ora's place in the line.** The 1910 census index places William Ora in Theodore Finnarn’s household in Greenville Ward 1, consistent with the 1914 book’s “W. Ora” reference. The original 1950 schedule names Theodore Lincoln as Ora’s son and Jeannie as his daughter-in-law.
@@ -265,7 +303,7 @@ That makes them half second cousins once removed. The 1840 marriage, the 1860 ho
 - **1855–56 is crowded.** Mississippi at sixteen plus a year in Cincinnati barely fits before March 1856.
 - **Mary Evelyn's birthplace.** Family says Woodington; her obituary says Brown Township. Woodington is on the [township border](https://en.wikipedia.org/wiki/Greenville_Township,_Darke_County,_Ohio).
 - **German Township's name.** The 1914 book puts Palestine in German Township. Modern maps put it in Liberty Township, so the township seems to have been renamed. Search under both.
-- **No source yet** for Theodore Lincoln's Army Air Corps service or his Neave Township farm. Jeannie's obituary describes their Farmers Union work, which supports farming but not the place.
+- **No source yet** for Theodore Lincoln's Neave Township farm. Jeannie's obituary describes their Farmers Union work, which supports farming but not the place.
 
 ## Material kept outside the archive
 

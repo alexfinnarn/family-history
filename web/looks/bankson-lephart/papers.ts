@@ -8,11 +8,17 @@ import directory333 from '../../../research/records/1910-darke-rural-directory-p
 import directory25 from '../../../research/records/1916-darke-farm-directory-p25.jpg';
 import census1930Lephart from '../../../research/records/1930-census-lephart.jpg';
 import census1930Bankson from '../../../research/records/1930-census-bankson.jpg';
+import clipping1945 from '../../../research/records/1945-clipping-boyce-bankson.jpg';
+import drawing1945 from '../../../research/records/1945-drawing-boyce-bankson.jpg';
+import discharge1946 from '../../../research/records/1946-discharge-boyce-bankson.jpg';
+import uniform from '../../../research/records/boyce-bankson-in-uniform.jpg';
 import census1950Boyce from '../../../research/records/1950-census-boyce-bankson.jpg';
 import census1950Lephart from '../../../research/records/1950-census-lephart.jpg';
 import census1950Roy from '../../../research/records/1950-census-roy-bankson.jpg';
 
 export type CropName = keyof typeof boxes;
+const letter = { scan: clipping1945, source: 'clipping-boyce-bankson-1945', title: 'Chic’s letter home, 1945' };
+const discharge = { scan: discharge1946, source: 'discharge-boyce-bankson-1946', title: 'Chic’s discharge paper, 1946' };
 export const CROPS: Record<CropName, Crop> = {
   'lephart-1850': {
     scan: census1850Lephart,
@@ -87,6 +93,39 @@ export const CROPS: Record<CropName, Crop> = {
     words: 'Household 63: Roy Bankson, 32, Blanche E., 31, and five children, among them Boyce, 5',
     label: 'April 17, 1930',
   },
+  'chic-photo': {
+    scan: uniform,
+    source: 'photo-boyce-bankson',
+    title: 'Chic Bankson in uniform',
+    words: 'a young man with short fair hair, in an Army jacket with ribbons and a round shoulder patch',
+    label: 'Chic in uniform',
+    share: 0.6,
+  },
+  'chic-job': {
+    ...discharge,
+    words: 'Military occupational specialty and number: fire control instrument operator, 645',
+    label: 'His job, from his discharge paper',
+  },
+  'clipping-head': { ...letter, words: 'Bankson Gets Lost, Germans Give Directions' },
+  'clipping-letter': {
+    ...letter,
+    words:
+      '…blown up. Finally we ran into some German soldiers and we asked them if there was a bridge across the stream which they hadn’t blown up. They gave us directions, and sure enough, the directions were right.',
+    label: 'From Chic’s letter, about spring 1945',
+  },
+  'chic-campaigns': { ...discharge, words: 'Battles and campaigns: Rhineland; Central Europe', share: 0.8 },
+  'chic-overseas': {
+    ...discharge,
+    words: 'Left January 26, 1945 for the European theater; arrived February 6, 1945',
+    label: 'Chic’s campaigns and his crossing, from his discharge paper',
+  },
+  'chic-drawing': {
+    scan: drawing1945,
+    source: 'drawing-boyce-bankson-1945',
+    title: 'Drawing of Chic, Augsburg, September 14, 1945',
+    words: 'an ink portrait of a young soldier in a jacket and tie, marked Augsburg, Germany, 14 Sept 45',
+    label: 'Chic, drawn in Augsburg on September 14, 1945',
+  },
   'bankson-1950': {
     scan: census1950Boyce,
     source: 'census-1950-boyce-bankson',
@@ -127,8 +166,12 @@ export const PAPERS = {
   farms: ['directory-lephart'], // Above a drawing of the land.
   roy: ['directory-bankson', 'directory-roy'],
   visits: ['lephart-1930', 'bankson-1930'],
-  rachels: 'tree',
+  soldier: ['chic-photo', 'chic-job'],
+  letter: ['clipping-head', 'clipping-letter'],
+  campaigns: ['chic-campaigns', 'chic-overseas'],
+  drawing: ['chic-drawing'],
   greenville: ['bankson-1950', 'jobs-1950', 'lephart-1950', 'roy-1950'],
+  rachels: 'tree',
 } as const satisfies Record<string, 'drawing' | 'court' | 'tree' | readonly CropName[]>;
 export type PaperName = keyof typeof PAPERS;
 
