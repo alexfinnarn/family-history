@@ -35,7 +35,7 @@
   // Page scans are 1490 x 2464 units; crops keep the text column and cut to the lines quoted.
   function cropFigure({ page, from, to }) {
     const left = 150, width = 1210, height = to - from;
-    const href = `records/1914-darke-county-p${page}.jpg`;
+    const href = `${document.documentElement.dataset.records}1914-darke-county-p${page}.jpg`;
     const img = el("img", { src: href, alt: `Lines from page ${page} of the 1914 county history` });
     Object.assign(img.style, { width: `${1490 / width * 100}%`, left: `${-left / width * 100}%`, top: `${-from / height * 100}%` });
     const link = el("a", { className: "crop", href, target: "_blank", rel: "noopener" }, img);

@@ -3,18 +3,17 @@ name: family-research
 description: >-
   Find, verify, and archive primary genealogy records for the family history
   project. Use when looking up vital records, censuses, directories, or county
-  histories, checking leads in archive/leads.json, extracting GEDCOM exports,
-  or promoting verified facts into archive/, records/, sources.md, and
-  research-log.md.
+  histories, checking leads in research/archive/leads.json, extracting GEDCOM exports,
+  or promoting verified facts into research/.
 ---
 
 # Family Research Workflow
 
-Research and verify records, then promote confirmed facts into `archive/` without mixing unverified leads into the published site. For build internals and GEDCOM extraction details, see `WORKFLOW.md`.
+Research and verify records, then promote confirmed facts into `research/archive/` without mixing unverified leads into the published site. For build internals and GEDCOM extraction details, see `docs/workflow.md`. Paths below are inside `research/` unless they say otherwise.
 
 ## 1. Check current state first
 
-Read `archive/leads.json`, `research-log.md`, and any active plan in `plans/active/`. Do not repeat searches already logged as checked or negative.
+Read `next.md` for what to look for, `archive/leads.json` for the evidence so far, and `log.md` for what has been tried. Do not repeat searches already logged as checked or negative.
 
 ## 2. Evidence & privacy rules
 
@@ -25,8 +24,8 @@ Read `archive/leads.json`, `research-log.md`, and any active plan in `plans/acti
   - `family account` — family-supplied biography (such as the 1900/1914 county histories).
   - `family memory` — remembered by family without a written record yet.
   - `inferred` — deduced from other records; always note why.
-- **Log negative searches:** If a record is checked and yields nothing (or rules out a lead), record it in `research-log.md`.
-- **Media & privacy:** Save record scans, clippings, and photos in `records/` with citations/links. Keep raw `.ged` files in `private-records/` (gitignored), inspect via `python3 build/extract_gedcom.py <file>`, and delete the raw `.ged` after extraction. Never commit SSNs or exact `YYYY-MM-DD` dates for people with `"living": true`.
+- **Log negative searches:** If a record is checked and yields nothing (or rules out a lead), record it in `log.md`.
+- **Media & privacy:** Save record scans, clippings, and photos in `records/` with citations/links. Keep raw `.ged` files in `private-records/` (gitignored), inspect via `python3 research/build/extract_gedcom.py <file>`, and delete the raw `.ged` after extraction. Never commit SSNs or exact `YYYY-MM-DD` dates for people with `"living": true`.
 
 ## 3. Search order & archive gotchas
 
@@ -50,14 +49,14 @@ Work highest-leverage records first—one marriage application or death certific
 
 1. Save original scans/photos into `records/` using descriptive kebab-case filenames (e.g., `1905-lephart-clawson-marriage.jpg`).
 2. Update `archive/people.json`, `archive/places.json`, `archive/sources.json`, and `archive/events.json`, matching existing ID and field conventions.
-   - `build/build_archive.py` validates: valid lat/lng, parent age 12–70, `born <= died`, `from <= to`, valid `confidence`, existing local `file` paths, no duplicate IDs, and no SSNs or exact dates on living people.
+   - `build/build_archive.py` validates: valid lat/lng, parent age 12–70, `born <= died`, `from <= to`, valid `confidence`, existing local `files` with captions, a source for every saved record, a known `group`, no duplicate IDs, and no SSNs or exact dates on living people.
 3. Mark resolved leads in `archive/leads.json` (update `status` and add brief resolution notes).
-4. Cite new sources in `sources.md`, log findings and negative searches in `research-log.md`, and update `story.md`, `README.md` (family table), and `WORKFLOW.md` (planned chapters table) when coverage changes.
+4. Log findings and negative searches in `log.md`, delete finished tasks from `next.md` and add new ones there, and update `story.md`, `README.md` (family table), and `plans/chapters.md` when coverage changes. `sources.md` is generated from `sources.json`, so never edit it.
 
 ## 5. Verify
 
 ```bash
-python3 build/check_repo.py
+npm run check
 ```
 
-Confirm exit code 0: `dist/archive.json` and `site/site-data.js` rebuild cleanly, privacy gate is clean, all local Markdown links resolve, and JS syntax checks pass.
+Confirm exit code 0: `dist/archive.json`, `research/sources.md` and `web/story-map/site-data.js` rebuild cleanly, privacy gate is clean, all local Markdown links resolve, and JS syntax checks pass.

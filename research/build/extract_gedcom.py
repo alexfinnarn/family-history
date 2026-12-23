@@ -1,7 +1,7 @@
 """Safely inspect a GEDCOM 5.5.1 file without printing living details or SSNs.
 
 Usage:
-    python3 build/extract_gedcom.py "private-records/Your Tree.ged"
+    python3 research/build/extract_gedcom.py "research/private-records/Your Tree.ged"
 
 Outputs:
   1. Count of individuals (and how many are redacted as likely living).
@@ -136,7 +136,7 @@ def is_likely_living(person, people_by_id, fams):
 
 def main():
     if len(sys.argv) != 2:
-        sys.exit("Usage: python3 build/extract_gedcom.py <path-to-file.ged>")
+        sys.exit("Usage: python3 research/build/extract_gedcom.py <path-to-file.ged>")
     path = pathlib.Path(sys.argv[1])
     if not path.exists():
         sys.exit(f"File not found: {path}")

@@ -1,12 +1,8 @@
 # Chapter plan: the Banksons and the Lepharts, 1833 to 1950
 
-**Built December 22, 2026** as ten passages in
-[bankson-lephart.mdx](../../web/content/chapters/bankson-lephart.mdx). The court case became two
-passages. Still to do: save the three scans below and show them in passages 1, 2, 6 and 8. This was the
-outline, following steps 1 to 3 of the [chapter workflow](../../.agents/skills/family-chapter/SKILL.md).
+**Built December 22, 2026** as ten passages in [bankson-lephart.mdx](../../web/content/chapters/bankson-lephart.mdx). The court case became two passages. What is left to do is in [chapters.md](../chapters.md#still-to-do-on-built-chapters). This was the outline, following steps 1 to 3 of the [chapter workflow](../../.agents/skills/family-chapter/SKILL.md).
 
-**What changes:** a boy the township bound out starts a family, and two farm families in the
-same township become one.
+**What changes:** a boy the township bound out starts a family, and two farm families in the same township become one.
 
 | # | Passage | What the reader sees | Saved? |
 |---|---|---|---|
@@ -20,13 +16,8 @@ same township become one.
 | 8 | **Groceries and a waitress**, 1950. The couple in Greenville, and both of their families still in Brown Township. | Three 1950 census excerpts | Yes |
 | 9 | **What we don’t know.** Abraham’s parents, and when Chic and Mary Evelyn met. | Back to section 28 | Our drawing |
 
-**Stage:** papers that change as the story moves, with a drawing of Brown Township as the
-recurring view. Label the drawing as ours and link to the 1910 plat book.
+**Stage:** papers that change as the story moves, with a drawing of Brown Township as the recurring view. Label the drawing as ours and link to the 1910 plat book.
 
-**Three scans needed** from the
-[list](../archive/bankson-lephart-kelman-research.md#scans-to-file-later): the 1853 court
-record, the 1861 Clawson and Cole marriage, and the 1919 Bankson and Robbins marriage.
-Without them, passages 1, 5 and 7 can quote and link to the records instead.
+**Three scans needed** from the [list](../../research/next.md#scans-to-save): the 1853 court record, the 1861 Clawson and Cole marriage, and the 1919 Bankson and Robbins marriage. Without them, passages 1, 5 and 7 can quote and link to the records instead.
 
-**Guesses to mark:** that the two Rachels were one woman, and that the 66 acres on the map
-are the farm Fred and Mary rented.
+**Guesses to mark:** that the two Rachels were one woman, and that the 66 acres on the map are the farm Fred and Mary rented.

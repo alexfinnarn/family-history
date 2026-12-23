@@ -1,0 +1,109 @@
+# How to work on it
+
+[purpose.md](purpose.md) says what the project is for and where things go. This is how to run it.
+
+## Folders
+
+**`research/`**
+
+- `archive/` — the facts and their proof:
+  - `people.json` — people, family line, `parents`/`spouses`, vital years, `living` flag.
+  - `places.json` — coordinates, pin type, and map display hints (`unplaced`, `labelFlip`).
+  - `sources.json` — citations, links, notes, and the saved copies of each source.
+  - `events.json` — every documented event and its confidence label, on the site or not.
+  - `leads.json` — unproven claims and known tree errors. These stay out of the website.
+- `records/` — the scans, clippings and photographs. Each one belongs to a source.
+- `log.md` — what has been checked and what it showed.
+- `next.md` — everything still to look up or save.
+- `sources.md` — the readable list of sources. Generated, so edit `sources.json` instead.
+- `story.md` — the whole story in prose.
+- `private-records/` *(gitignored)* — a place to drop raw GEDCOM exports and private files.
+- `build/` — the scripts that check the archive and write `sources.md`.
+
+**`web/`**
+
+- `pages/`, `content/`, `components/`, `layouts/`, `looks/`, `styles/`, `scripts/`, `lib/`, `public/` — the [Astro](https://astro.build) site.
+- `story-map/` — the original map, until chapters replace it.
+- `tools/` — scripts that cut pictures for the site and photograph chapters.
+- `tests/` — browser tests.
+
+`plans/` holds plans, with finished ones in `plans/archive/`. `dist/` *(gitignored)* is everything generated along the way.
+
+## Commands
+
+Python 3 and Node 22.23.4 or newer. Run `npm install` once.
+
+| To | Run |
+|---|---|
+| Rebuild and check everything after an edit | `npm run check` |
+| Rebuild without the checks | `npm run build` |
+| Write and preview chapters | `npm run web:dev` |
+| Build the finished pages into `dist/web/` | `npm run web:build` |
+| Check types | `npm run web:check` |
+| Run the browser tests | `npm run test:e2e` |
+
+`npm run check` rebuilds the archive, `research/sources.md` and the story map's data, then runs the privacy, link and JavaScript checks. Commit the regenerated files along with your edit. The preview is at http://localhost:4321 (add `-- --port 4330` if that's taken). The browser tests need `npx playwright install chromium` once.
+
+## Adding a record
+
+1. Save the scan in `research/records/`.
+2. Add the source to `research/archive/sources.json`:
+
+   ```json
+   "census-1850-moyer": {
+     "title": "1850 U.S. Census, Michael, Margaret, and Sarah J. Moyer household",
+     "kind": "census",
+     "group": "lephart",
+     "citation": "Washington Township, Darke County, Ohio, M432 roll 674, page 446B",
+     "url": "https://…",
+     "files": [{ "path": "records/1850-census-moyer.jpg", "caption": "Page 446B, listing …" }],
+     "note": "What it says, and what it gets wrong."
+   }
+   ```
+
+   `files` can list several pages, and a source opens the first one. `links` adds more links, and `text` holds a transcript. The groups are in `research/build/build_sources.py`.
+3. Add what it proves to `events.json` and `people.json`.
+4. Write what you looked for and found in `log.md`, and delete the task from `next.md`.
+5. Run `npm run check`.
+
+The [research skill](../.agents/skills/family-research/SKILL.md) covers where to look and what counts as proof.
+
+## Working with an Ancestry GEDCOM
+
+1. Export the `.ged` file into `research/private-records/`. Never commit it.
+2. Inspect it. This hides likely-living people and Social Security numbers:
+
+   ```bash
+   python3 research/build/extract_gedcom.py "research/private-records/Your Tree.ged"
+   ```
+
+3. Put census, vital and obituary records into `sources.json` and `events.json`, and unsourced tree claims and suspected errors into `leads.json`.
+4. Delete the `.ged` file.
+5. Run `npm run check`.
+
+## Chapters
+
+- `web/pages/index.astro` — the contents page. A new chapter lists itself there, in order of the year it starts.
+- `web/content/chapters/*.mdx` — one file per chapter: the prose, plus the events, sources and guesses it relies on.
+- `web/components/Source.astro` — links words in the story to the page they rest on.
+- `web/looks/<id>/` — what makes one chapter look like its source: its title, and the stage beside the story.
+- `web/looks/livery/sheets.ts` — lines the old fire maps up with today's streets, and names the views a chapter's scenes can move to.
+- `web/tools/cut_papers.mjs` — cuts excerpts and engravings out of the scans.
+- `web/tools/fetch_sheets.mjs` — downloads the map crops again if `web/looks/livery/sheet-crops.json` changes.
+- `web/tools/shoot_chapter.mjs` — photographs every passage on desktop and phone.
+
+To make a chapter, follow the [chapter skill](../.agents/skills/family-chapter/SKILL.md) (`/family-chapter` in Claude Code). The ones planned are in [plans/chapters.md](../plans/chapters.md).
+
+## The story map
+
+`web/story-map/stops.json` holds its stops, objects and words, and `web/story-map/build.py` combines them with the archive into `site-data.js`. Open `web/story-map/index.html` to see it alone. `web/pages/story-map/` serves it beside the chapters, with a link back.
+
+## Checks on GitHub
+
+- `.github/workflows/archive-check.yml` — runs `check_repo.py`, and fails if a generated file is out of date.
+- `.github/workflows/e2e.yml` — type checks and browser tests on desktop and mobile. It can be run by hand for one `project` or test title.
+
+## Privacy
+
+- Never commit anything in `private-records/`, a `.ged` file, a Social Security number, or an exact birth or marriage date for a living person.
+- Mark living people `"living": true` in `people.json`. The build fails if one has an exact `YYYY-MM-DD` date, or if anything looks like a Social Security number.

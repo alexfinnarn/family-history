@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const { default: AxeBuilder } = require('@axe-core/playwright');
 
-const { stops } = require('../../narrative/stops.json');
+const { stops } = require('../story-map/stops.json');
 
 const PAGE = '/chapters/livery/';
 const PLAIN_STREETS = { version: 8, sources: {}, layers: [{ id: 'background', type: 'background', paint: {} }] };

@@ -1,7 +1,7 @@
 // Photograph every passage of a chapter on desktop and phone, to look at while designing.
 //
 //   npm run web:build && npm run web:preview        (leave running)
-//   node build/shoot_chapter.mjs livery [http://localhost:4321]
+//   node web/tools/shoot_chapter.mjs livery [http://localhost:4321]
 //
 // Saves dist/shots/<id>-desktop.png and <id>-phone.png, one sheet each.
 import { mkdir } from 'node:fs/promises';
@@ -9,7 +9,7 @@ import { chromium } from '@playwright/test';
 import sharp from 'sharp';
 
 const [id, base = 'http://localhost:4321'] = process.argv.slice(2);
-if (!id) throw new Error('Which chapter? For example: node build/shoot_chapter.mjs livery');
+if (!id) throw new Error('Which chapter? For example: node web/tools/shoot_chapter.mjs livery');
 const OUT = 'dist/shots';
 const SIZES = {
   desktop: { width: 1360, height: 850, across: 2, scale: 0.6 },

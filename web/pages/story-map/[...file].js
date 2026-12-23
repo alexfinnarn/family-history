@@ -1,9 +1,10 @@
-// The original story map (index.html and site/ at the top of the repo), carried along
-// unchanged so readers can go between it and the chapters. Its files stay where they
-// are; this only serves them under /story-map/.
+// The original story map (web/story-map/), carried along so readers can go between it
+// and the chapters. This serves its files under /story-map/, with the book pages it
+// quotes from research/records/ beside them.
 import { readFile, readdir } from 'node:fs/promises';
-import { stops } from '../../../narrative/stops.json';
+import { stops } from '../../story-map/stops.json';
 
+const MAP = 'web/story-map/';
 const TYPES = {
   html: 'text/html; charset=utf-8',
   js: 'text/javascript; charset=utf-8',
@@ -11,6 +12,8 @@ const TYPES = {
   jpg: 'image/jpeg',
 };
 const HEADING = '<h1>How we got to Greenville</h1>';
+// Opened from the repo, the page reads the scans where they are kept.
+const RECORDS = 'data-records="../../research/records/"';
 const BACK = '<h1><a href="../" style="color: inherit">How we got to Greenville</a></h1>';
 
 export async function getStaticPaths() {
@@ -20,17 +23,18 @@ export async function getStaticPaths() {
   );
   return [
     'index.html',
-    ...(await readdir('site')).filter(name => /\.(js|css)$/.test(name)).map(name => `site/${name}`),
+    ...(await readdir(MAP)).filter(name => /\.(js|css)$/.test(name)),
     ...[...pages].map(page => `records/1914-darke-county-p${page}.jpg`),
   ].map(file => ({ params: { file } }));
 }
 
 export async function GET({ params: { file } }) {
-  let body = await readFile(file);
+  let body = await readFile(file.startsWith('records/') ? `research/${file}` : MAP + file);
   if (file === 'index.html') {
     const page = body.toString();
     if (!page.includes(HEADING)) throw new Error('The story map’s heading changed, so it can’t link back to the chapters.');
-    body = page.replace(HEADING, BACK);
+    if (!page.includes(RECORDS)) throw new Error('The story map’s records path changed, so its book pages would go missing.');
+    body = page.replace(HEADING, BACK).replace(RECORDS, 'data-records="records/"');
   }
   return new Response(body, { headers: { 'Content-Type': TYPES[file.split('.').pop()] } });
 }

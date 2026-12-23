@@ -5,17 +5,18 @@ import { getEntry } from 'astro:content';
 import { scan } from '../lib/scans';
 
 interface Props {
-  /** An id from archive/sources.json, also listed in the chapter's sources. */
+  /** An id from research/archive/sources.json, also listed in the chapter's sources. */
   id: string;
-  /** The page to open, when the source has several: a file in records/, without .jpg. */
+  /** The page to open, when the source has several: one of its files, without records/ or .jpg. */
   page?: string;
 }
 const { id, page } = Astro.props;
 const source = await getEntry('sources', id);
 if (!source) throw new Error(`No source is called “${id}”.`);
-const { title, url, file } = source.data;
-const image = await scan(page ? `records/${page}.jpg` : file);
-if (page && !image) throw new Error(`records/${page}.jpg isn’t there, so “${id}” can’t open it.`);
+const { title, url, files } = source.data;
+const file = page ? files.find(({ path }) => path === `records/${page}.jpg`) : files[0];
+const image = await scan(file?.path);
+if (page && !image) throw new Error(`“${id}” doesn’t list records/${page}.jpg in its files, so it can’t open it.`);
 if (!image && !url) throw new Error(`“${id}” has no page or link to open.`);
 ---
 

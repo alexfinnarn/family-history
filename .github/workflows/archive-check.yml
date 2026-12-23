@@ -29,4 +29,4 @@ jobs:
         with:
           node-version: '24'
       - name: Run archive build, privacy gate, link checks, and freshness check
-        run: python3 build/check_repo.py --check-fresh
+        run: python3 research/build/check_repo.py --check-fresh

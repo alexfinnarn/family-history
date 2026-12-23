@@ -1,22 +1,22 @@
 import type { ImageMetadata } from 'astro';
 import boxes from './crops.json';
-import census1850Lephart from '../../../records/1850-census-lephart.jpg';
-import census1850Moyer from '../../../records/1850-census-moyer.jpg';
-import history259 from '../../../records/1900-darke-county-p259.jpg';
-import directory289 from '../../../records/1910-darke-rural-directory-p289.jpg';
-import directory333 from '../../../records/1910-darke-rural-directory-p333.jpg';
-import directory25 from '../../../records/1916-darke-farm-directory-p25.jpg';
-import census1930Lephart from '../../../records/1930-census-lephart.jpg';
-import census1930Bankson from '../../../records/1930-census-bankson.jpg';
-import census1950Boyce from '../../../records/1950-census-boyce-bankson.jpg';
-import census1950Lephart from '../../../records/1950-census-lephart.jpg';
-import census1950Roy from '../../../records/1950-census-roy-bankson.jpg';
+import census1850Lephart from '../../../research/records/1850-census-lephart.jpg';
+import census1850Moyer from '../../../research/records/1850-census-moyer.jpg';
+import history259 from '../../../research/records/1900-darke-county-p259.jpg';
+import directory289 from '../../../research/records/1910-darke-rural-directory-p289.jpg';
+import directory333 from '../../../research/records/1910-darke-rural-directory-p333.jpg';
+import directory25 from '../../../research/records/1916-darke-farm-directory-p25.jpg';
+import census1930Lephart from '../../../research/records/1930-census-lephart.jpg';
+import census1930Bankson from '../../../research/records/1930-census-bankson.jpg';
+import census1950Boyce from '../../../research/records/1950-census-boyce-bankson.jpg';
+import census1950Lephart from '../../../research/records/1950-census-lephart.jpg';
+import census1950Roy from '../../../research/records/1950-census-roy-bankson.jpg';
 
 export type CropName = keyof typeof boxes;
 interface Crop {
   /** The scan this was cut from, opened when the excerpt is selected. */
   scan: ImageMetadata;
-  /** The source id in archive/sources.json, for linking to the original. */
+  /** The source id in research/archive/sources.json, for linking to the original. */
   source: string;
   title: string;
   /** What the excerpt says, for anyone who can’t see it. */
