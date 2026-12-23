@@ -36,7 +36,7 @@ Tommy Finnarn’s death at five, his father’s place in the Fire Department, an
 
 **Saved:** [The notice of Tommy’s death](records/1897-democratic-advocate-tommy-finnarn.pdf)
 
-### [Family query by Shawn Finnarn Wilson, 2000](http://darke.ohgenweb.org/queries/query052.htm)
+### [Family query by Shawn Finnarn Wilson, 2000](https://darke.ohgenweb.org/queries/query052.htm)
 
 `ohgenweb-2000` · Shawn April (Finnarn) Wilson, October 1, 2000, Darke County OHGenWeb.
 
@@ -46,7 +46,7 @@ The line from William Ora Finnarn and Georgia Reed down. It does not name Ora’
 
 `census-1910-finnarn`
 
-Surname indexed as “Finnan.” Lists Theo (b. ~1866, OH), Martha (b. ~1874, OH), and William Ora (b. ~1896, OH). Taken from the starter GEDCOM. The original census image is still to be saved.
+Surname indexed as “Finnan.” Lists Theo (b. ~1866, OH), Martha (b. ~1874, OH), and William Ora (b. ~1896, OH). Taken from the starter GEDCOM. Index lead only. The original schedule has not been read.
 
 Ancestry APID `1,7884::141021555`
 
@@ -54,7 +54,7 @@ Ancestry APID `1,7884::141021555`
 
 `oh-deaths-theodore-lincoln-2003`
 
-Born Aug 7, 1918, Greenville, Darke County, OH. Died Feb 8, 2003, Good Samaritan Hospital, Dayton, OH. Residence: Greenville, OH.
+Index lead only. Born Aug 7, 1918, Greenville, Darke County, OH. Died Feb 8, 2003, Good Samaritan Hospital, Dayton, OH. Residence: Greenville, OH.
 
 Ancestry APID `1,5763::7086951`
 
@@ -62,7 +62,7 @@ Ancestry APID `1,5763::7086951`
 
 `ssdi-theodore-lincoln`
 
-Born Aug 7, 1918. Died Feb 8, 2003. Last residence: Greenville, Darke County, OH.
+Index lead only. Born Aug 7, 1918. Died Feb 8, 2003. Last residence: Greenville, Darke County, OH.
 
 Ancestry APID `1,3693::70011125`
 
@@ -70,7 +70,7 @@ Ancestry APID `1,3693::70011125`
 
 `oh-obit-index-theodore-lincoln`
 
-Born Aug 7, 1918. Died Feb 8, 2003, Dayton, OH.
+Index lead only. Born Aug 7, 1918. Died Feb 8, 2003, Dayton, OH.
 
 Ancestry APID `1,1671::1384586`
 
@@ -337,6 +337,12 @@ Ancestry APID `1,7545::22287129`
 `obit-helen-post-2005` · Washington Times / Legacy.com, December 2005.
 
 Jeannie’s sister, who died Nov 22, 2005. Names Jeannie and her children in Greenville.
+
+### [The Queen Mary, Timeline, Stats & Fun Facts](https://www.queenmary.com/timeline-stats--fun-facts.htm)
+
+`queen-mary-timeline` · The Queen Mary, historical timeline, entry “Docked in NY | 2/10/1946”
+
+The ship’s published chronology gives the New York docking date. The passenger list identifies Jeannie and gives her destination.
 
 ### [Queen Mary passenger list, February 1946, Jeannie Finnarn](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94V-Q3TG)
 

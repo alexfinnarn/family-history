@@ -128,10 +128,10 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   await page.goto(PAGE);
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The livery on Public Square');
   const ledger = page.locator('.ledger');
-  await expect(ledger.locator('.facts > li')).toHaveCount(14);
-  await expect(ledger.locator('.facts')).toContainText('Documented record:');
-  await expect(ledger.locator('.facts')).toContainText('Family account:');
-  await expect(ledger.locator('.facts')).toContainText('Memory or guess:');
+  await expect(ledger.locator('.facts > li')).toHaveCount(13);
+  await expect(ledger.locator('.facts')).toContainText('Documented record');
+  await expect(ledger.locator('.facts')).toContainText('Family account');
+  await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
   await expect(ledger).toContainText('never names an owner');
   // Every map is linked, beside the fact that rests on it or under "Also used".
   for (const sheet of ['003', '004', '005', '006']) {

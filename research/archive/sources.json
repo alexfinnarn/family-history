@@ -51,7 +51,7 @@
     "kind": "query",
     "group": "finnarn",
     "citation": "Shawn April (Finnarn) Wilson, October 1, 2000, Darke County OHGenWeb",
-    "url": "http://darke.ohgenweb.org/queries/query052.htm",
+    "url": "https://darke.ohgenweb.org/queries/query052.htm",
     "note": "The line from William Ora Finnarn and Georgia Reed down. It does not name Ora’s parents, and it has a slip in one birth year."
   },
   "census-1910-finnarn": {
@@ -60,7 +60,7 @@
     "group": "finnarn",
     "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=1910uscenindex&h=141021555",
     "apid": "1,7884::141021555",
-    "note": "Surname indexed as “Finnan.” Lists Theo (b. ~1866, OH), Martha (b. ~1874, OH), and William Ora (b. ~1896, OH). Taken from the starter GEDCOM. The original census image is still to be saved."
+    "note": "Surname indexed as “Finnan.” Lists Theo (b. ~1866, OH), Martha (b. ~1874, OH), and William Ora (b. ~1896, OH). Taken from the starter GEDCOM. Index lead only. The original schedule has not been read."
   },
   "oh-deaths-theodore-lincoln-2003": {
     "title": "Ohio Deaths, 1908–2007 (Ohio Dept. of Health), Theodore Finnarn",
@@ -68,7 +68,7 @@
     "group": "finnarn",
     "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=ohdeath93-98&h=7086951",
     "apid": "1,5763::7086951",
-    "note": "Born Aug 7, 1918, Greenville, Darke County, OH. Died Feb 8, 2003, Good Samaritan Hospital, Dayton, OH. Residence: Greenville, OH."
+    "note": "Index lead only. Born Aug 7, 1918, Greenville, Darke County, OH. Died Feb 8, 2003, Good Samaritan Hospital, Dayton, OH. Residence: Greenville, OH."
   },
   "ssdi-theodore-lincoln": {
     "title": "Social Security Death Index, Theodore Finnarn",
@@ -76,7 +76,7 @@
     "group": "finnarn",
     "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=ssdi&h=70011125",
     "apid": "1,3693::70011125",
-    "note": "Born Aug 7, 1918. Died Feb 8, 2003. Last residence: Greenville, Darke County, OH."
+    "note": "Index lead only. Born Aug 7, 1918. Died Feb 8, 2003. Last residence: Greenville, Darke County, OH."
   },
   "oh-obit-index-theodore-lincoln": {
     "title": "Ohio Obituary Index (Rutherford B. Hayes Presidential Center), Theodore Finnarn",
@@ -84,7 +84,7 @@
     "group": "finnarn",
     "url": "https://search.ancestry.com/cgi-bin/sse.dll?db=ohobit&h=1384586",
     "apid": "1,1671::1384586",
-    "note": "Born Aug 7, 1918. Died Feb 8, 2003, Dayton, OH."
+    "note": "Index lead only. Born Aug 7, 1918. Died Feb 8, 2003, Dayton, OH."
   },
   "naturalization-thomas-finnarn-1865": {
     "title": "Naturalization of Thomas Finnarn, Oct 5, 1865",
@@ -341,6 +341,14 @@
     "group": "kelman",
     "citation": "Washington Times / Legacy.com, December 2005",
     "note": "Jeannie’s sister, who died Nov 22, 2005. Names Jeannie and her children in Greenville."
+  },
+  "queen-mary-timeline": {
+    "title": "The Queen Mary, Timeline, Stats & Fun Facts",
+    "kind": "travel",
+    "group": "kelman",
+    "citation": "The Queen Mary, historical timeline, entry “Docked in NY | 2/10/1946”",
+    "url": "https://www.queenmary.com/timeline-stats--fun-facts.htm",
+    "note": "The ship’s published chronology gives the New York docking date. The passenger list identifies Jeannie and gives her destination."
   },
   "passenger-jeannie-1946": {
     "title": "Queen Mary passenger list, February 1946, Jeannie Finnarn",

@@ -91,9 +91,9 @@
       "legs": [["neave-township", "greenville", "finnarn"]],
       "items": [
         { "id": "newspaper", "icon": "newspaper", "at": "greenville", "offset": [-92, -46], "title": "Little Tommy",
-          "text": ["Tommy was five. His brother Ora was sick at the same time, and Ora is the one everybody after him descends from.", "Tommy was named for his grandfather Thomas, the family says. Going by the paper's dates, he probably died on September 23. Holly found this notice through a library genealogy department."],
+          "text": ["Tommy was five. The paper leaves the other sick child unnamed. The county history says Mary had only two children, so it was probably Ora.", "Tommy was named for his grandfather Thomas, the family says. Going by the paper's dates, he probably died on September 23. Holly found this notice through a library genealogy department."],
           "clipping": { "heading": "Died From Scarlet Fever.", "body": "Tommy, the five-year-old son of Mr. and Mrs. Theo. Finnarn, of the Fire Department, died at 11:30 Thursday morning of scarlet fever. The funeral was held on Friday morning and was very private on account of the contagious nature of the disease. Another child of the couple is sick with the fever, but it is thought to be improving and out of danger. Mr. Finnarn and wife have the sympathy of all.", "credit": "The Democratic Advocate, Greenville, September 30, 1897" },
-          "sources": ["advocate-1897"] },
+          "sources": ["advocate-1897", "darke-1914-finnarn"] },
         { "id": "helmet", "icon": "helmet", "at": "greenville", "offset": [66, -62], "title": "Theodore the fireman",
           "text": ["Theodore served with the Greenville Fire Department from 1897 to 1904. He had barely started when he lost Tommy.", "Mary died in 1900, leaving him to raise Ora."],
           "crop": { "page": 526, "from": 1058, "to": 1316 }, "sources": ["darke-1914-finnarn", "advocate-1897"] }
@@ -105,18 +105,18 @@
       "events": ["theodore-livery-third", "theodore-livery-square"],
       "items": [
         { "id": "buggy", "icon": "buggy", "at": "public-square", "offset": [92, -56], "title": "The most modern vehicles",
-          "text": ["The county history says Theodore's stable at No. 20 Public Square was \"fully equipped with the most modern vehicles.\"", "That was a brave thing to say about carriages in 1914, with the Model T already six years old. What became of the livery is an open question."],
-          "crop": { "page": 526, "from": 1318, "to": 1538 }, "sources": ["darke-1914-finnarn"] }
+          "text": ["The county history says Theodore's stable at No. 20 Public Square was \"fully equipped with the most modern vehicles.\"", "The book doesn’t list those vehicles. By 1920 a garage stood here."],
+          "crop": { "page": 526, "from": 1318, "to": 1538 }, "sources": ["darke-1914-finnarn", "sanborn-1920"] }
       ]
     },
     {
       "id": "book", "year": "1914 to 1918", "title": "The family gets into a book", "family": "finnarn", "zoom": 14.4,
-      "text": "A new county history prints four pages about Theodore and his father. Thomas, now 75, is retired on Front Street. Ora is in high school. He goes on to marry Georgia Reed, and their son Theodore Lincoln is born in 1918.",
+      "text": "A new county history prints four pages about Theodore and his father. Thomas, now 75, is retired on Front Street. Ora is in high school. A later family account names Ora and Georgia Reed as parents of Theodore Lincoln, born in 1918.",
       "events": ["thomas-front-street", "theodore-west-fourth", "ora-high-school", "theodore-lincoln-born"],
       "items": [
         { "id": "history", "icon": "book", "at": "greenville", "offset": [-96, -40], "title": "How we know all this",
           "text": ["Almost everything up to this point comes from one source: the 1914 History of Darke County. Thomas and Theodore were both alive, so the details most likely came from them.", "That makes it a family story written down, with the strengths and slips of any family story."],
-          "crop": { "page": 524, "from": 1286, "to": 1560 }, "sources": ["darke-1914-finnarn"] },
+          "crop": { "page": 524, "from": 1286, "to": 1560 }, "sources": ["darke-1914-finnarn", "ohgenweb-2000"] },
         { "id": "anvil", "icon": "anvil", "at": "front-street", "offset": [-60, 46], "title": "Theodore's brothers and sisters",
           "text": ["Theodore was one of six. Levi was a blacksmith in Greenville. Irvin died at twelve. Nina married Frank Kerst, Effie married Elmer Kester, and Harry was single in 1914.", "If you know a Kester cousin, this is the connection."],
           "crop": { "page": 525, "from": 1686, "to": 2056 }, "sources": ["darke-1914-finnarn"] },
@@ -152,14 +152,14 @@
       "pins": ["mary-evelyn-born", "mary-evelyn-woodington", "mary-evelyn-ansonia"],
       "items": [
         { "id": "pail", "icon": "pail", "at": "brown-township", "offset": [-76, -50], "title": "Two answers to one question",
-          "text": ["Where was Mary Evelyn born? The family remembers Woodington. Her obituary says Brown Township. The village sits on the township line, so both answers could fit.", "Her parents were Frederick N. and Mary O. Lephart. In the 1940 census index we’ll find their daughter under her middle name."],
+          "text": ["Where was Mary Evelyn born? The family remembers Woodington. Her obituary says Brown Township. The village sits on the township line, so both answers could fit.", "Her parents were Frederick N. and Mary O. Lephart. In the 1940 census index we may have found their daughter under her middle name."],
           "sources": ["obit-mary-evelyn-bankson-2022", "brown-1940"] }
       ]
     },
     {
-      "id": "brown", "year": "1940", "title": "Looking for Evelyn and Boyce", "family": "lephart", "zoom": 10,
-      "text": "Open the Brown Township census index and try to find Mary and Chic. Their entries use different names. Look instead for Evelyn Lephart and Boyce Bankon, with the S missing. Both entries are in Brown Township.",
-      "events": ["lephart-1940", "bankson-1940"],
+      "id": "brown", "year": "1930 to 1940", "title": "Looking for Evelyn and Boyce", "family": "lephart", "zoom": 10,
+      "text": "The 1930 schedules put both children in Brown Township. Open the 1940 index and try to find Mary and Chic. Two entries look promising. Look instead for Evelyn Lephart and Boyce Bankon, with the S missing. Both entries are in Brown Township.",
+      "events": ["mary-evelyn-1930-census", "boyce-1930-census"],
       "items": [
         { "id": "census", "icon": "book", "at": "brown-township", "offset": [74, -54], "title": "How close were they?",
           "text": ["Fred N. and Mary O. appear among the Lepharts. Under Bankon, there’s a whole run of familiar names, including Roy, Blanche, Helen, Wayne and Boyce.", "Someone put this index in alphabetical order. It brings the names together but leaves out the roads between their houses. We still don’t know when the two first met."],
@@ -197,8 +197,8 @@
       "legs": [["aberdeen", "greenville", "kelman"]],
       "items": [
         { "id": "trunk", "icon": "trunk", "at": [54, -38], "title": "Aboard the Queen Mary",
-          "text": ["In February 1946, nine months after the wedding, Jeannie crossed the Atlantic on the Queen Mary. She was 23. The passenger list says she was coming from 17 Palmerston Road, Aberdeen, to join Theodore in Greenville.", "The list doesn’t say how she got from Aberdeen to the ship, or from New York to Ohio, so the line on this map goes straight across."],
-          "sources": ["passenger-jeannie-1946", "obit-jeannie-finnarn-2010"] },
+          "text": ["In February 1946, nine months after the wedding, Jeannie crossed the Atlantic on the Queen Mary. The ship docked in New York on February 10. She was 23. The passenger list says she was coming from 17 Palmerston Road, Aberdeen, to join Theodore in Greenville.", "The list doesn’t say how she got from Aberdeen to the ship, or from New York to Ohio, so the line on this map goes straight across."],
+          "sources": ["passenger-jeannie-1946", "queen-mary-timeline", "obit-jeannie-finnarn-2010"] },
         { "id": "wheat", "icon": "wheat", "at": "neave-township", "offset": [-70, 44], "title": "Speaking up for family farms",
           "text": ["Theodore and Jeannie were active in the Farmers Union. They went to state and national conventions, and to Washington to lobby for family farmers.", "The family remembers their farm being in Neave Township, where Theodore's grandfather had taught school."],
           "sources": ["obit-jeannie-finnarn-2010"] }

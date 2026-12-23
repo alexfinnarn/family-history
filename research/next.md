@@ -25,6 +25,8 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 ## Other open questions
 
+- **Was Boyce’s great-grandfather the plaintiff in the Murphy case?** Look for Darke County probate or guardianship papers around 1859–1860 naming Sarah Ann and Barzilia as Abraham’s heirs. Check the 1852 marriage application and court file for a shared witness, residence or signature tying the groom to Murphy’s household. Read the original 1880 Brady household to check the indexed relationship “nephew.”
+
 - Were Rachel (Fisher) Cole and Rachel (Fisher) Clawson one woman? `lead-rachel-fisher`
 - When and where did Ora Finnarn and Georgia Reed marry, and when did they divorce? The best window left for the marriage is June 5 to December 26, 1917. `lead-georgia-monna-reed`
 - When did Augustus Lephart first appear in Darke County records, and can his 1836 crossing on the *Henrietta* be verified? `lead-henrietta`
@@ -39,20 +41,22 @@ Image credits can’t be bought until then. The free index searches can go ahead
 **Finnarn and Kelman**
 
 - Tommy (born about 1892, died 1897) and Mary (Death) Finnarn (died 1900) in the Darke County births, marriages and deaths, 1817–1911. [FamilySearch catalog](https://www.familysearch.org/search/catalog/37784). Not searched yet.
-- The 1900 census, which should show Ora at home with Theodore, and the original 1910 census image for Greenville Ward 1 (`1,7884::141021555`, indexed “Finnan”).
+- The 1900 census, which should show Ora at home with Theodore, and the original 1910 census image for Greenville Ward 1 (`1,7884::141021555`, indexed “Finnan”). `lead-finnan-1910`
 - Thomas’s 1920 death certificate, and obituaries for Thomas and Theodore. Two indexes give Thomas different death dates.
 - Ora’s 1982 Ohio death certificate. `lead-ora-dates`
-- Thomas’s baptism in the [Elphin Catholic registers](https://registers.nli.ie/parishes/0556), 1825–1843. The dates come from search results. The registers have not been opened yet.
+- Thomas’s baptism in the [Elphin Catholic registers](https://registers.nli.ie/parishes/0556), 1825–1843. The [NLI catalog result for film 04609/06](https://registers.nli.ie/registers/vtls000633954) lists two series of dates. Check both around January 1839 for Thomas, son of Thomas and Bridget Gannon, allowing for spellings such as Finneran.
 - Theodore Lincoln’s notice in the *Daily Advocate*, [February 12, 2003](https://www.newspapers.com/newspage/651762834/). A search result says it gives his address as 211 S. Broadway, the address on Ora’s 1917 draft card. The site blocked us from opening the page.
 - Theodore Lincoln’s enlistment record in the National Archives database. We’ve only seen it summed up.
 - Greenville city directories from 1893 to 1920, and fire department records for Theodore.
-- The *Queen Mary*’s exact arrival date in February 1946.
+- Check Theodore Lincoln’s birth certificate for date, birthplace and parents, then his death certificate for the hospital. `lead-theodore-lincoln-vitals`
 - Ora Finnarn’s deeds in Neave Township, about 1929 to 1941, to place and date the farms the family says he bought.
 
 **Bankson**
 
+- Check the [funeral home notice for Mary E. Bankson](https://www.dignitymemorial.com/obituaries/greenville-oh/mary-bankson-10751122) against the full newspaper obituary for birthplace and schools.
+
 - Roy’s draft card, his 1970 death record, and Ohio’s printed roster of World War soldiers. `lead-roy-bankson`
-- Roy, Blanche and Juanita in the 1920 census, and the original 1940 Brown Township sheets, indexed as `Bankon`.
+- Roy, Blanche and Juanita in the 1920 census, and the original 1940 Brown Township sheets, indexed as `Bankon`. `lead-brown-1940`
 
 **Lephart and Clawson**
 
