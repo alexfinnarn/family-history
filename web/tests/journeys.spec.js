@@ -1,0 +1,157 @@
+const { test, expect } = require('@playwright/test');
+const { default: AxeBuilder } = require('@axe-core/playwright');
+const sources = require('../../research/archive/sources.json');
+
+// The chapters that share PaneStage.astro: a map of the journey, with pages, pictures and
+// empty mounts laid over it.
+const CHAPTERS = {
+  thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 13 },
+  aberdeen: { title: 'Aberdeen, the war, and the chorus', passages: 8 },
+  family: { title: 'One family in Darke County', passages: 8 },
+};
+const PLAIN = { version: 8, sources: {}, layers: [] };
+
+for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
+  test.describe(id, () => {
+    const PAGE = `/chapters/${id}/`;
+    let problems;
+    // Keep every test offline: the map still draws its route on bare paper.
+    test.beforeEach(async ({ page }) => {
+      problems = [];
+      page.on('pageerror', e => problems.push(e.message));
+      page.on('console', m => m.type() === 'error' && problems.push(m.text()));
+      await page.route(url => url.hostname !== '127.0.0.1', route =>
+        route.request().url().includes('/styles/positron') ? route.fulfill({ json: PLAIN }) : route.abort(),
+      );
+    });
+    const open = async page => {
+      await page.goto(PAGE);
+      await expect(page.locator('#stage[data-ready]')).toBeVisible({ timeout: 15_000 });
+    };
+    /** Go to a passage, and give back what it asks the stage for. */
+    const read = async (page, i) => {
+      const scene = page.locator('.scene').nth(i);
+      await scene.evaluate(s => {
+        const { top, bottom } = s.getBoundingClientRect();
+        scrollTo(0, matchMedia('(width < 60rem)').matches ? bottom + scrollY - innerHeight : top + scrollY - innerHeight * 0.3);
+      });
+      return scene.evaluate(s => ({ ...s.dataset }));
+    };
+    const arrived = async (page, { media, view }) => {
+      await expect(page.locator('#stage .pane[data-shown]')).toHaveCount(media ? 1 : 0);
+      if (media) await expect(page.locator('#stage .pane[data-shown]')).toHaveAttribute('data-pane', media);
+      else await expect(page.locator('#stage')).toHaveAttribute('data-view', view);
+    };
+
+    test('the stage follows the story', async ({ page }) => {
+      await open(page);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName(title);
+      await expect(page.locator('.scene')).toHaveCount(passages);
+      for (let i = 0; i < passages; i++) {
+        const wants = await read(page, i);
+        await arrived(page, wants);
+        if (wants.view) await expect(page.locator('#legend')).not.toBeEmpty();
+        // The map's links can't be reached by keyboard while something covers them.
+        expect(await page.locator('.credit').evaluate(c => c.inert)).toBe(!!wants.media);
+      }
+      expect(problems).toEqual([]);
+    });
+
+    test('everything fits the stage, on short and narrow screens too', async ({ page }) => {
+      await open(page);
+      for (const [width, height] of [[1280, 800], [1000, 560], [390, 844], [360, 640], [320, 640], [740, 360], [568, 320]]) {
+        await page.setViewportSize({ width, height });
+        const cut = await page.evaluate(() => {
+          const stage = document.querySelector('#stage').getBoundingClientRect();
+          return [...document.querySelectorAll('#stage .pane')].flatMap(pane =>
+            [...pane.querySelectorAll('figure, figcaption, .empty, .empty p, .plate, .crop, .excerpt, li, table, svg')]
+              .filter(el => el.offsetParent !== null || el.matches('svg'))
+              .filter(el => {
+                const box = el.getBoundingClientRect();
+                return box.left < stage.left - 1 || box.right > stage.right + 1 || box.top < stage.top - 1 || box.bottom > stage.bottom + 1;
+              })
+              .map(el => `${pane.dataset.pane}: ${el.className.baseVal ?? (el.className || el.tagName)}`),
+          );
+        });
+        expect(cut, `${width} by ${height}`).toEqual([]);
+        expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+      }
+    });
+
+    test('every name on the map can be read', async ({ page }) => {
+      await open(page);
+      for (let i = 0; i < passages; i++) {
+        const wants = await read(page, i);
+        if (!wants.view) continue;
+        await arrived(page, wants);
+        const cut = () =>
+          page.evaluate(() => {
+            const map = document.querySelector('#map').getBoundingClientRect();
+            const legend = document.querySelector('#legend').getBoundingClientRect();
+            const names = [...document.querySelectorAll('.dot b')].map(b => ({ name: b.textContent, box: b.getBoundingClientRect() }));
+            const over = (a, b) => a.left < b.right - 2 && b.left < a.right - 2 && a.top < b.bottom - 4 && b.top < a.bottom - 4;
+            return names.flatMap(({ name, box }, n) => [
+              ...(box.left < map.left || box.right > map.right || box.top < map.top || box.bottom > map.bottom || over(box, legend) ? [`${name} is cut off`] : []),
+              ...names.slice(n + 1).filter(other => over(box, other.box)).map(other => `${name} is over ${other.name}`),
+            ]);
+          });
+        await expect.poll(cut, `passage ${i}`).toEqual([]); // The map may still be moving.
+      }
+    });
+
+    test('the route is drawn even when the reader flicks straight to the map', async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: 'no-preference' });
+      await open(page);
+      for (let i = 0; i < passages; i++) {
+        const wants = await read(page, i);
+        if (!wants.view) continue;
+        await arrived(page, wants);
+        await expect(page.locator('#stage'), `passage ${i}`).toHaveAttribute('data-drawn', 'true');
+      }
+    });
+
+    test('an empty mount says so, links to the original, and fills once a copy is saved', async ({ page }) => {
+      await page.goto(PAGE);
+      const mounts = page.locator('#stage [data-awaiting]');
+      expect(await mounts.count()).toBeGreaterThan(0);
+      for (const mount of await mounts.all()) {
+        const source = sources[await mount.getAttribute('data-awaiting')];
+        if (!source) continue; // Something for the family to find, with no source yet.
+        expect(source.files ?? [], source.title).toEqual([]);
+        await expect(mount.locator('a')).toHaveAttribute('href', source.url);
+      }
+    });
+
+    test('facts and guesses are all listed', async ({ page }) => {
+      await page.goto(PAGE);
+      const facts = page.locator('.ledger .facts');
+      await expect(facts).toContainText('Documented record:');
+      await expect(facts).toContainText('Memory or guess:');
+      expect(await page.locator('.scene a.source').count()).toBeGreaterThan(8);
+    });
+
+    test('has no accessibility violations axe can find', async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' }); // No fades, so no waiting for them.
+      await open(page);
+      for (let i = 0; i < passages; i++) {
+        await arrived(page, await read(page, i));
+        const { violations } = await new AxeBuilder({ page }).analyze();
+        expect(violations.map(v => `passage ${i}: ${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
+      }
+    });
+  });
+
+  test.describe(`${id} without JavaScript`, () => {
+    test.use({ javaScriptEnabled: false });
+    test('the story reads in full, with its pictures under each passage', async ({ page }) => {
+      await page.goto(`/chapters/${id}/`);
+      await expect(page.locator('#stage')).toBeHidden();
+      await expect(page.locator('.turn:visible')).toHaveCount(0);
+      for (const still of await page.locator('.still').all()) {
+        await expect(still).toBeVisible();
+        expect((await still.boundingBox()).height).toBeGreaterThan(40);
+      }
+      expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+    });
+  });
+}

@@ -6,11 +6,18 @@
    meant there: brick, frame, water. */
 :root {
   --ink: #1f191b;
-  --sheet: #f4f5ed;
+  --sheet: #f7f1e2;
+  /* The page a picture is on, a shade darker so the two sides read as two pages. */
+  --leaf: #ece2ca;
+  /* The grain of a real page, from web/tools/cut_grain.mjs. */
+  --grain: url('/papers/grain.webp') 0 0 / 22rem;
+  --shade: 74 50 18;
   --brick: #e5a7b3;
   --frame: #efe19a;
   --water: #b7dce6;
   --rule: #8d8588;
+  /* A journey drawn on a map: the red of a surveyor's pencil. */
+  --route: #a3303f;
   /* Chosen by setting it beside the 1914 county history. */
   --book: 'Libre Caslon Text', 'Century Schoolbook', Georgia, serif;
 }
@@ -20,7 +27,7 @@
 body {
   margin: 0;
   color: var(--ink);
-  background: var(--sheet);
+  background: var(--grain) var(--sheet);
   font: 400 1.2rem/1.5 var(--book);
   /* Ink spreads a little on newsprint; a screen font doesn't. */
   -webkit-text-stroke: 0.4px;

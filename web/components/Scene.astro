@@ -4,13 +4,23 @@ import type { HTMLAttributes } from 'astro/types';
 // One passage of a chapter. Any data-* attributes are read by that chapter's stage.
 interface Props extends HTMLAttributes<'section'> {
   title: string;
+  /** What the picture after this passage is, printed at the foot of the page on a phone. */
+  turn?: string;
 }
-const { title, ...cues } = Astro.props;
+const { title, turn, ...cues } = Astro.props;
 ---
 
 <section class="scene" {...cues}>
   <h2>{title}</h2>
   <slot />
+  {
+    turn && (
+      <p class="turn" aria-hidden="true">
+        {turn}
+        <svg viewBox="0 0 12 18"><path d="M6 0v16M1 11l5 5.5 5-5.5" /></svg>
+      </p>
+    )
+  }
 </section>
 
 <style>
@@ -44,6 +54,36 @@ const { title, ...cues } = Astro.props;
       hyphens: auto;
       hyphenate-limit-chars: 7 3 3;
       text-wrap: wrap;
+    }
+  }
+  /* Old books set the next page's first word at the foot of this one, so a reader turning
+     over knew what was coming. This does that for the picture on a phone. */
+  .turn {
+    display: none;
+  }
+  @media (width < 60rem) {
+    :global(.has-stage) .scene:has(.turn) {
+      padding-bottom: 6rem;
+    }
+    :global(.has-stage) .scene .turn {
+      position: absolute;
+      right: var(--gutter);
+      bottom: 1.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 1.05rem;
+      font-style: italic;
+      line-height: 1.25;
+      text-indent: 0;
+      pointer-events: none;
+    }
+    .turn svg {
+      flex: none;
+      width: 0.75rem;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
     }
   }
   @media (min-width: 60rem) {

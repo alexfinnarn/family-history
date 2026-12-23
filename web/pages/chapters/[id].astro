@@ -5,12 +5,21 @@ import LiveryTitle from '../../looks/livery/Title.astro';
 import LiveryStage from '../../looks/livery/Stage.astro';
 import BanksonLephartTitle from '../../looks/bankson-lephart/Title.astro';
 import BanksonLephartStage from '../../looks/bankson-lephart/Stage.astro';
+import ThomasTitle from '../../looks/thomas/Title.astro';
+import ThomasStage from '../../looks/thomas/Stage.astro';
+import AberdeenTitle from '../../looks/aberdeen/Title.astro';
+import AberdeenStage from '../../looks/aberdeen/Stage.astro';
+import FamilyTitle from '../../looks/family/Title.astro';
+import FamilyStage from '../../looks/family/Stage.astro';
 
 // A chapter gets a look of its own only when it has a source to take one from.
 // Any other chapter is a plain page of the book.
 const LOOKS = {
+  aberdeen: { Title: AberdeenTitle, Stage: AberdeenStage },
   'bankson-lephart': { Title: BanksonLephartTitle, Stage: BanksonLephartStage },
+  family: { Title: FamilyTitle, Stage: FamilyStage },
   livery: { Title: LiveryTitle, Stage: LiveryStage },
+  thomas: { Title: ThomasTitle, Stage: ThomasStage },
 };
 
 export async function getStaticPaths() {

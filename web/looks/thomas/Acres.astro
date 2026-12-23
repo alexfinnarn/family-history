@@ -1,0 +1,56 @@
+---
+// The farm as three purchases, to scale: a square mile is 640 acres, and each small square
+// here is twenty-five. The county history gives the sizes but not where the fields lay.
+---
+
+<figure>
+  <svg viewBox="0 0 420 220" role="img" aria-label="Three plots drawn to scale: Elizabeth’s twenty-five acres, twenty-five more, then fifty">
+    <path class="hers" d="M10 10h100v100H10z"></path>
+    <path class="next" d="M10 110h100v100H10z"></path>
+    <path class="last" d="M110 10h100v200H110z"></path>
+    <text x="60" y="55"><tspan>Hers</tspan><tspan x="60" dy="24">25</tspan></text>
+    <text x="60" y="167">25</text>
+    <text x="160" y="116">50</text>
+    <text class="sum" x="315" y="112">100 acres</text>
+    <path class="brace" d="M224 10q14 0 14 20v60q0 18 14 20q-14 2-14 20v60q0 20-14 20"></path>
+  </svg>
+  <figcaption>Our drawing, to scale. We don’t know how the fields really lay.</figcaption>
+</figure>
+
+<style>
+  figure {
+    margin: 0;
+    text-align: center;
+  }
+  svg {
+    display: block;
+    width: min(100%, 26rem, (var(--room, 100rem) - 9rem) * 1.9);
+    min-width: 11rem;
+    height: auto;
+    margin-inline: auto;
+  }
+  path {
+    stroke: var(--ink);
+    stroke-width: 2;
+  }
+  .hers {
+    fill: var(--brick);
+  }
+  .next {
+    fill: var(--frame);
+  }
+  .last {
+    fill: var(--water);
+  }
+  .brace {
+    fill: none;
+  }
+  text {
+    fill: var(--ink);
+    font: 700 21px var(--book);
+    text-anchor: middle;
+  }
+  .sum {
+    font-size: 27px;
+  }
+</style>

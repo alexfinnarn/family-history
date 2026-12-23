@@ -1,0 +1,32 @@
+---
+// What the right-hand side shows when a passage isn't about the map.
+import Mount from '../../components/Mount.astro';
+import May1945 from './May1945.astro';
+
+export const PANES = ['ora', 'nurse', 'may', 'chorus', 'list'] as const;
+export type PaneName = (typeof PANES)[number];
+interface Props {
+  name: PaneName;
+}
+const { name } = Astro.props;
+---
+
+{name === 'ora' && <div class="pair"><Mount source="draft-ora-finnarn-1917" title="Ora’s draft card, June 5, 1917" shape={2.4} /><Mount source="census-1930-reed" title="Georgia in the 1930 census" shape={2.4} /></div>}
+{name === 'nurse' && <Mount title="Jeannie in uniform" shape={0.85}>If the family has a photograph from these years, it goes here.</Mount>}
+{name === 'may' && <May1945 />}
+{name === 'chorus' && <Mount source="fifth-chorus" title="The 5th Infantry Chorus">Chic is in the third row, third from the right. The picture is on the regiment’s own page, with recordings.</Mount>}
+{name === 'list' && <Mount source="passenger-jeannie-1946" title="The Queen Mary’s passenger list, February 1946" />}
+
+<style>
+  .pair {
+    display: grid;
+    gap: 1.5rem;
+    --room: calc((100cqh - 9rem) / 2);
+  }
+  @media (width < 60rem) and (height < 30rem) {
+    .pair {
+      grid-template-columns: 1fr 1fr;
+      --room: calc(100cqh - 5rem);
+    }
+  }
+</style>

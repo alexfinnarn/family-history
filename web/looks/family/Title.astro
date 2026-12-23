@@ -1,0 +1,56 @@
+---
+// Four names on four plots, and the one piece of ground they end up sharing.
+const NAMES = ['Finnarn', 'Kelman', 'Bankson', 'Lephart'];
+---
+
+<header class="plate" data-view="county">
+  <p class="names" aria-hidden="true">{NAMES.map(name => <span>{name}</span>)}</p>
+  <h1><small>One family in</small> Darke County</h1>
+  <p class="lede"><slot /></p>
+</header>
+
+<style>
+  .plate {
+    padding-block: 1.5rem 3rem;
+  }
+  .names {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0;
+    border: 2px solid var(--ink);
+    border-bottom: 0;
+    font-size: clamp(0.85rem, 0.5rem + 1vw, 1.25rem);
+    line-height: 1.2;
+    text-align: center;
+  }
+  .names span {
+    padding: 1.6em 0.1em 1.7em;
+  }
+  .names span + span {
+    border-left: 2px solid var(--ink);
+  }
+  .names span:nth-child(1) {
+    background: var(--frame);
+  }
+  .names span:nth-child(2) {
+    background: var(--water);
+  }
+  .names span:nth-child(3) {
+    background: color-mix(in srgb, var(--frame) 45%, var(--brick));
+  }
+  .names span:nth-child(4) {
+    background: var(--brick);
+  }
+  h1 {
+    margin: 0;
+    padding: 0.45em 0.1em 0.6em;
+    border: 2px solid var(--ink);
+    font-size: clamp(2.4rem, 1.4rem + 4.2vw, 4.4rem);
+    line-height: 1.05;
+    text-align: center;
+  }
+  small {
+    display: block;
+    font-size: 0.5em;
+  }
+</style>

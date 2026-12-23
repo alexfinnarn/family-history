@@ -4,7 +4,7 @@ A place for our family to find the records behind our history, and to follow whe
 
 ## Where to look
 
-- **The chapters** — the story told through the records themselves. Two are built: the livery on Public Square (1893 to 1920), and the Banksons and the Lepharts (1833 to 1950). See [Reading the site](#reading-the-site).
+- **The chapters** — the story told through the records themselves. Five are built, from a farm in Roscommon in 1839 to one family in Darke County. Three of them still have empty places for records and photographs. See [Reading the site](#reading-the-site).
 - **The story map** — follow the family across the map, year by year.
 - **[The story](research/story.md)** — who everyone was and how they got here.
 - **[The records](research/sources.md)** — every source, what it shows, and where to see it.

@@ -1,0 +1,8 @@
+---
+import PaneStage from '../../components/PaneStage.astro';
+import { drawRoutes } from '../../lib/routes';
+import Pane, { PANES } from './Pane.astro';
+import { LEGS, VIEWS } from './routes';
+---
+
+<PaneStage Pane={Pane} panes={PANES} views={await drawRoutes(VIEWS, LEGS)} />

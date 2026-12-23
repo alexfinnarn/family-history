@@ -33,8 +33,6 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
   .stage {
     display: none;
     container-type: size;
-    position: relative;
-    background: var(--sheet);
   }
   :global(.has-stage) .stage {
     display: block;
@@ -52,7 +50,7 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
     justify-content: center;
     padding: 2rem;
     overflow: hidden;
-    background: var(--sheet);
+    background: var(--grain) var(--sheet);
     opacity: 0;
     visibility: hidden;
     transition: opacity 0.5s, visibility 0s 0.5s;
