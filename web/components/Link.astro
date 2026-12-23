@@ -5,4 +5,4 @@ import { at } from '../lib/site';
 const { href, ...rest } = Astro.props;
 ---
 
-<a href={href?.startsWith('/') ? at(href) : href} {...rest}><slot /></a>
+<a href={href?.startsWith('/') && !href.startsWith('//') ? at(href) : href} {...rest}><slot /></a>

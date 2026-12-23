@@ -152,7 +152,8 @@ const lit = (c, alpha, draw) => {
 };
 /** Up over `rise` seconds, and gone again by the end over `fall`. */
 const swell = (t, p, rise, fall) => {
-  const length = p > 0 ? t / p : Infinity;
+  if (t <= 0 || p <= 0) return 0;
+  const length = t / p;
   return ease(between(t, 0, rise)) * (1 - ease(between(t, length - fall, length)));
 };
 /** A card of words on black that fades in and out. */

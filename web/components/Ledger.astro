@@ -62,7 +62,7 @@ const others = await cite(sources.filter(({ id }) => !placed.has(id)));
         <li>
           <Wall of={row.wall} />
           <div>
-            <span class="evidence">{row.label}</span><strong>{row.what}</strong>
+            <span class="evidence">{row.label}</span><span class="sr-only">: </span><strong>{row.what}</strong>
             <p>{[row.who, row.when, row.where].filter(Boolean).join('. ')}.</p>
             {row.note && <p class="note">{row.note}</p>}
             <Origins of={row.from} />
@@ -75,7 +75,7 @@ const others = await cite(sources.filter(({ id }) => !placed.has(id)));
         <li>
           <Wall of="open" />
           <div>
-            <span class="evidence">Unconfirmed</span><strong>{claim}</strong>
+            <span class="evidence">Unconfirmed</span><span class="sr-only">: </span><strong>{claim}</strong>
             <p>{why}</p>
             <Origins of={from} />
           </div>
