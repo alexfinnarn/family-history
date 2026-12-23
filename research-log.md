@@ -124,7 +124,7 @@ holds Darke County marriage films through 1911 and birth microfilms.
 A family researcher found a candidate [statutory birth index](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-births)
 entry for Jeannie under **KELMAN, JEANIE**, female, 1922, Rubislaw, reference
 **168 / 3 / 799**. They could not buy credits to view the image. The
-[research handoff](plans/active/bankson-lephart-kelman-research.md) and
+[research handoff](plans/archive/bankson-lephart-kelman-research.md) and
 `lead-jeannie-kelman-birth` preserve the exact lookup. The original register
 entry is needed to confirm the date, address and parents’ details.
 
@@ -168,8 +168,8 @@ recorded. No new records were searched.
 Searched while signed in to FamilySearch. **Read** means the original page image
 was read. **Index** means only the index entry was seen, so the claim stays a
 lead. No scans have been saved to `records/` yet. The
-[plan](plans/active/bankson-lephart-kelman-research.md#scans-to-file-later) lists
-all 18 with links and planned file names.
+[archived plan](plans/archive/bankson-lephart-kelman-research.md#scans-to-file-later) lists
+them with links and planned file names.
 
 ### Barzilia Bankson’s parents
 
@@ -599,6 +599,35 @@ household and the 1861 marriage of Mrs. Rachel Cole fit one woman. No single
 record names both husbands, so the identity is **inferred**. Another Rachel Cole
 married Levi Aydelotte in 1857 (index), so she is not the widow of 1860.
 
+## Period maps for the Bankson and Lephart chapter, December 22, 2026
+
+- **Read:** [Brown Township in the 1910 plat book](https://www.historicmapworks.com/Map/US/180251/Brown/Darke+County+1910/Ohio/)
+  (Northwest Publishing Co., page 35), viewed on Historic Map Works. In section 28,
+  Henry Lephart’s 160 acres share a boundary with H. A. Clawson’s 66. The
+  [1910 directory](records/1910-darke-rural-directory-p289.jpg) has F. M. and Mary O.
+  Lephart renting 66 acres in section 28 from H. A. Clawson, so they were on her
+  father’s land beside his father’s farm. The map names owners, not tenants.
+- **Clawson’s 66 acres are probably in two pieces.** The plot in section 28 measures about
+  40 acres at the map’s scale. A mark across the road seems to join it to 30 acres in
+  section 33.
+- **Distances measured on the map**, where a section is a mile: Woodington is a little over
+  a mile from that corner, and Ansonia about a mile and a half.
+- **Rights:** that scan is watermarked and sold as prints. Don’t copy it. FamilySearch
+  lists a 74-page digital copy of the book, which has not been opened.
+- **Catalog records only, no page images:** the Osher Map Library’s
+  [1910 plat book](https://oshermaps.org/map/10698.0001) and
+  [1875 atlas](https://oshermaps.org/map/10696.0001).
+- **Read again:** [the 1853 court record](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNM5), pages 532–534.
+  Abraham first sued before a justice of the peace in October 1852. On November 5, John
+  Wharry, John H. Martin, a third John whose surname is hard to read, and **Margaret Murphy** testified for him, and he won
+  $60.12. He married four days later. The estate appealed, which led to the jury’s $58.75.
+- **One 1850 page, both families?** The last line of the [Moyer sheet](records/1850-census-moyer.jpg) is
+  Barzillai Hendrickson, dwelling 98, probably Sarah Ann (Hendrickson) Bankson’s father.
+- **1930 households.** The census taker numbered the
+  [Lepharts](records/1930-census-lephart.jpg) 31, Henry and Alice Clawson 32, and the
+  [Banksons](records/1930-census-bankson.jpg) 63, in the same district. That is the
+  order of visits, not a distance.
+
 ## Handle with care
 
 - **Ora's place in the line.** The 1910 census index places William Ora in
@@ -671,6 +700,10 @@ married Levi Aydelotte in 1857 (index), so she is not the widow of 1860.
 - When and where did William Ora Finnarn and Georgia Reed marry, and when did they divorce?
   He was single on June 5, 1917. The 1930 census lists Georgia as divorced.
 - Was John McCabe, Elizabeth Knee’s first husband, a brother of Samuel B. McCabe?
+- Where was Thomas Finnarn before his 1863 marriage? He was not found in the 1850 or 1860
+  census.
+- Were Rachel (Fisher) Cole and Rachel (Fisher) Clawson one woman? It is very probable, but
+  no record found names both husbands.
 - Where in Pennsylvania did the Knee and Harp families come from?
 - Was Mary (McClellan) Death related to Ora O. McClellan? He was born in German
   Township and served in the Greenville fire department alongside Theodore.
@@ -699,6 +732,10 @@ Tracked in [archive/leads.json](archive/leads.json) (not yet shown on the map):
    - 1910 U.S. Census, Greenville Ward 1 (`1,7884::141021555`, indexed "Finnan").
 2. **Bankson and Lephart:** Alice Clawson’s 1962 death certificate and Frederick
    Lephart’s death certificate (about 1948). Locate the original 1940 schedules.
+   Also Mary O. Clawson’s 1887 birth register entry, Roy’s draft card and 1970 death
+   record, the Banksons in 1920, the Lepharts in 1910 and 1920, Augustus and Henry
+   Lephart from 1860 to 1880, the section 28 deeds, and the *Henrietta*’s 1836
+   passenger list.
 3. **Ora and Georgia:** marriage record, June 5 to December 26, 1917, and the divorce
    case.
    Also the 1900 census (should show Ora at home with Theodore).
@@ -707,7 +744,11 @@ Tracked in [archive/leads.json](archive/leads.json) (not yet shown on the map):
    Tommy (born about 1892, died 1897) and Mary (Death) Finnarn (died 1900). Not
    searched yet.
 5. **Thomas:** 1920 death certificate and obituaries for him and Theodore.
-6. **Jeannie:** 1922 birth and 1945 marriage on ScotlandsPeople.
+6. **Jeannie and the Kelmans, from January 5, 2027:** buy Jeannie’s 1922 birth image
+   first (`1922/168-3/799`), because it gives the date and place of her parents’
+   marriage. Then that marriage, her own 1945 marriage, and the 1921 census. Also
+   the *Queen Mary*’s exact arrival date in February 1946, and the location and dates
+   of the Neave Township farm.
 7. **Thomas's baptism:**
    [Elphin Catholic registers](https://registers.nli.ie/parishes/0556),
    1825–1843. The dates come from search results; the registers have not been
@@ -716,6 +757,10 @@ Tracked in [archive/leads.json](archive/leads.json) (not yet shown on the map):
    **fire department records** for Theodore.
 
 ## Housekeeping
+
+- Save copies of the 60 FamilySearch pages listed in the archived
+  [research plan](plans/archive/bankson-lephart-kelman-research.md#scans-to-file-later).
+  We only have links, and they need a signed-in account.
 
 - Save copies of the obituaries and the 2000 query. We only have links, or in
   some cases just a citation.

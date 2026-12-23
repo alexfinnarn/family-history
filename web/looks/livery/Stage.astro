@@ -1,5 +1,8 @@
 ---
+import Media from './Media.astro';
 import { SURVEYS, YEARS } from './sheets';
+
+const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
 ---
 
 <div class="stage" id="stage">
@@ -23,16 +26,53 @@ import { SURVEYS, YEARS } from './sheets';
     </div>
     <a class="closer" id="closer" href={SURVEYS['1910'].item} hidden>Look closer</a>
   </div>
+  {MEDIA.map(name => <div class="pane" data-pane={name}><Media name={name} /></div>)}
 </div>
 
 <style>
   .stage {
     display: none;
+    container-type: size;
     position: relative;
     background: var(--sheet);
   }
   :global(.has-stage) .stage {
     display: block;
+  }
+  /* Covers the map while a passage has something else to show. */
+  .pane {
+    --under: 6rem;
+    --plate-height: calc(100cqh - 4rem - var(--under));
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    display: grid;
+    align-content: center;
+    grid-template-columns: minmax(0, 42rem);
+    justify-content: center;
+    padding: 2rem;
+    overflow: hidden;
+    background: var(--sheet);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s, visibility 0s 0.5s;
+  }
+  .pane[data-shown] {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s;
+  }
+  .pane[data-pane='vehicles'] {
+    --under: 27rem;
+  }
+  /* The story quotes the misprint, so a short pane can do without it. */
+  @container (height < 42rem) {
+    .pane :global(.slip) {
+      display: none;
+    }
+    .pane[data-pane='vehicles'] {
+      --under: 18rem;
+    }
   }
   .map {
     position: absolute;
@@ -92,6 +132,9 @@ import { SURVEYS, YEARS } from './sheets';
     padding-block: 0.6rem;
   }
   @media (width < 60rem) {
+    .pane {
+      padding: 1.25rem;
+    }
     .tools {
       padding: 0.2rem 0.5rem;
       flex-wrap: nowrap;
@@ -120,6 +163,18 @@ import { SURVEYS, YEARS } from './sheets';
     }
     .closer {
       font-size: 0.9rem;
+    }
+  }
+  @media (width < 60rem) and (height < 30rem) {
+    .pane,
+    .pane[data-pane='vehicles'] {
+      --under: 2.5rem;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pane,
+    .pane[data-shown] {
+      transition: none;
     }
   }
 </style>

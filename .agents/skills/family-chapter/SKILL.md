@@ -84,17 +84,22 @@ shows, then what we make of it.
 Every chapter shares one frame: story on one side, a **stage** beside it holding the
 source. As the reader reaches each passage, the stage shows the part it is about.
 
+On a phone the two sides take turns: each passage's words fill the screen, then its picture
+does. `web/layouts/Chapter.astro` does this for every chapter. The words come first, because
+a picture with no story yet confused readers. They can't be seen together, so write "This is
+Broadway", never "beside this" or "above".
+
 Choose the stage by asking what the document is good for:
 
 - **Many versions of one place:** move between them, like the livery's maps.
 - **A journey:** follow the route on a map from the time.
 - **Several papers or photographs:** change from one to the next as the story reaches them.
-- **A single short document:** put it in the story column as an excerpt, like Tommy's
-  notice, and let the stage carry on with something else.
+- **A single short document:** show it on the stage while its passage is read, like
+  Tommy's notice, then go back to the map. See `Media.astro` in `web/looks/livery/`.
 - **No document yet:** no stage and no special look. Leave the chapter out of `LOOKS` and
   it becomes a plain page of the book.
 
-Match the mood too. The map holds still while the reader is with Tommy.
+Match the mood too. Tommy's notice stands alone, with no picture.
 
 ## 6. Take the look from the document
 
@@ -112,12 +117,31 @@ The livery's title is a stable as the map draws one.
 - **Mark one phrase per excerpt.** More than that and the marking means nothing.
 - **Excerpts open the full page** when selected, with a visible link saying so.
 
+**The story goes on the left and everything to look at goes on the right.** Never put
+pictures under the story's words.
+
+**Engravings.** Where a passage has only words for its source, set a real engraving from a
+book of the time above them, like a plate in an old book, with `web/components/Plate.astro`. See
+`Court.astro` in `web/looks/bankson-lephart/`.
+
+- Use engravings printed near the year of the passage, from a public-domain scan. Don't draw
+  our own: a first try with drawn icons looked modern and cartoonish.
+- Say in the caption when it was engraved, and that it doesn't show the person.
+- A picture of the family's own town beats any other. Howe's *Historical Collections of
+  Ohio* has them for most counties.
+- Leave a map or record alone where the story is pointing at it.
+- Save the whole page in `records/` (ask before downloading), and list the crop in
+  `plates.json`. `build/cut_papers.mjs` keeps the ink and drops the paper.
+
 ## 7. Write it
 
 - One idea per passage, 40 to 90 words, present tense, short plain sentences.
 - Title a passage with the document's own words in quotation marks when they're good.
 - Start from what the reader can see beside the text.
 - Don't tell the reader how to feel. The facts will do it.
+- Link the words that make a claim to their source with `<Source id="…">`. It opens our
+  saved page, or the archive's if we have none. Add `page="…"` when the source has several
+  pages, and check that the page says it. Give each guess its `sources` too.
 - Explain a term where it first appears ("The crossed lines are how these maps mark a
   stable").
 - End with what we don't know and what a relative could send us. Credit whoever found
@@ -134,10 +158,14 @@ The livery's title is a stable as the map draws one.
 3. Add both to `LOOKS` in `web/pages/chapters/[id].astro`. The stage's script adds
    `has-stage` to `<html>` once it can run. Until then readers get the story in one
    column, so give each passage a still picture to fall back on.
-4. Excerpts from the 1914 book: `<PageCrop>`. Boxes are x, y, width, height on a page 1490
+4. Excerpts from other scans: cut small files from `records/` with a script like
+   `build/cut_papers.mjs`, and use `Excerpt.astro` in `web/looks/bankson-lephart/` as the
+   pattern. If a map or scan is sold or watermarked, draw the few parts you need, say it
+   is our drawing, and link to the original.
+5. Excerpts from the 1914 book: `<PageCrop>`. Boxes are x, y, width, height on a page 1490
    units wide. A width of about 1020 fills the column and matches our type size.
 
-5. For a short text clipping or excerpt you prefer to typeset rather than embed as a
+6. For a short text clipping or excerpt you prefer to typeset rather than embed as a
    scan: set its words line for line, as `web/looks/livery/Notice.astro` does, and link
    to the original.
 

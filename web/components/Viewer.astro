@@ -1,6 +1,7 @@
 <dialog id="viewer" aria-labelledby="viewer-title">
   <div class="bar">
     <h2 id="viewer-title"></h2>
+    <a id="viewer-original">See where it came from</a>
     <button type="button" data-do="in">Zoom in</button>
     <button type="button" data-do="out">Zoom out</button>
     <button type="button" data-do="close">Close</button>
@@ -36,6 +37,13 @@
     flex: 1 1 14rem;
     margin: 0;
     font-size: 1.15rem;
+  }
+  a {
+    margin-right: 0.5rem;
+    font-size: 1.05rem;
+  }
+  a[hidden] {
+    display: none;
   }
   button {
     min-height: 2.75rem;

@@ -3,6 +3,7 @@ import type OpenSeadragon from 'openseadragon';
 // Links marked data-zoom open here. Without JavaScript they go to the image.
 const dialog = document.querySelector<HTMLDialogElement>('#viewer')!;
 const title = document.querySelector('#viewer-title')!;
+const original = document.querySelector<HTMLAnchorElement>('#viewer-original')!;
 let viewer: OpenSeadragon.Viewer | undefined;
 
 document.addEventListener('click', async event => {
@@ -10,6 +11,8 @@ document.addEventListener('click', async event => {
   if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
   event.preventDefault();
   title.textContent = link.dataset.title ?? '';
+  original.hidden = !link.dataset.original;
+  original.href = link.dataset.original ?? '';
   dialog.showModal();
   const { default: OSD } = await import('openseadragon');
   if (!dialog.open) return;

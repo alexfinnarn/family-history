@@ -1,0 +1,88 @@
+---
+import Paper from './Paper.astro';
+import { PAPERS, type PaperName } from './papers';
+---
+
+<div class="stage" id="stage">
+  {(Object.keys(PAPERS) as PaperName[]).map(name => <Paper name={name} />)}
+</div>
+
+<style>
+  .stage {
+    display: none;
+    container-type: size;
+    overflow: hidden;
+    background: var(--sheet);
+  }
+  :global(.has-stage) .stage {
+    display: block;
+  }
+  .stage :global(.paper) {
+    --label: 1.9rem;
+    --pad: 2rem;
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    grid-template-columns: minmax(0, 46rem);
+    justify-items: center;
+    padding: var(--pad);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s, visibility 0s 0.5s;
+  }
+  .stage :global(.paper[data-shown]) {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s;
+  }
+  .stage :global(.fit) {
+    width: 100%;
+  }
+  /* As wide as it can be with every excerpt and label still in view. */
+  .stage :global(.measured .fit) {
+    width: min(100%, (100cqh - 2 * var(--pad) - var(--labels) * var(--label) - var(--gaps) * 0.8rem) / var(--tall));
+  }
+  /* What an engraving can have once its words and caption are in. The size is worked
+     out on the paper, where 100cqh is still the stage's height. */
+  .stage :global(.paper) {
+    --under: 14rem;
+    --plate-height: calc(100cqh - 2 * var(--pad) - var(--under));
+  }
+  .stage :global(.paper[data-name='trial']) {
+    --under: 18rem;
+  }
+  @media (width < 60rem) {
+    .stage :global(.paper) {
+      --pad: 1.25rem;
+      --label: 2.4rem;
+    }
+    .stage :global(.measured .fit) {
+      width: min(100%, (100cqh - 2 * var(--pad) - var(--labels) * var(--label) - var(--gaps) * 0.8rem) / var(--tall-phone));
+    }
+    .stage :global(figcaption) {
+      font-size: 0.9rem;
+    }
+  }
+  /* A phone on its side: two columns, since there's no height to stack things. */
+  @media (width < 60rem) and (height < 30rem) {
+    .stage :global(.measured .fit:has(> :nth-child(2))) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: center;
+      width: min(100%, 175cqh);
+    }
+    .stage :global(.paper:is([data-name='bound'], [data-name='trial'])) {
+      --under: 0rem;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .stage :global(.paper),
+    .stage :global(.paper[data-shown]) {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  import './stage';
+</script>

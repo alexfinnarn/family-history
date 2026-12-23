@@ -12,6 +12,8 @@ const tools = stage.querySelector<HTMLElement>('.tools')!;
 const closer = stage.querySelector<HTMLAnchorElement>('#closer')!;
 const buttons = [...stage.querySelectorAll<HTMLButtonElement>('button[data-moment]')];
 const credits = [...stage.querySelectorAll<HTMLElement>('.credit [data-for]')];
+const panes = [...stage.querySelectorAll<HTMLElement>('.pane')];
+const under = [...stage.querySelectorAll<HTMLElement>('.map, .credit, .tools')];
 const scenes = [...document.querySelectorAll<HTMLElement>('[data-view]')];
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const color = (name: string) => getComputedStyle(root).getPropertyValue(`--${name}`).trim();
@@ -19,6 +21,12 @@ const color = (name: string) => getComputedStyle(root).getPropertyValue(`--${nam
 const FADE = 900;
 let view: ViewName = 'town';
 let moment: Moment = '1910';
+
+/** Lay a picture or page over the map, or lift it off again. */
+function showMedia(name?: string) {
+  for (const pane of panes) pane.toggleAttribute('data-shown', pane.dataset.pane === name);
+  for (const part of under) part.inert = !!name;
+}
 
 /** Today's streets, drawn plainly. The old sheets still work if this can't load. */
 async function streets(): Promise<StyleSpecification> {
@@ -44,7 +52,8 @@ async function streets(): Promise<StyleSpecification> {
 function camera({ year, box: [x, y, w, h] }: View) {
   const width = stage.clientWidth;
   const height = stage.clientHeight - tools.offsetHeight;
-  const metersPerPixel = Math.max(w / width, h / height) * METERS_PER_PIXEL;
+  const closer = width < height * 0.75 ? 0.8 : 1; // Upright phones have height to spare, so step in.
+  const metersPerPixel = Math.max((w * closer) / width, h / height) * METERS_PER_PIXEL;
   const center = place(year, x + w / 2, y + h / 2);
   const zoom = Math.log2((40075016.686 * Math.cos((center[1] * Math.PI) / 180)) / (512 * metersPerPixel));
   return { center, zoom, bearing: BEARING, padding: { top: 0, left: 0, right: 0, bottom: tools.offsetHeight } };
@@ -140,6 +149,7 @@ function start(style: StyleSpecification) {
     stage.dataset.ready = '';
 
     onReading(scenes, scene => {
+      showMedia(scene.dataset.media);
       let next = scene.dataset.moment as Moment;
       if (next === 'today' && !hasStreets) next = '1920';
       if (next !== moment) showMoment(next);

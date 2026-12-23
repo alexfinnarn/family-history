@@ -1,0 +1,14 @@
+import type { ImageMetadata } from 'astro';
+
+const scans = import.meta.glob<{ default: ImageMetadata }>('../../records/*.jpg');
+
+/** What a link needs to open a saved page in the viewer, with a way on to its source. */
+export const openPage = (image: ImageMetadata, title: string, original: string) => ({
+  href: image.src,
+  'data-zoom': image.src,
+  'data-title': title,
+  'data-original': original,
+});
+
+/** Our own copy of a source, if one is saved. Takes a path like records/1850-census-moyer.jpg. */
+export const scan = async (path?: string) => (path ? (await scans[`../../${path}`]?.())?.default : undefined);

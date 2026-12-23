@@ -3,10 +3,13 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Chapter from '../../layouts/Chapter.astro';
 import LiveryTitle from '../../looks/livery/Title.astro';
 import LiveryStage from '../../looks/livery/Stage.astro';
+import BanksonLephartTitle from '../../looks/bankson-lephart/Title.astro';
+import BanksonLephartStage from '../../looks/bankson-lephart/Stage.astro';
 
 // A chapter gets a look of its own only when it has a source to take one from.
 // Any other chapter is a plain page of the book.
 const LOOKS = {
+  'bankson-lephart': { Title: BanksonLephartTitle, Stage: BanksonLephartStage },
   livery: { Title: LiveryTitle, Stage: LiveryStage },
 };
 

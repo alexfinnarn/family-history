@@ -62,13 +62,18 @@ passed the archive's link and privacy checks. It needs Node 22.23.4 or newer.
 
 ```bash
 npm install
-npm run web:dev     # write and preview at http://localhost:4321
+npm run web:dev     # write and preview at http://localhost:4321 (add -- --port 4330 if that's taken)
 npm run web:build   # finished pages in dist/web/
 npm run web:check   # type checks
 ```
 
+- `web/pages/index.astro` — the contents page at the front address. A new chapter lists
+  itself there, in order of the year it starts.
+- `web/pages/story-map/` — serves the story map (`index.html` and `site/`) beside the
+  chapters, with a link back. Edit the originals, not a copy.
 - `web/content/chapters/*.mdx` — one file per chapter: the prose, plus the events,
   sources, and guesses it relies on. Unknown ids fail the build.
+- `web/components/Source.astro` — links words in the story to the page they rest on.
 - `web/looks/<id>/` — what makes one chapter look like its source: its title, and the
   stage beside the story.
 - `web/looks/livery/sheets.ts` — lines the old fire maps up with today's streets, and names
@@ -92,12 +97,12 @@ The stops are ids in `narrative/stops.json` whose story the chapter takes over.
 |---|---|---|---|
 | **The livery on Public Square**, 1893–1920 (built) | `fever`, `livery`, `book` | Four fire maps, 1897 notice, 1914 book | City directories, 1914–1920, for when Theodore gave it up |
 | **Thomas: Ireland, the railroads, and the farm**, 1839–1893 | `roscommon`, `crossing`, `railroad`, `south`, `darke`, `knee`, `teacher` | 1914 book, 1863 marriage, 1865 naturalization, 1850 and 1880 census sheets | Passenger list, a period railroad map, a county atlas naming landowners |
-| **The Banksons and the Lepharts**, 1843–1950 | `juanita`, `bankson-lephart`, `brown` | Census sheets from 1850, 1900, 1910, 1930 and 1950, 1910 directory, 1900 Lephart biography, 1919 marriage application, Abraham Bankson’s 1853 court case | Original 1940 sheets, and a period map of Woodington and Ansonia |
+| **The Banksons and the Lepharts**, 1833–1950 (built) | `juanita`, `bankson-lephart`, `brown` | Census sheets from 1850, 1900, 1910, 1930 and 1950, 1910 directory, 1900 Lephart biography, 1919 marriage application, Abraham Bankson’s 1853 court case | Scans of the 1853 court record and the 1861 and 1919 marriages, original 1940 sheets, and how Chic and Mary Evelyn met |
 | **Aberdeen, the war, and the chorus**, 1922–1946 | `aberdeen`, `wedding`, `chorus` | Obituaries, 5th Infantry Chorus site | Birth and marriage records from Scotland’s People |
 | **One family in Darke County**, from 1945 | `ohio`, `homecoming`, `together` | Obituaries, 1946 passenger list and 1950 Greenville census sheets | The dates of the Neave Township farm |
 
-Once these are built, the chapters replace the story map as the front page. Until then,
-link the two so readers can get from one to the other.
+The contents page is the front page of the new site. It links to the story map, which
+covers the years that don't have a chapter yet, until these are all built.
 
 ## Local Server & Testing
 

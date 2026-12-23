@@ -1,0 +1,47 @@
+---
+// Two plots on either side of a road, lettered the way the 1910 landowner map
+// letters its farms.
+---
+
+<header class="plate" data-paper="township">
+  <h1>
+    <span class="plot bankson"><small>The</small>{' '}Banksons</span>{' '}
+    <span class="road">and the</span>{' '}
+    <span class="plot lephart">Lepharts</span>
+  </h1>
+  <p class="lede"><slot /></p>
+</header>
+
+<style>
+  .plate {
+    padding-block: 1.5rem 3rem;
+  }
+  h1 {
+    margin: 0;
+    border: 2px solid var(--ink);
+    font-size: clamp(2.5rem, 1.5rem + 4.4vw, 4.6rem);
+    line-height: 1.05;
+    text-align: center;
+  }
+  .plot {
+    display: block;
+    padding: 0.55em 0.2em 0.65em;
+  }
+  .plot small {
+    display: block;
+    font-size: 0.45em;
+  }
+  .bankson {
+    background: var(--frame);
+  }
+  .lephart {
+    background: var(--brick);
+  }
+  .road {
+    display: block;
+    padding-block: 0.25em 0.35em;
+    border-block: 2px solid var(--ink);
+    background: var(--sheet);
+    font-size: 0.45em;
+  }
+</style>

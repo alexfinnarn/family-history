@@ -255,12 +255,35 @@ The Lephart entry names H. A. Clawson as landowner. [Digitized directory](https:
 
 </details>
 
+**[Brown Township landowner map, Plat Book of Darke County, Ohio (1910)](https://www.historicmapworks.com/Map/US/180251/Brown/Darke+County+1910/Ohio/)** ·
+`plat-1910-brown`
+Northwest Publishing Co., page 35. In section 28, Henry Lephart’s 160 acres lie
+beside H. A. Clawson’s 66. The map names owners, not tenants. The online scan is
+watermarked and sold as prints, so we link to it and haven’t copied it.
+
 **The Farm Journal Rural Directory of Darke County, Ohio (1916)** ·
 `darke-directory-1916-bankson`. Page 25 lists Roy Bankson as a farmhand
 boarding on rural route D, road 16 in Greenville Township.
 [Digitized directory](https://archive.org/details/farmjournalrural00unse_0/page/n56/mode/1up).
 
 ![1916 farm directory page listing Roy Bankson](records/1916-darke-farm-directory-p25.jpg)
+
+**View on Broadway, Greenville, 1886** · `howe-broadway-1886`. [Page 531](records/1886-howe-broadway-greenville.jpg)
+of Henry Howe’s *Historical Collections of Ohio*, volume 1 (1907 printing), engraved from a
+photograph by J. Harper of Greenville. The courthouse is on the left and the town hall in the
+distance. The same page has Howe’s 1846 drawing of the Public Square.
+[Digitized volume](https://archive.org/details/historicalcollec01inhowe/page/531/mode/1up).
+
+**Houghton Sulky Company catalog no. 6 (1910)** · `houghton-catalog-1910`. The
+[Special Buggy](records/1910-houghton-special-buggy.jpg), made in Marion, Ohio. It illustrates the livery
+chapter. Nothing connects this maker to Theodore’s stable.
+[Digitized catalog](https://archive.org/details/racingpleasureve00houg/page/n56/mode/1up).
+
+**The Panorama of Professions and Trades; or, Every Man’s Book (1836)** ·
+`panorama-trades-1836`. By Edward Hazen, published by Uriah Hunt in Philadelphia. Two of its
+engravings illustrate the Bankson and Lephart chapter: [The Agriculturist](records/1836-hazen-agriculturist.jpg)
+and [The Tailor](records/1836-hazen-tailor.jpg). They show the period, not the family.
+Smithsonian Libraries copy, public domain. [Digitized volume](https://archive.org/details/panoramaprofess00haze/page/n18/mode/1up).
 
 **Henry Lephart sketch, A Biographical History of Darke County, Ohio (1900)** ·
 `darke-1900-lephart`. See [258](records/1900-darke-county-p258.jpg),
@@ -312,6 +335,7 @@ transcripts, index entries and searches that found nothing.
 **Robbins, Copeland, Fifer and Cole (Blanche Robbins)**
 
 - **[Marriage of Roy Bankson and Blanche Robbins, Jan 6, 1919](https://www.familysearch.org/ark:/61903/3:1:3QHJ-L3BT-N3PV)** · `marriage-bankson-robbins-1919`. Darke County, Ohio, marriage records 1917–1919, no. 1553. Applied and married the same day, by minister Benj. Bowman. Roy was 22 on September 19, 1918, son of B. H. Bankson and Nina E. Harris. Blanche, of Woodington, was 20 on July 6, 1918 and born in Brown Township, daughter of F. L. Robbins and Gertrude Fifer.
+- **[World War I service record index, Roy Bankson](https://www.familysearch.org/ark:/61903/1:1:7ZWF-CZPZ)** · `service-roy-bankson-1918`. Index only; we have not seen the record itself. Born September 19, 1896. In service from August 26 to December 17, 1918.
 - **[Marriage of Lewis Robbins and Gertie Fifer, Feb 15, 1898](https://www.familysearch.org/ark:/61903/3:1:9392-SP3J-7Z)** · `marriage-robbins-fifer-1898`. Darke County, Ohio, marriage records no. 1101, page 366. License issued February 12.
 - **[Birth register entry for Lewis F. Robbins, Jan 27, 1875](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRYW-SRTG)** · `birth-lewis-robbins-1875`. Darke County, Ohio, birth register 1874–1875, page 284, no. 729. Son of W. L. Robbins and Mollie Copeland, Brown Township. The 1919 marriage calls him F. L., and the 1900 census index gives Frank L. the same birth month.
 - **[Marriage of W. L. Robbins and Mollie Copeland, May 7, 1874](https://www.familysearch.org/ark:/61903/3:1:9392-SPXB-F)** · `marriage-robbins-copeland-1874`. Darke County, Ohio, marriage records no. 441, page 147. Mollie was 17, and her father gave consent.
@@ -329,7 +353,7 @@ transcripts, index entries and searches that found nothing.
 
 **Bankson and Harris, continued**
 
-- **[Abraham Bankson v. John S. Hiller, administrator of Benjamin Murphy, August term 1853](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNM5)** · `court-bankson-hiller-1853`. Darke County, Ohio, Court of Common Pleas, pages 532–535. Recites the indenture of December 25, 1833. The Greenville Township trustees bound Abraham, “a poor boy,” to Murphy for 18 years, 4 months and 5 days, until he turned 21. A jury awarded him $58.75. Pages 534–535 are [the next image](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNSH).
+- **[Abraham Bankson v. John S. Hiller, administrator of Benjamin Murphy, August term 1853](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNM5)** · `court-bankson-hiller-1853`. Darke County, Ohio, Court of Common Pleas, pages 532–535. Recites the indenture of December 25, 1833. The Greenville Township trustees bound Abraham, “a poor boy,” to Murphy for 18 years, 4 months and 5 days, until he turned 21. On November 5, 1852, a justice of the peace heard four witnesses for Abraham, Margaret Murphy among them, and awarded him $60.12. The estate appealed, and in August 1853 a jury awarded him $58.75. Pages 534–535 are [the next image](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNSH).
 - **[1850 U.S. Census, Benjamin Murphey household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2JV)** · `census-1850-murphy`. Greenville Township, Darke County, Ohio, dwelling 244, family 250. Benjamin, 69, and Margaret, 70, both born in Pennsylvania, with Abraham Banxston, 18, born in Ohio.
 - **[Marriage of B. H. Bankson and Penina E. Harris, Oct 5, 1882](https://www.familysearch.org/ark:/61903/3:1:S3HY-DYQ1-6S)** · `marriage-bankson-harris-1882`. Darke County, Ohio, marriage records 1882–1886, volume F, page 65, no. 195. License and marriage on the same day. The starter tree gave 1883.
 - **[Declination of administration, estate of Henry B. Harris, Aug 25, 1900](https://www.familysearch.org/ark:/61903/3:1:3QHN-G3YN-4P9L)** · `estate-henry-harris-1900`. Darke County, Ohio, probate estate case files 1818–1940, case no. 8524. Signed by widow Caroline Harris and next of kin Ida Jessup, Rachel Dixon, Ray Harris, Pearl Harris, Kit Cox, Nina Bankson, Cora Bryson and Martha Clark. It asks the court to appoint W. H. Harris and D. H. Bryson.

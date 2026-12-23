@@ -17,7 +17,7 @@ const places = defineCollection({
 });
 const sources = defineCollection({
   loader: archive('sources'),
-  schema: z.object({ title: z.string(), kind: z.string(), url: z.url().optional() }),
+  schema: z.object({ title: z.string(), kind: z.string(), url: z.url().optional(), file: z.string().optional() }),
 });
 const events = defineCollection({
   loader: archive('events'),
@@ -43,7 +43,9 @@ const chapters = defineCollection({
     description: z.string(),
     events: z.array(reference('events')),
     /** What we worked out ourselves, and why. */
-    guesses: z.array(z.object({ claim: z.string(), why: z.string() })).default([]),
+    guesses: z
+      .array(z.object({ claim: z.string(), why: z.string(), sources: z.array(reference('sources')).default([]) }))
+      .default([]),
     sources: z.array(reference('sources')),
   }),
 });

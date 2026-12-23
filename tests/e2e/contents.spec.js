@@ -1,0 +1,58 @@
+const { test, expect } = require('@playwright/test');
+const { default: AxeBuilder } = require('@axe-core/playwright');
+const { readdirSync } = require('node:fs');
+
+const CHAPTERS = readdirSync('web/content/chapters').filter(name => name.endsWith('.mdx')).map(name => name.slice(0, -4));
+
+// Keep every test offline: only the built site itself may load.
+test.beforeEach(({ page }) =>
+  page.route(url => url.hostname !== '127.0.0.1', route => route.abort()),
+);
+
+test('the front page lists every chapter, in order, and each links back', async ({ page }) => {
+  await page.goto('/');
+  const links = page.locator('ol a');
+  const hrefs = await links.evaluateAll(all => all.map(a => a.getAttribute('href')));
+  expect([...hrefs].sort()).toEqual(CHAPTERS.map(id => `/chapters/${id}/`).sort());
+  const starts = (await page.locator('ol .years').allTextContents()).map(years => parseInt(years.match(/\d{4}/)[0], 10));
+  expect(starts).toEqual([...starts].sort((a, b) => a - b));
+
+  for (const href of hrefs) {
+    await page.locator(`ol a[href="${href}"]`).click();
+    await expect(page).toHaveURL(href);
+    await page.getByRole('link', { name: 'How we got to Greenville' }).click();
+    await expect(page).toHaveURL('/');
+    await page.goto(href);
+    await page.getByRole('link', { name: 'All the chapters' }).click();
+    await expect(page).toHaveURL('/');
+  }
+});
+
+test('the story map opens from the front page, shows its book pages, and links back', async ({ page }) => {
+  const missing = [];
+  page.on('response', r => r.status() >= 400 && missing.push(r.url()));
+  await page.goto('/');
+  await page.getByRole('link', { name: 'The story map' }).click();
+  await expect(page.locator('#title')).not.toBeEmpty();
+  // Every page its stories quote has to have come along with it.
+  const pages = await page.evaluate(() => [
+    ...new Set(window.FAMILY.stops.flatMap(s => s.items.flatMap(i => (i.crop ? [i.crop.page] : [])))),
+  ]);
+  expect(pages.length).toBeGreaterThan(0);
+  for (const number of pages) {
+    const reply = await page.request.get(`/story-map/records/1914-darke-county-p${number}.jpg`);
+    expect(reply.ok(), `page ${number}`).toBe(true);
+  }
+  expect(missing).toEqual([]);
+  await page.getByRole('link', { name: 'How we got to Greenville' }).click();
+  await expect(page).toHaveURL('/');
+});
+
+test('the front page fits small screens and passes the accessibility check', async ({ page }) => {
+  await page.goto('/');
+  for (const width of [1280, 390, 320]) {
+    await page.setViewportSize({ width, height: 640 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${width} wide`).toBe(true);
+    expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+  }
+});

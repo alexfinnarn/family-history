@@ -1,0 +1,118 @@
+---
+// An engraving from a book of the time with the court clerk's words under it, line for
+// line, in our type. A bar marks where we skip lines. The scan of the court record isn't
+// saved here yet, so we link to it.
+import Plate from '../../components/Plate.astro';
+import { openPage } from '../../lib/scans';
+import farmer from '../../../records/1836-hazen-agriculturist.jpg';
+import tailor from '../../../records/1836-hazen-tailor.jpg';
+import plates from './plates.json';
+
+interface Props {
+  part: 'bound' | 'trial';
+}
+const { part } = Astro.props;
+const PARTS = {
+  bound: {
+    plate: 'farmer',
+    scan: farmer,
+    alt: 'A farmer with a sickle at the edge of a wheat field, and a boy sitting beside him',
+    page: 'The Agriculturist, from The Panorama of Professions and Trades, 1836',
+    credit: 'A farmer, engraved in 1836, not Murphy himself',
+    lines: ['[a poor boy] was then and there bound an apprentice to', 'the said Benjamin Murphy, to learn and be taught the', 'art trade or mystery of farming'],
+  },
+  trial: {
+    plate: 'tailor',
+    scan: tailor,
+    alt: 'A tailor’s shop: a man is fitted for a coat while two tailors sew, sitting on the counter',
+    page: 'The Tailor, from The Panorama of Professions and Trades, 1836',
+    credit: 'A tailor’s shop, engraved in 1836',
+    lines: ['one new Bible and at least [two suits]', 'of Common wearing apparel', '', 'damages in the sum of Sixty dollars and', 'twelve cents.'],
+  },
+} as const;
+const { plate, scan, alt, page, credit, lines } = PARTS[part];
+const RECORD = 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-';
+const open = openPage(scan, page, 'https://archive.org/details/panoramaprofess00haze');
+---
+
+<figure>
+  <Plate name={plate} box={plates[plate].box} alt={alt} open={open} />
+  <blockquote cite={`${RECORD}YNM5`}>
+    {
+      lines.map(line =>
+        line ? <span class="line">{line.split(/[[\]]/).map((bit, i) => (i % 2 ? <mark>{bit}</mark> : bit))}{' '}</span> : <span class="skip"><span class="sr-only">Lines skipped. </span></span>,
+      )
+    }
+  </blockquote>
+  <figcaption>
+    {credit}. <a {...open}>See the whole page</a><br />
+    Court record, 1853, in our type. See <a href={`${RECORD}YNM5`}>page 533</a>, <a href={`${RECORD}YNSH`}>page 534</a>
+  </figcaption>
+</figure>
+
+<style>
+  figure {
+    width: 100%;
+    margin: 0;
+    container-type: inline-size;
+    text-align: center;
+  }
+  blockquote {
+    margin: 1.1em 0 0;
+    font-size: clamp(0.7rem, 3.3cqi, 1.45rem);
+    line-height: 1.5;
+  }
+  .line {
+    display: block;
+    white-space: nowrap;
+  }
+  .skip {
+    display: block;
+    width: 4rem;
+    margin: 0.6em auto;
+    border-top: 1.5px solid var(--rule);
+  }
+  /* The clerk's lines don't fit a phone at a readable size, so there they run on. */
+  @container (width < 30rem) {
+    blockquote {
+      font-size: 1.25rem;
+      line-height: 1.4;
+      text-wrap: balance;
+    }
+    .line {
+      display: inline;
+      white-space: normal;
+    }
+  }
+  @media (width < 60rem) and (height < 30rem) {
+    figure {
+      display: grid;
+      grid-template: 'plate words' 1fr 'plate credit' 1fr / 1fr 1fr;
+      column-gap: 1.5rem;
+    }
+    figure :global(.plate) {
+      grid-area: plate;
+      align-self: center;
+    }
+    blockquote {
+      grid-area: words;
+      align-self: end;
+      margin: 0;
+      font-size: 1.1rem;
+      line-height: 1.35;
+      text-wrap: balance;
+    }
+    .line {
+      display: inline;
+      white-space: normal;
+    }
+  }
+  mark {
+    color: inherit;
+    background: var(--frame);
+  }
+  figcaption {
+    margin-top: 1rem;
+    text-wrap: balance;
+  }
+</style>

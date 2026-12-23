@@ -91,7 +91,7 @@ Barzilia’s death certificate names his parents as Abraham Bankson and Sarah A.
 
 Abraham Bankson was two years old on Christmas Day 1833, when the Greenville Township trustees bound him out as “a poor boy” to a farmer named Benjamin Murphy. He was to work for Murphy until he turned 21. In return he would learn to read, write and do arithmetic, and leave with a new Bible and two suits of clothes.
 
-The 1850 census finds him at 18, still with Benjamin and Margaret Murphy. He served out his term in April 1852 and married Sarah Ann Hendrickson that November. The suits never came. Murphy had died, so Abraham took his estate to court, and in August 1853 a jury awarded him $58.75. The court record doesn’t say who his parents were or why the township had charge of him. [Court record](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNM5) · [1850 census](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2JV)
+The 1850 census finds him at 18, still with Benjamin and Margaret Murphy. He served out his term in April 1852 and married Sarah Ann Hendrickson on November 9. The suits never came. Murphy had died, so Abraham took his estate to court. Four witnesses spoke for him on November 5, 1852, among them Margaret Murphy, probably the widow. He won $60.12, and married four days later. The estate appealed, and in August 1853 a jury awarded him $58.75. The court record doesn’t say who his parents were or why the township had charge of him. [Court record](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNM5) · [1850 census](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2JV)
 
 ### The Clawsons and Dunhams
 

@@ -25,6 +25,30 @@
     "url": "https://archive.org/details/biographicalhist00chi/page/n259/mode/1up",
     "note": "The sketch names Henry's parents, Augustus Lephart and Katherine Estella Strukoff, his wife Sarah J. Moyer, her parents Michael and Margaret (Etter) Moyer, and the couple's son Fred N. Its account of Augustus's 1836 crossing is a family account published decades later."
   },
+  "panorama-trades-1836": {
+    "title": "The Panorama of Professions and Trades; or, Every Man’s Book (1836), The Agriculturist and The Tailor",
+    "kind": "book",
+    "citation": "Edward Hazen, Uriah Hunt, Philadelphia",
+    "file": "records/1836-hazen-agriculturist.jpg",
+    "url": "https://archive.org/details/panoramaprofess00haze/page/n18/mode/1up",
+    "note": "Engravings of the period, used as illustrations. They don’t show the family. Smithsonian Libraries copy, public domain. The Tailor is records/1836-hazen-tailor.jpg."
+  },
+  "howe-broadway-1886": {
+    "title": "View on Broadway, Greenville, 1886, Historical Collections of Ohio",
+    "kind": "book",
+    "citation": "Henry Howe, Historical Collections of Ohio, volume 1 (Cincinnati, 1907 printing), p. 531",
+    "file": "records/1886-howe-broadway-greenville.jpg",
+    "url": "https://archive.org/details/historicalcollec01inhowe/page/531/mode/1up",
+    "note": "Engraved from a photograph by J. Harper of Greenville, 1886. The courthouse is on the left and the town hall in the distance. The same page has Howe’s 1846 drawing of the Public Square, whose old courthouse became the town hall."
+  },
+  "houghton-catalog-1910": {
+    "title": "Special Buggy, Houghton Sulky Company catalog no. 6, 1910",
+    "kind": "book",
+    "citation": "Houghton Sulky Company, Marion, Ohio",
+    "file": "records/1910-houghton-special-buggy.jpg",
+    "url": "https://archive.org/details/racingpleasureve00houg/page/n56/mode/1up",
+    "note": "Used as an illustration of the period. Nothing connects this maker to Theodore Finnarn’s livery."
+  },
   "darke-directory-1910-bankson": {
     "title": "Robinson’s Darke County rural directory (1910), Bankson entry",
     "kind": "directory",
@@ -363,6 +387,12 @@
     "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-L3BT-N3PV",
     "note": "Applied and married the same day, by minister Benj. Bowman. Roy was 22 on September 19, 1918, son of B. H. Bankson and Nina E. Harris. Blanche, of Woodington, was 20 on July 6, 1918 and born in Brown Township, daughter of F. L. Robbins and Gertrude Fifer."
   },
+  "service-roy-bankson-1918": {
+    "title": "World War I service record index, Roy Bankson",
+    "kind": "military",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:7ZWF-CZPZ",
+    "note": "Index only; the record itself has not been seen. Born September 19, 1896. In service from August 26 to December 17, 1918."
+  },
   "marriage-robbins-fifer-1898": {
     "title": "Marriage of Lewis Robbins and Gertie Fifer, Feb 15, 1898",
     "kind": "vital",
@@ -475,12 +505,19 @@
     "url": "https://www.familysearch.org/ark:/61903/3:1:3QHN-G3YN-4P9L",
     "note": "Signed by widow Caroline Harris and next of kin Ida Jessup, Rachel Dixon, Ray Harris, Pearl Harris, Kit Cox, Nina Bankson, Cora Bryson and Martha Clark. It asks the court to appoint W. H. Harris and D. H. Bryson."
   },
+  "plat-1910-brown": {
+    "title": "Brown Township landowner map, Plat Book of Darke County, Ohio (1910)",
+    "kind": "map",
+    "citation": "Northwest Publishing Co., Des Moines, Iowa, page 35",
+    "url": "https://www.historicmapworks.com/Map/US/180251/Brown/Darke+County+1910/Ohio/",
+    "note": "Names landowners, not tenants. Section 28 shows Henry Lephart with 160 acres beside H. A. Clawson with 66. A mark across the road seems to join Clawson’s land to 30 acres in section 33. The online scan is watermarked and sold as prints, so it is linked and not copied."
+  },
   "court-bankson-hiller-1853": {
     "title": "Abraham Bankson v. John S. Hiller, administrator of Benjamin Murphy, August term 1853",
     "kind": "court",
     "citation": "Darke County, Ohio, Court of Common Pleas, pages 532–535",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNM5",
-    "note": "Recites the indenture of December 25, 1833. The Greenville Township trustees bound Abraham, “a poor boy,” to Murphy for 18 years, 4 months and 5 days, until he turned 21. A jury awarded him $58.75. Pages 534–535 are ark:/61903/3:1:3Q9M-CSK7-YNSH."
+    "note": "Recites the indenture of December 25, 1833. The Greenville Township trustees bound Abraham, “a poor boy,” to Murphy for 18 years, 4 months and 5 days, until he turned 21. On November 5, 1852, a justice of the peace heard four witnesses for Abraham, Margaret Murphy among them, and awarded him $60.12. The estate appealed, and in August 1853 a jury awarded him $58.75. Pages 534–535 are ark:/61903/3:1:3Q9M-CSK7-YNSH."
   },
   "census-1850-murphy": {
     "title": "1850 U.S. Census, Benjamin Murphey household",
