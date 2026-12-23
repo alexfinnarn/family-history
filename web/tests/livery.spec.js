@@ -138,6 +138,10 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
     await expect(ledger.locator(`a[href*="loc.gov/item/sanborn06719_${sheet}"]`).first()).toBeVisible();
   }
   await expect(page.locator('.scene a.source')).toHaveCount(15);
+  const details = await ledger.locator('.facts p').allTextContents();
+  expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
+  const notes = await ledger.locator('.facts .note').allTextContents();
+  expect(notes.filter(t => /\bpin\b/i.test(t))).toEqual([]);
   expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
 });
 

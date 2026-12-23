@@ -128,7 +128,38 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
       await expect(facts).toContainText('Documented record:');
       await expect(facts).toContainText('Memory or guess:');
       expect(await page.locator('.scene a.source').count()).toBeGreaterThan(8);
+      const details = await facts.locator('p').allTextContents();
+      expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
+      const notes = await facts.locator('.note').allTextContents();
+      expect(notes.filter(t => /\bpin\b/i.test(t))).toEqual([]);
     });
+
+    if (id === 'family') {
+      test('the meeting recording loads and pauses when scrolling away', async ({ page }) => {
+        await open(page);
+        const audio = page.locator('#stage [data-pane="meeting"] audio');
+        await expect(audio).toHaveAttribute('preload', 'metadata');
+        const src = await audio.evaluate(a => a.getAttribute('src').split('#')[0]);
+        const reply = await page.request.get(src);
+        expect(reply.ok(), src).toBe(true);
+
+        const meetingIndex = await page.locator('.scene').evaluateAll(all => all.findIndex(s => s.dataset.media === 'meeting'));
+        expect(meetingIndex).toBeGreaterThanOrEqual(0);
+        await read(page, meetingIndex);
+        await arrived(page, { media: 'meeting' });
+        await audio.evaluate(a => {
+          window.__pausedCount = 0;
+          const orig = a.pause.bind(a);
+          a.pause = () => {
+            window.__pausedCount++;
+            return orig();
+          };
+        });
+        await read(page, meetingIndex + 1);
+        await arrived(page, await page.locator('.scene').nth(meetingIndex + 1).evaluate(s => ({ ...s.dataset })));
+        expect(await page.evaluate(() => window.__pausedCount)).toBeGreaterThan(0);
+      });
+    }
 
     test('has no accessibility violations axe can find', async ({ page }) => {
       await page.emulateMedia({ reducedMotion: 'reduce' }); // No fades, so no waiting for them.

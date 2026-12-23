@@ -27,8 +27,10 @@ const rows = await Promise.all(
     who: names.format((await getEntries(data.people)).map(p => p.data.name)),
     when: when(data),
     where: (await getEntry(data.place)).data.name,
-    // Some notes end by explaining a pin on the original story map.
-    note: data.note?.replace(/; the pin marks .*$/, '.'),
+    // Some notes explain a pin on the original story map.
+    note: data.note
+      ?.replace(/(?:;\s*the pin marks|\.\s*The pin marks|,\s*and the pin marks)\b.*$/, '.')
+      .replace(/^Pin uses .*$/, ''),
     from: await cite(data.sources),
     ids: data.sources.map(s => s.id),
   })),
@@ -58,7 +60,7 @@ const others = await cite(sources.filter(({ id }) => !placed.has(id)));
           <Wall of={row.wall} />
           <div>
             <span class="sr-only">{WALL_LABEL[row.wall]}: </span><strong>{row.what}</strong>
-            <p>{row.who}. {row.when}. {row.where}.</p>
+            <p>{[row.who, row.when, row.where].filter(Boolean).join('. ')}.</p>
             {row.note && <p class="note">{row.note}</p>}
             <Origins of={row.from} />
           </div>

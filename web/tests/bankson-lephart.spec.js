@@ -124,6 +124,11 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
   await expect(ledger).toContainText('No single record names both husbands');
   // Each fact and guess is linked to where it was found, not to a list at the end.
   await expect(ledger.locator('.facts > li:not(:has(.origins a))')).toHaveCount(0);
+  // No leading period from events with empty people, and no leaked story-map pin notes.
+  const details = await ledger.locator('.facts p').allTextContents();
+  expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
+  const notes = await ledger.locator('.facts .note').allTextContents();
+  expect(notes.filter(t => /\bpin\b/i.test(t))).toEqual([]);
 });
 
 test('words in the story open the page they rest on', async ({ page }) => {
