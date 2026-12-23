@@ -1,0 +1,94 @@
+---
+// What the right-hand side shows when a passage is about something other than the map.
+import { getEntry } from 'astro:content';
+import PageCrop from '../../components/PageCrop.astro';
+import Plate from '../../components/Plate.astro';
+import { openPage } from '../../lib/scans';
+import p524 from '../../../records/1914-darke-county-p524.jpg';
+import p526 from '../../../records/1914-darke-county-p526.jpg';
+import broadway from '../../../records/1886-howe-broadway-greenville.jpg';
+import buggy from '../../../records/1910-houghton-special-buggy.jpg';
+import Notice from './Notice.astro';
+import plates from './plates.json';
+
+export type MediaName = 'broadway' | 'notice' | 'vehicles';
+interface Props {
+  name: MediaName;
+}
+const { name } = Astro.props;
+const history = await getEntry('sources', 'darke-1914-finnarn');
+const street = openPage(broadway, 'Page 531, Historical Collections of Ohio, by Henry Howe', 'https://archive.org/details/historicalcollec01inhowe/page/531/mode/1up');
+const catalog = openPage(buggy, 'Special Buggy, Houghton Sulky Company catalog, 1910', 'https://archive.org/details/racingpleasureve00houg/page/n56/mode/1up');
+---
+
+<div class="media" data-name={name}>
+  {name === 'notice' && <Notice />}
+  {
+    name === 'broadway' && (
+      <figure>
+        <Plate
+          name="broadway"
+          box={plates.broadway.box}
+          open={street}
+          alt="Broadway in Greenville: the courthouse tower on the left, trees and buggies along a wide dirt street, and the town hall at the far end"
+        />
+        <figcaption>
+          Broadway, Greenville, engraved from a photograph taken in 1886. <a {...street}>See the whole page</a>
+        </figcaption>
+      </figure>
+    )
+  }
+  {
+    name === 'vehicles' && (
+      <>
+        <figure>
+          <Plate name="buggy" box={plates.buggy.box} open={catalog} alt="A buggy with a folding top, a tufted seat and four thin wheels" />
+          <figcaption>
+            From a 1910 catalog, Marion, Ohio. Not one of Theodore’s. <a {...catalog}>See the whole page</a>
+          </figcaption>
+        </figure>
+        <PageCrop
+          image={p526}
+          page={526}
+          box={[256, 1360, 1020, 134]}
+          marks={[[1034, 1404, 240, 42], [256, 1448, 508, 42]]}
+          words="Davis. This he moved to his present locality in 1908, and his establishment at No. 20 Public Square is fully equipped with the most modern vehicles. Mr. Finnarn is very popular"
+          original={history?.data.url}
+        />
+        <div class="slip">
+          <PageCrop
+            image={p524}
+            page={524}
+            box={[260, 1782, 1020, 88]}
+            marks={[[264, 1826, 330, 42]]}
+            words="today, as proprietor of the livery barn located at No. 20 Northeast Public Spuare, he occupies a firmly-established position"
+            original={history?.data.url}
+          />
+        </div>
+      </>
+    )
+  }
+</div>
+
+<style>
+  .media {
+    container-type: inline-size;
+  }
+  .media > figure {
+    margin: 0;
+    text-align: center;
+  }
+  .media > figure figcaption {
+    margin-top: 0.7rem;
+    text-wrap: balance;
+  }
+  /* A phone on its side: the picture beside the page, since there's no height to stack them. */
+  @media (width < 60rem) and (height < 30rem) {
+    .media[data-name='vehicles'] {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      align-items: center;
+    }
+  }
+</style>

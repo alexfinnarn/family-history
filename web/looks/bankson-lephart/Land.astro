@@ -1,0 +1,151 @@
+---
+// Our drawing of the farms, measured by eye from the 1910 plat book page for Brown
+// Township. The scan we read is sold as prints, so we draw the few plots we need and
+// link to it. A section is a mile square: 367 units here.
+interface Props {
+  near?: boolean;
+}
+const { near = false } = Astro.props;
+const MAP = 'https://www.historicmapworks.com/Map/US/180251/Brown/Darke+County+1910/Ohio/';
+const view = near ? '392 46 462 330' : '215 -205 945 935';
+---
+
+<figure>
+  <svg
+    viewBox={view}
+    role="img"
+    aria-label={near
+      ? 'Drawing of two neighboring farms in section 28 of Brown Township: H. A. Clawson, 66 acres, and Henry Lephart, 160 acres'
+      : 'Drawing of the south of Brown Township, with the Lephart and Clawson farms between the villages of Woodington and Ansonia'}
+  >
+    <g class="land">
+      <rect x="215" y="-205" width="945" height="834"></rect>
+    </g>
+    <g class="others">
+      <path d="M827 78h45v184h-45zM970 270h48v177h-48zM1018 270h74v90l-30 87h-44z"></path>
+    </g>
+    <path class="lephart" d="M598 78h184v184H598z"></path>
+    <path class="clawson" d="M503 170h95v92h-95zM505 270h67v82h-67z"></path>
+    <path class="join" d="M543 252q10 14-3 28"></path>
+    <g class="survey">
+      <path d="M414-205V629M781-205V629M1148-205V629M215-106H1160M215 629H1160"></path>
+    </g>
+    <path class="road" d="M215 262H1160M215 270H1160"></path>
+    {
+      near ? (
+        <g class="near">
+          <text x="690" y="160"><tspan>Henry Lephart</tspan><tspan x="690" dy="27">160 acres</tspan></text>
+          <text x="550" y="200"><tspan>H. A.</tspan><tspan x="550" dy="21">Clawson</tspan><tspan x="550" dy="25">66 acres</tspan></text>
+          <text class="small" x="742" y="293">road</text>
+          <text class="small" x="495" y="105">Section 28</text>
+        </g>
+      ) : (
+        <g class="far">
+          <path class="road" d="M225-205 345 629M215-205 335 629" />
+          <path class="rail" d="M985-205 890 629" />
+          <path class="town" d="M300 560h60v110h-60zM1010-205h90v60h-90z" />
+          <text x="690" y="162"><tspan>Henry</tspan><tspan x="690" dy="38">Lephart</tspan></text>
+          <text class="end" x="488" y="206"><tspan>H. A.</tspan><tspan x="488" dy="38">Clawson</tspan></text>
+          <text x="1022" y="492"><tspan>Other</tspan><tspan x="1022" dy="38">Lepharts</tspan></text>
+          <text class="place start" x="374" y="612">Woodington</text>
+          <text class="place end" x="996" y="-160">Ansonia</text>
+          <path class="scale" d="M598 678v16h183v-16M781 678v16h183v-16" />
+          <text class="end" x="585" y="696">One mile</text>
+        </g>
+      )
+    }
+  </svg>
+  <figcaption>
+    Our drawing, from the 1910 landowner map. Most plots are left out. <a href={MAP}>See the map</a>
+  </figcaption>
+</figure>
+
+<style>
+  figure {
+    width: 100%;
+    margin: 0;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 2px solid var(--ink);
+    background: var(--sheet);
+  }
+  .land rect {
+    fill: color-mix(in srgb, var(--brick) 28%, var(--sheet));
+  }
+  .lephart,
+  .clawson,
+  .others path {
+    stroke: var(--ink);
+    stroke-width: 2.5;
+  }
+  .lephart {
+    fill: var(--brick);
+  }
+  .clawson {
+    fill: var(--water);
+  }
+  .others path {
+    fill: color-mix(in srgb, var(--brick) 60%, var(--sheet));
+    stroke-width: 1.5;
+  }
+  .survey path {
+    fill: none;
+    stroke: var(--rule);
+    stroke-width: 1.5;
+  }
+  .road,
+  .rail,
+  .join,
+  .scale {
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 1.5;
+  }
+  .rail {
+    stroke-width: 7;
+    stroke-dasharray: 2 9;
+  }
+  .join {
+    stroke-width: 2;
+  }
+  .scale {
+    stroke-width: 3;
+  }
+  .town {
+    fill: var(--rule);
+    stroke: var(--ink);
+    stroke-width: 1.5;
+  }
+  text {
+    fill: var(--ink);
+    font-family: var(--book);
+    text-anchor: middle;
+  }
+  .near text {
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .near text:nth-of-type(2) {
+    font-size: 18px;
+  }
+  .near .small {
+    font-size: 14px;
+    font-weight: 400;
+  }
+  .far text {
+    font-size: 34px;
+  }
+  .far .place {
+    font-weight: 700;
+    font-size: 38px;
+  }
+  .far .start {
+    text-anchor: start;
+  }
+  .far .end {
+    text-anchor: end;
+  }
+</style>

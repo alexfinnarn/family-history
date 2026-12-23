@@ -1,5 +1,6 @@
 ---
 import Scene from '../../components/Scene.astro';
+import Media, { type MediaName } from './Media.astro';
 import { SURVEYS, VIEWS, type Moment, type ViewName } from './sheets';
 
 interface Props {
@@ -9,14 +10,17 @@ interface Props {
   moment?: Moment;
   /** Show a still picture of the map when the moving one can’t run. */
   still?: boolean;
+  /** Something to show in place of the map. */
+  media?: MediaName;
 }
-const { title, view, moment = VIEWS[view].year, still = moment !== 'today' } = Astro.props;
+const { title, view, moment = VIEWS[view].year, media, still = moment !== 'today' && !media } = Astro.props;
 const year = VIEWS[view].year;
 const part = view === 'third' ? 'third' : 'square';
 ---
 
-<Scene title={title} data-view={view} data-moment={moment}>
+<Scene title={title} data-view={view} data-moment={moment} data-media={media}>
   <slot />
+  {media && <div class="beside"><Media name={media} /></div>}
   {
     still && (
       <figure class="still">
@@ -30,7 +34,10 @@ const part = view === 'third' ? 'third' : 'square';
 </Scene>
 
 <style>
-  /* The moving map takes over from these pictures when it can run. */
+  /* The right-hand side takes over from these when the map can run. */
+  .beside {
+    margin-top: 1.5rem;
+  }
   .still {
     margin: 1.5rem 0 0;
   }
@@ -40,6 +47,7 @@ const part = view === 'third' ? 'third' : 'square';
     height: auto;
     border: 1.5px solid var(--ink);
   }
+  :global(.has-stage) .beside,
   :global(.has-stage) .still {
     display: none;
   }

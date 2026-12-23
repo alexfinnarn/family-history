@@ -1,6 +1,7 @@
 ---
 // "Died From Scarlet Fever," The Democratic Advocate, September 30, 1897, page 3, line
-// for line. We show the words and link to the image; see README.md.
+// for line. We show the words and link to the image; see README.md. The size leaves room
+// for the whole column and its caption, however short the pane is.
 const SOURCE = 'https://www.newspapers.com/image/654003507';
 const HEADING = 'Died From Scarlet Fever.';
 const LINES = [
@@ -48,7 +49,7 @@ const text = LINES.join(' ').replaceAll('- ', '').replace(/[[\]]/g, '');
     margin: 0 auto;
     padding: 0.9em 1em;
     border-inline: 1.5px solid var(--ink);
-    font-size: min(1em, 4.7cqi);
+    font-size: min(1.35rem, 4.7cqi, 3.7cqh);
     line-height: 1.38;
   }
   strong {

@@ -1,0 +1,185 @@
+const { test, expect } = require('@playwright/test');
+const { default: AxeBuilder } = require('@axe-core/playwright');
+
+const PAGE = '/chapters/bankson-lephart/';
+const PASSAGES = [
+  ['“A poor boy”', 'bound'],
+  ['Two suits of clothes', 'trial'],
+  ['Two seven-year-olds', 'seven'],
+  ['“Fifty dollars in money and a young horse”', 'history'],
+  ['Sixty-six acres', 'farms'],
+  ['Roy, farm hand', 'roy'],
+  ['Household 31, household 63', 'visits'],
+  ['Two husbands, one Rachel?', 'rachels'],
+  ['Groceries and a waitress', 'greenville'],
+  ['What we don’t know', 'township'],
+];
+
+// Keep every test offline: only the built site itself may load.
+async function offline(page) {
+  page.problems = [];
+  page.on('pageerror', e => page.problems.push(e.message));
+  page.on('console', m => m.type() === 'error' && page.problems.push(m.text()));
+  await page.route(url => url.hostname !== '127.0.0.1', route => route.abort());
+}
+const ready = page => expect(page.locator('#stage[data-ready]')).toBeVisible({ timeout: 15_000 });
+const shown = page => page.locator('#stage .paper[data-shown]');
+const read = (page, title) =>
+  page.getByRole('heading', { name: title }).evaluate(h => {
+    // On a phone, stop at the passage's picture, which comes after its words.
+    const phone = matchMedia('(width < 60rem)').matches;
+    scrollTo(0, phone ? h.closest('.scene').getBoundingClientRect().bottom + scrollY - innerHeight : h.getBoundingClientRect().top + scrollY - innerHeight * 0.4);
+  });
+
+test('the papers follow the story', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await ready(page);
+  await expect(shown(page)).toHaveAttribute('data-name', 'township');
+  for (const [title, paper] of PASSAGES) {
+    await read(page, title);
+    await expect(shown(page)).toHaveCount(1);
+    await expect(shown(page)).toHaveAttribute('data-name', paper);
+  }
+  expect(page.problems).toEqual([]);
+});
+
+test('every paper fits on the stage, on short and narrow screens too', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await ready(page);
+  for (const [width, height] of [[1280, 800], [1000, 560], [390, 844], [360, 640], [320, 640], [740, 360], [568, 320]]) {
+    await page.setViewportSize({ width, height });
+    const cut = await page.evaluate(() => {
+      const stage = document.querySelector('#stage').getBoundingClientRect();
+      return [...document.querySelectorAll('#stage .paper')].flatMap(paper =>
+        [...paper.querySelectorAll('figure, figcaption, .line, li, svg, img')]
+          .filter(el => !el.closest('.whole'))
+          .filter(el => {
+            const range = document.createRange();
+            range.selectNodeContents(el);
+            const box = el.matches('.line') ? range.getBoundingClientRect() : el.getBoundingClientRect();
+            return box.left < stage.left - 1 || box.right > stage.right + 1 || box.top < stage.top - 1 || box.bottom > stage.bottom + 1;
+          })
+          .map(el => `${paper.dataset.name}: ${el.tagName} ${el.textContent.trim().slice(0, 40)}`),
+      );
+    });
+    expect(cut, `${width} by ${height}`).toEqual([]);
+    const pictures = await page.locator('#stage :is(.plate, .excerpt)').evaluateAll(all => all.map(p => p.offsetWidth));
+    expect(Math.min(...pictures), `${width} by ${height}`).toBeGreaterThan(110);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  }
+});
+
+test('the court record is quoted as the clerk wrote it, and says it is our type', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  const words = async name =>
+    (await page.locator(`#stage [data-name="${name}"] .line`).allTextContents()).map(l => l.trim()).join(' ');
+  expect(await words('bound')).toBe(
+    'a poor boy was then and there bound an apprentice to the said Benjamin Murphy, to learn and be taught the art trade or mystery of farming',
+  );
+  expect(await words('trial')).toBe(
+    'one new Bible and at least two suits of Common wearing apparel damages in the sum of Sixty dollars and twelve cents.',
+  );
+  for (const name of ['bound', 'trial']) {
+    const caption = page.locator(`#stage [data-name="${name}"] figcaption`);
+    await expect(caption).toContainText('in our type');
+    await expect(caption.locator('a[href*="familysearch.org/ark:"]')).toHaveCount(2);
+  }
+});
+
+test('an excerpt opens its whole page, and closes from the keyboard', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await ready(page);
+  await read(page, 'Sixty-six acres');
+  await expect(shown(page)).toHaveAttribute('data-name', 'farms');
+  const link = shown(page).getByRole('link', { name: /See the whole page/ });
+  await link.click();
+  const viewer = page.locator('#viewer');
+  await expect(viewer).toBeVisible();
+  await expect(page.locator('#viewer-title')).toContainText('Page 289');
+  await expect(page.getByRole('link', { name: 'See where it came from' })).toHaveAttribute('href', /archive\.org/);
+  await expect(viewer.locator('canvas').first()).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(viewer).toBeHidden();
+  await expect(link).toBeFocused();
+  expect(page.problems).toEqual([]);
+});
+
+test('facts, guesses and sources are all listed', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The Banksons and the Lepharts');
+  const ledger = page.locator('.ledger');
+  await expect(ledger.locator('.facts > li')).toHaveCount(27);
+  await expect(ledger.locator('.facts')).toContainText('Documented record:');
+  await expect(ledger.locator('.facts')).toContainText('Family account:');
+  await expect(ledger.locator('.facts')).toContainText('Memory or guess:');
+  await expect(ledger).toContainText('No single record names both husbands');
+  // Each fact and guess is linked to where it was found, not to a list at the end.
+  await expect(ledger.locator('.facts > li:not(:has(.origins a))')).toHaveCount(0);
+});
+
+test('words in the story open the page they rest on', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await expect(page.locator('.scene a.source')).toHaveCount(24);
+  await expect(page.getByRole('link', { name: 'he marries Sarah Ann Hendrickson' })).toHaveAttribute('href', /familysearch\.org\/ark/);
+  const link = page.getByRole('link', { name: 'marry in 1863' });
+  await link.click();
+  await expect(page.locator('#viewer')).toBeVisible();
+  await expect(page.locator('#viewer-title')).toContainText('1900');
+  await expect(page.locator('#viewer canvas').first()).toBeVisible();
+  await expect(page.getByRole('link', { name: 'See where it came from' })).toHaveAttribute('href', /archive\.org/);
+  await page.keyboard.press('Escape');
+  await expect(link).toBeFocused();
+  expect(page.problems).toEqual([]);
+});
+
+test('engravings stand over the clerk’s words, dated, and open the whole page', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await ready(page);
+  for (const [title, name] of PASSAGES.slice(0, 2)) {
+    await read(page, title);
+    await expect(shown(page)).toHaveAttribute('data-name', name);
+    const plate = shown(page).locator('a.plate');
+    const [picture, words] = [await plate.boundingBox(), await shown(page).locator('blockquote').boundingBox()];
+    expect(picture.y + picture.height).toBeLessThanOrEqual(words.y);
+    expect(picture.width).toBeGreaterThan(150);
+    expect(await plate.locator('img').evaluate(img => img.decode().then(() => img.naturalWidth))).toBe(1200);
+    await expect(shown(page).locator('figcaption')).toContainText('engraved in 1836');
+    await plate.click();
+    await expect(page.locator('#viewer-title')).toContainText('1836');
+    await expect(page.locator('#viewer canvas').first()).toBeVisible();
+    await page.keyboard.press('Escape');
+  }
+  expect(page.problems).toEqual([]);
+});
+
+test('has no accessibility violations axe can find', async ({ page }) => {
+  await offline(page);
+  await page.emulateMedia({ reducedMotion: 'reduce' }); // No fades, so no waiting for them.
+  await page.goto(PAGE);
+  await ready(page);
+  for (const [title, paper] of PASSAGES) {
+    await read(page, title);
+    await expect(shown(page)).toHaveAttribute('data-name', paper);
+    const { violations } = await new AxeBuilder({ page }).analyze();
+    expect(violations.map(v => `${title}: ${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
+  }
+});
+
+test.describe('without JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+  test('the story reads in full, with its papers beside it', async ({ page }) => {
+    await page.goto(PAGE);
+    await expect(page.locator('#stage')).toBeHidden();
+    await expect(page.locator('.still')).toHaveCount(PASSAGES.length);
+    for (const still of await page.locator('.still').all()) await expect(still).toBeVisible();
+    await expect(page.locator('.still a.excerpt').first()).toHaveAttribute('href', /\.jpg$/);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+  });
+});

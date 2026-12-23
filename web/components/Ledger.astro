@@ -1,12 +1,16 @@
 ---
 import { getEntries, getEntry, type CollectionEntry } from 'astro:content';
 import { when } from '../lib/dates';
+import Origins from './Origins.astro';
 import Wall from './Wall.astro';
 
 interface Props {
   chapter: CollectionEntry<'chapters'>;
 }
 const { events, guesses, sources } = Astro.props.chapter.data;
+
+type Cited = CollectionEntry<'sources'>['data'];
+const cite = async (refs: typeof sources): Promise<Cited[]> => (await getEntries(refs)).map(s => s.data);
 
 const wall = (confidence: string): 'brick' | 'frame' | 'open' =>
   confidence === 'record' || confidence === 'published' ? 'brick' : confidence === 'family account' ? 'frame' : 'open';
@@ -25,16 +29,22 @@ const rows = await Promise.all(
     where: (await getEntry(data.place)).data.name,
     // Some notes end by explaining a pin on the original story map.
     note: data.note?.replace(/; the pin marks .*$/, '.'),
+    from: await cite(data.sources),
+    ids: data.sources.map(s => s.id),
   })),
 );
-const cited = await getEntries(sources);
+const worked = await Promise.all(guesses.map(async g => ({ ...g, from: await cite(g.sources), ids: g.sources.map(s => s.id) })));
+// Anything the chapter uses that no fact above rests on.
+const placed = new Set([...rows, ...worked].flatMap(({ ids }) => ids));
+const others = await cite(sources.filter(({ id }) => !placed.has(id)));
 ---
 
 <section class="ledger" aria-labelledby="how">
   <h2 id="how">How we know</h2>
   <p>
     Fire insurance maps of the time colored each building by what it was made of, so an insurer could see how sturdy
-    it was. We’ve done the same with our facts.
+    it was. We’ve done the same with our facts, and linked each one to where we found it. FamilySearch asks for a free
+    account.
   </p>
   <ul class="key">
     <li><Wall of="brick" />Brick: written in a record or published notice</li>
@@ -50,26 +60,32 @@ const cited = await getEntries(sources);
             <span class="sr-only">{WALL_LABEL[row.wall]}: </span><strong>{row.what}</strong>
             <p>{row.who}. {row.when}. {row.where}.</p>
             {row.note && <p class="note">{row.note}</p>}
+            <Origins of={row.from} />
           </div>
         </li>
       ))
     }
     {
-      guesses.map(({ claim, why }) => (
+      worked.map(({ claim, why, from }) => (
         <li>
           <Wall of="open" />
           <div>
             <span class="sr-only">{WALL_LABEL.open}: </span><strong>{claim}</strong>
             <p>{why}</p>
+            <Origins of={from} />
           </div>
         </li>
       ))
     }
   </ul>
-  <h3>Sources</h3>
-  <ul class="sources">
-    {cited.map(({ data }) => <li>{data.url ? <a href={data.url}>{data.title}</a> : data.title}</li>)}
-  </ul>
+  {
+    others.length > 0 && (
+      <div class="others">
+        <h3>Also used</h3>
+        <Origins of={others} label={false} />
+      </div>
+    )
+  }
 </section>
 
 <style>
@@ -121,9 +137,5 @@ const cited = await getEntries(sources);
   }
   .note {
     font-style: italic;
-  }
-  .sources {
-    display: grid;
-    gap: 0.4rem;
   }
 </style>

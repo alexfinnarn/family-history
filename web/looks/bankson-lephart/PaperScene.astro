@@ -1,0 +1,27 @@
+---
+import Scene from '../../components/Scene.astro';
+import Paper from './Paper.astro';
+import type { PaperName } from './papers';
+
+interface Props {
+  title: string;
+  /** What the stage shows while this is being read. */
+  paper: PaperName;
+}
+const { title, paper } = Astro.props;
+---
+
+<Scene title={title} data-paper={paper}>
+  <div class="told"><slot /></div>
+  <div class="still"><Paper name={paper} /></div>
+</Scene>
+
+<style>
+  /* The stage takes over from these when it can run. */
+  .still {
+    margin-top: 1.5rem;
+  }
+  :global(.has-stage) .still {
+    display: none;
+  }
+</style>

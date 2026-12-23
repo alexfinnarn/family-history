@@ -8,6 +8,5 @@ export default defineConfig({
   publicDir: './web/public',
   outDir: './dist/web',
   integrations: [mdx()],
-  redirects: { '/': '/chapters/livery/' },
   devToolbar: { enabled: false },
 });

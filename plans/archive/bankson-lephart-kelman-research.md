@@ -1,5 +1,11 @@
 # Research Plan: Taking Every Line Back to About 1850
 
+**Closed December 22, 2026.** Six of the eight lines reach about 1850. The two Scottish
+lines wait on ScotlandsPeople images, available from January 5, 2027. Unchecked items
+below were not finished. They are carried into the research log’s
+[open questions](../../research-log.md#open-questions) and
+[where to look next](../../research-log.md#where-to-look-next).
+
 ## Goal and status
 
 Trace each line on both sides of the family back to about **1850**, using primary records. Going earlier is welcome. The original gift target was **11:00 AM EST, December 24, 2026**. Continue the open lookups after that date as needed.
@@ -173,4 +179,4 @@ terms before publishing any copies.
 - [ ] Keep index entries and unresolved claims in [archive/leads.json](../../archive/leads.json). For each inspected original, record the citation, book or film and page or entry number, and what the image establishes. Log searches and any conflicts in [research-log.md](../../research-log.md).
 - [ ] Save original images in `records/` where the source permits publication, cite them in [sources.md](../../sources.md), and update the applicable archive entries and lead statuses. Keep private files in gitignored `private-records/`. Never commit raw GEDCOM files, SSNs, or exact dates for living people.
 - [ ] Update [story.md](../../story.md), [README.md](../../README.md), and the [chapter plan](../../WORKFLOW.md#planned-chapters) when verified evidence changes coverage. Run `python3 build/check_repo.py` after archive or documentation edits.
-- [ ] Move this plan to `plans/archive/` once the priority vital records are resolved, supporting scans are documented, and repository checks pass. Carry any deferred research into the research log.
+- [x] Moved to `plans/archive/` on December 22, 2026, with the deferred research carried into the research log.

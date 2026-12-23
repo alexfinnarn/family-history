@@ -1,6 +1,6 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
-import '../styles/base.css';
+import Page from './Page.astro';
 import Ledger from '../components/Ledger.astro';
 import Viewer from '../components/Viewer.astro';
 
@@ -17,51 +17,41 @@ const nearby = [
 ].filter(({ to }) => to);
 ---
 
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex" />
-    <meta name="description" content={description} />
-    <title>{title} | How we got to Greenville</title>
-  </head>
-  <body>
-    <main class="spread">
-      <div class="opening">
-        <p class="running-head"><span>{years}</span> How we got to Greenville</p>
-        <slot name="title">
-          <header class="plain">
-            <h1>{title}</h1>
-            <p class="lede">{description}</p>
-          </header>
-        </slot>
-      </div>
-      <slot name="stage" />
-      <article class="story">
-        <slot />
-        <Ledger chapter={chapter} />
+<Page title={`${title} | How we got to Greenville`} description={description}>
+  <main class="spread">
+    <div class="opening">
+      <p class="running-head"><span>{years}</span> <a href="/">How we got to Greenville</a></p>
+      <slot name="title">
+        <header class="plain">
+          <h1>{title}</h1>
+          <p class="lede">{description}</p>
+        </header>
+      </slot>
+    </div>
+    <slot name="stage" />
+    <article class="story">
+      <slot />
+      <Ledger chapter={chapter} />
+      <nav class="nearby" aria-label="Chapters">
         {
-          nearby.length > 0 && (
-            <nav class="nearby" aria-label="Chapters">
-              {nearby.map(({ label, to }) => (
-                <p>
-                  {label}: <a href={`/chapters/${to.id}/`}>{to.data.title}</a>, {to.data.years}
-                </p>
-              ))}
-            </nav>
-          )
+          nearby.map(({ label, to }) => (
+            <p>
+              {label}: <a href={`/chapters/${to.id}/`}>{to.data.title}</a>, {to.data.years}
+            </p>
+          ))
         }
-      </article>
-    </main>
-    <Viewer />
-  </body>
-</html>
+        <p><a href="/">All the chapters</a></p>
+      </nav>
+    </article>
+  </main>
+  <Viewer />
+</Page>
 
 <style>
   .opening,
   .story {
-    padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+    --gutter: clamp(1.25rem, 4vw, 3.5rem);
+    padding-inline: var(--gutter);
     max-width: 44rem;
     margin-inline: auto;
   }
@@ -114,8 +104,54 @@ const nearby = [
     position: sticky;
     top: 0;
     z-index: 1;
-    height: 46svh;
-    border-block: 2px solid var(--ink);
+    height: 100svh;
+  }
+  /* On a phone the story and the pictures take turns. The picture holds still behind,
+     full screen. Each passage's words cover it, then end in a clear window onto it. The
+     words fill the screen, so the picture changes out of sight. */
+  @media (width < 60rem) {
+    :global(.has-stage) .spread :global(.stage) {
+      z-index: 0;
+    }
+    :global(.has-stage) .story {
+      position: relative;
+      z-index: 1;
+      margin-top: -100svh;
+      pointer-events: none;
+    }
+    :global(.has-stage) .story > :global(*) {
+      margin-inline: calc(-1 * var(--gutter));
+      padding-inline: var(--gutter);
+      background: var(--sheet);
+      pointer-events: auto;
+    }
+    :global(.has-stage) .story > :global(.scene) {
+      display: grid;
+      align-content: center;
+      min-height: calc(100svh + 106lvh); /* The extra covers the picture until it has changed. */
+      position: relative;
+      isolation: isolate;
+      border-bottom: 100svh solid transparent;
+      background: none;
+      pointer-events: none;
+    }
+    /* The page behind the words. It also stops taps reaching the picture it covers. */
+    :global(.has-stage) .story > :global(.scene)::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: var(--sheet);
+      pointer-events: auto;
+    }
+    /* The story starts right under the title. */
+    :global(.has-stage) .story > :global(.scene:first-child) {
+      align-content: start;
+    }
+    :global(.has-stage) .story > :global(.scene > *) {
+      min-width: 0;
+      pointer-events: auto;
+    }
   }
   @media (min-width: 60rem) {
     :global(.has-stage) .spread {
@@ -133,7 +169,6 @@ const nearby = [
     .spread :global(.stage) {
       grid-area: stage;
       height: 100vh;
-      border-block: 0;
       border-left: 2px solid var(--ink);
     }
   }

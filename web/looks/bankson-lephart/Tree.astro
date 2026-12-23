@@ -1,0 +1,98 @@
+---
+// Two lines down from Rachel Fisher. The dashed box is our guess that she is one woman.
+const lines = [
+  { who: 'Chic', from: ['Rachel Fisher', 'married Asa Cole, 1840'], down: ['Sarah Jane Cole', 'Gertrude Fifer', 'Blanche Robbins', 'Chic Bankson'] },
+  { who: 'Mary Evelyn', from: ['Rachel Fisher', 'married Aaron Clawson, 1861, as “Mrs. Rachel Cole”'], down: ['Henry Clawson', 'Mary O. Clawson', 'Mary Evelyn Lephart'] },
+];
+---
+
+<figure>
+  <div class="tree">
+    <p class="same">Most likely one woman</p>
+    {
+      lines.map(({ from: [name, note], down }) => (
+        <ol>
+          <li class="rachel"><strong>{name}</strong><small>{note}</small></li>
+          {down.map((person, i) => <li class:list={{ last: i === down.length - 1 }}>{person}</li>)}
+        </ol>
+      ))
+    }
+  </div>
+  <figcaption>Our chart. Each name is a child of the one above. The dashed outline is our guess.</figcaption>
+</figure>
+
+<style>
+  figure {
+    width: 100%;
+    margin: 0;
+    container-type: inline-size;
+  }
+  .tree {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1rem;
+    font-size: clamp(0.7rem, min(3.3cqi, 3.8cqh), 1.35rem);
+    line-height: 1.25;
+  }
+  .same {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 0.35em 0.5em 0;
+    border: 2px dashed var(--ink);
+    border-bottom: 0;
+    font-style: italic;
+    text-align: center;
+    text-indent: 0;
+  }
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-row: 2 / span 5;
+    grid-template-rows: subgrid;
+    text-align: center;
+  }
+  li {
+    padding: 0.35em 0.3em;
+    border: 1.5px solid var(--ink);
+    background: var(--sheet);
+  }
+  li + li {
+    position: relative;
+    margin-top: 1em;
+  }
+  li + li::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: calc(-1em - 1.5px);
+    height: 1em;
+    border-left: 1.5px solid var(--ink);
+  }
+  .rachel {
+    padding-bottom: 0.7em;
+    border: 0;
+    border-bottom: 2px dashed var(--ink);
+  }
+  ol:first-of-type .rachel {
+    border-left: 2px dashed var(--ink);
+    margin-right: -1rem;
+    padding-right: 1.3rem;
+  }
+  ol:last-of-type .rachel {
+    border-right: 2px dashed var(--ink);
+  }
+  small {
+    display: block;
+    font-size: 0.82em;
+  }
+  .last {
+    font-weight: 700;
+    background: var(--frame);
+  }
+  ol:last-of-type .last {
+    background: var(--brick);
+  }
+</style>

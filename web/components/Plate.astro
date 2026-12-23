@@ -1,0 +1,36 @@
+---
+// An engraving from a book of the time, printed on our page. It opens the whole scanned
+// page. Set --plate-height on something around it when height is short.
+interface Props {
+  /** A name from a plates.json, cut by build/cut_papers.mjs. */
+  name: string;
+  box: number[];
+  alt: string;
+  /** The link's attributes, from openPage(). */
+  open: Record<string, string>;
+}
+const { name, box, alt, open } = Astro.props;
+const [, , w, h] = box;
+---
+
+<a class="plate" {...open} style={`--shape: ${w} / ${h}`}>
+  <img src={`/papers/${name}.webp`} width={w} height={h} alt={alt} />
+</a>
+
+<style>
+  .plate {
+    display: block;
+    width: min(100%, 32rem, var(--plate-height, 100rem) * var(--shape));
+    margin-inline: auto;
+  }
+  .plate:hover {
+    background: none;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: var(--shape);
+    mix-blend-mode: multiply;
+  }
+</style>

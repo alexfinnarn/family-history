@@ -6,6 +6,8 @@ Darke County, Ohio.
 
 ## Where to look
 
+- **[The chapters](#the-new-chapters)** — the story told through the records
+  themselves. The front page lists them all.
 - **The story map** (`index.html`) — follow the family across the map, year by
   year.
 - **[The story](story.md)** — who everyone was and how they got here.
@@ -72,8 +74,16 @@ To change it:
 ### The new chapters
 
 The story is moving to longer, scrolling chapters built with
-[Astro](https://astro.build), in `web/`. The first one is the livery on Public
-Square (1893 to 1920). It runs beside the story map for now. See
+[Astro](https://astro.build), in `web/`. Two are built: the livery on Public
+Square (1893 to 1920), and the Banksons and the Lepharts (1833 to 1950). To read
+them, run this and open http://localhost:4330:
+
+```bash
+npm run web:dev -- --port 4330
+```
+
+The front page lists every chapter and links to the story map, and the top of
+each page leads back to it. See
 [WORKFLOW.md](WORKFLOW.md#the-new-chapters), which also lists the
 [planned chapters](WORKFLOW.md#planned-chapters).
 

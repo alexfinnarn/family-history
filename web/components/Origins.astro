@@ -1,0 +1,33 @@
+---
+// Where a fact was found: each source by name, linked to the archive that holds it.
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  of: CollectionEntry<'sources'>['data'][];
+  label?: boolean;
+}
+const { of: sources, label = true } = Astro.props;
+---
+
+{
+  sources.length > 0 && (
+    <ul class="origins" aria-label="Sources">
+      {sources.map(({ title, url }) => (
+        <li>
+          {label && 'From '}
+          {url ? <a href={url}>{title}</a> : title}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+<style>
+  ul {
+    display: grid;
+    gap: 0.25rem;
+    margin: 0.3rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+</style>

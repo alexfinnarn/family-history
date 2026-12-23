@@ -19,8 +19,9 @@ const ready = page => expect(page.locator('#stage[data-ready]')).toBeVisible({ t
 const shownYear = page => page.locator('.years [aria-pressed="true"]');
 const read = (page, title) =>
   page.getByRole('heading', { name: title }).evaluate(h => {
+    // On a phone, stop at the passage's picture, which comes after its words.
     const phone = matchMedia('(width < 60rem)').matches;
-    scrollTo(0, h.getBoundingClientRect().top + scrollY - innerHeight * (phone ? 0.66 : 0.4));
+    scrollTo(0, phone ? h.closest('.scene').getBoundingClientRect().bottom + scrollY - innerHeight : h.getBoundingClientRect().top + scrollY - innerHeight * 0.4);
   });
 
 test('the map follows the story, and the reader can change its year', async ({ page }) => {
@@ -41,17 +42,71 @@ test('the map follows the story, and the reader can change its year', async ({ p
   await page.getByRole('button', { name: '1898' }).click();
   await expect(shownYear(page)).toContainText('1898');
   await expect(page.locator('#closer')).toHaveAttribute('data-zoom', /1898.*info\.json$/);
+  await expect(page.locator('#closer')).toHaveAttribute('data-original', /loc\.gov\/item\/sanborn06719_003/);
   expect(page.problems).toEqual([]);
+});
+
+test('a picture or page covers the map only while its passage is read', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await ready(page);
+  const pane = page.locator('#stage .pane[data-shown]');
+  const tools = page.locator('#stage .tools');
+  await expect(pane).toHaveCount(0);
+  for (const [title, name] of [
+    ['Into town', 'broadway'],
+    ['Next door to the horses', null],
+    ['Tommy', 'notice'],
+    ['He buys a stable of his own', null],
+    ['“The most modern vehicles”', 'vehicles'],
+    ['Then the cars come', null],
+  ]) {
+    await read(page, title);
+    await expect(pane).toHaveCount(name ? 1 : 0);
+    if (name) await expect(pane).toHaveAttribute('data-pane', name);
+    // The map's buttons can't be reached by keyboard while they're covered.
+    expect(await tools.evaluate(t => t.inert), title).toBe(!!name);
+  }
+  // Nothing but words in the story column.
+  await expect(page.locator('.scene :is(img, figure):visible')).toHaveCount(0);
+  expect(page.problems).toEqual([]);
+});
+
+test('pictures and pages fit the right-hand side, on short and narrow screens too', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await ready(page);
+  for (const [width, height] of [[1280, 800], [1000, 560], [390, 844], [360, 640], [320, 640], [740, 360], [568, 320]]) {
+    await page.setViewportSize({ width, height });
+    const cut = await page.evaluate(() => {
+      const stage = document.querySelector('#stage').getBoundingClientRect();
+      return [...document.querySelectorAll('#stage .pane')].flatMap(pane =>
+        [...pane.querySelectorAll('figure, figcaption, .column, .line, .plate, .crop')]
+          .filter(el => el.offsetParent)
+          .filter(el => {
+            const box = el.getBoundingClientRect();
+            return box.left < stage.left - 1 || box.right > stage.right + 1 || box.top < stage.top - 1 || box.bottom > stage.bottom + 1;
+          })
+          .map(el => `${pane.dataset.pane}: ${el.className || el.tagName}`),
+      );
+    });
+    expect(cut, `${width} by ${height}`).toEqual([]);
+    const plates = await page.locator('#stage .plate').evaluateAll(all => all.map(p => p.offsetWidth));
+    expect(Math.min(...plates), `${width} by ${height}`).toBeGreaterThan(110);
+  }
 });
 
 test('a book page opens in full, and closes from the keyboard', async ({ page }) => {
   await offline(page);
   await page.goto(PAGE);
-  const crop = page.locator('a.crop').first();
+  await ready(page);
+  await read(page, '“The most modern vehicles”');
+  const crop = page.locator('#stage a.crop').first();
   await crop.click();
   const viewer = page.locator('#viewer');
   await expect(viewer).toBeVisible();
   await expect(page.locator('#viewer-title')).toContainText('Page 526');
+  await expect(page.getByRole('link', { name: 'See where it came from' })).toHaveAttribute('href', /archive\.org/);
   await expect(viewer.locator('canvas').first()).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(viewer).toBeHidden();
@@ -78,7 +133,11 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   await expect(ledger.locator('.facts')).toContainText('Family account:');
   await expect(ledger.locator('.facts')).toContainText('Memory or guess:');
   await expect(ledger).toContainText('never names an owner');
-  await expect(ledger.locator('.sources a[href*="loc.gov/item/sanborn06719"]')).toHaveCount(4);
+  // Every map is linked, beside the fact that rests on it or under "Also used".
+  for (const sheet of ['003', '004', '005', '006']) {
+    await expect(ledger.locator(`a[href*="loc.gov/item/sanborn06719_${sheet}"]`).first()).toBeVisible();
+  }
+  await expect(page.locator('.scene a.source')).toHaveCount(13);
   expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
 });
 
@@ -86,7 +145,7 @@ test('the newspaper notice is worded as it is on file, and fits narrow screens',
   await offline(page);
   const { clipping } = stops.flatMap(s => s.items).find(i => i.id === 'newspaper');
   await page.goto(PAGE);
-  const notice = page.locator('figure', { hasText: 'Died From Scarlet Fever' });
+  const notice = page.locator('#stage figure', { hasText: 'Died From Scarlet Fever' });
   await expect(notice.locator('blockquote')).toHaveText(`${clipping.heading} ${clipping.body}`);
   // The lines on show are the same words, with two of them broken across lines.
   const lines = (await notice.locator('.line').allTextContents()).map(l => l.trim().replace(/\s+/g, ' '));
@@ -102,10 +161,21 @@ test('the newspaper notice is worded as it is on file, and fits narrow screens',
 
 test('has no accessibility violations axe can find', async ({ page }) => {
   await offline(page);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto(PAGE);
   await ready(page);
   const { violations } = await new AxeBuilder({ page }).analyze();
   expect(violations.map(v => `${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
+  for (const [title, name] of [
+    ['Into town', 'broadway'],
+    ['Tommy', 'notice'],
+    ['“The most modern vehicles”', 'vehicles'],
+  ]) {
+    await read(page, title);
+    await expect(page.locator('#stage .pane[data-shown]')).toHaveAttribute('data-pane', name);
+    const { violations: paneViolations } = await new AxeBuilder({ page }).analyze();
+    expect(paneViolations.map(v => `${title}: ${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
+  }
 });
 
 test.describe('without JavaScript', () => {

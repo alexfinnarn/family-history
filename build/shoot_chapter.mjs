@@ -13,7 +13,7 @@ if (!id) throw new Error('Which chapter? For example: node build/shoot_chapter.m
 const OUT = 'dist/shots';
 const SIZES = {
   desktop: { width: 1360, height: 850, across: 2, scale: 0.6 },
-  phone: { width: 390, height: 844, across: 5, scale: 0.9 },
+  phone: { width: 390, height: 844, across: 8, scale: 0.6 },
 };
 
 await mkdir(OUT, { recursive: true });
@@ -35,12 +35,17 @@ try {
       const passages = page.locator('.opening, .scene, .ledger');
       const shots = [];
       for (let i = 0; i < (await passages.count()); i++) {
-        await passages.nth(i).evaluate((p, phone) => {
-          const top = p.matches('.opening') ? 0 : p.getBoundingClientRect().top + scrollY;
-          scrollTo(0, top - innerHeight * (phone ? 0.5 : 0.07));
-        }, name === 'phone');
-        await page.waitForTimeout(900);
-        shots.push(await sharp(await page.screenshot()).resize(w, h).toBuffer());
+        // On a phone each passage is two screens: its words, then its picture.
+        const screens = name === 'phone' && (await passages.nth(i).evaluate(p => p.matches('.scene'))) ? [0, 'picture'] : [name === 'phone' ? 0 : -0.07];
+        for (const down of screens) {
+          await passages.nth(i).evaluate((p, down) => {
+            const { top, bottom } = p.getBoundingClientRect();
+            if (down === 'picture') scrollTo(0, bottom + scrollY - innerHeight);
+            else scrollTo(0, p.matches('.opening') ? 0 : top + scrollY + innerHeight * down);
+          }, down);
+          await page.waitForTimeout(900);
+          shots.push(await sharp(await page.screenshot()).resize(w, h).toBuffer());
+        }
       }
       const file = `${OUT}/${id}-${name}.png`;
       await sharp({
