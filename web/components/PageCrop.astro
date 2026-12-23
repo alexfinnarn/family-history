@@ -1,6 +1,7 @@
 ---
 import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
+import { openPage } from '../lib/scans';
 
 // Boxes are x, y, width, height on a page 1490 units wide, the same scale the
 // original story map uses for its crops.
@@ -11,16 +12,18 @@ interface Props {
   box: Box;
   marks?: Box[];
   words: string;
+  original?: string;
 }
-const { image, page, box, marks = [], words } = Astro.props;
+const { image, page, box, marks = [], words, original } = Astro.props;
 const title = `Page ${page}, History of Darke County, 1914`;
+const open = openPage(image, title, original);
 const PAGE = 1490;
 const [x, y, w, h] = box;
 const pct = (n: number) => `${n * 100}%`;
 ---
 
 <figure>
-  <a class="crop" href={image.src} data-zoom={image.src} data-title={title} style={`aspect-ratio: ${w} / ${h}`}>
+  <a class="crop" {...open} style={`aspect-ratio: ${w} / ${h}`}>
     {
       marks.map(([mx, my, mw, mh]) => (
         <i class="mark" style={`left:${pct((mx - x) / w)};top:${pct((my - y) / h)};width:${pct(mw / w)};height:${pct(mh / h)}`} />
@@ -34,7 +37,7 @@ const pct = (n: number) => `${n * 100}%`;
     />
   </a>
   <figcaption>
-    History of Darke County, 1914, page {page}. <a href={image.src} data-zoom={image.src} data-title={title}>See the whole page</a>
+    History of Darke County, 1914, page {page}. <a {...open}>See the whole page</a>
   </figcaption>
 </figure>
 

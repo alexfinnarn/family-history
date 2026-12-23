@@ -49,5 +49,12 @@ for (const id of ['livery', 'bankson-lephart']) {
       await page.locator('#stage [data-shown] a').first().focus();
       await expect.poll(() => touching(page)).toBe(1);
     });
+
+    test('tabbing from the top skips the covered stage', async ({ page }) => {
+      await expect.poll(() => page.locator('#stage').evaluate(s => s.inert)).toBe(true);
+      await page.locator('.running-head a').focus();
+      await page.keyboard.press('Tab');
+      expect(await page.evaluate(() => Boolean(document.activeElement?.closest('.story')))).toBe(true);
+    });
   });
 }

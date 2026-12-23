@@ -1,5 +1,6 @@
 ---
 // What the right-hand side shows when a passage is about something other than the map.
+import { getEntry } from 'astro:content';
 import PageCrop from '../../components/PageCrop.astro';
 import Plate from '../../components/Plate.astro';
 import { openPage } from '../../lib/scans';
@@ -15,6 +16,7 @@ interface Props {
   name: MediaName;
 }
 const { name } = Astro.props;
+const history = await getEntry('sources', 'darke-1914-finnarn');
 const street = openPage(broadway, 'Page 531, Historical Collections of Ohio, by Henry Howe', 'https://archive.org/details/historicalcollec01inhowe/page/531/mode/1up');
 const catalog = openPage(buggy, 'Special Buggy, Houghton Sulky Company catalog, 1910', 'https://archive.org/details/racingpleasureve00houg/page/n56/mode/1up');
 ---
@@ -51,6 +53,7 @@ const catalog = openPage(buggy, 'Special Buggy, Houghton Sulky Company catalog, 
           box={[256, 1360, 1020, 134]}
           marks={[[1034, 1404, 240, 42], [256, 1448, 508, 42]]}
           words="Davis. This he moved to his present locality in 1908, and his establishment at No. 20 Public Square is fully equipped with the most modern vehicles. Mr. Finnarn is very popular"
+          original={history?.data.url}
         />
         <div class="slip">
           <PageCrop
@@ -59,6 +62,7 @@ const catalog = openPage(buggy, 'Special Buggy, Houghton Sulky Company catalog, 
             box={[260, 1782, 1020, 88]}
             marks={[[264, 1826, 330, 42]]}
             words="today, as proprietor of the livery barn located at No. 20 Northeast Public Spuare, he occupies a firmly-established position"
+            original={history?.data.url}
           />
         </div>
       </>

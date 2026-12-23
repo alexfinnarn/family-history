@@ -107,6 +107,7 @@ function start(style: StyleSpecification) {
     closer.href = survey.item;
     if (next !== 'today') {
       closer.dataset.zoom = survey.iiif;
+      closer.dataset.original = survey.item;
       closer.dataset.title = `Greenville, sheet 3. Sanborn Map Company, ${survey.month} ${next}`;
     }
   }

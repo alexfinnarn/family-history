@@ -12,7 +12,8 @@ document.addEventListener('click', async event => {
   event.preventDefault();
   title.textContent = link.dataset.title ?? '';
   original.hidden = !link.dataset.original;
-  original.href = link.dataset.original ?? '';
+  if (link.dataset.original) original.href = link.dataset.original;
+  else original.removeAttribute('href');
   dialog.showModal();
   const { default: OSD } = await import('openseadragon');
   if (!dialog.open) return;

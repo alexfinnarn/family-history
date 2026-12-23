@@ -1,5 +1,7 @@
 ---
 // A piece of a scan, cut by build/cut_papers.mjs, that opens the whole page.
+import { getEntry } from 'astro:content';
+import { openPage } from '../../lib/scans';
 import boxes from './crops.json';
 import { CROPS, type CropName } from './papers';
 
@@ -7,11 +9,13 @@ interface Props {
   name: CropName;
 }
 const { name } = Astro.props;
-const { scan, title, words, label, share = 1 } = CROPS[name];
+const { scan, source, title, words, label, share = 1 } = CROPS[name];
+const entry = await getEntry('sources', source);
+if (!entry) throw new Error(`No source is called “${source}”.`);
 const { box, marks, phone = box[2] } = boxes[name] as { box: number[]; marks: number[][]; phone?: number };
 const [x, y, w, h] = box;
 const pct = (n: number) => `${n * 100}%`;
-const open = { href: scan.src, 'data-zoom': scan.src, 'data-title': title };
+const open = openPage(scan, title, entry.data.url);
 ---
 
 <figure style={`--share: ${share}`}>

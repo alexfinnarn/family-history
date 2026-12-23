@@ -42,6 +42,7 @@ test('the map follows the story, and the reader can change its year', async ({ p
   await page.getByRole('button', { name: '1898' }).click();
   await expect(shownYear(page)).toContainText('1898');
   await expect(page.locator('#closer')).toHaveAttribute('data-zoom', /1898.*info\.json$/);
+  await expect(page.locator('#closer')).toHaveAttribute('data-original', /loc\.gov\/item\/sanborn06719_003/);
   expect(page.problems).toEqual([]);
 });
 
@@ -105,6 +106,7 @@ test('a book page opens in full, and closes from the keyboard', async ({ page })
   const viewer = page.locator('#viewer');
   await expect(viewer).toBeVisible();
   await expect(page.locator('#viewer-title')).toContainText('Page 526');
+  await expect(page.getByRole('link', { name: 'See where it came from' })).toHaveAttribute('href', /archive\.org/);
   await expect(viewer.locator('canvas').first()).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(viewer).toBeHidden();
@@ -159,10 +161,21 @@ test('the newspaper notice is worded as it is on file, and fits narrow screens',
 
 test('has no accessibility violations axe can find', async ({ page }) => {
   await offline(page);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto(PAGE);
   await ready(page);
   const { violations } = await new AxeBuilder({ page }).analyze();
   expect(violations.map(v => `${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
+  for (const [title, name] of [
+    ['Into town', 'broadway'],
+    ['Tommy', 'notice'],
+    ['“The most modern vehicles”', 'vehicles'],
+  ]) {
+    await read(page, title);
+    await expect(page.locator('#stage .pane[data-shown]')).toHaveAttribute('data-pane', name);
+    const { violations: paneViolations } = await new AxeBuilder({ page }).analyze();
+    expect(paneViolations.map(v => `${title}: ${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
+  }
 });
 
 test.describe('without JavaScript', () => {

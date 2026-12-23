@@ -100,6 +100,7 @@ test('an excerpt opens its whole page, and closes from the keyboard', async ({ p
   const viewer = page.locator('#viewer');
   await expect(viewer).toBeVisible();
   await expect(page.locator('#viewer-title')).toContainText('Page 289');
+  await expect(page.getByRole('link', { name: 'See where it came from' })).toHaveAttribute('href', /archive\.org/);
   await expect(viewer.locator('canvas').first()).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(viewer).toBeHidden();
@@ -124,7 +125,7 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
 test('words in the story open the page they rest on', async ({ page }) => {
   await offline(page);
   await page.goto(PAGE);
-  await expect(page.locator('.scene a.source')).toHaveCount(23);
+  await expect(page.locator('.scene a.source')).toHaveCount(24);
   await expect(page.getByRole('link', { name: 'he marries Sarah Ann Hendrickson' })).toHaveAttribute('href', /familysearch\.org\/ark/);
   const link = page.getByRole('link', { name: 'marry in 1863' });
   await link.click();
