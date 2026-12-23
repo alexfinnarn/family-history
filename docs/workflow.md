@@ -83,7 +83,7 @@ The [research skill](../.agents/skills/family-research/SKILL.md) covers where to
 
 ## Chapters
 
-- `web/pages/index.astro` — the contents page. A new chapter lists itself there, in order of the year it starts.
+- `web/pages/index.astro` — the contents page. A new chapter lists itself there, by its `order`: the Finnarn side, then the Bankson side, then both together.
 - `web/content/chapters/*.mdx` — one file per chapter: the prose, plus the events, sources and guesses it relies on.
 - `web/components/Source.astro` — links words in the story to the page they rest on.
 - `web/components/PaneStage.astro` — the stage for a chapter that moves between a map of a journey and other things. `web/lib/routes.ts` and the chapter's `routes.ts` say what the map shows.

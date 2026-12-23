@@ -5,14 +5,14 @@ const waves = Array.from({ length: 6 }, (_, i) => i);
 
 <header class="plate" data-view="voyage">
   <h1>
-    <span class="near">Aberdeen,</span>{' '}
+    <span class="near">Aberdeen</span>{' '}
     <span class="sea">
       <svg viewBox="0 0 400 72" preserveAspectRatio="none" aria-hidden="true">
         {waves.map(i => <path vector-effect="non-scaling-stroke" d={`M${-20 - (i % 2) * 20} ${8 + i * 11}${'q10-7 20 0t20 0'.repeat(12)}`} />)}
       </svg>
-      <i>the war,</i>
-    </span>{' '}
-    <span class="far">and the chorus</span>
+      <i>and the war</i>
+    </span>
+    <span class="far" aria-hidden="true"></span>
   </h1>
   <p class="lede"><slot /></p>
 </header>
@@ -37,8 +37,9 @@ const waves = Array.from({ length: 6 }, (_, i) => i);
     background: var(--brick);
   }
   .far {
+    height: 0.55em;
+    padding: 0;
     background: var(--frame);
-    font-size: 0.62em;
   }
   .sea {
     position: relative;

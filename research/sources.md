@@ -122,6 +122,59 @@ Names her parents as Theodore L. and Jeannie (Kelman) Finnarn, and her sister Na
 
 Born Mar 30, 1954. Died Feb 2, 2000. Seen through AncientFaces. Janis’s obituary supports it.
 
+### [93rd Bomb Group sortie reports, July 2 to 19, 1943](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=30)
+
+`sorties-93bg-1943` · Air Force Historical Research Agency, IRIS 81307, 329th Squadron, Lt. Freese’s crew, scan pages 30, 90, 194, 288 and 538.
+
+Typed reports, declassified, shown on Hardwick Skies. The first is San Pancrazio, July 2. S/Sgt. Finnarn is a gunner on all five, at the left or right waist gun wherever a place is given. S/Sgt. Sutter is the tail gunner each time.
+
+[July 5, Messina](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=90) · [July 9, Comiso](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=194) · [July 12, Villa San Giovanni](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=288) · [July 19, Rome](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=538)
+
+### [93rd Bomb Group sortie report, Ploesti, August 1, 1943](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=626)
+
+`sortie-ploesti-1943` · Air Force Historical Research Agency, IRIS 81307, 329th Squadron, Lt. Freese’s crew, scan page 626.
+
+S/Sgt. Finnarn is at the left waist gun and S/Sgt. Sutter in the tail. The whole account reads: “Immediately after take off - gas leak. Bombs jettisoned.”
+
+**Saved:** [Sortie report for Lt. Freese’s plane, August 1, 1943](records/1943-sortie-report-ploesti.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Sortie report for Lt. Freese’s plane, August 1, 1943](records/1943-sortie-report-ploesti.jpg)
+
+</details>
+
+### [Roster of the bomber crews who flew on Tidal Wave, August 1, 1943](https://www.scribd.com/document/199777609/Roster-of-Halverson-Project-No-63-crews)
+
+`ploesti-roster` · From James Dugan and Carroll Stewart, Ploesti (1962), version 2.02, December 2007, page 31 of the online copy.
+
+“FINNARN, THEODORE L. S/Sgt, Greenville, Ohio, G (Freese) 93BG.” This is what ties the airman to Greenville. G means gunner, post unknown. The list includes crews that turned back.
+
+### [Theodore L. Finnarn’s page on Hardwick Skies](https://hardwickskies.com/vault/airmen/theodore-finnarn)
+
+`hardwick-finnarn` · Hardwick Skies, an archive of the 93rd Bomb Group.
+
+Sums up his enlistment record: born 1918, of Darke County, Ohio, enlisted October 27, 1941, a welder or flame cutter in civilian life. We haven’t seen the enlistment record itself. The page lists four of his missions. The reports it draws on show six.
+
+### [Theodore L. Finnarn, 93rd Bomb Group, photograph](https://americanarchive.iwm.org.uk/archive/person/theodore-l-finnarn)
+
+`aam-finnarn-photo` · American Air Museum in Britain, object UPL 25832.
+
+A small head-and-shoulders picture, cut from the group’s unit history by a contributor who gave it this name. His grandson Alex says it looks like him. The full page hasn’t been found.
+
+### [“Season of spooks settles in Darke County,” Daily Advocate, Oct 27, 2021](https://www.dailyadvocate.com/2021/10/27/season-of-spooks-settles-in-darke-county/)
+
+`advocate-2021-livery` · By Dawn Hatfield, adapted from Rita Arnold, The Ghosts of Western Ohio.
+
+A ghost story with some history in it. Says the Finnarn law office stands where the livery did, that “Thee” Finnarn opposed automobiles and ran for county treasurer, that the livery had become Finnarn Garage by his death in 1949, that cab drivers worked around it, and that the old building was pulled down and a new one went up in 2006. It puts the livery in the late 1800s too, which the 1914 history doesn’t support.
+
+### [Building design, Mote & Associates](https://moteassociates.com/web/images/building_design.htm)
+
+`mote-2006-office` · Architect’s project list, Greenville, Ohio.
+
+Lists the 3,000-square-foot office building at 421 Public Square, completed in 2006 for Theodore O. Finnarn.
+
 ## Death and McClellan
 
 ### [Marriage of William Death and Mary A. McClellan, Aug 16, 1862](https://www.familysearch.org/ark:/61903/3:1:9392-S53H-XX)
@@ -516,6 +569,74 @@ Alphabetical transcription. Look under Bankon and Lephart. Ages and the other na
 
 Names Boyce Bankson in row three and in the 2002 reunion caption. Concert history applies to the group. No individual performance or recording is attributed to Boyce.
 
+### Mary Evelyn Bankson tells how she met Chic, family recording
+
+`recording-mary-evelyn` · Audio, 2 minutes 26 seconds, undated, saved by Alex Finnarn.
+
+She met Chic at Rosalie Childers’s birthday party. He came with his sister Helen and went out with Mary Evelyn’s sister Elaine for a couple of years, until he went into the service. She talks of 68 years of marriage in the past tense, so it was probably made after he died in 2014. Transcribed by speech recognition and not yet checked by ear. The names are spelled as they sound.
+
+**Saved:** [Recording, 2 minutes 26 seconds](records/12b-meet-chic_Selection.mp3)
+
+### Boyce H. Bankson’s discharge paper, April 14, 1946
+
+`discharge-boyce-bankson-1946` · Enlisted Record and Report of Separation, WD AGO Form 53-55. Sent by Holly Finnarn, Veterans Day 2026.
+
+Corporal, Cannon Company, 5th Infantry Regiment, 71st Division, fire control instrument operator. Born in Woodington May 18, 1924, a high school student, single. Inducted March 4, 1943, entered active service March 11 at Cincinnati. Left for Europe January 26, 1945, arrived February 6, left March 29, 1946, arrived home April 7. Rhineland and Central Europe campaigns, Combat Infantryman Badge, no wounds. Discharged at Camp Atterbury, Indiana.
+
+**Saved:** [Enlisted record and report of separation, 1946](records/1946-discharge-boyce-bankson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Enlisted record and report of separation, 1946](records/1946-discharge-boyce-bankson.jpg)
+
+</details>
+
+### “Bankson Gets Lost, Germans Give Directions,” newspaper clipping, 1945
+
+`clipping-boyce-bankson-1945` · Newspaper and date not shown. Sent by Holly Finnarn, Veterans Day 2026.
+
+Prints part of a letter to his mother, Mrs. Roy Bankson of Ansonia, from Germany with the 71st Division, so about March to May 1945. He enclosed the poem “Very Dull Day.” The clipping doesn’t say who wrote it.
+
+**Saved:** [Clipping with Chic’s letter to his mother and the poem “Very Dull Day”](records/1945-clipping-boyce-bankson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Clipping with Chic’s letter to his mother and the poem “Very Dull Day”](records/1945-clipping-boyce-bankson.jpg)
+
+</details>
+
+### Chic Bankson in uniform, photograph
+
+`photo-boyce-bankson` · Sent by Holly Finnarn, Veterans Day 2026.
+
+Undated. Cropped from the scan. The Combat Infantryman Badge puts it in 1945 or later.
+
+**Saved:** [Chic in uniform, with the 71st Division’s patch on his shoulder](records/boyce-bankson-in-uniform.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Chic in uniform, with the 71st Division’s patch on his shoulder](records/boyce-bankson-in-uniform.jpg)
+
+</details>
+
+### Drawing of Chic Bankson, Augsburg, September 14, 1945
+
+`drawing-boyce-bankson-1945` · Ink portrait, photographed by Alex Finnarn, December 23, 2026.
+
+Signed with initials that look like W.K.P. The two stars drawn on his ribbon match the two campaigns on his discharge paper.
+
+**Saved:** [Ink portrait marked Augsburg, Germany, 14 Sept 45](records/1945-drawing-boyce-bankson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Ink portrait marked Augsburg, Germany, 14 Sept 45](records/1945-drawing-boyce-bankson.jpg)
+
+</details>
+
 ## Robbins, Copeland, Fifer and Cole
 
 ### [Marriage of Roy Bankson and Blanche Robbins, Jan 6, 1919](https://www.familysearch.org/ark:/61903/3:1:3QHJ-L3BT-N3PV)
@@ -872,3 +993,21 @@ A Greenville fireman who may explain the name “Ora.” No family connection ha
 ![Page 527 of the 1914 county history](records/1914-darke-county-p527.jpg)
 
 </details>
+
+### [The 93rd Bomb Group’s mission to Ploesti, August 1, 1943](https://hardwickskies.com/mission/1943-08-01-ploesti)
+
+`hardwick-ploesti` · Hardwick Skies.
+
+Lists 37 aircraft from the group, 11 of them missing in action, and gives Benghazi as the takeoff base.
+
+### [The 71st Infantry Division during World War II, Holocaust Encyclopedia](https://encyclopedia.ushmm.org/content/en/article/the-71st-infantry-division)
+
+`ushmm-71st-division` · United States Holocaust Memorial Museum.
+
+The division liberated Gunskirchen, a subcamp of Mauthausen, in early May 1945 and found about 15,000 prisoners, most of them Hungarian Jews. Holly sent an older printed version of the museum’s account, dated May 4 to 5, with Chic’s papers. Neither names Chic’s company.
+
+### [71st Infantry Division history, Army Almanac, 1950](https://lonesentry.com/usdivisions/history/infantry/division/71st_infantry_division.html)
+
+`almanac-71st-division` · U.S. Government Printing Office, copied at LoneSentry.com.
+
+Landed at Le Havre February 6, 1945, the date on Chic’s discharge paper. First action March 11, crossed the Rhine March 30, Regensburg April 27, entered Austria May 2.

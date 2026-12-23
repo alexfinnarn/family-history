@@ -6,8 +6,8 @@ const sources = require('../../research/archive/sources.json');
 // empty mounts laid over it.
 const CHAPTERS = {
   thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 13 },
-  aberdeen: { title: 'Aberdeen, the war, and the chorus', passages: 8 },
-  family: { title: 'One family in Darke County', passages: 8 },
+  aberdeen: { title: 'Aberdeen and the war', passages: 10 },
+  family: { title: 'One family in Darke County', passages: 9 },
 };
 const PLAIN = { version: 8, sources: {}, layers: [] };
 

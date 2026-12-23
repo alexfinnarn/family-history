@@ -9,7 +9,7 @@ interface Props {
 }
 const { chapter } = Astro.props;
 const { title, years, description } = chapter.data;
-const all = (await getCollection('chapters')).sort((a, b) => a.data.starts - b.data.starts);
+const all = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
 const here = all.findIndex(c => c.id === chapter.id);
 const nearby = [
   { label: 'Before this', to: all[here - 1] },

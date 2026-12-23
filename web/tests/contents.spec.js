@@ -14,8 +14,8 @@ test('the front page lists every chapter, in order, and each links back', async 
   const links = page.locator('ol a');
   const hrefs = await links.evaluateAll(all => all.map(a => a.getAttribute('href')));
   expect([...hrefs].sort()).toEqual(CHAPTERS.map(id => `/chapters/${id}/`).sort());
-  const starts = (await page.locator('ol .years').allTextContents()).map(years => parseInt(years.match(/\d{4}/)[0], 10));
-  expect(starts).toEqual([...starts].sort((a, b) => a - b));
+  // The Finnarn side, then the Bankson side, then both together.
+  expect(hrefs).toEqual(['thomas', 'livery', 'aberdeen', 'bankson-lephart', 'family'].map(id => `/chapters/${id}/`));
 
   for (const href of hrefs) {
     await page.locator(`ol a[href="${href}"]`).click();

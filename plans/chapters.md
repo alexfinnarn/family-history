@@ -6,11 +6,13 @@ In the order to make them. Each has to pass the test for being substantial enoug
 |---|---|---|---|
 | **The livery on Public Square**, 1893–1920 (built) | `fever`, `livery`, `book` | Four fire maps, 1897 notice, 1914 book | City directories, 1914–1920, for when Theodore gave it up |
 | **Thomas: Ireland, the railroads, and the farm**, 1839–1893 (built, with gaps) | `roscommon`, `crossing`, `railroad`, `south`, `darke`, `knee`, `teacher` | 1914 book, 1863 marriage, 1865 naturalization, 1850 and 1880 census sheets | Scans of the 1850 census, 1863 marriage and 1865 naturalization, the passenger list, a period railroad map, a county atlas naming landowners |
-| **The Banksons and the Lepharts**, 1833–1950 (built) | `juanita`, `bankson-lephart`, `brown` | Census sheets from 1850, 1900, 1910, 1930 and 1950, 1910 directory, 1900 Lephart biography, 1919 marriage application, Abraham Bankson’s 1853 court case | Scans of the 1853 court record and the 1861 and 1919 marriages, original 1940 sheets, and how Chic and Mary Evelyn met |
-| **Aberdeen, the war, and the chorus**, 1917–1946 (built, with gaps) | `aberdeen`, `wedding`, `chorus` | Obituaries, 5th Infantry Chorus site | Birth and marriage records from Scotland’s People, scans of the draft card, 1930 census and passenger list, and a photograph of Jeannie |
-| **One family in Darke County**, 1946–2022 (built, with gaps) | `ohio`, `homecoming`, `together` | Obituaries, 1946 passenger list and 1950 Greenville census sheets | The dates of the Neave Township farm, and photographs of the chuck wagon and the Farmers Union |
+| **The Banksons and the Lepharts**, 1833–1950 (built) | `juanita`, `bankson-lephart`, `brown`, `chorus` | Census sheets from 1850, 1900, 1910, 1930 and 1950, 1910 directory, 1900 Lephart biography, 1919 marriage application, Abraham Bankson’s 1853 court case, 5th Infantry Chorus site, and Chic’s discharge paper, letter, photograph and portrait | Scans of the 1853 court record and the 1861 and 1919 marriages, and original 1940 sheets |
+| **Aberdeen and the war**, 1917–1946 (built, with gaps) | `aberdeen`, `wedding` | Obituaries, 1943 bomb group reports with the August 1 page saved | Birth and marriage records from Scotland’s People, scans of the draft card, 1930 census and passenger list, and a photograph of Jeannie |
+| **One family in Darke County**, 1946–2022 (built, with gaps) | `ohio`, `homecoming`, `together` | Obituaries, 1946 passenger list, 1950 Greenville census sheets and a recording of Mary Evelyn | Deeds for the Neave Township farms, and photographs of the chuck wagon and the Farmers Union |
 
 Every stop on the story map now has a chapter. Once the chapters have been read through and approved, the map can go: delete `web/story-map/`, `web/pages/story-map/` and `web/tests/story-map.spec.js`, and the lines that use them in `package.json`, `playwright.config.js`, `web/pages/index.astro`, `web/tests/contents.spec.js`, `web/tests/livery.spec.js` and `research/build/check_repo.py`.
+
+The site tells them in a different order, set by `order` in each chapter: Thomas, the livery and Aberdeen for the Finnarn side, then the Banksons and the Lepharts, then One family, where the two sides meet.
 
 ## Still to do on built chapters
 
