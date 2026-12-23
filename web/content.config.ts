@@ -3,7 +3,7 @@ import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 // Facts come from dist/archive.json, which build_archive.py writes only after its
-// link and privacy checks pass. Never read archive/*.json directly from here.
+// link and privacy checks pass. Never read research/archive/*.json directly from here.
 const archive = (part: 'people' | 'places' | 'sources' | 'events') =>
   file('dist/archive.json', { parser: text => JSON.parse(text)[part] });
 
@@ -15,9 +15,11 @@ const places = defineCollection({
   loader: archive('places'),
   schema: z.object({ name: z.string(), lat: z.number(), lng: z.number() }),
 });
+/** Our saved copies, as paths inside research/. The first is the one a source opens. */
+const files = z.array(z.object({ path: z.string(), caption: z.string() })).default([]);
 const sources = defineCollection({
   loader: archive('sources'),
-  schema: z.object({ title: z.string(), kind: z.string(), url: z.url().optional(), file: z.string().optional() }),
+  schema: z.object({ title: z.string(), kind: z.string(), url: z.url().optional(), files }),
 });
 const events = defineCollection({
   loader: archive('events'),

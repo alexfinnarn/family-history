@@ -1,18 +1,19 @@
-"""Phase 2: Combine dist/archive.json and narrative/stops.json into site/site-data.js.
+"""Combine dist/archive.json and stops.json into site-data.js for the story map.
 
 Usage:
-    python3 build/build_site.py
+    python3 web/story-map/build.py
 """
 import json
 import pathlib
 import re
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parent.parent
 ARCHIVE_PATH = ROOT / "dist" / "archive.json"
-STOPS_PATH = ROOT / "narrative" / "stops.json"
-ICONS_PATH = ROOT / "site" / "icons.js"
-OUT_PATH = ROOT / "site" / "site-data.js"
+STOPS_PATH = HERE / "stops.json"
+ICONS_PATH = HERE / "icons.js"
+OUT_PATH = HERE / "site-data.js"
 
 
 def load_icon_names():
@@ -25,8 +26,8 @@ def load_icon_names():
 def main():
     if not ARCHIVE_PATH.exists():
         sys.exit(
-            "Missing dist/archive.json. Run Phase 1 first:\n"
-            "  python3 build/build_archive.py"
+            "Missing dist/archive.json. Build the archive first:\n"
+            "  python3 research/build/build_archive.py"
         )
 
     archive = json.loads(ARCHIVE_PATH.read_text(encoding="utf-8"))
@@ -67,11 +68,11 @@ def main():
             if isinstance(item.get("at"), str):
                 need("place", item["at"], places, iid)
             if icon_names and item.get("icon") not in icon_names:
-                problems.append(f"{iid}: unknown icon '{item.get('icon')}' (not in site/icons.js)")
+                problems.append(f"{iid}: unknown icon '{item.get('icon')}' (not in icons.js)")
             for src_id in item.get("sources", []):
                 need("source", src_id, sources, iid)
             if "crop" in item:
-                page = ROOT / f"records/1914-darke-county-p{item['crop']['page']}.jpg"
+                page = ROOT / f"research/records/1914-darke-county-p{item['crop']['page']}.jpg"
                 if not page.exists():
                     problems.append(f"{iid}: missing {page.name}")
 
@@ -85,7 +86,7 @@ def main():
         "events": events,
         "stops": stops,
     }
-    out = "// Made by build/build_site.py. Edit archive/ or narrative/ instead.\nwindow.FAMILY = "
+    out = "// Made by web/story-map/build.py. Edit research/archive/ or stops.json instead.\nwindow.FAMILY = "
     out += json.dumps(payload, ensure_ascii=False) + ";\n"
     OUT_PATH.write_text(out, encoding="utf-8")
 

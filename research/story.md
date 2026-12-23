@@ -1,7 +1,6 @@
 # The story
 
-How the family got to Greenville, one line at a time. Anything uncertain is
-labeled, and [sources.md](sources.md) lists the records behind it.
+How the family got to Greenville, one line at a time. Anything uncertain is labeled, and [sources.md](sources.md) lists the records behind it.
 
 ## The Finnarns: Roscommon to Darke County
 
@@ -21,7 +20,7 @@ After a year in Cincinnati, Thomas came to Darke County on March 12, 1856, and b
 
 Elizabeth brought a pathway of her own. Her parents, [Henry and Christina (Harp) Knee](records/1914-darke-county-p346.jpg), came from Pennsylvania to Germantown, Ohio, and then to a farm in German Township. Her sister Sarah married Samuel B. McCabe of Neave Township. In 1850, Elizabeth was 14 and living with her parents in German Township. An 85-year-old George Knee, born in Maryland, lived with them. He was probably Henry's father.
 
-Elizabeth's first husband was John McCabe. They took out a license on August 10, 1852, when she was 16. By July 1855 he was dead, and her father was settling his estate. In January 1857 the court made her guardian of their children, William Henry, three, and Sarah Amanda, two. Henry Knee died the next year. Whether John was Samuel's brother is still not known. Elizabeth died in Greenville on September 9, 1921, aged 85. [Sources](sources.md#second-pass-december-22-2026)
+Elizabeth's first husband was John McCabe. They took out a license on August 10, 1852, when she was 16. By July 1855 he was dead, and her father was settling his estate. In January 1857 the court made her guardian of their children, William Henry, three, and Sarah Amanda, two. Henry Knee died the next year. Whether John was Samuel's brother is still not known. Elizabeth died in Greenville on September 9, 1921, aged 85. [Sources](sources.md#knee-and-mccabe)
 
 Thomas and Elizabeth's children included Theodore (the subject of the 1914 sketch), Levi, a Greenville blacksmith, Irvin, who died at twelve, Nina, Effie, and Harry. Thomas retired to 608 Front Street in Greenville. The sketch notes he was reared Catholic, later connected with the Reformed denomination, voted for Douglas in his early years, and later supported the Prohibition party.
 
@@ -37,9 +36,9 @@ After leaving the fire department, Theodore bought a livery business on West Thi
 
 Ora married Georgia Reed, and their son, Theodore Lincoln Finnarn, was born in 1918. He served in the Army Air Corps in the Second World War (no source on file yet), and the war brought a new pathway into the family.
 
-Ora and Georgia’s marriage did not last. The 1930 census lists Georgia Finnarn as divorced and living in Troy, Ohio, with her widowed mother, Eva Reed, and several siblings. Neither their marriage nor their divorce record has been found yet. Ora told the draft board he was single on June 5, 1917, and Theodore Lincoln was born on August 7, 1918, so they probably married between those dates. [Sources (first pass)](sources.md#familysearch-originals-read-december-22-2026) · [second pass](sources.md#second-pass-december-22-2026)
+Ora and Georgia’s marriage did not last. The 1930 census lists Georgia Finnarn as divorced and living in Troy, Ohio, with her widowed mother, Eva Reed, and several siblings. Neither their marriage nor their divorce record has been found yet. Ora told the draft board he was single on June 5, 1917, and Theodore Lincoln was born on August 7, 1918, so they probably married between those dates. Sources: [census and marriages](sources.md#reed-brandon-and-riggin) · [draft card](sources.md#finnarn)
 
-Georgia was born in Kansas. Her father, Abraham Lincoln Reed, grew up in Wayne Township, Darke County, a son of Finley Reed and Alice Brandon, who married there on October 3, 1852. His death certificate calls his mother Hulda, but the marriage books and the 1880 census show that was a mistake. Hulda was probably Finley's sister. Georgia's mother was Eva Riggin. In 1880 Eva was 11 and living in Auburn, Kansas, with her parents, Albert and Clara Riggin, and her grandmother Clarissa Knowles. [Sources](sources.md#second-pass-december-22-2026)
+Georgia was born in Kansas. Her father, Abraham Lincoln Reed, grew up in Wayne Township, Darke County, a son of Finley Reed and Alice Brandon, who married there on October 3, 1852. His death certificate calls his mother Hulda, but the marriage books and the 1880 census show that was a mistake. Hulda was probably Finley's sister. Georgia's mother was Eva Riggin. In 1880 Eva was 11 and living in Auburn, Kansas, with her parents, Albert and Clara Riggin, and her grandmother Clarissa Knowles. [Sources](sources.md#reed-brandon-and-riggin)
 
 [Jeannie Kelman](https://darkejournalobituaries.blogspot.com/2010/02/) was born in Aberdeen, Scotland, on September 29, 1922, the daughter of James and Isabelle (MacDonald) Kelman. She served in Britain's wartime nursing corps. She and Theodore were married in Aberdeen on May 12, 1945, four days after V-E Day. She crossed in February 1946 on the *Queen Mary*. The passenger list gives her last address as 17 Palmerston Road, Aberdeen, and says she was joining Theodore in Greenville. [Passenger list](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94V-Q3TG)
 
@@ -79,13 +78,13 @@ Roy and Blanche married on January 6, 1919. Their application names her parents 
 - **Fifer:** Gertrude’s father, Joseph Fifer, was born in Woodington in 1837 to Jacob Fifer, from North Carolina, and Rebecca Waggoner, from Kentucky.
 - **Cole:** Gertrude’s mother, Sarah Jane Cole, was born in Coletown in 1845 to Asa Cole and Rachel Fisher, who married in Darke County in 1840.
 
-[Sources](sources.md#second-pass-december-22-2026)
+[Sources](sources.md#robbins-copeland-fifer-and-cole)
 
 Mary Evelyn Lephart was born on March 26, 1928, in Brown Township to Frederick N. and Mary O. Lephart. She grew up on a farm and attended school in Woodington and Ansonia. By 1930, the census puts Chic in Brown Township too.
 
 The 1900 and 1910 censuses list Roy as a son of Barzilia Bankson in Greenville Township. Their household included Barzilia’s wife Penina, called Mina in the 1910 rural directory. In 1900, Barzilia reported that he had been born in Ohio in March 1857 and was farming. [1900 census](records/1900-census-bankson.jpg) · [1910 census](records/1910-census-bankson.jpg)
 
-Barzilia’s death certificate names his parents as Abraham Bankson and Sarah A. Hendrickson, who married in Darke County on November 9, 1852. Penina’s names hers as Henry B. Harris and Caroline Mearick. Barzilia and Penina married on October 5, 1882. Records also call her Nina and Mina. [Sources (first pass)](sources.md#familysearch-originals-read-december-22-2026) · [second pass](sources.md#second-pass-december-22-2026)
+Barzilia’s death certificate names his parents as Abraham Bankson and Sarah A. Hendrickson, who married in Darke County on November 9, 1852. Penina’s names hers as Henry B. Harris and Caroline Mearick. Barzilia and Penina married on October 5, 1882. Records also call her Nina and Mina. [Sources](sources.md#bankson-hendrickson-and-harris)
 
 ### A poor boy and two suits of clothes
 

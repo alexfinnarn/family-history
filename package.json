@@ -5,13 +5,13 @@
     "node": ">=22.23.4"
   },
   "scripts": {
-    "build": "python3 build.py",
-    "check": "python3 build/check_repo.py",
+    "build": "python3 research/build/build_archive.py && python3 research/build/build_sources.py && python3 web/story-map/build.py",
+    "check": "python3 research/build/check_repo.py",
     "serve": "python3 -m http.server 8000",
-    "web:dev": "python3 build/build_archive.py && astro dev",
-    "web:build": "python3 build/build_archive.py && astro build",
+    "web:dev": "python3 research/build/build_archive.py && astro dev",
+    "web:build": "python3 research/build/build_archive.py && astro build",
     "web:preview": "astro preview",
-    "web:check": "python3 build/build_archive.py && astro check",
+    "web:check": "python3 research/build/build_archive.py && astro check",
     "test:e2e": "playwright test",
     "test": "npm run check && npm run test:e2e"
   },

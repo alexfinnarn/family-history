@@ -1,0 +1,874 @@
+<!-- Made by research/build/build_sources.py. Edit archive/sources.json instead. -->
+
+# The records
+
+Every source behind the story, grouped by family. The `code` under each title is its id in [archive/sources.json](archive/sources.json), which [archive/events.json](archive/events.json) cites. FamilySearch links need a free account. The [research log](log.md) says which pages were read in the original and which were seen only in an index.
+
+## Finnarn
+
+### [History of Darke County, Ohio (1914), pp. 524–527](https://archive.org/details/historydarkecou00unkngoog)
+
+`darke-1914-finnarn` · Volume II, edited by Frazer E. Wilson, Hobart Publishing Company, Milford, Ohio. Scan leaves 556–559 on Archive.org.
+
+Thomas’s childhood in Ireland, the crossing, the railroad years, and Theodore’s life up to 1914. Page 526 names Mary E. Death’s parents, William and Mary (McClellan) Death. It is the family’s own account, given decades later.
+
+[Library record, HathiTrust](https://catalog.hathitrust.org/Record/008652127)
+
+**Saved:** [Page 524 of the 1914 county history](records/1914-darke-county-p524.jpg), [Page 525 of the 1914 county history](records/1914-darke-county-p525.jpg), [Page 526 of the 1914 county history](records/1914-darke-county-p526.jpg), [Page 527 of the 1914 county history](records/1914-darke-county-p527.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 524 of the 1914 county history](records/1914-darke-county-p524.jpg)
+![Page 525 of the 1914 county history](records/1914-darke-county-p525.jpg)
+![Page 526 of the 1914 county history](records/1914-darke-county-p526.jpg)
+![Page 527 of the 1914 county history](records/1914-darke-county-p527.jpg)
+
+</details>
+
+### [The Democratic Advocate, Greenville, Sep 30, 1897](https://www.newspapers.com/image/654003507)
+
+`advocate-1897` · “Died From Scarlet Fever,” page 3.
+
+Tommy Finnarn’s death at five, his father’s place in the Fire Department, and a second sick child, not named, who was recovering.
+
+> Died From Scarlet Fever. Tommy, the five-year-old son of Mr. and Mrs. Theo. Finnarn, of the Fire Department, died at 11:30 Thursday morning of scarlet fever. The funeral was held on Friday morning and was very private on account of the contagious nature of the disease. Another child of the couple is sick with the fever, but it is thought to be improving and out of danger. Mr. Finnarn and wife have the sympathy of all.
+
+**Saved:** [The notice of Tommy’s death](records/1897-democratic-advocate-tommy-finnarn.pdf)
+
+### [Family query by Shawn Finnarn Wilson, 2000](http://darke.ohgenweb.org/queries/query052.htm)
+
+`ohgenweb-2000` · Shawn April (Finnarn) Wilson, October 1, 2000, Darke County OHGenWeb.
+
+The line from William Ora Finnarn and Georgia Reed down. It does not name Ora’s parents, and it has a slip in one birth year.
+
+### [1910 U.S. Federal Census, Greenville Ward 1, Darke County, Ohio](https://search.ancestry.com/cgi-bin/sse.dll?db=1910uscenindex&h=141021555)
+
+`census-1910-finnarn`
+
+Surname indexed as “Finnan.” Lists Theo (b. ~1866, OH), Martha (b. ~1874, OH), and William Ora (b. ~1896, OH). Taken from the starter GEDCOM. The original census image is still to be saved.
+
+Ancestry APID `1,7884::141021555`
+
+### [Ohio Deaths, 1908–2007 (Ohio Dept. of Health), Theodore Finnarn](https://search.ancestry.com/cgi-bin/sse.dll?db=ohdeath93-98&h=7086951)
+
+`oh-deaths-theodore-lincoln-2003`
+
+Born Aug 7, 1918, Greenville, Darke County, OH. Died Feb 8, 2003, Good Samaritan Hospital, Dayton, OH. Residence: Greenville, OH.
+
+Ancestry APID `1,5763::7086951`
+
+### [Social Security Death Index, Theodore Finnarn](https://search.ancestry.com/cgi-bin/sse.dll?db=ssdi&h=70011125)
+
+`ssdi-theodore-lincoln`
+
+Born Aug 7, 1918. Died Feb 8, 2003. Last residence: Greenville, Darke County, OH.
+
+Ancestry APID `1,3693::70011125`
+
+### [Ohio Obituary Index (Rutherford B. Hayes Presidential Center), Theodore Finnarn](https://search.ancestry.com/cgi-bin/sse.dll?db=ohobit&h=1384586)
+
+`oh-obit-index-theodore-lincoln`
+
+Born Aug 7, 1918. Died Feb 8, 2003, Dayton, OH.
+
+Ancestry APID `1,1671::1384586`
+
+### [Naturalization of Thomas Finnarn, Oct 5, 1865](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-ZZNS)
+
+`naturalization-thomas-finnarn-1865` · Darke County, Ohio, probate journal, page 196.
+
+Calls him a native of Ireland, more than 23 years old. It does not say when or where he arrived.
+
+### [Marriage of Thomas Finnarn and Mrs. Elizabeth McCabe, Mar 12, 1863](https://www.familysearch.org/ark:/61903/3:1:9392-S53W-3F)
+
+`marriage-finnarn-mccabe-1863` · Darke County, Ohio, marriage records 1861–1866, volume B, page 267.
+
+License and marriage on the same day, by a justice of the peace.
+
+### [1880 U.S. Census, Thomas Finnarn household](https://www.familysearch.org/ark:/61903/3:1:33S7-9YBL-63R)
+
+`census-1880-finnarn` · German Township, Darke County, Ohio, ED 59, page 35.
+
+Thomas, 40, farmer, he and both parents born in Ireland. Elizabeth, 44, Theodore, 14, Levi, 12, Irvin, 10, Niney, 8, and Effie, 5. The household continues on the next page.
+
+### [Death certificate of Elizabeth Finnarn, Sept 9, 1921](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-9LXG)
+
+`death-elizabeth-finnarn-1921` · Greenville, Darke County, Ohio, file no. 49931, Ohio Deaths 1908–1953, 1921.
+
+Born December 15, 1835 in Darke County. Widow of Thomas. Father Henry Knee, mother Christina Harp. Informant Theo Finnarn.
+
+### [Death certificate of Theodore Finnarn, Dec 12, 1949](https://www.familysearch.org/ark:/61903/3:1:S3HT-68L7-MQN)
+
+`death-theodore-finnarn-1949` · Greenville, Darke County, Ohio, Ohio Deaths 1908–1953, 1949.
+
+Born February 12, 1866 in Darke County. Father Thomas Finnarn, mother Elizabeth Knee. Informant Ora Finnarn.
+
+### [World War I draft registration of William Ora Finnarn, June 5, 1917](https://www.familysearch.org/ark:/61903/3:1:33SQ-G1D4-68B)
+
+`draft-ora-finnarn-1917` · Greenville, Darke County, Ohio.
+
+Born July 10, 1895 in Greenville. Laborer, single, living at 211 South Broadway.
+
+### Janis (Finnarn) Wells’s obituary, 2024
+
+`obit-janis-wells-2024` · Legacy.com / The Daily Advocate, February 2024.
+
+Names her parents as Theodore L. and Jeannie (Kelman) Finnarn, and her sister Nancy F. Subler, who died before her.
+
+### Social Security Death Index, Nancy Kay (Finnarn) Subler
+
+`ssdi-nancy-subler`
+
+Born Mar 30, 1954. Died Feb 2, 2000. Seen through AncientFaces. Janis’s obituary supports it.
+
+## Death and McClellan
+
+### [Marriage of William Death and Mary A. McClellan, Aug 16, 1862](https://www.familysearch.org/ark:/61903/3:1:9392-S53H-XX)
+
+`marriage-death-mcclellan-1862` · Darke County, Ohio, marriage records 1861–1866, volume B, page 197.
+
+License issued August 15. By Joseph Burgess, justice of the peace.
+
+### [1850 U.S. Census, William D. McClellan household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-NZN)
+
+`census-1850-mcclellan` · German Township, Darke County, Ohio, dwelling 226, family 236, December 5, 1850.
+
+William D., 41, blacksmith, born in Delaware, and Sarah, also born in Delaware, with three children. Mary A. McClellan, 8, lived three houses on with David Ketring, dwelling 229.
+
+### [1880 U.S. Census, William Death household](https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBL-6XL)
+
+`census-1880-death` · German Township, Darke County, Ohio, ED 59, dwelling 224, family 237.
+
+William, 38, farmer, and Mary A., 38, with six children, including Elizabeth, 14. Mary’s parents were both born in Delaware.
+
+### [Death certificate of Mary Death, Feb 21, 1911](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPJR-S2C)
+
+`death-mary-death-1911` · Greenville, Darke County, Ohio, file no. 7974, Ohio Deaths 1908–1953, 1911.
+
+A widow, born January 7, 1842 in Darke County. Father William D. McClellan, mother Sarah Moore. Informant Delroy Death. It gives Pennsylvania for both parents’ births, while the 1850 and 1880 censuses give Delaware.
+
+## Reed, Brandon and Riggin
+
+### [1930 U.S. Census, Leslie Reed household](https://www.familysearch.org/ark:/61903/3:1:33S7-9RC2-QYT)
+
+`census-1930-reed` · Troy, Miami County, Ohio, ED 55-6, household 97, lines 3–11.
+
+Georgia Finnarn, 33, divorced, born in Kansas, is listed as sister of the head. Eva Reed, 60, widowed, is his mother.
+
+### [1900 U.S. Census, Abraham L. Reed household](https://www.familysearch.org/ark:/61903/3:1:S3HY-DCRW-HP1)
+
+`census-1900-reed` · Auburn Township, Shawnee County, Kansas, ED 130, sheet 10A.
+
+Abraham L. Reed, born November 1862 in Ohio, and Eva B., married 10 years. Daughter Monna B. was born October 1897, which fits Georgia Monna Reed.
+
+### [1910 U.S. Census, Lincoln Reed household](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRKQ-9QSJ)
+
+`census-1910-reed` · Wayne Township, Darke County, Ohio, ED 104, sheet 9B.
+
+Lincoln (indexed Linlov) and Eva Reed with Pearl L. and Lena M. The household continues on the next page, where the index lists Georgie M., 12.
+
+### [Death certificate of Abraham Lincoln Reed, Aug 18, 1926](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPVM-1B)
+
+`death-abraham-lincoln-reed-1926` · Wayne Township, Darke County, Ohio, file no. 53526, Ohio Deaths 1908–1953, 1926, image 109 of 3,418.
+
+Born November 19, 1863 in Versailles. Names father Findlay Reed and mother Hulda. The informant was Mrs. A. L. Reed. The mother’s name is wrong: Finley Reed married Alice Brandon in 1852 and Hulda Reed married Solomon Young in 1850. The 1900 census gives November 1862.
+
+### [Marriage of Bernice Lee Reed, Jan 11, 1919](https://www.familysearch.org/ark:/61903/3:1:3QHJ-L3BT-N3FL)
+
+`marriage-bernice-reed-1919` · Darke County, Ohio, marriage records 1917–1919, no. 1556.
+
+Georgia’s sister, of Versailles, born in Topeka. Names her parents as A. L. Reed and Eva Riggin.
+
+### [1850 U.S. Census, Allen Reed household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-6KZ)
+
+`census-1850-reed` · Wayne Township, Darke County, Ohio, dwelling 8, September 4, 1850.
+
+Allen, 67, farmer, born in Pennsylvania, and Mary, 54, born in Kentucky, with Finley, 22, and Hulda, 23. The schedule gives no relationships.
+
+### [Marriage of Solomon Young and Miss Huldah Reed, Nov 28, 1850](https://www.familysearch.org/ark:/61903/3:1:9392-S53Q-29)
+
+`marriage-young-reed-1850` · Darke County, Ohio, marriage records page 214.
+
+By Richard Brandon, minister. This is the evidence that Hulda was not Finley Reed’s wife.
+
+### [Marriage of Finley R. Reed and Alice Brandon, Oct 3, 1852](https://www.familysearch.org/ark:/61903/3:1:9392-S53W-ST)
+
+`marriage-reed-brandon-1852` · Darke County, Ohio, marriage records 1852–1861, no. 122.
+
+License issued October 2. By Abr. R. Doty.
+
+### [1880 U.S. Census, F. R. Reed household](https://www.familysearch.org/ark:/61903/3:1:33S7-9YBJ-68P)
+
+`census-1880-reed` · Wayne Township, Darke County, Ohio, page 25, June 15, 1880.
+
+F. R. Reed, 51, farmer, and Allice, 50, with nine children. Abraham, 17, is listed as their son. F. R.’s parents were born in Pennsylvania and Kentucky.
+
+### [1880 U.S. Census, A. W. Riggin household](https://www.familysearch.org/ark:/61903/3:1:33S7-9YB6-SG2V)
+
+`census-1880-riggin` · Auburn Township, Shawnee County, Kansas, dwelling 101.
+
+A. W., 39, farmer, born in Ohio to parents born in Delaware and Maryland. Clara, 29, Eva B., 11, and five other children. Clarrissa Knowles, 60, is his mother-in-law.
+
+## Knee and McCabe
+
+### [History of Darke County, Ohio (1914), pp. 345–347](https://archive.org/details/historydarkecou00unkngoog)
+
+`darke-1914-mccabe` · Volume II, Samuel B. McCabe sketch. Page 346 is scan leaf 378 on Archive.org.
+
+Names Elizabeth (Knee) Finnarn’s parents, brothers and sister, and traces the family from Pennsylvania to Germantown to German Township.
+
+**Saved:** [Page 346 of the 1914 county history](records/1914-darke-county-p346.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 346 of the 1914 county history](records/1914-darke-county-p346.jpg)
+
+</details>
+
+### [1850 U.S. Census, Henry Knee household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2DD)
+
+`census-1850-knee` · German Township, Darke County, Ohio, dwelling 193, family 201, December 4, 1850.
+
+Henry, 47, farmer, and Christina, 39, both born in Pennsylvania, with Cyrus, Jacob, Elizabeth, 14, and Sarah, 11. George Knee, 85, born in Maryland, lived with them. The schedule gives no relationships.
+
+### [Marriage license of John McCabe and Elizabeth Knee, Aug 10, 1852](https://www.familysearch.org/ark:/61903/3:1:9392-S537-PZ)
+
+`license-mccabe-knee-1852` · Darke County, Ohio, marriage records 1852–1861, image 14 of 243, no. 91.
+
+The space for the wedding return is blank, so only the license date is known.
+
+### [Administrator appointed for John McCabe, July 23, 1855](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G996-KW8D)
+
+`probate-john-mccabe-1855` · Darke County, Ohio, probate journal 1852–1856, page 492.
+
+Henry Knee was appointed and gave a bond of $1,200.
+
+### [Elizabeth McCabe appointed guardian, Jan 2, 1857](https://www.familysearch.org/ark:/61903/3:1:3QS7-8996-K4ZJ)
+
+`probate-mccabe-guardian-1857` · Darke County, Ohio, probate journal 1856–1859, page 140.
+
+Her wards were William Henry McCabe, three the previous March 30, and Sarah Amanda McCabe, two the previous October 20, children of John McCabe, deceased. Henry Knee was her surety.
+
+### [Administrator appointed for Henry Knee, Aug 18, 1858](https://www.familysearch.org/ark:/61903/3:1:3QS7-L996-KW1B)
+
+`probate-henry-knee-1858` · Darke County, Ohio, probate journal 1856–1859, page 408.
+
+His widow Christina declined to administer the estate, and Reuben Lowry was appointed.
+
+## Kelman
+
+### [Jeannie Finnarn's obituary, 2010](https://darkejournalobituaries.blogspot.com/2010/02/jeannie-finnarn-january-30-2010.html)
+
+`obit-jeannie-finnarn-2010` · DarkeJournal Obituaries, February 2, 2010.
+
+Her birth in Aberdeen, parents, wartime service in Britain’s Nursing Corps, 1945 wedding, Farmers Union work, and her husband’s death on Feb 8, 2003. Her brothers and sisters were William, James, Nancy, Andy, Betty, and Helen. Buried in Greenville Cemetery.
+
+### Social Security Death Index, Jeannie Finnarn
+
+`ssdi-jeannie-finnarn`
+
+Matches her birth and death dates, with a last home in ZIP code 45331, Greenville. Seen through sortedbydate.com.
+
+### [Dayton Daily News obituary index, Jeannie Finnarn, Feb 2, 2010](https://search.ancestry.com/cgi-bin/sse.dll?db=web-obituary&h=22287129)
+
+`ddn-obit-jeannie-2010`
+
+Died Jan 30, 2010. Residence: Greenville, OH. Published in Dayton Daily News, Feb 2, 2010.
+
+Ancestry APID `1,7545::22287129`
+
+### Helen Kelman Post's obituary, 2005
+
+`obit-helen-post-2005` · Washington Times / Legacy.com, December 2005.
+
+Jeannie’s sister, who died Nov 22, 2005. Names Jeannie and her children in Greenville.
+
+### [Queen Mary passenger list, February 1946, Jeannie Finnarn](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94V-Q3TG)
+
+`passenger-jeannie-1946` · New York passenger arrivals, page 52, group 2-H, no. 32.
+
+Jeannie, 23, British, of 17 Palmerston Road, Aberdeen, dependent of Pfc. Theodore L. Finnarn of Greenville. The list gives an approximate sailing date of February 3, 1946. The film is labelled February 10.
+
+### [1950 U.S. Census, Ora W., Theodore L., and Jeannie Finnarn](https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157389/43290879-Ohio-157389-0027.jpg)
+
+`census-1950-finnarn` · Greenville, Darke County, Ohio, ED 19-32, sheet 74, household 132, lines 16–18.
+
+Original schedule excerpt. Theodore L., 31, was the son of household head Ora W. Jeannie, 27, was listed as Ora's daughter-in-law and reported birth in Scotland. Theodore ran a taxi service.
+
+**Saved:** [Excerpt naming Ora W., Theodore L. and Jeannie Finnarn](records/1950-census-finnarn.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Excerpt naming Ora W., Theodore L. and Jeannie Finnarn](records/1950-census-finnarn.jpg)
+
+</details>
+
+## Bankson, Hendrickson and Harris
+
+### [Abraham Bankson v. John S. Hiller, administrator of Benjamin Murphy, August term 1853](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNM5)
+
+`court-bankson-hiller-1853` · Darke County, Ohio, Court of Common Pleas, pages 532–535.
+
+Recites the indenture of December 25, 1833. The Greenville Township trustees bound Abraham, “a poor boy,” to Murphy for 18 years, 4 months and 5 days, until he turned 21. On November 5, 1852, a justice of the peace heard four witnesses for Abraham, Margaret Murphy among them, and awarded him $60.12. The estate appealed, and in August 1853 a jury awarded him $58.75.
+
+[Pages 534–535](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNSH)
+
+### [1850 U.S. Census, Benjamin Murphey household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2JV)
+
+`census-1850-murphy` · Greenville Township, Darke County, Ohio, dwelling 244, family 250.
+
+Benjamin, 69, and Margaret, 70, both born in Pennsylvania, with Abraham Banxston, 18, born in Ohio.
+
+### [Marriage of Abraham Bankson and Sarah Ann Hendrickson, Nov 9, 1852](https://www.familysearch.org/ark:/61903/3:1:9392-S537-N4)
+
+`marriage-bankson-hendrickson-1852` · Darke County, Ohio, marriage records 1852–1861, image 20 of 243, entry 155.
+
+License and marriage on the same day.
+
+### [1860 U.S. Census, Martin Brady household](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBS8-9X3W)
+
+`census-1860-brady` · Washington Township, Darke County, Ohio, page 146, dwelling 1048, family 1067.
+
+Lists Brazill, 3, with Martin Brady and Sarah J., 27. Brazill and Jane Hendrickson are in the next dwelling. The schedule gives no relationships.
+
+### [Marriage of B. H. Bankson and Penina E. Harris, Oct 5, 1882](https://www.familysearch.org/ark:/61903/3:1:S3HY-DYQ1-6S)
+
+`marriage-bankson-harris-1882` · Darke County, Ohio, marriage records 1882–1886, volume F, page 65, no. 195.
+
+License and marriage on the same day. The starter tree gave 1883.
+
+### [1900 U.S. Census, Bankson household in Greenville Township](https://archive.org/details/12thcensusofpopu1262unit/page/n41/mode/1up)
+
+`census-1900-bankson` · Greenville Township west precinct, Darke County, Ohio, T623 roll 1262, ED 55, sheet 2A, family 26, lines 30–36.
+
+Lists farmer Barzilia Bankson as head, Penina as wife, and Roy as son. Barzilia reported birth in Ohio in March 1857. The sheet reports Roy's birth in August 1896 and Penina's in May 1863, both in Ohio. Those months or years differ from the starter tree. Both of Barzilia's parents are listed as born in Ohio. Penina's father is listed as born in Indiana and her mother in Ohio.
+
+**Saved:** [Sheet 2A, listing Barzilia, Penina and Roy Bankson](records/1900-census-bankson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Sheet 2A, listing Barzilia, Penina and Roy Bankson](records/1900-census-bankson.jpg)
+
+</details>
+
+### [1910 U.S. Census, Barzilia and Penina E. Bankson household](https://archive.org/details/13thcensus1910po1163unit/page/n980/mode/1up)
+
+`census-1910-bankson` · Greenville Township west precinct, Darke County, Ohio, T624 roll 1163, ED 80, sheet 4A, lines 48–50.
+
+Names Barzilia and Penina E. in the household that continues on sheet 4B. The same year's directory calls them Brazillian and Mina. Barzilia's father's birthplace is marked unknown and his mother's Ohio. Penina's father is listed as born in Indiana and her mother in Pennsylvania.
+
+**Saved:** [Sheet 4A, where the Bankson household begins](records/1910-census-bankson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Sheet 4A, where the Bankson household begins](records/1910-census-bankson.jpg)
+
+</details>
+
+### [1910 U.S. Census, Bankson household continuation](https://archive.org/details/13thcensus1910po1163unit/page/n981/mode/1up)
+
+`census-1910-bankson-cont` · Greenville Township west precinct, Darke County, Ohio, T624 roll 1163, ED 80, sheet 4B, lines 51–55.
+
+Continues the household begun on sheet 4A. Roy appears as a son of the head, alongside Virgil, Charles, Hazel, and Harold.
+
+**Saved:** [Sheet 4B, where the household continues and lists Roy](records/1910-census-bankson-cont.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Sheet 4B, where the household continues and lists Roy](records/1910-census-bankson-cont.jpg)
+
+</details>
+
+### [Robinson’s Darke County rural directory (1910), Bankson entry](https://archive.org/details/robinsonsdarkeco00robi/page/n340/mode/1up)
+
+`darke-directory-1910-bankson` · Greenville Township, p. 333, section 19.
+
+The printed entry groups Roy with Brazillian (Mina) Bankson and Irvin, Virgil, Charles, Hazel and Harold. It gives no explicit relationships.
+
+**Saved:** [Page 333, with the Bankson entry](records/1910-darke-rural-directory-p333.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 333, with the Bankson entry](records/1910-darke-rural-directory-p333.jpg)
+
+</details>
+
+### [The Farm Journal Rural Directory of Darke County, Ohio (1916), Roy Bankson entry](https://archive.org/details/farmjournalrural00unse_0/page/n56/mode/1up)
+
+`darke-directory-1916-bankson` · Farmers' directory, p. 25.
+
+Lists Roy Bankson as a farmhand boarding on rural route D out of Greenville, on road 16 in Greenville Township. The entry gives no spouse's name.
+
+**Saved:** [Page 25, listing Roy Bankson](records/1916-darke-farm-directory-p25.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 25, listing Roy Bankson](records/1916-darke-farm-directory-p25.jpg)
+
+</details>
+
+### [World War I service record index, Roy Bankson](https://www.familysearch.org/ark:/61903/1:1:7ZWF-CZPZ)
+
+`service-roy-bankson-1918`
+
+Index only; the record itself has not been seen. Born September 19, 1896. In service from August 26 to December 17, 1918.
+
+### [Death certificate of Brazil H. Bankson, Nov 5, 1929](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-9DFC)
+
+`death-barzilia-bankson-1929` · Greenville Township, Darke County, Ohio, Ohio Deaths 1908–1953, 1929, image 252 of 3,530.
+
+Born March 23, 1857 in Washington Township. Names father Abraham Bankson, born in Ohio, and mother Sarah A. Hendrickson, born in Washington Township. Informant Irvin Bankson.
+
+### [1930 U.S. Census, Roy and Blanche Bankson household](https://archive.org/details/ohiocensus00reel1788/page/n1039/mode/1up)
+
+`census-1930-bankson` · Brown Township, Darke County, Ohio, T626 roll 1788, ED 19-10, sheet 3A, household 63, lines 30–36.
+
+Boyce, age five, and Juanita, age ten, are listed as son and daughter in Roy and Blanche E. Bankson's household. Roy was a farmer. Roy and Blanche reported ages 22 and 20, respectively, at first marriage. Roy is marked as a World War veteran. Both of Blanche's parents are listed as born in Ohio.
+
+Ancestry APID `1,6224::73050704`
+
+**Saved:** [Sheet 3A, listing Roy, Blanche, Juanita and Boyce Bankson](records/1930-census-bankson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Sheet 3A, listing Roy, Blanche, Juanita and Boyce Bankson](records/1930-census-bankson.jpg)
+
+</details>
+
+### [Death certificate of Penina Elizabeth Bankson, Oct 3, 1939](https://www.familysearch.org/ark:/61903/3:1:33SQ-G5W2-HVY)
+
+`death-penina-bankson-1939` · Greenville, Darke County, Ohio, file no. 59176, Ohio Deaths 1908–1953, 1939.
+
+Aged 78 years and 18 days, which gives September 15, 1861. Names father Henry B. Harris and mother Caroline Mearick, both born in Ohio. The 1900 census gives May 1863 and an Indiana-born father.
+
+### [Declination of administration, estate of Henry B. Harris, Aug 25, 1900](https://www.familysearch.org/ark:/61903/3:1:3QHN-G3YN-4P9L)
+
+`estate-henry-harris-1900` · Darke County, Ohio, probate estate case files 1818–1940, case no. 8524.
+
+Signed by widow Caroline Harris and next of kin Ida Jessup, Rachel Dixon, Ray Harris, Pearl Harris, Kit Cox, Nina Bankson, Cora Bryson and Martha Clark. It asks the court to appoint W. H. Harris and D. H. Bryson.
+
+### [1950 U.S. Census, Roy and Blanche E. Bankson](https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157369/43290879-Ohio-157369-0015.jpg)
+
+`census-1950-roy-bankson` · Brown Township, Darke County, Ohio, ED 19-12, sheet 14, household 108, lines 21–22.
+
+Original schedule excerpt. Roy, 53, and his wife Blanche E., 51, both reported birth in Ohio. Roy worked as a farm helper.
+
+**Saved:** [Excerpt naming Roy and Blanche E. Bankson](records/1950-census-roy-bankson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Excerpt naming Roy and Blanche E. Bankson](records/1950-census-roy-bankson.jpg)
+
+</details>
+
+### [1950 U.S. Census, Boyce H. and Mary E. Bankson](https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157379/43290879-Ohio-157379-0027.jpg)
+
+`census-1950-boyce-bankson` · Greenville, Darke County, Ohio, ED 19-22, sheet 77, household 247, lines 10–11.
+
+Original schedule excerpt. Boyce H., 25, was a retail grocery salesman. His wife Mary E., 22, worked as a restaurant waitress.
+
+**Saved:** [Excerpt naming Boyce H. and Mary E. Bankson](records/1950-census-boyce-bankson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Excerpt naming Boyce H. and Mary E. Bankson](records/1950-census-boyce-bankson.jpg)
+
+</details>
+
+### [Boyce Bankson's obituary, 2014](https://www.tributefuneralhomes.com/obituaries/boyce-h-chic-bankson)
+
+`obit-boyce-bankson-2014` · Legacy.com / The Daily Advocate, Sep 2–3, 2014, and Tribute Funeral Homes.
+
+Names his parents, sister Juanita Roberson, wife Mary E. Lephart, their 68 years of marriage, and daughter Holly (Ted) Finnarn. Describes European service, jobs and Farmers Union membership. He died at Versailles Health Care Center and is buried in Old Teegarden Cemetery, Route 49. The 5th Infantry Regiment Association roster also lists him.
+
+### [Juanita Roberson’s obituary, Reichard Funeral Home, 2016](https://www.reichardfh.com/obituaries/mary-roberson)
+
+`obit-juanita-2016`
+
+Names Roy and Blanche (Robbins) Bankson and brother Chick. Header and text disagree on the October birth day. Use year only.
+
+### Mary Evelyn Bankson's obituary, 2022
+
+`obit-mary-evelyn-bankson-2022` · Legacy.com / The Daily Advocate, May 16–21, 2022, Zechar Bailey Funeral Home.
+
+Dates, parents, and schools.
+
+### [1940 census index, Brown Township](https://ldsgenealogy.com/OH/1940-Census-Brown-Township-in-Darke-County-OH.htm)
+
+`brown-1940`
+
+Alphabetical transcription. Look under Bankon and Lephart. Ages and the other names in the township support the matches. The original schedules are still needed for household relationships and roads.
+
+### [5th Infantry Regiment Association • Photos and recordings](https://classic.bobcat.ws/5th-infantry-chorus.html)
+
+`fifth-chorus`
+
+Names Boyce Bankson in row three and in the 2002 reunion caption. Concert history applies to the group. No individual performance or recording is attributed to Boyce.
+
+## Robbins, Copeland, Fifer and Cole
+
+### [Marriage of Roy Bankson and Blanche Robbins, Jan 6, 1919](https://www.familysearch.org/ark:/61903/3:1:3QHJ-L3BT-N3PV)
+
+`marriage-bankson-robbins-1919` · Darke County, Ohio, marriage records 1917–1919, no. 1553.
+
+Applied and married the same day, by minister Benj. Bowman. Roy was 22 on September 19, 1918, son of B. H. Bankson and Nina E. Harris. Blanche, of Woodington, was 20 on July 6, 1918 and born in Brown Township, daughter of F. L. Robbins and Gertrude Fifer.
+
+### [Marriage of Lewis Robbins and Gertie Fifer, Feb 15, 1898](https://www.familysearch.org/ark:/61903/3:1:9392-SP3J-7Z)
+
+`marriage-robbins-fifer-1898` · Darke County, Ohio, marriage records no. 1101, page 366.
+
+License issued February 12.
+
+### [Birth register entry for Lewis F. Robbins, Jan 27, 1875](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRYW-SRTG)
+
+`birth-lewis-robbins-1875` · Darke County, Ohio, birth register 1874–1875, page 284, no. 729.
+
+Son of W. L. Robbins and Mollie Copeland, Brown Township. The 1919 marriage calls him F. L., and the 1900 census index gives Frank L. the same birth month.
+
+### [Marriage of W. L. Robbins and Mollie Copeland, May 7, 1874](https://www.familysearch.org/ark:/61903/3:1:9392-SPXB-F)
+
+`marriage-robbins-copeland-1874` · Darke County, Ohio, marriage records no. 441, page 147.
+
+Mollie was 17, and her father gave consent.
+
+### [Death certificate of William L. Robbins, June 11, 1922](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPVM-V4W)
+
+`death-william-robbins-1922` · Ohio Deaths 1908–1953, 1922, file no. 36167.
+
+Born July 2, 1850 in Fletcher. Father Levi, surname written Roblin. Mother Elizabeth, whose surname is hard to read. Informant Chas. Robbins.
+
+### [1850 U.S. Census, Levi M. Robbins household](https://www.familysearch.org/ark:/61903/3:1:S3HY-6X73-FR7)
+
+`census-1850-robbins` · Brown Township, Miami County, Ohio, dwelling 1677, October 2, 1850.
+
+Levi M., 50, farmer, born in Ohio, and Elizabeth, 38, born in Pennsylvania, with Joseph, Mary F., Clementina and Wm. L. D., 3 months.
+
+### [Death certificate of Mary E. Robbins, Aug 15, 1938](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-7DPJ)
+
+`death-mary-robbins-1938` · Ohio Deaths 1908–1953, 1938, file no. 45567.
+
+Born September 30, 1856 in Mifflintown, Pennsylvania. Husband William Robbins. Parents Willis Copeland and Catherine Roush.
+
+### [Estate petition for Joseph Fifer, March 1925](https://www.familysearch.org/ark:/61903/3:1:3QHN-R3BC-8WS1)
+
+`estate-joseph-fifer-1925` · Darke County, Ohio, probate estate case files 1818–1940.
+
+The heirs include daughter Mrs. Gertrude Robbins of Woodington and widow Sarah J.
+
+### [Death certificate of Joseph Fifer, Apr 12, 1915](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPK3-S92C)
+
+`death-joseph-fifer-1915` · Ohio Deaths 1908–1953, 1915, file no. 21383.
+
+Born May 2, 1837 in Woodington. Father Jacob Fifer, born in North Carolina. Mother Rebecca Waggoner, born in Kentucky. Informant Eugene Fifer.
+
+### [1860 U.S. Census, Jacob Fifer household](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBS8-9DGH)
+
+`census-1860-fifer` · Brown Township, Darke County, Ohio, page 18.
+
+Jacob, born in North Carolina, and Rebecca, born in Kentucky, with Barbary E., Joseph and John M.
+
+### [Marriage of Joseph Fifer and Sarah Jane Cole, Oct 3, 1865](https://www.familysearch.org/ark:/61903/3:1:9392-S53W-NV)
+
+`marriage-fifer-cole-1865` · Darke County, Ohio, marriage records 1861–1866, volume B, page 593.
+
+The entry names no parents.
+
+### [Death certificate of Sarah Jane Fifer, Oct 27, 1924](https://www.familysearch.org/ark:/61903/3:1:33S7-9PFF-9K5B)
+
+`death-sarah-fifer-1924` · Ohio Deaths 1908–1953, 1924, file no. 54010.
+
+Born January 7, 1845 in Coletown. Husband Joseph Fifer. Father Asa Cole. Mother Rachel, with no surname given. Informant Asa Fifer.
+
+### [Marriage of Asa Cole and Rachel Fisher, Sept 13, 1840](https://www.familysearch.org/ark:/61903/3:1:9392-S53W-LS)
+
+`marriage-cole-fisher-1840` · Darke County, Ohio, marriage records page 10.
+
+By Hugh Martin, justice of the peace.
+
+### [1850 U.S. Census, Asa Cole household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-F4R)
+
+`census-1850-cole` · Greenville Township, Darke County, Ohio, dwelling 238.
+
+Asa Cole, farmer, born in New Jersey, Rachel, 28, and Mary E., 8. The household continues at the top of the next page with Sarah Jane, 5.
+
+[Next page](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2JV)
+
+### [1860 U.S. Census, Rachel Cole household](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBS8-98Q4)
+
+`census-1860-cole` · Greenville Township, Darke County, Ohio, page 21.
+
+Rachel Cole, 39, with Sarah J., 15, and Martha A., 6. No husband is listed.
+
+## Lephart and Moyer
+
+### [A Biographical History of Darke County, Ohio (1900), Henry Lephart sketch](https://archive.org/details/biographicalhist00chi/page/n259/mode/1up)
+
+`darke-1900-lephart` · Lewis Publishing Company, pp. 258–261.
+
+The sketch names Henry's parents, Augustus Lephart and Katherine Estella Strukoff, his wife Sarah J. Moyer, her parents Michael and Margaret (Etter) Moyer, and the couple's son Fred N. Its story of Augustus traveling to Baltimore in 1836 aboard the Henrietta is a family account published decades later.
+
+**Saved:** [Page 258 of the 1900 county history](records/1900-darke-county-p258.jpg), [Page 259 of the 1900 county history](records/1900-darke-county-p259.jpg), [Page 260 of the 1900 county history](records/1900-darke-county-p260.jpg), [Page 261 of the 1900 county history](records/1900-darke-county-p261.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 258 of the 1900 county history](records/1900-darke-county-p258.jpg)
+![Page 259 of the 1900 county history](records/1900-darke-county-p259.jpg)
+![Page 260 of the 1900 county history](records/1900-darke-county-p260.jpg)
+![Page 261 of the 1900 county history](records/1900-darke-county-p261.jpg)
+
+</details>
+
+### [1850 U.S. Census, Augustus and Henry Lephart household](https://archive.org/details/populationschedu0674unix/page/n425/mode/1up)
+
+`census-1850-lephart` · Washington Township, Darke County, Ohio, M432 roll 674, page 453A, family 184, lines 29–34.
+
+Augustus Lephart, 30, was a farmer. Henry Lephart, seven, appears in the same household. The 1850 schedule gives no relationships and the dittoed birthplaces conflict with later accounts. The 1900 biography identifies Augustus as Henry's father.
+
+**Saved:** [Page 453A, listing Augustus and Henry Lephart](records/1850-census-lephart.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 453A, listing Augustus and Henry Lephart](records/1850-census-lephart.jpg)
+
+</details>
+
+### [1850 U.S. Census, Michael, Margaret, and Sarah J. Moyer household](https://archive.org/details/populationschedu0674unix/page/n412/mode/1up)
+
+`census-1850-moyer` · Washington Township, Darke County, Ohio, M432 roll 674, page 446B, family 93, lines 2–10.
+
+The schedule lists seven-year-old Sarah J. Moyer in the household of farmer Michael Moyer and Margaret Moyer. The 1900 biography identifies them as her parents and gives Margaret's maiden name as Etter.
+
+**Saved:** [Page 446B, listing Michael, Margaret and Sarah J. Moyer](records/1850-census-moyer.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 446B, listing Michael, Margaret and Sarah J. Moyer](records/1850-census-moyer.jpg)
+
+</details>
+
+### [1900 U.S. Census, Henry and Sarah Lephart household](https://archive.org/details/12thcensusofpopu1261unit/page/n706/mode/1up)
+
+`census-1900-lephart` · Brown Township, Darke County, Ohio, T623 roll 1261, ED 50, sheet 10B, family 67, lines 78–82.
+
+Henry, a farmer born in Pennsylvania in July 1843 to German-born parents, is listed with his Ohio-born wife Sarah J. Their Ohio-born son Frederick is listed as 17, born in September 1882.
+
+**Saved:** [Sheet 10B, listing Henry, Sarah J. and Frederick Lephart](records/1900-census-lephart.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Sheet 10B, listing Henry, Sarah J. and Frederick Lephart](records/1900-census-lephart.jpg)
+
+</details>
+
+### [Marriage of Frederick M. Lephart and Mary O. Clawson, Apr 20, 1905](https://www.familysearch.org/ark:/61903/3:1:9392-S5W3-B9)
+
+`marriage-lephart-clawson-1905` · Darke County, Ohio, marriage records 1904–1906, volume L, page 130.
+
+The application names Henry Lephart and Sarah J. Royer (Moyer in other records), and Henry A. Clawson and Alice A., whose surname is hard to read. Mary was 17 on June 24, 1904, which gives 1887.
+
+### [Robinson’s Darke County rural directory (1910), Lephart and Clawson entries](https://archive.org/details/robinsonsdarkeco00robi/page/n296/mode/1up)
+
+`darke-directory-1910-lephart` · Brown Township, pp. 287 and 289.
+
+The page prints F M Lephart with Mary O. and Virginia in section 28, on land owned by H. A. Clawson. Page 287 lists Henry A. and Alice A. Clawson separately in section 33.
+
+**Saved:** [Page 289, with the Lephart entry](records/1910-darke-rural-directory-p289.jpg), [Page 287, with the Clawson entry](records/1910-darke-rural-directory-p287.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 289, with the Lephart entry](records/1910-darke-rural-directory-p289.jpg)
+![Page 287, with the Clawson entry](records/1910-darke-rural-directory-p287.jpg)
+
+</details>
+
+### [Brown Township landowner map, Plat Book of Darke County, Ohio (1910)](https://www.historicmapworks.com/Map/US/180251/Brown/Darke+County+1910/Ohio/)
+
+`plat-1910-brown` · Northwest Publishing Co., Des Moines, Iowa, page 35.
+
+Names landowners, not tenants. Section 28 shows Henry Lephart with 160 acres beside H. A. Clawson with 66. A mark across the road seems to join Clawson’s land to 30 acres in section 33. The online scan is watermarked and sold as prints, so it is linked and not copied.
+
+### [1930 U.S. Census, Fred N. and Mary O. Lephart household](https://archive.org/details/ohiocensus00reel1788/page/n1037/mode/1up)
+
+`census-1930-lephart` · Brown Township, Darke County, Ohio, T626 roll 1788, ED 19-10, sheet 2A, household 31, lines 15–21.
+
+Mary E., age two, is a daughter in the household of farmer Fred N. Lephart and his wife Mary O. Fred was 47, born in Ohio, with a father born in Pennsylvania and a mother born in Ohio.
+
+**Saved:** [Sheet 2A, listing Fred N., Mary O. and Mary E. Lephart](records/1930-census-lephart.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Sheet 2A, listing Fred N., Mary O. and Mary E. Lephart](records/1930-census-lephart.jpg)
+
+</details>
+
+### [1950 U.S. Census, Mary O. Lephart and Alice A. Clawson](https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157369/43290879-Ohio-157369-0009.jpg)
+
+`census-1950-lephart` · Brown Township, Darke County, Ohio, ED 19-12, sheet 8, household 59, lines 17–18.
+
+Original schedule excerpt. Mary O., age 62, headed a farm household. Alice A. Clawson, age 92, is explicitly listed as her mother. Both were widowed and reported born in Ohio.
+
+**Saved:** [Excerpt naming Mary O. Lephart and her mother Alice A. Clawson](records/1950-census-lephart.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Excerpt naming Mary O. Lephart and her mother Alice A. Clawson](records/1950-census-lephart.jpg)
+
+</details>
+
+## Clawson and Dunham
+
+### [1850 U.S. Census, Aaron Clawson household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-N2W)
+
+`census-1850-clawson` · Washington Township, Darke County, Ohio, dwelling 86, family 86.
+
+Aaron Clawson, 37, farmer, born in New Jersey, with D., 38, and children. This predates the marriage to Rachel. The household continues on the next page.
+
+### [Marriage of Aaron Clawson and Mrs. Rachel Cole, Jan 17, 1861](https://www.familysearch.org/ark:/61903/3:1:9392-S53Q-DF)
+
+`marriage-clawson-cole-1861` · Darke County, Ohio, marriage records 1861–1866, volume B, page 9.
+
+“Mrs.” shows an earlier marriage, which accounts for Cole here and Fisher on Henry Clawson’s death certificate.
+
+### [Marriage of Henry A. Clawson and Alice A. Dunham, May 16, 1886](https://www.familysearch.org/ark:/61903/3:1:S3HY-DYQY-6X)
+
+`marriage-clawson-dunham-1886` · Darke County, Ohio, marriage records 1882–1886, volume F, page 547, no. 1629.
+
+License issued May 11. The entry names no parents.
+
+### [1900 U.S. Census, Henry and Alice A. Clawson household](https://archive.org/details/12thcensusofpopu1261unit/page/n704/mode/1up)
+
+`census-1900-clawson` · Brown Township, Darke County, Ohio, T623 roll 1261, ED 50, sheet 9B, family 46, lines 72–76.
+
+The surname reads Clauson. Henry and Alice A. are listed as head and wife, and Mary O. as daughter. The sheet gives Henry January 1863, Alice February 1858, and Mary June 1888 and age 12. Mary's exact date still needs a birth register. Henry's father is listed as born in New Jersey and his mother in Ohio. Both of Alice's parents are listed as born in Ohio.
+
+**Saved:** [Sheet 9B, listing Henry, Alice A. and Mary O. Clauson](records/1900-census-clawson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Sheet 9B, listing Henry, Alice A. and Mary O. Clauson](records/1900-census-clawson.jpg)
+
+</details>
+
+### [Death certificate of Harry A. Clawson, May 16, 1930](https://www.familysearch.org/ark:/61903/3:1:S3HY-6DQ3-GM)
+
+`death-henry-clawson-1930` · Brown Township, Darke County, Ohio, registered no. 12, Ohio Deaths 1908–1953, 1930, image 2,724 of 3,446.
+
+Born January 5, 1862 in Brown Township. Names father Aaron Clawson, born in New Jersey, and mother Rachael Fisher. The informant was Mrs. H. A. Clawson. The 1900 census gives January 1863.
+
+### [John H. Dunham sketch, History of Darke County, Ohio, Vol. II (1914), pp. 174–175](https://archive.org/details/historydarkecou00unkngoog/page/174/mode/1up)
+
+`darke-1914-dunham` · Frazer E. Wilson, Hobart Publishing Company, Milford, Ohio.
+
+Names Alice A., wife of Harry A. Clawson of Brown Township, as a child of Henry and Sarah Jane (Martin) Dunham, with grandfathers James Dunham and John Martin. Clawson had first married Alice’s sister Jennie R.
+
+## The town and the times
+
+### [Sanborn fire insurance map of Greenville, Dec 1898, sheet 3](https://www.loc.gov/item/sanborn06719_003/)
+
+`sanborn-1898`
+
+Library of Congress, public domain. A building-by-building survey of the blocks around Public Square. Shows a livery at 19–21 Public Square, next to the Fire Department. Names no owner.
+
+### [Sanborn fire insurance map of Greenville, Aug 1905, sheet 3](https://www.loc.gov/item/sanborn06719_004/)
+
+`sanborn-1905`
+
+Library of Congress, public domain. A building-by-building survey of the blocks around Public Square. Shows a livery at 19–21 Public Square, next to the Fire Department, and one on West Third Street. Names no owner.
+
+### [Sanborn fire insurance map of Greenville, Nov 1910, sheet 3](https://www.loc.gov/item/sanborn06719_005/)
+
+`sanborn-1910`
+
+Library of Congress, public domain. A building-by-building survey of the blocks around Public Square. Shows a livery at 19–21 Public Square, next to the Fire Department. Names no owner.
+
+### [Sanborn fire insurance map of Greenville, Mar 1920, sheet 3](https://www.loc.gov/item/sanborn06719_006/)
+
+`sanborn-1920`
+
+Library of Congress, public domain. A building-by-building survey of the blocks around Public Square. Shows a 25-car garage at 19–21 Public Square, where the livery had been. Names no owner.
+
+### [Manual of the Health Laws of the State of Ohio, State Board of Health, in effect Jan 1, 1892, sec. 4](https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101610369-bk)
+
+`ohio-health-laws-1892`
+
+Section 4 lists scarlet fever with cholera, yellow fever, smallpox, diphtheria, typhus, and typhoid as diseases that had to be reported to the state board. Nothing in it requires a private funeral.
+
+### [View on Broadway, Greenville, 1886, Historical Collections of Ohio](https://archive.org/details/historicalcollec01inhowe/page/531/mode/1up)
+
+`howe-broadway-1886` · Henry Howe, Historical Collections of Ohio, volume 1 (Cincinnati, 1907 printing), p. 531.
+
+Engraved from a photograph by J. Harper of Greenville, 1886. The courthouse is on the left and the town hall in the distance. The same page has Howe’s 1846 drawing of the Public Square, whose old courthouse became the town hall.
+
+**Saved:** [Page 531, with Broadway in 1886 and the Public Square in 1846](records/1886-howe-broadway-greenville.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 531, with Broadway in 1886 and the Public Square in 1846](records/1886-howe-broadway-greenville.jpg)
+
+</details>
+
+### [Special Buggy, Houghton Sulky Company catalog no. 6, 1910](https://archive.org/details/racingpleasureve00houg/page/n56/mode/1up)
+
+`houghton-catalog-1910` · Houghton Sulky Company, Marion, Ohio.
+
+Used as an illustration of the period. Nothing connects this maker to Theodore Finnarn’s livery.
+
+**Saved:** [The Special Buggy](records/1910-houghton-special-buggy.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The Special Buggy](records/1910-houghton-special-buggy.jpg)
+
+</details>
+
+### [The Panorama of Professions and Trades; or, Every Man’s Book (1836), The Agriculturist and The Tailor](https://archive.org/details/panoramaprofess00haze/page/n18/mode/1up)
+
+`panorama-trades-1836` · Edward Hazen, Uriah Hunt, Philadelphia.
+
+Two of its engravings illustrate the Bankson and Lephart chapter. They show the period, not the family. Smithsonian Libraries copy, public domain.
+
+**Saved:** [The Agriculturist](records/1836-hazen-agriculturist.jpg), [The Tailor](records/1836-hazen-tailor.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The Agriculturist](records/1836-hazen-agriculturist.jpg)
+![The Tailor](records/1836-hazen-tailor.jpg)
+
+</details>
+
+### [History of Darke County, Ohio (1914), pp. 527–529](https://archive.org/details/historydarkecou00unkngoog)
+
+`darke-1914-mcclellan` · Volume II, Ora O. McClellan sketch.
+
+A Greenville fireman who may explain the name “Ora.” No family connection has been shown. Only page 527 is saved. The rest was read in the Archive.org text.
+
+**Saved:** [Page 527 of the 1914 county history](records/1914-darke-county-p527.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 527 of the 1914 county history](records/1914-darke-county-p527.jpg)
+
+</details>

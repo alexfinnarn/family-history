@@ -1,15 +1,18 @@
-"""Phase 1: Validate the canonical genealogy archive and build dist/archive.json.
+"""Check the genealogy archive and build dist/archive.json, which the website reads.
 
 Usage:
-    python3 build/build_archive.py
+    python3 research/build/build_archive.py
 """
 import json
 import pathlib
 import re
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-ARCHIVE_DIR = ROOT / "archive"
+from build_sources import GROUPS
+
+RESEARCH = pathlib.Path(__file__).resolve().parent.parent
+ROOT = RESEARCH.parent
+ARCHIVE_DIR = RESEARCH / "archive"
 DIST_DIR = ROOT / "dist"
 
 VALID_CONFIDENCE = {"record", "published", "family account", "family memory", "inferred"}
@@ -86,10 +89,21 @@ def main():
     for sid, s in sources.items():
         if "title" not in s:
             problems.append(f"sources.json '{sid}': missing 'title'")
+        if s.get("group") not in GROUPS:
+            problems.append(f"sources.json '{sid}': unknown group '{s.get('group')}'")
+        for file in s.get("files", []):
+            if not file.get("caption"):
+                problems.append(f"sources.json '{sid}': '{file['path']}' has no caption")
+            if not (RESEARCH / file["path"]).exists():
+                problems.append(f"sources.json '{sid}': missing local file '{file['path']}'")
         if "file" in s:
-            file_path = ROOT / s["file"]
-            if not file_path.exists():
-                problems.append(f"sources.json '{sid}': missing local file '{s['file']}'")
+            problems.append(f"sources.json '{sid}': use 'files', a list, instead of 'file'")
+
+    # Every saved record belongs to a source, so none is lost track of.
+    listed = {file["path"] for s in sources.values() for file in s.get("files", [])}
+    for path in sorted((RESEARCH / "records").iterdir()):
+        if not path.name.startswith(".") and f"records/{path.name}" not in listed:
+            problems.append(f"records/{path.name}: not listed in the 'files' of any source")
 
     # Validate events (intentionally decoupled from map stops).
     seen_events = set()

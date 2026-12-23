@@ -35,7 +35,7 @@ function assertNoRuntimeErrors(page) {
 }
 
 test('walks every stop, opens every object dialog, and verifies images load', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('./');
 
   const maxAttr = await page.locator('#slider').getAttribute('max');
   const stopCount = Number(maxAttr) + 1;
@@ -87,7 +87,7 @@ test('walks every stop, opens every object dialog, and verifies images load', as
 });
 
 test('supports hash deep-linking and keyboard navigation', async ({ page }) => {
-  await page.goto('/#aberdeen');
+  await page.goto('./#aberdeen');
 
   await expect(page).toHaveURL(/#aberdeen$/);
   await expect(page.locator('#title')).toContainText('Aberdeen');
@@ -105,7 +105,7 @@ test('supports hash deep-linking and keyboard navigation', async ({ page }) => {
 
 test('has no horizontal overflow and captures review screenshots', async ({ page }, testInfo) => {
   fs.mkdirSync(SCREENSHOT_DIR, { recursive: true });
-  await page.goto('/');
+  await page.goto('./');
 
   const hasOverflow = await page.evaluate(() => {
     return document.documentElement.scrollWidth > window.innerWidth;
@@ -128,7 +128,7 @@ test('has no horizontal overflow and captures review screenshots', async ({ page
 });
 
 test('each family has a shareable timeline with a common ending', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('./');
   const branch = page.locator('#branch');
   await branch.selectOption('bankson');
   await expect(page).toHaveURL(/side=bankson#juanita$/);
