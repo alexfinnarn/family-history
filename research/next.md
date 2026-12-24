@@ -39,7 +39,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 ## Other open questions
 
 - Were Rachel (Fisher) Cole and Rachel (Fisher) Clawson one woman? `lead-rachel-fisher`
-- When and where did Ora Finnarn and Georgia Reed marry, and did they ever divorce? The 1930 census says divorced, but the court named her as his surviving spouse in 1983. The *Greenville Journal* of September 6, 1917 lists their license, so the return to ask the Darke County Probate Court for is from about September 1917. `lead-georgia-monna-reed`
+- When and where did Ora Finnarn and Georgia Reed marry? The *Greenville Journal* of September 6, 1917 lists their license, so the return to ask the Darke County Probate Court for is from about September 1917. `lead-georgia-monna-reed`
 - When did Augustus Lephart first appear in Darke County records, and can his 1836 crossing on the *Henrietta* be verified? `lead-henrietta`
 - Where was Thomas Finnarn before his 1863 marriage? He was not found in the 1850 or 1860 census.
 - When did Theodore become county treasurer, and when did he leave? He was a candidate in 1918, a transcript has him in the job in 1923, and receipts in 1926. Whether Theodore Lincoln’s taxis ran from the garage on the square is still to be asked.
@@ -85,9 +85,9 @@ What any reader could send is in the `gaps` of each chapter in [web/content/chap
 
 - From Holly: did Chic write “Very Dull Day,” which newspaper printed his letter, and did he ever speak of Gunskirchen? Which years did he run the Chuck Wagon, and what did it look like?
 - Chic and Mary Evelyn’s marriage record, most likely April to August 1946.
-- From Ted: did Theodore Lincoln run the taxis by radio, and from the garage on the square? Did Orie buy any farms besides the one in Butler Township? Did Orie and Georgia ever divorce?
+- From Ted: did Theodore Lincoln run the taxis by radio, and from the garage on the square? Did Orie buy any farms besides the one in Butler Township? Does he have the pictures of the double wedding in Aberdeen, or Theodore Lincoln’s discharge papers? The papers should give the dates he left for Europe and came back.
 - From Ted and Holly: which campaign did they meet on, and was it 1972? (He ran for the Ohio House that November; see the log.) Which race had the slogan “Lincoln had a beard,” was it 1978, and did he win? Does anyone have a poster, a button, an ad or a photograph? And was the slogan only about the president, or also a nod to his father’s middle name?
-- After asking them: search the *Daily Advocate* on [Newspapers.com](https://www.newspapers.com/) by hand for `Finnarn`, first in November 1978 for the result of the judge’s race and any ads, then in April to November 1972.
+- After asking them: search the *Daily Advocate* on [Newspapers.com](https://www.newspapers.com/) by hand for `Finnarn`, first in November 1978 for the result of the judge’s race and any ads, then in 1972: Ted’s letter to the editor, written July 23, and October and November for his campaign for the Ohio House.
 
 ## Copies to save
 

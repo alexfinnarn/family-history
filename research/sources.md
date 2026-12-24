@@ -465,6 +465,14 @@ Born October 12, 1897 in Kansas, died in Darke County under the name Finnarn. Th
 
 William Ora Finnarn, 46, works for himself and lives at 211 S. Broadway. The person who will always know his address is his father, Theo. Finnarn, at the same house.
 
+### [“Netzley Counters Finnarn’s Charge,” Dayton Daily News, November 10, 1972](https://www.newspapers.com/newspage/405089118/)
+
+`ddn-1972-finnarn-netzley` · Dayton Daily News, November 10, 1972, p. 61. Clipped by Alex Finnarn.
+
+Ted Finnarn of Greenville, 23, a Democrat, lost the 81st Ohio House seat to Robert Netzley by nearly 10,000 votes. He said green cards titled “Finnarn: Legalize Marijuana” had smeared him and didn’t say who made them. Netzley said the leaflet he saw was only Ted’s own letter to the Greenville Daily Advocate, written July 23.
+
+**Saved:** [The first part of the article, with the date and page](records/ted-1972-campaign-01.png), [The rest of the article, in the left column](records/ted-1972-campaign-02.png)
+
 ## Death and McClellan
 
 ### [Marriage of William Death and Mary A. McClellan, Aug 16, 1862](https://www.familysearch.org/ark:/61903/3:1:9392-S53H-XX)
