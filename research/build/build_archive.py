@@ -73,6 +73,10 @@ def main():
                         )
         for spouse in p.get("spouses", []):
             need("person (spouse)", spouse, people, f"people.json '{pid}'")
+        for other in p.get("likelySame", []):
+            need("person (likelySame)", other, people, f"people.json '{pid}'")
+            if other in people and pid not in people[other].get("likelySame", []):
+                problems.append(f"people.json '{pid}': '{other}' doesn't list '{pid}' in its 'likelySame'")
         by = year_of(p.get("born"))
         dy = year_of(p.get("died"))
         if by is not None and dy is not None and by > dy:

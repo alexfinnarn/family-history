@@ -9,7 +9,19 @@ const archive = (part: 'people' | 'places' | 'sources' | 'events') =>
 
 const people = defineCollection({
   loader: archive('people'),
-  schema: z.object({ name: z.string(), family: z.string(), living: z.boolean().optional() }),
+  schema: z.object({
+    name: z.string(),
+    /** What the family called them, when it isn't their first name. */
+    called: z.string().optional(),
+    family: z.string(),
+    parents: z.array(z.string()).default([]),
+    spouses: z.array(z.string()).default([]),
+    /** Kept apart in the archive, but we think they are one person. */
+    likelySame: z.array(z.string()).default([]),
+    born: z.string().optional(),
+    died: z.string().optional(),
+    living: z.boolean().optional(),
+  }),
 });
 const places = defineCollection({
   loader: archive('places'),
@@ -57,6 +69,8 @@ const chapters = defineCollection({
       .array(z.object({ claim: z.string(), why: z.string(), sources: z.array(reference('sources')).default([]) }))
       .default([]),
     sources: z.array(reference('sources')),
+    /** Who each passage is about or names, by its title. The family tree links to it from their pages. */
+    people: z.record(z.string(), z.array(z.string())),
     /** Whether it has scenes made with AI, so “How we know” explains their asterisk. */
     drawings: z.boolean().default(false),
     /** What a relative could send us: the title of the passage it belongs to, and what's missing. */

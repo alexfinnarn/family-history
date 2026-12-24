@@ -5,6 +5,7 @@ A place for our family to find the records behind our history, and to follow whe
 ## Where to look
 
 - **The chapters** — the story told through the records themselves. Five are built, from a farm in Roscommon in 1839 to one family in Darke County. Three of them still have empty places for records and photographs. See [Reading the site](#reading-the-site).
+- **The family tree** — a page for each person: their family, where they come into the chapters, and what we know.
 - **The story map** — follow the family across the map, year by year.
 - **[The story](research/story.md)** — who everyone was and how they got here.
 - **[The records](research/sources.md)** — every source, what it shows, and where to see it.
@@ -51,8 +52,8 @@ npm install
 npm run web:dev -- --port 4330
 ```
 
-Then open http://localhost:4330. The front page lists every chapter and links to the story map, and the top of each page leads back to it.
+Then open http://localhost:4330. The front page lists every chapter and links to the family tree and the story map, and the top of each page leads back to it.
 
 In the story map, choose both sides or follow one family at a time. Move through the years with the slider, the arrows, or Play, and the map flies to wherever the family was. Click an object, on the map or in the side panel, to open the story behind it. To see only the map, open `web/story-map/index.html`. The map and lettering need an internet connection.
 
-Ideas for later: a family tree that links each person to their places, and photos in the stories.
+Ideas for later: links from each person to their places on a map, and photos in the stories.

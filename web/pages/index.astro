@@ -42,6 +42,13 @@ const description =
           <p>Both sides of the family, place by place, until everyone is in Darke County.</p>
         </div>
       </div>
+      <div class="entry second">
+        <p class="years">As a tree</p>
+        <div>
+          <h3><a href={at('/family/')}>The family tree</a></h3>
+          <p>Who everyone is, back from four grandparents, and where each of them comes into the story.</p>
+        </div>
+      </div>
       <h2>What’s missing</h2>
       <div class="entry">
         <p class="years">Your turn</p>
@@ -89,7 +96,8 @@ const description =
     gap: 0 2rem;
     padding-block: 1.75rem;
   }
-  li + li {
+  li + li,
+  .second {
     border-top: 1.5px solid var(--rule);
   }
   .years {

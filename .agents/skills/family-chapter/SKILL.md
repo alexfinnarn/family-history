@@ -122,7 +122,7 @@ Different in each: how the title is drawn, the stage, and a color or two from th
 
 ## 8. Build it
 
-1. `web/content/chapters/<id>.mdx`: frontmatter (`title`, `years`, `order`, `description`, `events`, `guesses`, `sources`, `gaps`), then `<Scene title="…" data-…>` passages. Unknown ids fail the build, on purpose.
+1. `web/content/chapters/<id>.mdx`: frontmatter (`title`, `years`, `order`, `description`, `events`, `guesses`, `sources`, `gaps`, `people`), then `<Scene title="…" data-…>` passages. Unknown ids fail the build, on purpose. `people` lists who each passage names, by its title, and the family tree links to the passage from their pages. Use `[]` when it names nobody.
 2. `web/looks/<id>/Title.astro` and `Stage.astro`. Give the stage the class `stage`. Use `onReading` from `web/scripts/reading.ts` to follow the reader.
 3. Add both to `LOOKS` in `web/pages/chapters/[id].astro`. The stage's script adds `has-stage` to `<html>` once it can run. Until then readers get the story in one column, so give each passage a still picture to fall back on.
 4. Excerpts from other scans: cut small files from `research/records/` with a script like `web/tools/cut_papers.mjs`, and use `Excerpt.astro` in `web/looks/bankson-lephart/` as the pattern. If a map or scan is sold or watermarked, draw the few parts you need, say it is our drawing, and link to the original.

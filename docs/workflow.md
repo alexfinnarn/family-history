@@ -7,7 +7,7 @@
 **`research/`**
 
 - `archive/` — the facts and their proof:
-  - `people.json` — people, family line, `parents`/`spouses`, vital years, `living` flag.
+  - `people.json` — people, family line, `parents`/`spouses`, vital years, `living` flag. `called` is the name the family used, when it isn't the first name. `likelySame` joins two entries we think are one person.
   - `places.json` — coordinates, pin type, and map display hints (`unplaced`, `labelFlip`).
   - `sources.json` — citations, links, notes, and the saved copies of each source.
   - `events.json` — every documented event and its confidence label, on the site or not.
@@ -90,6 +90,7 @@ The [research skill](../.agents/skills/family-research/SKILL.md) covers where to
 - `web/components/Noted.astro` — our notes from a record we've read but can't show, taken from the source's `note`. It shows the scan by itself once the source lists one in `files`.
 - `web/components/Wanted.astro` — an empty frame for a photograph only a relative could have, with a link to email it.
 - `web/pages/help.astro` — “Help fill the gaps”, made from the `gaps` in each chapter's frontmatter. The email address and the wording of the emails are in `web/lib/contact.ts`.
+- `web/pages/family/` — the family tree, and a page for each person at `/family/<id>/` with a breadcrumb back to a grandparent. Both are made from `people.json`, `events.json` and the `people` in each chapter's frontmatter, by `web/lib/family.ts`. Nobody marked living gets a page.
 - `web/looks/<id>/` — what makes one chapter look like its source: its title, and the stage beside the story.
 - `web/looks/livery/sheets.ts` — lines the old fire maps up with today's streets, and names the views a chapter's scenes can move to.
 - `web/tools/cut_papers.mjs` — cuts excerpts and engravings out of the scans, and prints the AI pictures saved in `web/drawings/`.

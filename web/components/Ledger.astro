@@ -1,6 +1,6 @@
 ---
-import { getEntries, getEntry, type CollectionEntry } from 'astro:content';
-import { when } from '../lib/dates';
+import { getEntries, type CollectionEntry } from 'astro:content';
+import Fact from './Fact.astro';
 import Origins from './Origins.astro';
 import Wall from './Wall.astro';
 
@@ -12,35 +12,10 @@ const { events, guesses, sources, drawings } = Astro.props.chapter.data;
 type Cited = CollectionEntry<'sources'>['data'];
 const cite = async (refs: typeof sources): Promise<Cited[]> => (await getEntries(refs)).map(s => s.data);
 
-const wall = (confidence: string): 'brick' | 'frame' | 'open' =>
-  confidence === 'record' || confidence === 'published' ? 'brick' : confidence === 'family account' ? 'frame' : 'open';
-const evidence: Record<string, string> = {
-  record: 'Documented record',
-  published: 'Published account',
-  'family account': 'Family account',
-  'family memory': 'Family memory',
-  inferred: 'Inferred from records',
-};
-const names = new Intl.ListFormat('en');
-const rows = await Promise.all(
-  (await getEntries(events)).map(async ({ data }) => ({
-    wall: wall(data.confidence),
-    label: evidence[data.confidence],
-    what: data.event,
-    who: names.format((await getEntries(data.people)).map(p => p.data.name)),
-    when: when(data),
-    where: (await getEntry(data.place)).data.name,
-    // Some notes explain a pin on the original story map.
-    note: data.note
-      ?.replace(/(?:;\s*the pin marks|\.\s*The pin marks|,\s*and the pin marks)\b.*$/, '.')
-      .replace(/^Pin uses .*$/, ''),
-    from: await cite(data.sources),
-    ids: data.sources.map(s => s.id),
-  })),
-);
-const worked = await Promise.all(guesses.map(async g => ({ ...g, from: await cite(g.sources), ids: g.sources.map(s => s.id) })));
+const facts = await getEntries(events);
+const worked = await Promise.all(guesses.map(async g => ({ ...g, from: await cite(g.sources) })));
 // Anything the chapter uses that no fact above rests on.
-const placed = new Set([...rows, ...worked].flatMap(({ ids }) => ids));
+const placed = new Set([...facts.map(f => f.data), ...guesses].flatMap(({ sources }) => sources.map(s => s.id)));
 const others = await cite(sources.filter(({ id }) => !placed.has(id)));
 ---
 
@@ -58,19 +33,7 @@ const others = await cite(sources.filter(({ id }) => !placed.has(id)));
     <li><Wall of="open" />Outline only: memory, or something we worked out</li>
   </ul>
   <ul class="facts">
-    {
-      rows.map(row => (
-        <li>
-          <Wall of={row.wall} />
-          <div>
-            <span class="evidence">{row.label}</span><span class="sr-only">: </span><strong>{row.what}</strong>
-            <p>{[row.who, row.when, row.where].filter(Boolean).join('. ')}.</p>
-            {row.note && <p class="note">{row.note}</p>}
-            <Origins of={row.from} />
-          </div>
-        </li>
-      ))
-    }
+    {facts.map(event => <Fact event={event} who />)}
     {
       worked.map(({ claim, why, from }) => (
         <li>
@@ -149,8 +112,5 @@ const others = await cite(sources.filter(({ id }) => !placed.has(id)));
   }
   .facts p {
     margin: 0.15rem 0 0;
-  }
-  .note {
-    font-style: italic;
   }
 </style>
