@@ -1,0 +1,41 @@
+---
+// The chapters either side of this one, and the way back to them all. It comes twice: when
+// the story ends, so nobody has to scroll past the sources to go on, and at the foot of the page.
+import { getCollection } from 'astro:content';
+import { at } from '../lib/site';
+
+interface Props {
+  /** The id of the chapter being read. */
+  chapter: string;
+  /** What a screen reader calls it. The two on a page need different names. */
+  label: string;
+}
+const { chapter, label } = Astro.props;
+const all = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
+const here = all.findIndex(c => c.id === chapter);
+const nearby = [
+  { label: 'Before this', to: all[here - 1] },
+  { label: 'Next', to: all[here + 1] },
+].filter(({ to }) => to);
+---
+
+<nav class="nearby" aria-label={label}>
+  {
+    nearby.map(({ label, to }) => (
+      <p>
+        {label}: <a href={at(`/chapters/${to.id}/`)}>{to.data.title}</a>, {to.data.years}
+      </p>
+    ))
+  }
+  <p><a href={at('/')}>All the chapters</a></p>
+</nav>
+
+<style>
+  .nearby {
+    padding-block: 1.5rem 4rem;
+    border-top: 1.5px solid var(--ink);
+  }
+  p {
+    margin: 0 0 0.5rem;
+  }
+</style>
