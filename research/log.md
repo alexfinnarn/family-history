@@ -337,3 +337,48 @@ FamilySearch’s [terms](https://www.familysearch.org/legal/terms) don’t allow
 - [1930, Leslie Reed](records/1930-census-reed.jpg), T626 roll 1849, scan n94, lines 3–11. Georgia Finnarn, on line 6, was a saleswoman in a department store.
 
 **Settled by the family:** the 211 in the 1950 census is 211 South Broadway. Alex confirmed it on December 23, 2026. The full sheet at the National Archives, which may show the street, wouldn’t open in our browser.
+
+## The 1853 court record, transcribed, December 23, 2026
+
+- **Read:** all five pages of Abraham’s case, 532–536, now [transcribed line by line](transcripts/1853-bankson-v-hiller.md). Pages 532–535 were read from full-size scans and 536 on FamilySearch. An earlier pass had only a computer transcript of page 536. The $58.75, the jury and the date, August 30, 1853, are on the page.
+- **The book is identified:** Darke County Common Pleas, *Civil & Chancery Records*, volume 8, 1852–1853. The volume number is on the film’s [title card](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNGS).
+- **The third John** who testified on November 5 is John Glines.
+- **“Thirteenth” is what the page says** for the day in April 1852 when the term ended. It isn’t a misreading of ours. If it is a slip for “thirtieth”, it is the clerk’s or the lawyer’s.
+- **A James M. Brady was called as a witness for the estate** and paid 75 cents. An index has Abraham’s widow, Sarah Ann Bankson, marrying a James M. Brady on May 21, 1860. If they are one man, this ties the Abraham who sued to the Abraham who married Sarah Ann. The name alone doesn’t prove it.
+- **John Hunter,** the name of one of the trustees who bound Abraham out in 1833, was called as a witness for Abraham in 1852 and paid. He isn’t among those who testified. Nothing says it is the same man.
+- **The estate’s defense** was that Murphy had given Abraham the two suits before he died. The jury found for Abraham.
+
+## One Abraham: the probate journals, December 23, 2026
+
+Alex said to use FamilySearch freely to confirm details and take transcripts.
+
+- **The Abraham who sued and the Abraham who married Sarah Ann were very probably one man.** The same neighbors handled Murphy’s estate and Abraham’s:
+  - **Read:** [Darke County probate journal, June 12, 1852](https://www.familysearch.org/ark:/61903/3:1:3QS7-8996-K49B), page 36, film 5492066, image 264. “The certificate of Margaret Murphy widow of Benjamin Murphy late of this county deceased” asks that John S. Hiller be administrator. “The Court appoints Aaron Hiller, James M. Brady and Philip Manuel Appraisers of said estate.” So **Margaret was Murphy’s widow**, which we had only guessed, and he died before June 12, 1852.
+  - **Read:** [probate journal, October 5, 1859](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-Z9XN-Z), page 64, film 7712584, image 56. “Sarah Ann Bankson this day came into Court” and gave up “her right to be appointed administratrix of the Estate of her late husband Abraham Bankson deceased, with the request that James M. Brady be appointed.” His bond was $500. “Aaron Hiller, Philip Manuel, and John Vanfleet are hereby appointed appraisers.”
+  - Brady, Aaron Hiller and Philip Manuel appear in both estates. Brady and Manuel were also called as witnesses in Abraham’s 1852 case.
+- **Abraham died by October 5, 1859.** This is a record of the time, and it fits the cemetery index’s September 28, 1859.
+- **Read:** [Darke County marriage entry 1986](https://www.familysearch.org/ark:/61903/3:1:9392-S533-WV). James M. Brady and Sarah Ann Bankson, license May 19, 1860, married May 21 by Lewis B. Lott, elder. Seen before only in an index.
+- **Read:** [probate journal, December 31, 1866](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-ZZQN), page 118, film 7712585, image 400. Brady’s final account of Abraham’s estate: $294.87 received, $254.65 paid out, $25.00 for his trouble. The $15.22 left went “to Sarah A. Bankson, (now Sarah A. Brady), late widow of said deceased.”
+- **Transcript:** Brady [filed that account](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-ZDD7) on December 15, 1866, page 100.
+- **Martin Brady was James M. Brady.** Index entries for Washington Township give Martin, born about 1819, in 1850; Martin, 40, with Sarah J. and Brazill in 1860; James M., 51, with Sarah A., Brazilla, John N. and William in [1870](https://www.familysearch.org/ark:/61903/1:1:M6KR-NLG); and Martin, 61, with Sarah, John, William and Barzilla Bankson in [1880](https://www.familysearch.org/ark:/61903/1:1:M8M7-HWP). So he was Barzilia’s stepfather. **Read:** the [1880 page](https://www.familysearch.org/ark:/61903/3:1:33S7-9YBJ-6KQ) itself says “nephew,” so the slip isn’t the index’s. The surname on the page is Brady; the index has Brailey.
+- **Not found:** Abraham’s estate papers or a guardianship for Barzilia, by full-text search.
+- **Full transcripts** of the three journal entries are in [transcripts/1852-1866-murphy-and-bankson-estates.md](transcripts/1852-1866-murphy-and-bankson-estates.md).
+
+### Abraham’s parents, still open
+
+- **Transcript:** an older Abraham Bankson sued Henry Clymer in Warren County, Ohio. The case was on the [August 1821 docket](https://www.familysearch.org/ark:/61903/3:1:3QHV-J3DW-DVTY), and on [November 8–9, 1821](https://www.familysearch.org/ark:/61903/3:1:3QHV-J3DW-19Z5-S) it was “abated by the death of the plaintiff.” Edward Bankson married in the same county in 1829. Nothing seen connects either man to our Abraham, but a grandfather with the same name would fit.
+- **Transcript:** [Edward Bankson and Margaret Turnpaw’s marriage](https://www.familysearch.org/ark:/61903/3:1:9392-SPS9-4X), May 7, 1829, by Jeremiah S. Williamson, justice of the peace. License issued [May 4](https://www.familysearch.org/ark:/61903/3:1:9392-1M97-73).
+- **Ruled out:** the family remembers that Abraham came over on a boat. A search hit for “Abraham Bankson” in an [1819 Philadelphia passenger list](https://www.familysearch.org/ark:/61903/3:1:9392-DGRP-H) is a cargo list for the brig *Junius*. The computer transcript ran together the shipper Bankson Huddell and the passenger Abraham Wolff. Barzilia’s death certificate and the 1850 census both say our Abraham was born in Ohio.
+- **Not found:** Barzilla Hendrickson’s estate naming a Brady heir, by full-text search.
+
+### Lepharts
+
+- **Read:** [Henry Lephart’s will](https://www.familysearch.org/ark:/61903/3:1:3QHJ-DQM7-SLT2), May 12, 1913, and the [1916 application](https://www.familysearch.org/ark:/61903/3:1:3QHN-13B3-VT4) to prove it. He died about August 17, 1916. The will names all eleven children, including Frederick Napoleon.
+- **Read:** the [application for Sarah J. Lephart’s will](https://www.familysearch.org/ark:/61903/3:1:3QHN-B3BC-842F), signed by Fred N. Lephart. She died about February 3, 1922.
+- **Read:** [Fred N. Lephart’s death certificate](https://www.familysearch.org/ark:/61903/3:1:S3HT-DCNY-FF), September 28, 1948. Born September 22, 1882 in Brown Township to Henry Lephart, born in Pennsylvania, and Sarah Jane Moyer, born in Ohio. His wife Mary was the informant.
+- **Read:** [William Lephart’s death certificate](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-7D5B), August 6, 1938. Born in 1855 in Washington Township to Agusta Lephart and Catherine Strikoff, both born in Germany. This backs the 1900 book’s name for Augustus’s wife from a second source, and puts them in Darke County in 1855. The 25-year-old woman in the 1850 household is still unexplained. His age at death gives September 3, 1855 as his birth date; the index has March 18.
+
+### Finnarns
+
+- **Index:** Theodore Lincoln’s [Social Security application file](https://www.familysearch.org/ark:/61903/1:1:6K37-6LTC) names Georgia Reed as his mother, and the [Ohio death index](https://www.familysearch.org/ark:/61903/1:1:VKR6-ZWL) gives his parents’ surnames as Finnarn and Reed.
+- **Not found:** Tommy’s 1897 and Mary’s 1900 deaths, by index and full-text search under Finnarn; the family in the 1900 census under Finnarn or Finn*; a marriage or divorce for Ora and Georgia, by full-text search; and Thomas’s 1920 death certificate, which isn’t in the *Ohio Deaths* index. The two index dates for him are still April 14 and October 15, 1920.
