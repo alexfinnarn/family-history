@@ -58,8 +58,13 @@ test('a picture or page covers the map only while its passage is read', async ({
     ['Next door to the horses', null],
     ['Tommy', 'notice'],
     ['He buys a stable of his own', null],
+    ['“My barn is kept in a sanitary condition”', 'ad'],
+    ['“Theo. Finnarn, livery”', 'county'],
     ['“The most modern vehicles”', 'vehicles'],
     ['Then the cars come', null],
+    ['Speed committee', 'races'],
+    ['One stone', 'stone'],
+    ['Where it stood', null],
   ]) {
     await read(page, title);
     await expect(pane).toHaveCount(name ? 1 : 0);
@@ -81,7 +86,7 @@ test('pictures and pages fit the right-hand side, on short and narrow screens to
     const cut = await page.evaluate(() => {
       const stage = document.querySelector('#stage').getBoundingClientRect();
       return [...document.querySelectorAll('#stage .pane')].flatMap(pane =>
-        [...pane.querySelectorAll('figure, figcaption, .column, .line, .plate, .crop')]
+        [...pane.querySelectorAll('figure, figcaption, .column, .line, .plate, .crop, .excerpt, .empty, .empty p')]
           .filter(el => el.offsetParent)
           .filter(el => {
             const box = el.getBoundingClientRect();
@@ -148,7 +153,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   await page.goto(PAGE);
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The livery on Public Square');
   const ledger = page.locator('.ledger');
-  await expect(ledger.locator('.facts > li')).toHaveCount(15);
+  await expect(ledger.locator('.facts > li')).toHaveCount(26);
   await expect(ledger.locator('.facts')).toContainText('Documented record');
   await expect(ledger.locator('.facts')).toContainText('Family account');
   await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
@@ -157,7 +162,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   for (const sheet of ['003', '004', '005', '006']) {
     await expect(ledger.locator(`a[href*="loc.gov/item/sanborn06719_${sheet}"]`).first()).toBeVisible();
   }
-  await expect(page.locator('.scene a.source')).toHaveCount(17);
+  await expect(page.locator('.scene a.source')).toHaveCount(30);
   const details = await ledger.locator('.facts p').allTextContents();
   expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
   const notes = await ledger.locator('.facts .note').allTextContents();
@@ -193,7 +198,11 @@ test('has no accessibility violations axe can find', async ({ page }) => {
   for (const [title, name] of [
     ['Into town', 'broadway'],
     ['Tommy', 'notice'],
+    ['“My barn is kept in a sanitary condition”', 'ad'],
+    ['“Theo. Finnarn, livery”', 'county'],
     ['“The most modern vehicles”', 'vehicles'],
+    ['Speed committee', 'races'],
+    ['One stone', 'stone'],
   ]) {
     await read(page, title);
     await expect(page.locator('#stage .pane[data-shown]')).toHaveAttribute('data-pane', name);

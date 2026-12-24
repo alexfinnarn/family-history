@@ -1,24 +1,29 @@
 ---
 // What the right-hand side shows when a passage is about something other than the map.
 import { getEntry } from 'astro:content';
+import Excerpt from '../../components/Excerpt.astro';
 import PageCrop from '../../components/PageCrop.astro';
 import Plate from '../../components/Plate.astro';
+import Wanted from '../../components/Wanted.astro';
 import { openPage } from '../../lib/scans';
-import p524 from '../../../research/records/1914-darke-county-p524.jpg';
+import ad1910 from '../../../research/records/1910-darke-rural-directory-p18.jpg';
+import county from '../../../research/records/1910-greenville-journal-county-livery.jpg';
 import p526 from '../../../research/records/1914-darke-county-p526.jpg';
+import ad1916 from '../../../research/records/1916-darke-farm-directory-p249.jpg';
+import races from '../../../research/records/1921-palladium-matinee-club.jpg';
 import broadway from '../../../research/records/1886-howe-broadway-greenville.jpg';
-import buggy from '../../../research/records/1910-houghton-special-buggy.jpg';
 import Notice from './Notice.astro';
+import cuts from './crops.json';
 import plates from './plates.json';
 
-export type MediaName = 'broadway' | 'notice' | 'vehicles';
+export const MEDIA = ['broadway', 'notice', 'ad', 'county', 'vehicles', 'races', 'stone'] as const;
+export type MediaName = (typeof MEDIA)[number];
 interface Props {
   name: MediaName;
 }
 const { name } = Astro.props;
 const history = await getEntry('sources', 'darke-1914-finnarn');
 const street = openPage(broadway, 'Page 531, Historical Collections of Ohio, by Henry Howe', 'https://archive.org/details/historicalcollec01inhowe/page/531/mode/1up');
-const catalog = openPage(buggy, 'Special Buggy, Houghton Sulky Company catalog, 1910', 'https://archive.org/details/racingpleasureve00houg/page/n56/mode/1up');
 ---
 
 <div class="media" data-name={name}>
@@ -39,14 +44,35 @@ const catalog = openPage(buggy, 'Special Buggy, Houghton Sulky Company catalog, 
     )
   }
   {
+    name === 'ad' && (
+      <Excerpt
+        name="ad-1910"
+        cut={cuts['ad-1910']}
+        scan={ad1910}
+        source="directory-1910-finnarn"
+        title="Page 18, Robinson’s Darke County rural directory, 1910"
+        words="Theo. Finnarn, Livery and Feed Stables. My barn is kept in a sanitary condition and is inhabited with a stock of first-class driving horses. My Vehicles possess dignity and refinement and are made for comfort. When wanting to drive, remember we can furnish you an outfit and guarantee satisfaction. Call Us Up, Home Phone No. 81. Greenville, Ohio"
+        label="Robinson’s county directory, 1910, page 18"
+      />
+    )
+  }
+  {
+    name === 'county' && (
+      <Excerpt
+        name="county-1910"
+        cut={cuts['county-1910']}
+        scan={county}
+        source="journal-county-livery-1910"
+        title="Darke County’s livery bills, Greenville Journal, November 10, 1910"
+        words="Twenty-three lines in a row, each reading Theo. Finnarn, livery, with amounts from $1.50 to $49.50"
+        label="Greenville Journal, November 10, 1910"
+        more="See more of the bills"
+      />
+    )
+  }
+  {
     name === 'vehicles' && (
       <>
-        <figure>
-          <Plate name="buggy" box={plates.buggy.box} open={catalog} alt="A buggy with a folding top, a tufted seat and four thin wheels" />
-          <figcaption>
-            From a 1910 catalog, Marion, Ohio. Not one of Theodore’s. <a {...catalog}>See the whole page</a>
-          </figcaption>
-        </figure>
         <PageCrop
           image={p526}
           page={526}
@@ -55,19 +81,33 @@ const catalog = openPage(buggy, 'Special Buggy, Houghton Sulky Company catalog, 
           words="Davis. This he moved to his present locality in 1908, and his establishment at No. 20 Public Square is fully equipped with the most modern vehicles. Mr. Finnarn is very popular"
           original={history?.data.url}
         />
-        <div class="slip">
-          <PageCrop
-            image={p524}
-            page={524}
-            box={[260, 1782, 1020, 88]}
-            marks={[[264, 1826, 330, 42]]}
-            words="today, as proprietor of the livery barn located at No. 20 Northeast Public Spuare, he occupies a firmly-established position"
-            original={history?.data.url}
-          />
-        </div>
+        <Excerpt
+          name="ad-1916"
+          cut={cuts['ad-1916']}
+          scan={ad1916}
+          source="directory-1916-finnarn"
+          title="Page 249, Farm Journal directory of Darke County, 1916"
+          words="Theo. Finnarn, Livery and Feed Stables. Phone 81. Auto Livery. Northeast corner, Public Square, Greenville, Ohio"
+          label="Farm Journal directory, 1916, page 249"
+        />
       </>
     )
   }
+  {
+    name === 'races' && (
+      <Excerpt
+        name="races-1921"
+        cut={cuts['races-1921']}
+        scan={races}
+        source="palladium-matinee-club-1921"
+        title="“Horse Race Series,” Richmond Palladium, May 19, 1921"
+        words="Following is a list of the newly elected officers: President, T. A. Billingsley; vice-president, D. O. Klinger; secretary, C. O. Martin; treasurer, S. F. Ludy; track committee, Tom Lamb, R. M. PePase and William Brock; program committee, Bert Crisler and S. F. Ludy; speed committee, Theodore Finnarn, Charles Webb and Joseph Kesler. The program committee announces that other attractions are to be provided during the summer besides racing. Plans are afoot for the biggest meet ever held here, to be staged on July 4."
+        label="Richmond Palladium, May 19, 1921"
+        more="See the whole story"
+      />
+    )
+  }
+  {name === 'stone' && <Wanted chapter="livery" passage="One stone" title="The Finnarn stone" />}
 </div>
 
 <style>
@@ -81,6 +121,26 @@ const catalog = openPage(buggy, 'Special Buggy, Houghton Sulky Company catalog, 
   .media > figure figcaption {
     margin-top: 0.7rem;
     text-wrap: balance;
+  }
+  /* As wide as the column, or as tall as the room there is. */
+  .media[data-name='ad'] > :global(figure),
+  .media[data-name='county'] > :global(figure),
+  .media[data-name='races'] > :global(figure) {
+    width: min(100%, var(--plate-height, 100rem) * var(--shape));
+    margin-inline: auto;
+  }
+  .media[data-name='ad'] {
+    --shape: 0.64;
+  }
+  .media[data-name='county'] {
+    --shape: 1.14;
+  }
+  .media[data-name='races'] {
+    --shape: 1.38;
+  }
+  .media[data-name='vehicles'] > :global(* + *) {
+    width: min(100%, var(--plate-height, 100rem) * 1.32);
+    margin: 1.75rem auto 0;
   }
   /* A phone on its side: the picture beside the page, since there's no height to stack them. */
   @media (width < 60rem) and (height < 30rem) {

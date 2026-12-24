@@ -479,3 +479,37 @@ Alex read the Thomas chapter again and asked whether its unknowns could be clear
 - **Index, a long shot:** [Thomas](https://www.familysearch.org/ark:/61903/1:1:QKNG-1J8F), Hugh, Phillip and Sarah McManus, born about 1818 to 1824 in Ireland, landed at New Orleans in 1843. Catherine had three brothers in Cincinnati before she came. Nothing links these to her.
 - **The farm, not found.** Full-text searches in Darke County for Finnarn with “acres,” Finnarn with “section” and “range,” and Knee with McCabe gave no deed. **Transcript:** [Abraham Bowman’s estate](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-ZSFD-G), 1878 to 1879, names David P. Bowman’s children among his heirs, so he is the Abraham of the 1890 book. When he died in 1877 he owned about 35 acres in the southeast quarter of section 1, Township 10, Range 1 East, and a strip in section 2. The 35 acres were sold in 1879 to a John Veitor, as the transcript spells it. Whether any of this was the farm he had in 1841, or the one Thomas owned by 1890, isn’t shown.
 - **Abraham Bankson’s parents, not found.** **Transcript:** [William Bankson’s will](https://www.familysearch.org/ark:/61903/3:1:3QS7-89ML-N9X1-5), Clinton County, proved in July 1852, names nine children and no Abraham. A John Bankson bought a town lot in [Shelby County](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C374-6GWN) in the 1850s. Edward Bankson turns up in Ohio only in his 1829 marriage.
+
+## The livery chapter’s open questions, December 24, 2026
+
+Alex asked whether newspapers or advertisements could show what Theodore’s stable kept, and for the chapter’s other gaps to be filled.
+
+### What the stable kept
+
+- **Read:** [page 18 of the 1910 county directory](records/1910-darke-rural-directory-p18.jpg), a full-page ad for “Theo. Finnarn, Livery and Feed Stables,” with first-class driving horses and vehicles that “possess dignity and refinement.” [Page 144](https://archive.org/details/robinsonsdarkeco00robi/page/n149/mode/1up) has the same words and the same picture for Aaron Newcomer’s stable in Arcanum, so the publisher probably supplied both. The picture isn’t of Theodore’s own rig.
+- **Read:** [page 249 of the 1916 farm directory](records/1916-darke-farm-directory-p249.jpg). The ad now adds “Auto Livery.” So Theodore was hiring out cars by 1916. The machine-read text misses this page. The book’s index to advertisers, page 11, led to it.
+- **Where it was:** both directories list him at 20 Public Square ([1910, page 23](https://archive.org/details/robinsonsdarkeco00robi/page/n26/mode/1up), [1916, page 258](https://archive.org/details/farmjournalrural00unse_0/page/n522/mode/1up)). With the November 1910 map, that makes the stable at 19 to 21 almost certainly his.
+- **H. H. Davis** sold Theodore a livery in 1904, but H. H. Davis & Son are on West Third in both directories. He may have taken the old stable back when Theodore moved to the square in 1908. Nothing says so.
+
+### The *Greenville Journal*
+
+The Library of Congress has it to 1918, and its search worked this time. We searched for Finnarn, several likely misreadings of it, and the livery and garage. What is marked “read” was checked on the page image. The machine reading is poor, so more mentions are likely.
+
+- **Read:** [October 31, 1907](https://www.loc.gov/resource/sn83035565/1907-10-31/ed-1/?sp=5), the license for Theodore, 41, liveryman, and Martha L. Harthan, 34. [November 10, 1910](records/1910-greenville-journal-county-livery.jpg), the county’s bills, with 25 payments to him for livery. He is also in the bills for [1908](https://www.loc.gov/resource/sn83035565/1908-10-01/ed-1/?sp=8), [1916](https://www.loc.gov/resource/sn83035565/1916-10-05/ed-1/?sp=8) and, by transcript, [1917](https://www.loc.gov/resource/sn83035565/1917-10-04/ed-1/?sp=8). [September 3, 1914](https://www.loc.gov/resource/sn83035565/1914-09-03/ed-1/?sp=5), elected to the fair board. [February 11, 1915](records/1915-greenville-journal-livery-barn.jpg), the accident in his barn. [May 23, 1918](https://www.loc.gov/resource/sn83035565/1918-05-23/ed-1/?sp=5), a candidate for county treasurer.
+- **Read:** [September 6, 1917](records/1917-greenville-journal-license.jpg), the license for Wm. O. Finnarn, 22, liveryman, son of Theodore, and Georgia M. Reed, 19, daughter of Abraham L. Reed. This is the newspaper itself, and it settles who “George M. Reed” was in the Arcanum extract.
+- **Read:** [March 2, 1911](https://www.loc.gov/resource/sn83035565/1911-03-02/ed-1/?sp=4), Theodore made administrator of Mary A. Death’s estate, and [June 22, 1911](https://www.loc.gov/resource/sn83035565/1911-06-22/ed-1/?sp=4), guardian of W. O. Finnarn. Ora probably inherited his mother’s share of his grandmother’s estate. [December 1, 1910](https://www.loc.gov/resource/sn83035565/1910-12-01/ed-1/?sp=4), Theodore sued Wm. Ludy and others “for declaration of trust,” case 19430. What it was about isn’t said.
+- **Read in the [*Richmond Palladium*](records/1921-palladium-matinee-club.jpg), May 19, 1921:** Theodore on the speed committee of the Darke County Matinee Club, which ran horse races. [September 12, 1921](https://www.loc.gov/resource/sn86058226/1921-09-12/ed-1/?sp=3), Elizabeth’s death. It names four living sons, the oldest Henry McCabe. The 1857 guardianship names William and Sarah, so Henry may be William by another name.
+- **Transcript:** Leo Finnarn of Greenville, son of Theodore’s brother Lee, died in France in October 1918 with the 37th Division ([May 26, 1921](https://www.loc.gov/resource/sn86058226/1921-05-26/ed-1/?sp=7)).
+- **Not found:** an ad for the stable or the garage in a newspaper. The *Advocate*, *Democrat* and *Tribune* are only on paid sites.
+
+### Tommy’s grave
+
+- **Seen in photographs:** [the Finnarn stone](https://www.findagrave.com/memorial/152388827/thomas-finnarn) in Greenville Union Cemetery, Section 2, Lot 12. It has William O., Thomas, Mary E., Theodore and Martha L. Thomas died September 23, 1897, which is the Thursday we had worked out. Mary E. died March 21, 1900. A trotting horse is carved at one end and a building with a sign at the other. The photographs belong to whoever took them, so they are linked, not saved.
+- **A mistake on that site:** it lists Mary as a baby, born and died on March 21, 1900, and gives Martha as Tommy’s mother. The stone has no birth date for Mary. Martha’s death looks like April 23, 1932 on the stone, where the site has 1931.
+- **Index:** the same cemetery has a “[Child of Theodore Finnarn](https://www.familysearch.org/ark:/61903/1:1:QK1F-4WNS),” with no dates or plot. It may be Tommy listed twice.
+
+### FamilySearch
+
+- **Read:** [the 1920 census](https://www.familysearch.org/ark:/61903/3:1:33S7-9RNX-9335), January 2, 1920. Theodore, 53, “auto garage,” an employer, at 211. Ora, 24, a mechanic working for wages, at 123, with Georgia and Theodore, one. So the garage on the March 1920 fire map was almost certainly Theodore’s.
+- **Read:** [his marriage to Libbie Death](https://www.familysearch.org/ark:/61903/3:1:9392-SP3X-Y8), January 20, 1889.
+- **Read:** [the 1930 census](https://www.familysearch.org/ark:/61903/3:1:33S7-9RZK-QD3), Greenville. Theodore, 63, with Martha, her sister Deena Harthan, and his grandson Theodore, 11. His occupation looks like “none.” **Index:** [1940](https://www.familysearch.org/ark:/61903/1:1:KWX3-8TP) has Theodore, 74, widowed, with Ora, 44, and Theodore L., 21.

@@ -1481,12 +1481,24 @@
     "note": "Says David P. Bowman was born January 16, 1841 “on a farm now owned by Thomas Finnarn, a few miles southeast of Palestine, in German township.” His parents were Abraham and Mary Bowman. It doesn’t say how much of Thomas’s land this was, or when he got it."
   },
   "license-ora-georgia-1917": {
-    "title": "Marriage license of William Ora Finnarn and Georgia M. Reed, Arcanum Times, Sept 7, 1917",
+    "title": "Marriage license of William Ora Finnarn and Georgia M. Reed, Greenville Journal, Sept 6, 1917",
     "kind": "newspaper",
     "group": "finnarn",
-    "citation": "Extracted in Arcanum Weekly Times, Arcanum (Darke Co.) Ohio (1914–1919), by Edna Erb Schirack, 1995, page 28",
-    "url": "https://archive.org/details/arcanumweeklytim00schi_11/page/n199/mode/1up",
-    "note": "A typed extract; the newspaper itself has not been seen. It prints “Wm Ora Finnarm, 22, Greenville & George M. Reed, 19 Versailles.” The ages, the towns and the initial fit Ora and Georgia Monna Reed. It lists licenses, so it doesn’t give a wedding date."
+    "citation": "Page 1, Library of Congress",
+    "url": "https://www.loc.gov/resource/sn83035565/1917-09-06/ed-1/?sp=1",
+    "links": [
+      {
+        "label": "The Arcanum Times, typed extract",
+        "url": "https://archive.org/details/arcanumweeklytim00schi_11/page/n199/mode/1up"
+      }
+    ],
+    "files": [
+      {
+        "path": "records/1917-greenville-journal-license.jpg",
+        "caption": "The license in the court news"
+      }
+    ],
+    "note": "“Wm. O. Finnarn, 22, liveryman, Greenville, son of Theodore Finnarn, and Georgia M. Reed, 19, Versailles, daughter of Abraham L. Reed.” It lists licenses, so it doesn’t give a wedding date."
   },
   "griffith-elphin-finneran": {
     "title": "Finnerans in Elphin parish, Griffith’s Valuation, 1850s",
@@ -1510,5 +1522,163 @@
     "group": "period",
     "url": "https://teachingamericanhistory.org/document/ohioconstitution/",
     "note": "Gives the vote to “every white male citizen of the United States” aged twenty-one who had lived in the state a year."
+  },
+  "directory-1910-finnarn": {
+    "title": "Robinson’s Darke County rural directory (1910), Theo. Finnarn’s advertisement",
+    "kind": "directory",
+    "group": "finnarn",
+    "citation": "Greenville business directory, p. 18; listings on pp. 23 and 51",
+    "url": "https://archive.org/details/robinsonsdarkeco00robi/page/n21/mode/1up",
+    "links": [
+      {
+        "label": "Livery listing, p. 23",
+        "url": "https://archive.org/details/robinsonsdarkeco00robi/page/n26/mode/1up"
+      },
+      {
+        "label": "Home listing, p. 51",
+        "url": "https://archive.org/details/robinsonsdarkeco00robi/page/n54/mode/1up"
+      },
+      {
+        "label": "Aaron Newcomer’s advertisement, p. 144",
+        "url": "https://archive.org/details/robinsonsdarkeco00robi/page/n149/mode/1up"
+      }
+    ],
+    "files": [
+      {
+        "path": "records/1910-darke-rural-directory-p18.jpg",
+        "caption": "Page 18, Theo. Finnarn’s advertisement"
+      }
+    ],
+    "note": "A full page for “Theo. Finnarn, Livery and Feed Stables,” Home Phone No. 81. Page 23 lists his livery at 20 Public Square, and page 51 has him as a liveryman at 226 West Fourth with Martha and Ora. Aaron Newcomer’s stable in Arcanum has the same wording and the same picture on page 144, so both were probably the publisher’s."
+  },
+  "directory-1916-finnarn": {
+    "title": "Farm Journal directory of Darke County (1916), Theo. Finnarn’s advertisement",
+    "kind": "directory",
+    "group": "finnarn",
+    "citation": "Classified business directory, p. 249; listing on p. 258",
+    "url": "https://archive.org/details/farmjournalrural00unse_0/page/n504/mode/1up",
+    "links": [
+      {
+        "label": "Livery listing, p. 258",
+        "url": "https://archive.org/details/farmjournalrural00unse_0/page/n522/mode/1up"
+      }
+    ],
+    "files": [
+      {
+        "path": "records/1916-darke-farm-directory-p249.jpg",
+        "caption": "Page 249, with Theo. Finnarn’s advertisement"
+      }
+    ],
+    "note": "“Theo. Finnarn, Livery and Feed Stables. Phone 81. Auto Livery. Northeast cor. Public Square, Greenville, Ohio.” Page 258 gives the address as 20 Public Square."
+  },
+  "journal-county-livery-1910": {
+    "title": "Darke County’s livery bills, Greenville Journal, Nov 10, 1910",
+    "kind": "newspaper",
+    "group": "finnarn",
+    "citation": "Commissioners’ Report, p. 8, Library of Congress",
+    "url": "https://www.loc.gov/resource/sn83035565/1910-11-10/ed-1/?sp=8",
+    "files": [
+      {
+        "path": "records/1910-greenville-journal-county-livery.jpg",
+        "caption": "Part of the county’s bills, with Theodore’s at the foot"
+      }
+    ],
+    "note": "Lists 23 payments to Theo. Finnarn under “Livery for Surveyor” and two under “Livery for Sheriff,” from $1.50 to $49.50. By our reading they come to about $258. Some figures are faint."
+  },
+  "journal-livery-barn-1915": {
+    "title": "An accident in Theo Finnarn’s livery barn, Greenville Journal, Feb 11, 1915",
+    "kind": "newspaper",
+    "group": "finnarn",
+    "citation": "Page 5, Library of Congress",
+    "url": "https://www.loc.gov/resource/sn83035565/1915-02-11/ed-1/?sp=5",
+    "files": [
+      {
+        "path": "records/1915-greenville-journal-livery-barn.jpg",
+        "caption": "The notice of the accident"
+      }
+    ],
+    "note": "Frank K. Brown of Union City was caught under an elevator in the barn and painfully injured. He “had a narrow escape from being crushed to death.”"
+  },
+  "journal-fair-board-1914": {
+    "title": "New members of the Fair Board, Greenville Journal, Sept 3, 1914",
+    "kind": "newspaper",
+    "group": "finnarn",
+    "citation": "Page 5, Library of Congress",
+    "url": "https://www.loc.gov/resource/sn83035565/1914-09-03/ed-1/?sp=5",
+    "links": [
+      {
+        "label": "The dispute settled, January 14, 1915",
+        "url": "https://www.loc.gov/resource/sn83035565/1915-01-14/ed-1/?sp=5"
+      }
+    ],
+    "note": "Theodore Finnarn was elected “last Friday” with 389 votes. The old board disputed the election, and he was seated in January 1915."
+  },
+  "journal-treasurer-1918": {
+    "title": "Candidates for county treasurer, Greenville Journal, May 23, 1918",
+    "kind": "newspaper",
+    "group": "finnarn",
+    "citation": "Page 5, Library of Congress",
+    "url": "https://www.loc.gov/resource/sn83035565/1918-05-23/ed-1/?sp=5",
+    "note": "“Dan Brown and Theodore Finnarn are candidates for county treasurer.” It follows news of the Democratic ticket but doesn’t give their party."
+  },
+  "palladium-matinee-club-1921": {
+    "title": "“Horse Race Series,” Richmond Palladium, May 19, 1921",
+    "kind": "newspaper",
+    "group": "finnarn",
+    "citation": "Richmond Palladium and Sun-Telegram, p. 3, Library of Congress",
+    "url": "https://www.loc.gov/resource/sn86058226/1921-05-19/ed-1/?sp=3",
+    "files": [
+      {
+        "path": "records/1921-palladium-matinee-club.jpg",
+        "caption": "The Matinee Club’s officers and committees"
+      }
+    ],
+    "note": "The Darke County Matinee Club, which ran horse races at the fairgrounds, elected officers. Theodore Finnarn was on its speed committee."
+  },
+  "license-theodore-martha-1907": {
+    "title": "Marriage license of Theodore Finnarn and Martha L. Harthan, Greenville Journal, Oct 31, 1907",
+    "kind": "newspaper",
+    "group": "finnarn",
+    "citation": "Page 5, Library of Congress",
+    "url": "https://www.loc.gov/resource/sn83035565/1907-10-31/ed-1/?sp=5",
+    "note": "“Theodore Finnarn, 41, liveryman, and Martha L. Harthan, 34, both of Greenville.”"
+  },
+  "census-1920-finnarn": {
+    "title": "1920 U.S. Census, Theodore Finnarn and Ora Finnarn households",
+    "kind": "census",
+    "group": "finnarn",
+    "citation": "Greenville Ward 4, Darke County, Ohio, ED 104, sheet 1B, lines 51 and 72",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RNX-9335",
+    "note": "Enumerated January 2, 1920. Theodore, 53, owned number 211 and was an employer in the trade “auto garage.” Martha was 46. Ora, 24, rented number 123 and worked for wages as a mechanic. With him were Georgia, 22, born in Kansas, and their son Theodore, one. It doesn’t name the garage, or say where either man worked."
+  },
+  "marriage-finnarn-death-1889": {
+    "title": "Marriage of Theodore Finnarn and Libbie Death, Jan 20, 1889",
+    "kind": "vital",
+    "group": "finnarn",
+    "citation": "Darke County, Ohio, marriage records 1886–1890, vol. G, p. 340, no. 980",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:9392-SP3X-Y8",
+    "links": [
+      {
+        "label": "Ora’s birth, index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:X6XN-D8Z"
+      }
+    ],
+    "note": "The license was issued January 19, 1889, and they married the next day. It calls her Libbie. The index to Ora’s 1895 birth names his mother Elizabeth Death. The 1914 county history calls her Mary E. Death, so Libbie was most likely her middle name, Elizabeth."
+  },
+  "grave-finnarn-greenville": {
+    "title": "Finnarn gravestone, Greenville Union Cemetery",
+    "kind": "photograph",
+    "group": "finnarn",
+    "citation": "Section 2, Lot 12. Photographs by a Find a Grave member, 2015",
+    "url": "https://www.findagrave.com/memorial/152388827/thomas-finnarn",
+    "note": "One stone for William O., Thomas, Mary E., Theodore and Martha L. It gives Thomas’s dates as 1892 and September 23, 1897, and Mary E.’s death as March 21, 1900. A trotting horse is carved at the left and a building at the right. The photographs are too small to read the building’s sign. The website lists Mary as a baby born and died that day. The stone gives no birth date for her, and she fits Theodore’s first wife."
+  },
+  "obit-elizabeth-finnarn-1921": {
+    "title": "Death of Elizabeth McCabe Finnarn, Richmond Palladium, Sept 12, 1921",
+    "kind": "newspaper",
+    "group": "finnarn",
+    "citation": "Richmond Palladium and Sun-Telegram, p. 3, Library of Congress",
+    "url": "https://www.loc.gov/resource/sn86058226/1921-09-12/ed-1/?sp=3",
+    "note": "The widow of Thomas Finnarn, “a pioneer of Greenville and Darke County,” died Friday afternoon at 85. She left four sons: Henry McCabe, by her first marriage, Theodore and Lee, all of Greenville, and Harry of Dayton. The funeral was at Theodore’s house."
   }
 }

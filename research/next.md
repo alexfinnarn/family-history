@@ -39,10 +39,10 @@ Image credits can’t be bought until then. The free index searches can go ahead
 ## Other open questions
 
 - Were Rachel (Fisher) Cole and Rachel (Fisher) Clawson one woman? `lead-rachel-fisher`
-- When and where did Ora Finnarn and Georgia Reed marry, and did they ever divorce? The 1930 census says divorced, but the court named her as his surviving spouse in 1983. The *Arcanum Times* of September 7, 1917 lists their license, so the return to ask the Darke County Probate Court for is from about September 1917. `lead-georgia-monna-reed`
+- When and where did Ora Finnarn and Georgia Reed marry, and did they ever divorce? The 1930 census says divorced, but the court named her as his surviving spouse in 1983. The *Greenville Journal* of September 6, 1917 lists their license, so the return to ask the Darke County Probate Court for is from about September 1917. `lead-georgia-monna-reed`
 - When did Augustus Lephart first appear in Darke County records, and can his 1836 crossing on the *Henrietta* be verified? `lead-henrietta`
 - Where was Thomas Finnarn before his 1863 marriage? He was not found in the 1850 or 1860 census.
-- When did Theodore become county treasurer, and when did he leave? Receipts show him in the job in 1926, and a transcript has him there in 1923. When did he give up the livery, and did he run the garage that replaced it by March 1920? A 2021 column calls it Finnarn Garage by 1949. City directories and newspaper ads from 1914 on could show when that started, and whether Theodore Lincoln’s taxis ran from it.
+- When did Theodore become county treasurer, and when did he leave? He was a candidate in 1918, a transcript has him in the job in 1923, and receipts in 1926. Whether Theodore Lincoln’s taxis ran from the garage on the square is still to be asked.
 - Was John McCabe, Elizabeth Knee’s first husband, a brother of Samuel B. McCabe?
 - Where in Pennsylvania did the Knee and Harp families come from?
 - Was Mary (McClellan) Death related to Ora O. McClellan? He was born in German Township and served in the Greenville fire department alongside Theodore.
@@ -51,18 +51,18 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 **Finnarn and Kelman**
 
-- Tommy (born about 1892, died 1897) and Mary (Death) Finnarn (died 1900) in the Darke County births, marriages and deaths, 1817–1911. [FamilySearch catalog](https://www.familysearch.org/search/catalog/37784). The index has neither under Finnarn, so the 1888–1903 death register has to be read page by page.
+- Tommy (1892 to September 23, 1897) and Mary (Death) Finnarn (died March 21, 1900) in the Darke County births, marriages and deaths, 1817–1911. [FamilySearch catalog](https://www.familysearch.org/search/catalog/37784). Their gravestone gives the dates. The register might give Mary’s cause of death. Neither is indexed under Finnarn, so it has to be read page by page.
 - The 1900 census, which should show Ora at home with Theodore (not indexed under Finnarn or Finn*), and the original 1910 census image for Greenville Ward 1 (`1,7884::141021555`, indexed “Finnan”). `lead-finnan-1910`
-- Obituaries for Thomas, about October 14 to 21, 1920, and Theodore, December 1949. Thomas’s might say where the farm was or name the ship.
+- Obituaries for Thomas, about October 14 to 21, 1920, Mary, March 1900, and Theodore, December 1949. Thomas’s might say where the farm was or name the ship. The Library of Congress has the *Greenville Journal* only to 1918. The *Advocate*, the *Democrat* and the *Tribune* are on [Newspapers.com](https://www.newspapers.com/paper/greenville-daily-advocate/22859/), which is paid.
 - Ora’s 1982 Ohio death certificate. `lead-ora-dates`
 - Thomas’s baptism in the [Elphin Catholic registers](https://registers.nli.ie/parishes/0556), 1825–1843. The [NLI catalog result for film 04609/06](https://registers.nli.ie/registers/vtls000633954) lists two series of dates. Check both around January 1839 for Thomas, son of Thomas and Bridget Gannon, allowing for spellings such as Finneran. Note the townland if one is given: Knockavurre or Camoge would settle “Noch Crow.” The site stops automated visitors, so it has to be opened by hand.
 - **Which section Thomas’s farm was in.** Look for T. Finnarn, H. Knee and A. Bowman southeast of Palestine on a German Township landowner map: the 1875 and 1888 atlases (both on Ancestry) or the 1910 plat book on [Historic Map Works](https://www.historicmapworks.com/Map/US/180251/Brown/Darke+County+1910/Ohio/), which has the page for Brown Township. FamilySearch’s full-text search has no Finnarn deed, so the next step there is to start with sections 1 and 2, Township 10, Range 1 East, where Abraham Bowman owned land in 1877, and page through the county’s deed index films, under Finnarn, McCabe and Knee, for a book and page to open at the Recorder’s site.
 - **The ship to New Orleans.** The index has been searched without luck. What’s left is reading the New Orleans lists of ships from Liverpool page by page, from September 1844 to March 1846, for a woman Catherine with a boy Thomas of five to seven. It is a long job and the list may not survive.
 - Theodore Lincoln’s notice in the *Daily Advocate*, [February 12, 2003](https://www.newspapers.com/newspage/651762834/). A search result says it gives his address as 211 S. Broadway, the address on Ora’s 1917 draft card. The site blocked us from opening the page.
 - Theodore Lincoln’s enlistment record in the National Archives database. We’ve only seen it summed up.
-- Greenville city directories from 1893 to 1920, and fire department records for Theodore.
+- Fire department records for Theodore, 1897 to 1904, and any Greenville city directory from 1917 on that names the garage.
 - Check Theodore Lincoln’s birth certificate for date, birthplace and parents, then his death certificate for the hospital. `lead-theodore-lincoln-vitals`
-- How Theodore got his parts of lots 74 and 87 on Public Square. Lots 73 and 88 are book 152, page 19, at the [Recorder](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search), which opens any old page by number.
+- How Theodore got his parts of lots 74 and 87 on Public Square. In December 1910 he [sued Wm. Ludy and others](https://www.loc.gov/resource/sn83035565/1910-12-01/ed-1/?sp=4) “for declaration of trust,” case 19430, which may be about this land. The common pleas file would say. Lots 73 and 88 are book 152, page 19, at the [Recorder](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search), which opens any old page by number.
 
 **Bankson**
 

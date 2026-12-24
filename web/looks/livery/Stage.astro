@@ -1,8 +1,6 @@
 ---
-import Media from './Media.astro';
+import Media, { MEDIA } from './Media.astro';
 import { SURVEYS, YEARS } from './sheets';
-
-const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
 ---
 
 <div class="stage" id="stage">
@@ -44,6 +42,7 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
   .pane {
     --under: 6rem;
     --plate-height: calc(100cqh - 4rem - var(--under));
+    --room: var(--plate-height);
     position: absolute;
     inset: 0;
     z-index: 3;
@@ -64,16 +63,7 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
     transition: opacity 0.5s;
   }
   .pane[data-pane='vehicles'] {
-    --under: 27rem;
-  }
-  /* The story quotes the misprint, so a short pane can do without it. */
-  @container (height < 42rem) {
-    .pane :global(.slip) {
-      display: none;
-    }
-    .pane[data-pane='vehicles'] {
-      --under: 18rem;
-    }
+    --under: 16rem;
   }
   .map {
     position: absolute;
