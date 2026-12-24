@@ -11,6 +11,7 @@
   "directory-roy": {"file": "1916-darke-farm-directory-p25.jpg", "box": [1405, 2885, 1130, 125], "marks": [[1830, 2900, 285, 50]]},
   "lephart-1930": {"file": "1930-census-lephart.jpg", "box": [310, 732, 660, 238], "marks": [[400, 877, 560, 24]]},
   "bankson-1930": {"file": "1930-census-bankson.jpg", "box": [310, 1090, 660, 185], "marks": [[400, 1192, 560, 24]]},
+  "contest-1946": {"file": "1946-lephart-declamation.jpg", "box": [0, 6, 238, 406], "marks": []},
   "bankson-1950": {"file": "1950-census-boyce-bankson.jpg", "box": [310, 178, 650, 60], "marks": []},
   "jobs-1950": {"file": "1950-census-boyce-bankson.jpg", "box": [1370, 178, 480, 60], "marks": []},
   "lephart-1950": {"file": "1950-census-lephart.jpg", "box": [330, 200, 720, 66], "marks": []},

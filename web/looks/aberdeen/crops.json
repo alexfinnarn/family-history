@@ -3,6 +3,9 @@
   "ploesti-crew": {"file": "1943-sortie-report-ploesti.jpg", "box": [810, 280, 680, 245], "marks": [[946, 453, 244, 34]]},
   "ploesti-words": {"file": "1943-sortie-report-ploesti.jpg", "box": [440, 1200, 700, 95], "marks": []},
   "queen-mary-1945": {"file": "1945-queen-mary-new-york.jpg", "box": [0, 0, 2925, 2177], "marks": []},
+  "brides-head": {"file": "1946-war-brides.jpg", "box": [6, 12, 562, 362], "marks": []},
+  "brides-words": {"file": "1946-war-brides.jpg", "box": [6, 1046, 562, 216], "marks": []},
+  "patient": {"file": "1946-war-brides.jpg", "box": [4, 1484, 562, 326], "marks": []},
   "reed-1930": {"file": "1930-census-reed.jpg", "box": [345, 576, 560, 136], "marks": [[488, 674, 354, 26]]},
   "reed-job": {"file": "1930-census-reed.jpg", "box": [2270, 689, 335, 42], "marks": []}
 }

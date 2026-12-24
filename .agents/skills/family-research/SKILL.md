@@ -54,8 +54,23 @@ Work highest-leverage records first—one marriage application or death certific
   - The Library of Congress is free, but its search turns away fast or repeated requests. Ask for one page of results at a time, wait between requests, and stop if it refuses.
   - Its machine-read text is poor. Search for likely misreadings of the surname too, and for the street or the business.
   - Papers from after about 1920 are mostly on paid sites.
-- **Sites that check for robots** (Newspapers.com, the British Newspaper Archive and the Silver City Vault so far): don’t try to get past the check. Put the search in `next.md` with the link and the exact words to look for, so a person can do it by hand.
+- **Sites that check for robots** (Newspapers.com, the British Newspaper Archive and the Silver City Vault so far): don’t try to get past the check. Put the search in `next.md` with the link and the exact words to look for, so a person can do it by hand. A relative who is signed in may offer their own browser: see “Searching Newspapers.com” below.
 - **A search result is only a lead,** even when it quotes the page. Log it as “seen only in search results.”
+
+### When a relative saves clippings
+
+- Ask for the paper, date and page in the picture or the file name. If they’re missing, say so in the citation, and explain any date you worked out from the article.
+- Join the pictures of one article into a single `.jpg` named by year, since the site can’t open a `.png`. Keep the originals in `private-records/`.
+- Check every chapter the article touches, not only the one you’re working on. An obituary can settle a guess made somewhere else.
+- When a clipping and a family memory disagree, give both and say where each comes from.
+
+### Searching Newspapers.com
+
+- It blocks the app’s own browser. It works in the relative’s signed-in browser, through Claude in Chrome, if they offer it.
+- Search one paper at a time, by its `publication-ids`, with quoted names and a date range, oldest first. Search for the farm or business by name too. “Finnarn farm” found an obituary, a fire and a family who farmed there, which the people’s names had missed.
+- The page’s address has its image id. Link to `https://www.newspapers.com/image/<id>/`, and note the date and page.
+- To save a clipping, clear the search first so its yellow marks go, then take pictures of the page. Join them where they overlap if it’s a long one. Leave out the part of an obituary that names living relatives.
+- Decide what you’re looking for, and stop when the passage has enough to stand on. Log what you didn’t find.
 
 ### Before you cite a clipping
 

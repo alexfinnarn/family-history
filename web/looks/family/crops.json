@@ -1,4 +1,13 @@
 {
   "finnarn-1950": {"file": "1950-census-finnarn.jpg", "box": [265, 197, 780, 103], "marks": [], "phone": 780},
-  "taxi-1950": {"file": "1950-census-finnarn.jpg", "box": [1410, 218, 440, 52], "marks": []}
+  "cabs": {"file": "1947-finnarn-radio-cab-ad.jpg", "box": [10, 6, 972, 1286], "marks": []},
+  "taxi-1950": {"file": "1950-census-finnarn.jpg", "box": [1410, 218, 440, 52], "marks": []},
+  "fire-head": {"file": "1966-barn-fire.jpg", "box": [0, 15, 214, 148], "marks": []},
+  "fire-barn": {"file": "1966-barn-fire.jpg", "box": [0, 262, 214, 72], "marks": []},
+  "fire-house": {"file": "1966-barn-fire.jpg", "box": [0, 530, 214, 97], "marks": []},
+  "herd": {"file": "2003-obituary-theodore-lincoln-finnarn.jpg", "box": [4, 635, 230, 157], "marks": []},
+  "union": {"file": "2003-obituary-theodore-lincoln-finnarn.jpg", "box": [4, 791, 230, 331], "marks": []},
+  "wagon-sale": {"file": "1974-chuck-wagon-sale.jpg", "box": [16, 22, 412, 164], "marks": []},
+  "wagon-lunch": {"file": "1974-chuck-wagon-sale.jpg", "box": [16, 720, 412, 98], "marks": [[108, 785, 212, 17]]},
+  "delegates": {"file": "1980-farmers-union-delegates.jpg", "box": [0, 0, 792, 472], "marks": []}
 }

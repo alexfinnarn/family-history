@@ -6,8 +6,8 @@ const sources = require('../../research/archive/sources.json');
 // our notes laid over it.
 const CHAPTERS = {
   thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 15 },
-  aberdeen: { title: 'Aberdeen and the war', passages: 11 },
-  family: { title: 'One family in Darke County', passages: 11 },
+  aberdeen: { title: 'Aberdeen and the war', passages: 13 },
+  family: { title: 'One family in Darke County', passages: 15 },
 };
 const PLAIN = { version: 8, sources: {}, layers: [] };
 
@@ -146,7 +146,7 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
     test('a scene we imagined says so, and never passes for a real engraving', async ({ page }) => {
       await page.goto(PAGE);
       const drawings = page.locator('#stage [data-drawing]');
-      await expect(drawings).toHaveCount({ thomas: 5, aberdeen: 3, family: 4 }[id]);
+      await expect(drawings).toHaveCount({ thomas: 5, aberdeen: 3, family: 3 }[id]);
       const note = page.locator('.ledger #drawn');
       await expect(note).toHaveCount((await drawings.count()) ? 1 : 0);
       if (await note.count()) await expect(note).toContainText('made with AI');

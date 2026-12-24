@@ -469,9 +469,177 @@ William Ora Finnarn, 46, works for himself and lives at 211 S. Broadway. The per
 
 `ddn-1972-finnarn-netzley` · Dayton Daily News, November 10, 1972, p. 61. Clipped by Alex Finnarn.
 
-Ted Finnarn of Greenville, 23, a Democrat, lost the 81st Ohio House seat to Robert Netzley by nearly 10,000 votes. He said green cards titled “Finnarn: Legalize Marijuana” had smeared him and didn’t say who made them. Netzley said the leaflet he saw was only Ted’s own letter to the Greenville Daily Advocate, written July 23.
+Ted Finnarn of Greenville, 23, a Democrat, lost the 81st Ohio House seat to Robert Netzley by nearly 10,000 votes. He said green cards titled “Finnarn: Legalize Marijuana” had smeared him and didn’t say who made them. Netzley said the leaflet he saw was only Ted’s own letter to the Greenville Daily Advocate, written July 23. The ad that reprints it gives the year as 1971.
 
 **Saved:** [The first part of the article, with the date and page](records/ted-1972-campaign-01.png), [The rest of the article, in the left column](records/ted-1972-campaign-02.png)
+
+### [“Greenville’s First British War Brides Will Arrive Soon,” February 8, 1946](https://www.newspapers.com/image/651199432/)
+
+`war-brides-1946` · Greenville Daily Advocate, Friday, February 8, 1946, p. 1.
+
+Mrs. Jean Finnarn, 23, a nurse from Aberdeen, first met her husband when he was in a hospital in Norwich, England. They married on May 12, 1945 at the Presbyterian Church, Aberdeen, in a double ceremony with her sister Helen and Stanley E. Post of Kansas City. The headline says both of Greenville’s couples were wed in Norwich, but the story puts only the other couple’s wedding there. She is due “either Saturday or Sunday” on the Queen Mary, which docked on Sunday, February 10.
+
+**Saved:** [The article, joined from two pictures](records/1946-war-brides.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The article, joined from two pictures](records/1946-war-brides.jpg)
+
+</details>
+
+### [“Theo Finnarn Dead; Former Treasurer of Darke County,” December 13, 1949](https://www.newspapers.com/image/651235141/)
+
+`obit-theodore-finnarn-1949` · Greenville Daily Advocate, December 13, 1949, p. 1.
+
+He was in the fire department from 1897 to 1904, then ran a livery for fifteen years, with stables on the Public Square “at the present site of the Finnarn taxi service.” He won the county treasurer’s office in 1923 and served two terms. He was an Odd Fellow for about fifty years and a member of the West Zion church. Survivors were his son Ora, his grandson Ted, two great-grandchildren and his brother Harry.
+
+**Saved:** [The obituary, joined from two pictures](records/1949-obituary-theodore-finnarn.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The obituary, joined from two pictures](records/1949-obituary-theodore-finnarn.jpg)
+
+</details>
+
+### [“Cab Company Offers Civil Defense Aid,” December 20, 1950](https://www.newspapers.com/image/651233661/)
+
+`finnarn-cab-civil-defense` · Greenville Daily Advocate, December 20, 1950, p. 1.
+
+The Finnarn Cab Service offers the police its ten cabs, eight of them with radios, for an air raid or another emergency. Ted Finnarn, the manager, says the police radio would be linked to his office and to an underground station being set up.
+
+**Saved:** [The article](records/1950-finnarn-cab-civil-defense.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The article](records/1950-finnarn-cab-civil-defense.jpg)
+
+</details>
+
+### [Robert Netzley’s campaign ad, 1972](https://www.newspapers.com/)
+
+`netzley-ad-1972` · Unnamed newspaper, October or November 1972. Clipped by Alex Finnarn. The clipping doesn’t show the paper’s name, date or page.
+
+Reprints a letter to the Greenville Advocate, dated there July 23, 1971, from Ted Finnarn, Netzley’s opponent for the Ohio House.
+
+**Saved:** [The ad, joined from two pictures](records/1972-netzley-ad.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The ad, joined from two pictures](records/1972-netzley-ad.jpg)
+
+</details>
+
+### [“Something New for Greenville! Finnarn’s Radio Cab Service,” May 2, 1947](https://www.newspapers.com/image/651219121/)
+
+`radio-cab-ad-1947` · Greenville Daily Advocate, May 2, 1947, p. 6.
+
+A cartoon in three steps: a customer phones 61, a dispatcher at the taxi office broadcasts the order, and a radio cab picks the customer up “within 5 minutes or less.” The radios are still being put in. It ran again on May 7.
+
+**Saved:** [The ad](records/1947-finnarn-radio-cab-ad.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The ad](records/1947-finnarn-radio-cab-ad.jpg)
+
+</details>
+
+### [“Convenient Fire,” February 19, 1946](https://www.newspapers.com/image/651199968/)
+
+`garage-fire-1946` · Greenville Daily Advocate, February 19, 1946, p. 1.
+
+The day before, at 12:30 p.m., firefighters were called to Finnarn’s Garage, “just two doors north of the fire station.” Mechanics were washing car parts in gasoline and some of it exploded. It was put out quickly, with no damage.
+
+### [Theodore L. Finnarn’s obituary, February 10, 2003](https://www.newspapers.com/image/651762718/)
+
+`obit-theodore-lincoln-finnarn-2003` · Greenville Daily Advocate, February 10, 2003, p. 5.
+
+Born August 7, 1918, in Greenville, and died February 8, 2003, at Good Samaritan Hospital, Dayton. He owned and managed Finnarn’s Taxi and Rent-a-Car from 1945 to 1952, in the same building as the old livery, and “pioneered” two-way radio cabs. He farmed with his father and son as “Finnarn Farms” in Neave and Butler townships and kept registered Shorthorn and Hereford cattle. It says President Kennedy appointed him to a special Feed Grains Council in the early 1960s, that he founded a health insurance co-op with the Darke County Farmers Union in the late 1950s, and that he married Jeannie in Aberdeen on May 12, 1945. Our copy stops where the names of living relatives begin.
+
+**Saved:** [The first column](records/2003-obituary-theodore-lincoln-finnarn.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The first column](records/2003-obituary-theodore-lincoln-finnarn.jpg)
+
+</details>
+
+### [“Farmers Union Delegates in Columbus,” February 19, 1980](https://www.newspapers.com/image/653503266/)
+
+`farmers-union-photo-1980` · Greenville Daily Advocate, February 19, 1980, p. 17.
+
+The county’s delegates to the Ohio Farmers Union convention, with Joseph Fichter, its president emeritus. The caption names Jean, Holly, Ted Sr. and Ted Finnarn Jr. among them.
+
+**Saved:** [The photograph and its caption](records/1980-farmers-union-delegates.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The photograph and its caption](records/1980-farmers-union-delegates.jpg)
+
+</details>
+
+### [“Darke Union Has Two Delegates,” March 10, 1961](https://www.newspapers.com/image/652346584/)
+
+`farmers-union-1961` · Greenville Daily Advocate, March 10, 1961, p. 1.
+
+Ted Finnarn and Ralph Rismiller will go to the National Farmers Union’s convention in Washington, D.C., March 12 to 16, the first the union has held in the capital. President Kennedy was invited to speak. It doesn’t say whether he came.
+
+### [“Darke Farmers Attend Meeting,” February 15, 1963](https://www.newspapers.com/image/652303305/)
+
+`farmers-union-1963` · Greenville Daily Advocate, February 15, 1963, p. 7.
+
+Theodore Finnarn is president of the Darke County Farmers Union and one of four who went to its regional conference in Erie, Pennsylvania.
+
+### [The Farmers Union’s dairy “fly-in,” March 29, 1967](https://www.newspapers.com/image/652923683/)
+
+`farmers-union-1967` · Greenville Daily Advocate, March 29, 1967, p. 1.
+
+Dairy farmers will fly to Washington on April 2 to ask for higher support prices. Theodore Finnarn speaks as the county union’s president. He is called president on November 26, 1965, page 12, and February 6, 1967, page 3, as well.
+
+### [“Finnarns Participate in Fly-In Calling for NAFTA’s Defeat,” September 25, 1993](https://www.newspapers.com/image/651763678/)
+
+`farmers-union-1993` · Greenville Daily Advocate, September 25, 1993, p. 6.
+
+Ted and Jean Finnarn were among 240 Farmers Union members, 20 of them from Ohio, who went to Washington to talk about the North American Free Trade Agreement, health care and farm income.
+
+### [“Local Attorney Named to Board,” March 12, 1977](https://www.newspapers.com/image/653210714/)
+
+`finnarn-farms-1977` · Greenville Daily Advocate, March 12, 1977, p. 13.
+
+A story about Ted Finnarn. It says the family farms over 400 acres between father, son and grandfather, Ora Finnarn of Greenville.
+
+### [Finnarn Farms’ ad for a Hereford bull, November 25, 1977](https://www.newspapers.com/image/653146180/)
+
+`hereford-ad-1977` · Greenville Daily Advocate, November 25, 1977, p. 16.
+
+A registered Polled Hereford herd bull, H.F. Pawnee Lad, calved November 4, 1972, about 1,600 pounds, $600. It ran through December 1.
+
+### [Public sale on “the Finnarn Farm,” November 20, 1956](https://www.newspapers.com/image/651464860/)
+
+`finnarn-farm-sale-1956` · Greenville Daily Advocate, November 20, 1956, p. 3.
+
+Mr. and Mrs. F. D. Hopper sell their stock and equipment: 11 cattle, 16 hogs, 125 hens, a milking machine and two tractors. The farm is on Route 127, six miles south of Greenville, three miles west of Arcanum and one mile north. That fits the land at 3153.
+
+### [“Darke Firemen Keep Busy With Two Area Fires,” July 9, 1966](https://www.newspapers.com/image/652752386/)
+
+`barn-fire-1966` · Greenville Daily Advocate, July 9, 1966, p. 1.
+
+On Friday, July 8, a tobacco shed, a barn and a cow shed were leveled on the Ora Finnarn farm, six miles south of Greenville on Route 127. Ora was leasing it to Paul Baker. A corn planter, a truck, two wagons and about ten tons of hay were lost too.
+
+**Saved:** [The story, down to the last line about this farm](records/1966-barn-fire.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The story, down to the last line about this farm](records/1966-barn-fire.jpg)
+
+</details>
 
 ## Death and McClellan
 
@@ -713,6 +881,12 @@ Helen Post, a registered nurse, born in Aberdeen on January 16, 1920. She marrie
 Born in Aberdeen on January 16, 1920. Her parents are James Kelman and Isabella McDonald. The index to her obituary calls her a private duty nurse and names Jeannie Kelman Finnarn as her sister.
 
 [Obituary index, Washington Times, December 11, 2005](https://www.familysearch.org/ark:/61903/1:1:QKT7-W1FS)
+
+### [“Received Word of Death of Father,” March 10, 1961](https://www.newspapers.com/image/652346584/)
+
+`james-kelman-death-1961` · Greenville Daily Advocate, March 10, 1961, p. 1.
+
+James Kelman, the father of Mrs. Theodore Finnarn of 211 South Broadway, died in Aberdeen on Thursday, which was March 9.
 
 ## Bankson, Hendrickson and Harris
 
@@ -1046,6 +1220,63 @@ Signed with initials that look like W.K.P. The two stars drawn on his ribbon mat
 
 </details>
 
+### [“50th Wedding Anniversary,” Mr. and Mrs. Frank L. Robbins, March 6, 1948](https://www.newspapers.com/image/651232860/)
+
+`robbins-anniversary-1948` · Greenville Daily Advocate, March 6, 1948, p. 6.
+
+Frank and Gertrude Robbins had over eighty guests at their house in Union City, Indiana. They included their one daughter, Mrs. Roy Bankson, with Roy and four of the children, Mr. and Mrs. Boyce Bankson, and Mrs. Fred Lephart. The napkins, as printed, say 1891 to 1948, but the couple married on February 15, 1898, which makes fifty years. The saved picture leaves out the middle of the guest list.
+
+**Saved:** [The start of the article and part of the guest list](records/1948-robbins-anniversary.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The start of the article and part of the guest list](records/1948-robbins-anniversary.jpg)
+
+</details>
+
+### [Public sale with “Lunch by Chic’s Chuck Wagon,” January 21, 1974](https://www.newspapers.com/image/653099707/)
+
+`chuck-wagon-1974` · Greenville Daily Advocate, January 21, 1974, p. 11.
+
+Mr. and Mrs. Glen Mote’s farm sale near Coletown, set for February 2. The wagon is also named in sale notices on April 28, 1972, page 10, August 3, 1973, page 7, and January 29, 1974, page 15.
+
+**Saved:** [The notice](records/1974-chuck-wagon-sale.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The notice](records/1974-chuck-wagon-sale.jpg)
+
+</details>
+
+### [Public sale with “Lunch: Bankson’s Chuck Wagon,” May 18, 1971](https://www.newspapers.com/image/654806637/)
+
+`chuck-wagon-1971` · Greenville Daily Advocate, May 18, 1971, p. 19.
+
+Charles R. Keever’s sale, set for Thursday, May 20. The earliest notice we found that names the wagon.
+
+### [“Fuller Brush Dealership,” November 21, 1963](https://www.newspapers.com/image/652315489/)
+
+`fuller-brush-1963` · Greenville Daily Advocate, November 21, 1963, p. 16.
+
+B. H. “Chic” Bankson wants a dealer for Greenville, New Madison and western Darke County. “Car and phone necessary.” It ran for three days.
+
+**Saved:** [The ad](records/1963-fuller-brush-bankson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The ad](records/1963-fuller-brush-bankson.jpg)
+
+</details>
+
+### [Roy Bankson’s transfer to Boyce H. Bankson, February 5, 1952](https://www.newspapers.com/image/651411131/)
+
+`bankson-woodington-1952` · Greenville Daily Advocate, February 5, 1952, p. 6.
+
+The real estate column lists lot 2 in Woodington, from Roy Bankson and his wife to Boyce H. Bankson and his.
+
 ## Robbins, Copeland, Fifer and Cole
 
 ### [Marriage of Roy Bankson and Blanche Robbins, Jan 6, 1919](https://www.familysearch.org/ark:/61903/3:1:3QHJ-L3BT-N3PV)
@@ -1299,6 +1530,27 @@ Original schedule excerpt. Mary O., age 62, headed a farm household. Alice A. Cl
 ![Excerpt naming Mary O. Lephart and her mother Alice A. Clawson](records/1950-census-lephart.jpg)
 
 </details>
+
+### [“Ansonia Girl Wins District Contest,” January 14, 1946](https://www.newspapers.com/image/651197664/)
+
+`lephart-contest-1946` · Greenville Daily Advocate, January 14, 1946, p. 1.
+
+Mary Evelyn Lephart won the seven-county district round of the Ohio Council of Churches’ Prince of Peace declamation contest, held in Bluffton the day before.
+
+**Saved:** [The story, without its last lines](records/1946-lephart-declamation.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The story, without its last lines](records/1946-lephart-declamation.jpg)
+
+</details>
+
+### [“Ansonia Girl in Semi-Final Round of State Contest,” January 17, 1946](https://www.newspapers.com/image/651197903/)
+
+`lephart-semifinal-1946` · Greenville Daily Advocate, January 17, 1946, p. 5.
+
+Twelve girls and eight boys will speak in three Columbus churches on Sunday, January 20, for a place in the finals on January 30. Lephart of Ansonia is on the list.
 
 ## Clawson and Dunham
 

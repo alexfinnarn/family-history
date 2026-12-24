@@ -7,16 +7,18 @@ import palmerston from '../../../research/records/1941-aberdeen-directory-p575.j
 import reed1930 from '../../../research/records/1930-census-reed.jpg';
 import ploesti from '../../../research/records/1943-sortie-report-ploesti.jpg';
 import queenMary from '../../../research/records/1945-queen-mary-new-york.jpg';
+import warBrides from '../../../research/records/1946-war-brides.jpg';
 import cuts from './crops.json';
 import May1945 from './May1945.astro';
 
-export const PANES = ['ora', 'nurse', 'ploesti', 'dance', 'may', 'arrival', 'rail', 'list'] as const;
+export const PANES = ['ora', 'nurse', 'ploesti', 'dance', 'patient', 'may', 'arrival', 'brides', 'rail', 'list'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
 }
 const { name } = Astro.props;
 const report = { scan: ploesti, source: 'sortie-ploesti-1943', title: 'Sortie report, August 1, 1943' };
+const brides = { scan: warBrides, source: 'war-brides-1946', title: 'Greenville’s war brides, February 1946', more: 'See the whole article' };
 const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, April 1930' };
 ---
 
@@ -49,6 +51,17 @@ const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, A
     />
   )
 }
+{name === 'patient' && (
+  <div class="clipping">
+    <Excerpt {...brides} name="patient" cut={cuts.patient} words="Mrs. Finnarn, the former Jean Kelman, is a 23-year-old nurse from Aberdeen, Scotland, who first met her husband when he was confined to a hospital in Norwich, England. A romance springing from their relationship as patient and nurse was consummated in their marriage on May 12, 1945." label="Greenville Daily Advocate, February 8, 1946" />
+  </div>
+)}
+{name === 'brides' && (
+  <div class="clipping two">
+    <Excerpt {...brides} name="brides-head" cut={cuts['brides-head']} words="Greenville’s first British war brides will arrive soon" />
+    <Excerpt {...brides} name="brides-words" cut={cuts['brides-words']} words="Two of Greenville’s first war brides will arrive in this country from overseas either Saturday or Sunday aboard the huge British liner Queen Mary, and will soon take up their residence in Greenville." label="Greenville Daily Advocate, February 8, 1946" />
+  </div>
+)}
 {name === 'may' && <May1945 />}
 {name === 'arrival' && (
   <div class="arrival">
@@ -72,6 +85,15 @@ const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, A
 )}
 
 <style>
+  .clipping {
+    width: min(100%, 32rem);
+    margin-inline: auto;
+  }
+  .two {
+    display: grid;
+    gap: 0.8rem;
+    width: min(100%, 32rem, var(--room, 100rem) * 0.9);
+  }
   /* As wide as the column, or as tall as the room there is. */
   .arrival {
     width: min(100%, var(--room, 100rem) * 1.34);
