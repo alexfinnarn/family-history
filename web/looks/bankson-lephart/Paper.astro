@@ -3,6 +3,7 @@
 import Court from './Court.astro';
 import Drawing from '../../components/Drawing.astro';
 import Excerpt from './Excerpt.astro';
+import Listen from '../../components/Listen.astro';
 import Land from './Land.astro';
 import Tree from './Tree.astro';
 import { CROPS, PAPERS, tall, type CropName, type PaperName } from './papers';
@@ -16,7 +17,7 @@ const crops: readonly CropName[] = typeof paper === 'string' ? [] : paper;
 const height = (phone: boolean) => crops.reduce((all, crop) => all + tall(crop, phone), 0);
 // A drawing's height for its width; the chart and court record size themselves.
 const drawn = name === 'farms' ? 330 / 462 : name === 'township' ? 935 / 945 : name === 'letter' ? 0.75 : 0;
-const labels = crops.filter(crop => CROPS[crop].label).length + (drawn ? 2 : 0); // A drawing's caption can take two lines.
+const labels = crops.filter(crop => CROPS[crop].label).length + (drawn ? 2 : 0) + (name === 'contest' ? 3 : 0); // A drawing's caption can take two lines, and a player takes three.
 const fit = `--tall: ${height(false) + drawn}; --tall-phone: ${height(true) + drawn}; --labels: ${labels}; --gaps: ${crops.length + 1}`;
 ---
 
@@ -31,6 +32,8 @@ const fit = `--tall: ${height(false) + drawn}; --tall-phone: ${height(true) + dr
     {(name === 'bound' || name === 'trial') && <Court part={name} />}
     {(name === 'farms' || name === 'township') && <Land near={name === 'farms'} />}
     {name === 'rachels' && <Tree />}
+    {name === 'contest' && <Listen source="recording-mary-evelyn-contest" from={31} to={128} label="Mary Evelyn Bankson on the speaking contest" caption="Mary Evelyn on the contest. About a minute and a half." />}
+    {name === 'dunham' && <Listen source="recording-mary-evelyn-dunham" from={10} to={208} quote="“He’s going to tarry a while in the United States, so … we’ll call him Richard Singletary.”" label="Mary Evelyn Bankson tells the Dunham story" caption="Mary Evelyn Bankson tells it herself. About three minutes." />}
   </div>
 </div>
 

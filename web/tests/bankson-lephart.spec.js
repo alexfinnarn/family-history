@@ -9,6 +9,7 @@ const PASSAGES = [
   ['“Brazill,” three', 'brazill'],
   ['“Fifty dollars in money and a young horse”', 'history'],
   ['Sixty-six acres', 'farms'],
+  ['“Dunham, alias Singletary”', 'dunham'],
   ['Roy, farm hand', 'roy'],
   ['Household 31, household 63', 'visits'],
   ['“Fire control”', 'soldier'],
@@ -119,7 +120,7 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
   await page.goto(PAGE);
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The Banksons and the Lepharts');
   const ledger = page.locator('.ledger');
-  await expect(ledger.locator('.facts > li')).toHaveCount(42);
+  await expect(ledger.locator('.facts > li')).toHaveCount(43);
   await expect(ledger.locator('.facts')).toContainText('Documented record');
   await expect(ledger.locator('.facts')).toContainText('Family account');
   await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
@@ -140,7 +141,7 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
 test('words in the story open the page they rest on', async ({ page }) => {
   await offline(page);
   await page.goto(PAGE);
-  await expect(page.locator('.scene a.source')).toHaveCount(41);
+  await expect(page.locator('.scene a.source')).toHaveCount(45);
   await expect(page.getByRole('link', { name: 'he marries Sarah Ann Hendrickson' })).toHaveAttribute('href', /familysearch\.org\/ark/);
   const link = page.getByRole('link', { name: 'marry in 1863' });
   await link.click();
@@ -151,6 +152,23 @@ test('words in the story open the page they rest on', async ({ page }) => {
   await page.keyboard.press('Escape');
   await expect(link).toBeFocused();
   expect(page.problems).toEqual([]);
+});
+
+test('a recording loads, and stops when the reader moves on', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await ready(page);
+  await read(page, '“Dunham, alias Singletary”');
+  const audio = shown(page).locator('audio');
+  await expect(audio).toBeVisible();
+  const src = await audio.evaluate(a => a.getAttribute('src').split('#')[0]);
+  expect((await page.request.get(src)).ok(), src).toBe(true);
+  await audio.evaluate(a => {
+    a.pause = () => (window.__paused = true);
+  });
+  await read(page, 'Roy, farm hand');
+  await expect(shown(page)).toHaveAttribute('data-name', 'roy');
+  expect(await page.evaluate(() => window.__paused)).toBe(true);
 });
 
 test('engravings stand over the clerk’s words, dated, and open the whole page', async ({ page }) => {

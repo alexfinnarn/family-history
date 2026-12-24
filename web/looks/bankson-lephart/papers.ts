@@ -198,10 +198,11 @@ export const PAPERS = {
   letter: ['clipping-head', 'clipping-letter'],
   campaigns: ['chic-campaigns', 'chic-overseas'],
   drawing: ['chic-drawing'],
-  contest: ['contest-1946'],
+  contest: ['contest-1946'], // Above the recording.
+  dunham: 'told',
   greenville: ['bankson-1950', 'jobs-1950', 'lephart-1950', 'roy-1950'],
   rachels: 'tree',
-} as const satisfies Record<string, 'drawing' | 'court' | 'tree' | readonly CropName[]>;
+} as const satisfies Record<string, 'drawing' | 'court' | 'tree' | 'told' | readonly CropName[]>;
 export type PaperName = keyof typeof PAPERS;
 
 /** Height of an excerpt when it is one unit wide. */

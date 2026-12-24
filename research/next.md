@@ -71,6 +71,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 **Lephart and Clawson**
 
+- The Dunhams between James, who kept a tavern at Ansonia, and Jonathan Singletary Dunham of Woodbridge, New Jersey. Mary Evelyn said her line came through Jonathan’s son Nathaniel. James’s parents are the next step.
 - Alice Clawson’s 1962 death certificate, as a second source for her parents.
 - Mary O. Clawson’s 1887 birth register entry. Only the [index](https://www.familysearch.org/ark:/61903/1:1:X6NF-3Z3) has been seen.
 - The Lepharts in 1910, 1920 and 1940, where `Evelyn Lephart` is indexed.
@@ -81,7 +82,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 What any reader could send is in the `gaps` of each chapter in [web/content/chapters/](../web/content/chapters/), which the site’s “Help fill the gaps” page and its email links are made from. Add new ones there. These are the ones to ask particular people:
 
-- From Holly: did Chic write “Very Dull Day,” which newspaper printed his letter, and did he ever speak of Gunskirchen? Did he run the Chuck Wagon before 1971 or after 1974, and what did it look like? How did Mary Evelyn do in the state speaking contest in 1946?
+- From Holly: which newspaper printed Chic’s letter and his poem, and did he ever speak of Gunskirchen? Did he run the Chuck Wagon before 1971 or after 1974, and what did it look like? When were the recordings of Mary Evelyn made, and are there more?
 - Chic and Mary Evelyn’s marriage record, most likely April to August 1946. The *Daily Advocate* searches didn’t find it, so the probate court’s marriage book is next.
 - From Ted: was the 1966 barn fire at 3153 or at the Butler Township farm? Does he have anything about his father’s Feed Grains Council? Did Orie buy any farms besides the one in Butler Township? Does he have the pictures of the double wedding in Aberdeen, or Theodore Lincoln’s discharge papers? The papers should give the dates he left for Europe and came back.
 - From Ted and Holly: which campaign did they meet on, and was it 1972? (He ran for the Ohio House that November; see the log.) Which race had the slogan “Lincoln had a beard,” was it 1978, and did he win? Does anyone have a poster, a button, an ad or a photograph? And was the slogan only about the president, or also a nod to his father’s middle name?

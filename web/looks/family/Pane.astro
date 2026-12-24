@@ -2,6 +2,7 @@
 // What the right-hand side shows when a passage isn't about the map.
 import { getEntry } from 'astro:content';
 import Excerpt from '../../components/Excerpt.astro';
+import Listen from '../../components/Listen.astro';
 import Drawing from '../../components/Drawing.astro';
 import Source from '../../components/Source.astro';
 import finnarn1950 from '../../../research/records/1950-census-finnarn.jpg';
@@ -10,13 +11,13 @@ import fire from '../../../research/records/1966-barn-fire.jpg';
 import sale from '../../../research/records/1974-chuck-wagon-sale.jpg';
 import delegates from '../../../research/records/1980-farmers-union-delegates.jpg';
 import obituary from '../../../research/records/2003-obituary-theodore-lincoln-finnarn.jpg';
+import driveIn from '../../../research/records/1946-e-and-j-drive-in-ad.jpg';
 import cabs from '../../../research/records/1947-finnarn-radio-cab-ad.jpg';
 import cuts from './crops.json';
 import Farm from './Farm.astro';
 import Lines from './Lines.astro';
-import Recording from './Recording.astro';
 
-export const PANES = ['taxi', 'cabs', 'farm', 'farms', 'grocery', 'fire', 'herd', 'union', 'meeting', 'wagon', 'lines', 'delegates'] as const;
+export const PANES = ['taxi', 'cabs', 'farm', 'farms', 'grocery', 'fire', 'herd', 'union', 'meeting', 'drivein', 'wagon', 'lines', 'delegates'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
@@ -47,12 +48,19 @@ const auction = { scan: sale, source: 'chuck-wagon-1974', title: 'A farm sale wi
 {name === 'farm' && <Farm near />}
 {name === 'farms' && <Farm />}
 {name === 'grocery' && (
-  <Drawing name="grocery" alt="Through a shop window, a man in an apron stocks shelves lined with tins" caption="A grocery around 1950. We don’t know which one Chic worked in.">
+  <Drawing name="grocery" alt="Through a shop window, a man in an apron stocks shelves lined with tins" caption="A grocery around 1950. Chic’s was the A&P." leave="8rem">
     <Source slot="related" id="census-1950-boyce-bankson">See the census</Source>
   </Drawing>
 )}
+{name === 'grocery' && <Listen source="recording-mary-evelyn-work" from={14} to={102.5} label="Mary Evelyn Bankson on losing their jobs, and the A&P" caption="Mary Evelyn on the layoff and the A&P. About a minute and a half." />}
+{name === 'drivein' && (
+  <div class="clipping" style="--ratio: 1.33; --leave: 3.5rem; --most: 29rem">
+    <Excerpt scan={driveIn} source="e-and-j-ad-1946" title="The E & J Drive-In, August 1946" name="drive-in" cut={cuts['drive-in']} words="A grand new place to eat. The E & J Drive-In. Serving quality foods. Located on highways 49 and 127, quarter mile south of Greenville." label="Greenville Daily Advocate, August 12, 1946" more="See it larger" />
+  </div>
+)}
+{name === 'drivein' && <Listen source="recording-mary-evelyn-drive-in" from={5} to={64} label="Mary Evelyn Bankson on the E & J Drive-In" caption="Mary Evelyn on the E & J. About a minute." />}
 {name === 'meeting' && <Drawing name="car" alt="Five teenagers ride in a sedan down a dusty road between cornfields, seen from behind" caption="Four or five to a car." leave="11rem" />}
-{name === 'meeting' && <Recording />}
+{name === 'meeting' && <Listen source="recording-mary-evelyn" from={2} to={82.5} quote="“So I let him down easy. I married him.”" label="Mary Evelyn Bankson tells how she and Chic met" caption="Mary Evelyn Bankson tells it herself. About a minute and a half." />}
 {name === 'fire' && (
   <div class="clipping fire" style="--ratio: 0.67; --leave: 5rem; --most: 21rem">
     <Excerpt {...burned} name="fire-head" cut={cuts['fire-head']} words="Darke Firemen Keep Busy With Two Area Fires" />

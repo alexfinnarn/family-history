@@ -64,12 +64,19 @@ Work highest-leverage records first—one marriage application or death certific
 - Check every chapter the article touches, not only the one you’re working on. An obituary can settle a guess made somewhere else.
 - When a clipping and a family memory disagree, give both and say where each comes from.
 
+### When a relative shares a recording
+
+- Transcribe it on their own computer, not with an outside service. On a Mac, Apple’s speech recognition can do it. Say in the source that nobody has checked it by ear.
+- Listen for what can’t be published: a living person’s birthday, address or health. Keep the whole recording in `private-records/` and cut those seconds from the copy in `records/`.
+- Look up the names and places in it. A business or a date in the newspaper can show how good the memory is.
+
 ### Searching Newspapers.com
 
 - It blocks the app’s own browser. It works in the relative’s signed-in browser, through Claude in Chrome, if they offer it.
 - Search one paper at a time, by its `publication-ids`, with quoted names and a date range, oldest first. Search for the farm or business by name too. “Finnarn farm” found an obituary, a fire and a family who farmed there, which the people’s names had missed.
 - The page’s address has its image id. Link to `https://www.newspapers.com/image/<id>/`, and note the date and page.
 - To save a clipping, clear the search first so its yellow marks go, then take pictures of the page. Join them where they overlap if it’s a long one. Leave out the part of an obituary that names living relatives.
+- It has British papers too. Check which years it holds for the town before searching, on its [list of papers](https://www.newspapers.com/papers/).
 - Decide what you’re looking for, and stop when the passage has enough to stand on. Log what you didn’t find.
 
 ### Before you cite a clipping

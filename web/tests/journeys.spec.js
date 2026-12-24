@@ -6,8 +6,8 @@ const sources = require('../../research/archive/sources.json');
 // our notes laid over it.
 const CHAPTERS = {
   thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 15 },
-  aberdeen: { title: 'Aberdeen and the war', passages: 13 },
-  family: { title: 'One family in Darke County', passages: 15 },
+  aberdeen: { title: 'Aberdeen and the war', passages: 12 },
+  family: { title: 'One family in Darke County', passages: 16 },
 };
 const PLAIN = { version: 8, sources: {}, layers: [] };
 
@@ -146,7 +146,7 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
     test('a scene we imagined says so, and never passes for a real engraving', async ({ page }) => {
       await page.goto(PAGE);
       const drawings = page.locator('#stage [data-drawing]');
-      await expect(drawings).toHaveCount({ thomas: 5, aberdeen: 3, family: 3 }[id]);
+      await expect(drawings).toHaveCount({ thomas: 5, aberdeen: 2, family: 3 }[id]);
       const note = page.locator('.ledger #drawn');
       await expect(note).toHaveCount((await drawings.count()) ? 1 : 0);
       if (await note.count()) await expect(note).toContainText('made with AI');
@@ -181,10 +181,11 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
       await expect(facts).toContainText('Unconfirmed');
       expect(await page.locator('.scene a.source').count()).toBeGreaterThan(8);
       if (id === 'aberdeen') {
-        for (const label of ['Documented record', 'Published account', 'Family account', 'Family memory', 'Inferred from records', 'Unconfirmed']) {
+        for (const label of ['Documented record', 'Published account', 'Family account', 'Inferred from records', 'Unconfirmed']) {
           await expect(facts.getByText(label, { exact: true }).first()).toBeVisible();
         }
       }
+      if (id === 'family') await expect(facts.getByText('Family memory', { exact: true }).first()).toBeVisible();
       const details = await facts.locator('p').allTextContents();
       expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
       const notes = await facts.locator('.note').allTextContents();

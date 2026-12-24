@@ -471,7 +471,14 @@ William Ora Finnarn, 46, works for himself and lives at 211 S. Broadway. The per
 
 Ted Finnarn of Greenville, 23, a Democrat, lost the 81st Ohio House seat to Robert Netzley by nearly 10,000 votes. He said green cards titled “Finnarn: Legalize Marijuana” had smeared him and didn’t say who made them. Netzley said the leaflet he saw was only Ted’s own letter to the Greenville Daily Advocate, written July 23. The ad that reprints it gives the year as 1971.
 
-**Saved:** [The first part of the article, with the date and page](records/ted-1972-campaign-01.png), [The rest of the article, in the left column](records/ted-1972-campaign-02.png)
+**Saved:** [The article, joined from two pictures](records/1972-ddn-finnarn-netzley.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The article, joined from two pictures](records/1972-ddn-finnarn-netzley.jpg)
+
+</details>
 
 ### [“Greenville’s First British War Brides Will Arrive Soon,” February 8, 1946](https://www.newspapers.com/image/651199432/)
 
@@ -518,7 +525,7 @@ The Finnarn Cab Service offers the police its ten cabs, eight of them with radio
 
 </details>
 
-### [Robert Netzley’s campaign ad, 1972](https://www.newspapers.com/)
+### Robert Netzley’s campaign ad, 1972
 
 `netzley-ad-1972` · Unnamed newspaper, October or November 1972. Clipped by Alex Finnarn. The clipping doesn’t show the paper’s name, date or page.
 
@@ -1179,7 +1186,7 @@ Corporal, Cannon Company, 5th Infantry Regiment, 71st Division, fire control ins
 
 `clipping-boyce-bankson-1945` · Newspaper and date not shown. Sent by Holly Finnarn, Veterans Day 2026.
 
-Prints part of a letter to his mother, Mrs. Roy Bankson of Ansonia, from Germany with the 71st Division, so about March to May 1945. He enclosed the poem “Very Dull Day.” The clipping doesn’t say who wrote it.
+Prints part of a letter to his mother, Mrs. Roy Bankson of Ansonia, from Germany with the 71st Division, so about March to May 1945. He enclosed the poem “Very Dull Day.” The clipping doesn’t say who wrote it, but the family says Chic did.
 
 **Saved:** [Clipping with Chic’s letter to his mother and the poem “Very Dull Day”](records/1945-clipping-boyce-bankson.jpg)
 
@@ -1224,14 +1231,14 @@ Signed with initials that look like W.K.P. The two stars drawn on his ribbon mat
 
 `robbins-anniversary-1948` · Greenville Daily Advocate, March 6, 1948, p. 6.
 
-Frank and Gertrude Robbins had over eighty guests at their house in Union City, Indiana. They included their one daughter, Mrs. Roy Bankson, with Roy and four of the children, Mr. and Mrs. Boyce Bankson, and Mrs. Fred Lephart. The napkins, as printed, say 1891 to 1948, but the couple married on February 15, 1898, which makes fifty years. The saved picture leaves out the middle of the guest list.
+Frank and Gertrude Robbins had over eighty guests at their house in Union City, Indiana. They included their one daughter, Mrs. Roy Bankson, with Roy and four of the children, Mr. and Mrs. Boyce Bankson, and Mrs. Fred Lephart. The napkins, as printed, say 1891 to 1948, but the couple married on February 15, 1898, which makes fifty years. The saved picture leaves out the middle of the guest list and stops before Roy Bankson’s full line and Mrs. Fred Lephart; the full list is on the linked Newspapers.com page.
 
-**Saved:** [The start of the article and part of the guest list](records/1948-robbins-anniversary.jpg)
+**Saved:** [The start of the article and the part of the guest list naming Boyce Bankson](records/1948-robbins-anniversary.jpg)
 
 <details>
 <summary>See it here</summary>
 
-![The start of the article and part of the guest list](records/1948-robbins-anniversary.jpg)
+![The start of the article and the part of the guest list naming Boyce Bankson](records/1948-robbins-anniversary.jpg)
 
 </details>
 
@@ -1276,6 +1283,59 @@ B. H. “Chic” Bankson wants a dealer for Greenville, New Madison and western 
 `bankson-woodington-1952` · Greenville Daily Advocate, February 5, 1952, p. 6.
 
 The real estate column lists lot 2 in Woodington, from Roy Bankson and his wife to Boyce H. Bankson and his.
+
+### Mary Evelyn Bankson on the Dunhams, family recording
+
+`recording-mary-evelyn-dunham` · Audio, 5 minutes 3 seconds, undated, saved by Alex Finnarn.
+
+How the Dunhams came to America, as she knew it: Richard Dunham, about five or six and heir to a title, was sent away by his nurse and renamed Singletary. She says her line comes through Nathaniel, a son of Richard’s son Jonathan, and Barack Obama’s through Nathaniel’s brother Benjamin, which makes her his ninth cousin. We haven’t traced her line that far. Transcribed by speech recognition and not yet checked by ear.
+
+**Saved:** [Recording, 5 minutes 3 seconds](records/03-Dunham-Story_Selection.mp3)
+
+### Mary Evelyn Bankson on the speaking contest and college, family recording
+
+`recording-mary-evelyn-contest` · Audio, 2 minutes 54 seconds, undated, saved by Alex Finnarn.
+
+She won bronze, silver and gold medals on the way to the state contest, where she came third of six, behind two boys. Her speech was “Peace Begins at Home.” She wanted to be a teacher, and her parents couldn’t afford college. Transcribed by speech recognition and not yet checked by ear.
+
+**Saved:** [Recording, 2 minutes 54 seconds](records/09-college_Selection.mp3)
+
+### Mary Evelyn Bankson on their first jobs, family recording
+
+`recording-mary-evelyn-work` · Audio, 2 minutes 42 seconds, undated, saved by Alex Finnarn.
+
+She worked at the Backstay Welt Company in Union City and Chic at the body company there, which made buses. Both were laid off around one November. He answered an A&P ad and stayed 11 years, starting in produce and ending as assistant manager. She went back to waiting tables. Transcribed by speech recognition and not yet checked by ear.
+
+**Saved:** [Recording, 2 minutes 42 seconds](records/14-work_Selection.mp3)
+
+### Mary Evelyn Bankson on the E & J Drive-In and Chic’s jobs, family recording
+
+`recording-mary-evelyn-drive-in` · Audio, 2 minutes 19 seconds, undated, saved by Alex Finnarn.
+
+She waited tables at the E & J from 19 to 24, then worked about three years at a steel barrel factory. A&P moved Chic to Dayton for three years. Back in Greenville he left for Fuller Brush, and stayed 11 years. About 18 seconds with a living person’s birthday were cut from this copy. Transcribed by speech recognition and not yet checked by ear.
+
+**Saved:** [Recording, 2 minutes 19 seconds](records/17-more-work_Selection.mp3)
+
+### [“A Grand New Place to Eat,” the E & J Drive-In’s opening ad, August 12, 1946](https://www.newspapers.com/image/651340473/)
+
+`e-and-j-ad-1946` · Greenville Daily Advocate, August 12, 1946, p. 3.
+
+On highways 49 and 127, a quarter mile south of Greenville.
+
+**Saved:** [The top of the ad](records/1946-e-and-j-drive-in-ad.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The top of the ad](records/1946-e-and-j-drive-in-ad.jpg)
+
+</details>
+
+### [“Sells Interest in Drive-In Restaurant,” October 8, 1947](https://www.newspapers.com/image/651273293/)
+
+`e-and-j-sale-1947` · Greenville Daily Advocate, October 8, 1947, p. 1.
+
+Howard (Jack) Warren sold his interest in the E & J to William Haworth of Greenville. Mary Evelyn tells the same thing in her recording.
 
 ## Robbins, Copeland, Fifer and Cole
 
@@ -1551,6 +1611,12 @@ Mary Evelyn Lephart won the seven-county district round of the Ohio Council of C
 `lephart-semifinal-1946` · Greenville Daily Advocate, January 17, 1946, p. 5.
 
 Twelve girls and eight boys will speak in three Columbus churches on Sunday, January 20, for a place in the finals on January 30. Lephart of Ansonia is on the list.
+
+### [Jonathan Singletary Dunham, Wikipedia](https://en.wikipedia.org/wiki/Jonathan_Singletary_Dunham)
+
+`wikipedia-jonathan-dunham` · Wikipedia, read December 24, 2026.
+
+Jonathan, 1640 to 1724, was a son of Richard Singletary, born in Massachusetts. He called himself Dunham after he moved to New Jersey, and is an ancestor of Barack Obama through Obama’s mother. The article calls the story of the lost heir an “unsubstantiated family legend.”
 
 ## Clawson and Dunham
 

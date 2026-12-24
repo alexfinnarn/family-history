@@ -1334,7 +1334,7 @@
         "caption": "Clipping with Chic’s letter to his mother and the poem “Very Dull Day”"
       }
     ],
-    "note": "Prints part of a letter to his mother, Mrs. Roy Bankson of Ansonia, from Germany with the 71st Division, so about March to May 1945. He enclosed the poem “Very Dull Day.” The clipping doesn’t say who wrote it."
+    "note": "Prints part of a letter to his mother, Mrs. Roy Bankson of Ansonia, from Germany with the 71st Division, so about March to May 1945. He enclosed the poem “Very Dull Day.” The clipping doesn’t say who wrote it, but the family says Chic did."
   },
   "photo-boyce-bankson": {
     "title": "Chic Bankson in uniform, photograph",
@@ -2051,5 +2051,87 @@
     "citation": "Greenville Daily Advocate, February 5, 1952, p. 6",
     "url": "https://www.newspapers.com/image/651411131/",
     "note": "The real estate column lists lot 2 in Woodington, from Roy Bankson and his wife to Boyce H. Bankson and his."
+  },
+  "recording-mary-evelyn-dunham": {
+    "title": "Mary Evelyn Bankson on the Dunhams, family recording",
+    "kind": "recording",
+    "group": "bankson",
+    "citation": "Audio, 5 minutes 3 seconds, undated, saved by Alex Finnarn",
+    "files": [
+      {
+        "path": "records/03-Dunham-Story_Selection.mp3",
+        "caption": "Recording, 5 minutes 3 seconds"
+      }
+    ],
+    "note": "How the Dunhams came to America, as she knew it: Richard Dunham, about five or six and heir to a title, was sent away by his nurse and renamed Singletary. She says her line comes through Nathaniel, a son of Richard’s son Jonathan, and Barack Obama’s through Nathaniel’s brother Benjamin, which makes her his ninth cousin. We haven’t traced her line that far. Transcribed by speech recognition and not yet checked by ear."
+  },
+  "recording-mary-evelyn-contest": {
+    "title": "Mary Evelyn Bankson on the speaking contest and college, family recording",
+    "kind": "recording",
+    "group": "bankson",
+    "citation": "Audio, 2 minutes 54 seconds, undated, saved by Alex Finnarn",
+    "files": [
+      {
+        "path": "records/09-college_Selection.mp3",
+        "caption": "Recording, 2 minutes 54 seconds"
+      }
+    ],
+    "note": "She won bronze, silver and gold medals on the way to the state contest, where she came third of six, behind two boys. Her speech was “Peace Begins at Home.” She wanted to be a teacher, and her parents couldn’t afford college. Transcribed by speech recognition and not yet checked by ear."
+  },
+  "recording-mary-evelyn-work": {
+    "title": "Mary Evelyn Bankson on their first jobs, family recording",
+    "kind": "recording",
+    "group": "bankson",
+    "citation": "Audio, 2 minutes 42 seconds, undated, saved by Alex Finnarn",
+    "files": [
+      {
+        "path": "records/14-work_Selection.mp3",
+        "caption": "Recording, 2 minutes 42 seconds"
+      }
+    ],
+    "note": "She worked at the Backstay Welt Company in Union City and Chic at the body company there, which made buses. Both were laid off around one November. He answered an A&P ad and stayed 11 years, starting in produce and ending as assistant manager. She went back to waiting tables. Transcribed by speech recognition and not yet checked by ear."
+  },
+  "recording-mary-evelyn-drive-in": {
+    "title": "Mary Evelyn Bankson on the E & J Drive-In and Chic’s jobs, family recording",
+    "kind": "recording",
+    "group": "bankson",
+    "citation": "Audio, 2 minutes 19 seconds, undated, saved by Alex Finnarn",
+    "files": [
+      {
+        "path": "records/17-more-work_Selection.mp3",
+        "caption": "Recording, 2 minutes 19 seconds"
+      }
+    ],
+    "note": "She waited tables at the E & J from 19 to 24, then worked about three years at a steel barrel factory. A&P moved Chic to Dayton for three years. Back in Greenville he left for Fuller Brush, and stayed 11 years. About 18 seconds with a living person’s birthday were cut from this copy. Transcribed by speech recognition and not yet checked by ear."
+  },
+  "e-and-j-ad-1946": {
+    "title": "“A Grand New Place to Eat,” the E & J Drive-In’s opening ad, August 12, 1946",
+    "kind": "newspaper",
+    "group": "bankson",
+    "citation": "Greenville Daily Advocate, August 12, 1946, p. 3",
+    "url": "https://www.newspapers.com/image/651340473/",
+    "files": [
+      {
+        "path": "records/1946-e-and-j-drive-in-ad.jpg",
+        "caption": "The top of the ad"
+      }
+    ],
+    "note": "On highways 49 and 127, a quarter mile south of Greenville."
+  },
+  "e-and-j-sale-1947": {
+    "title": "“Sells Interest in Drive-In Restaurant,” October 8, 1947",
+    "kind": "newspaper",
+    "group": "bankson",
+    "citation": "Greenville Daily Advocate, October 8, 1947, p. 1",
+    "url": "https://www.newspapers.com/image/651273293/",
+    "note": "Howard (Jack) Warren sold his interest in the E & J to William Haworth of Greenville. Mary Evelyn tells the same thing in her recording."
+  },
+  "wikipedia-jonathan-dunham": {
+    "title": "Jonathan Singletary Dunham, Wikipedia",
+    "kind": "website",
+    "group": "lephart",
+    "citation": "Wikipedia, read December 24, 2026",
+    "url": "https://en.wikipedia.org/wiki/Jonathan_Singletary_Dunham",
+    "note": "Jonathan, 1640 to 1724, was a son of Richard Singletary, born in Massachusetts. He called himself Dunham after he moved to New Jersey, and is an ancestor of Barack Obama through Obama’s mother. The article calls the story of the lost heir an “unsubstantiated family legend.”"
   }
 }

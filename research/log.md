@@ -577,3 +577,14 @@ Newspapers.com blocks the app’s own browser, but opens in Alex’s, signed in.
 - **Read:** [Mary Evelyn’s speaking contest](records/1946-lephart-declamation.jpg), January 1946. We didn’t find the result of the [state round](https://www.newspapers.com/image/651197903/).
 - **Read:** [a lot in Woodington](https://www.newspapers.com/image/651411131/) from Roy Bankson to Boyce, February 1952. In October 1960 Boyce sold a small tract in Ansonia (October 26, page 19).
 - **Not found:** the grocery Chic worked in, any story naming him at an A&P, or the wedding. `Bankson "A&P" manager` for 1950 to 1964 gives one page, about somebody else. `Bankson Lephart marriage license` for April 1946 to June 1947 gives nothing.
+
+## Alex’s answers and four more recordings, December 24, 2026
+
+- **Decided:** the chapter tells the newspaper’s story of how Jeannie and Theodore met, patient and nurse. The dance is gone. Nobody could say where or when it was.
+- **Family memory:** Chic wrote “Very Dull Day.”
+- **Recordings of Mary Evelyn**, transcribed with speech recognition on Alex’s Mac and not yet checked by ear. The [cleaned-up transcripts](transcripts/mary-evelyn-recordings.md) say which words are doubtful.
+  - [The Dunhams](records/03-Dunham-Story_Selection.mp3). The story of Richard Dunham, renamed Singletary. [Wikipedia](https://en.wikipedia.org/wiki/Jonathan_Singletary_Dunham) calls it an “unsubstantiated family legend,” but has Richard’s son Jonathan changing his name and lists Barack Obama among his descendants. Her own line isn’t traced past James Dunham of Ansonia.
+  - [The contest and college](records/09-college_Selection.mp3). Third of six at the state contest, which the newspaper search hadn’t told us.
+  - [First jobs](records/14-work_Selection.mp3) and [the E & J](records/17-more-work_Selection.mp3). These name the grocery and the restaurant we couldn’t find: the A&P and the E & J Drive-In. We cut about 18 seconds from the second, because they give a living person’s birthday. The whole recording is in `private-records/`.
+- **Read:** [the E & J’s opening ad](records/1946-e-and-j-drive-in-ad.jpg), [August 12, 1946, page 3](https://www.newspapers.com/image/651340473/), and [October 8, 1947, page 1](https://www.newspapers.com/image/651273293/), where Jack Warren sells his share to William Haworth. She remembered both names.
+- **Newspapers.com has British papers**, 1,681 of them, 89 Scottish. Its two from Aberdeen stop in 1900. In May 1945 no Scottish paper there mentions a Kelman. `"James Kelman"` in Scotland from 1915 to 1961 gives 137 pages. We looked at the first few, which are other men or can’t be told apart. The wedding and James’s death still need the British Newspaper Archive. The old *Aberdeen Journal* could help once we have his parents.

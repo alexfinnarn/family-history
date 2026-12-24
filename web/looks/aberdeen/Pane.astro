@@ -11,7 +11,7 @@ import warBrides from '../../../research/records/1946-war-brides.jpg';
 import cuts from './crops.json';
 import May1945 from './May1945.astro';
 
-export const PANES = ['ora', 'nurse', 'ploesti', 'dance', 'patient', 'may', 'arrival', 'brides', 'rail', 'list'] as const;
+export const PANES = ['ora', 'nurse', 'ploesti', 'patient', 'may', 'arrival', 'brides', 'rail', 'list'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
@@ -42,15 +42,6 @@ const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, A
 }
 {name === 'ploesti' && <Excerpt {...report} name="ploesti-crew" cut={cuts['ploesti-crew']} words="Captain 1st Lt. Freese. Crew 1st Lt. Kemp, 1st Lt. Yerman, 1st Lt. Reynolds, T/Sgt. Lunt, top turret, S/Sgt. Street, right waist gun, S/Sgt. Finnarn, left waist gun, S/Sgt. Sutter, tail gun, T/Sgt. McBryan, radio" />}
 {name === 'ploesti' && <Excerpt {...report} name="ploesti-words" cut={cuts['ploesti-words']} words="Immediately after take off, gas leak. Bombs jettisoned." label="The report on Theodore’s plane, August 1, 1943" />}
-{
-  name === 'dance' && (
-    <Drawing
-      name="dance"
-      alt="Couples fill a wartime dance hall while a man in uniform and a woman in a light dress stand at the edge of the floor, seen from behind"
-      caption="A wartime dance. We don’t know the town or the year of theirs."
-    />
-  )
-}
 {name === 'patient' && (
   <div class="clipping">
     <Excerpt {...brides} name="patient" cut={cuts.patient} words="Mrs. Finnarn, the former Jean Kelman, is a 23-year-old nurse from Aberdeen, Scotland, who first met her husband when he was confined to a hospital in Norwich, England. A romance springing from their relationship as patient and nurse was consummated in their marriage on May 12, 1945." label="Greenville Daily Advocate, February 8, 1946" />
