@@ -9,7 +9,7 @@ export const VIEWS = {
     box: [-84.95, 39.68, -83.95, 40.2],
     places: { greenville: 'top', 'neave-township': 'bottom', dayton: 'right' },
     now: ['work'],
-    label: 'Greenville, the township where the family remembers the farm, and Dayton, where Jeannie nursed.',
+    label: 'Greenville, the township where the family farmed, and Dayton, where Jeannie nursed.',
   },
   county: {
     box: [-84.86, 39.98, -84.4, 40.28],

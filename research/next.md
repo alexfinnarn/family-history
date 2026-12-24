@@ -8,10 +8,23 @@ What the chapters need is in [plans/chapters.md](../plans/chapters.md).
 
 Image credits can’t be bought until then. The free index searches can go ahead now. Buy these in order, because each one helps find the next.
 
+**Buy before April 1, 2027.** An image costs 6 credits (£1.50) now, and is [expected to cost 10 (£2.50)](https://www.scotlandspeople.gov.uk/news-and-articles/changes-coming-scotlands-people-services) from that day, if the Scottish Parliament approves. The smallest bundle is 30 credits (£7.50). **We can show these.** Its [copyright page](https://www.scotlandspeople.gov.uk/content/copyright) allows up to 20 images on one website without written permission, if we credit National Records of Scotland. Catholic registers are the exception.
+
 1. **Jeannie’s 1922 birth entry**, `1922/168-3/799`, under the spelling `JEANIE` (`lead-jeannie-kelman-birth`). Compare the reported September 29 birth date and the parents’ names. Copy out the birth address, James’s occupation, Isabelle’s full name and maiden surname, and the date and place of the parents’ marriage. [Birth search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-births)
 2. **James Kelman and Isabelle MacDonald’s marriage**, using that date and place. It should name both sets of parents, with maiden names and occupations. Try Isabel and Isabella, and McDonald. [Marriage search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-marriages)
 3. **Jeannie and Theodore Lincoln’s marriage**, Aberdeen, 1945. Check the reported May 12 date. This one doesn’t depend on the others.
 4. **The Kelmans in the 1921 census**, using the birth address and James’s occupation. The *Queen Mary* list gives 17 Palmerston Road in 1946. Then work back through 1911, 1901 and 1891.
+5. **James and Isabelle’s deaths.** Scottish death entries name both parents, so each could add a generation. Images stop 50 years back. The index is free, and from 1974 it gives the mother’s maiden name when the informant knew it. [Death search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths)
+6. **The Kelmans in the valuation rolls** for 1920, 1925, 1930, 1935 and 1940, 2 credits each. They name the tenant of each house, and often his trade. The search can’t take a house number, so look for James Kelman in Aberdeen once we know his trade or street. [Valuation roll search](https://www.scotlandspeople.gov.uk/search-records/tax-records/vr)
+
+## Jeannie’s nursing, and the Kelmans in Aberdeen
+
+- **Her nurse training file** (`lead-jeannie-nurse-training`). If she trained at Aberdeen Royal Infirmary, the register has her home address, next of kin, previous occupation and possibly her photograph. The volumes to ask for are [GRHB 1/6/9](https://calm.abdn.ac.uk/archives/rdf/catalog/GRHB%201/6/9), 1939–1942, and [GRHB 1/6/10](https://calm.abdn.ac.uk/archives/rdf/catalog/GRHB%201/6/10), 1942–1945. If she isn’t there, try the probationers at Woodend Hospital (GRHB 4) and the City Hospital (GRHB 3/2). [NHS Grampian Archives](https://www.abdn.ac.uk/collections/our-collections/browse/archive-collections/nhs-grampian-archives/services-and-access/) wants a form and proof of her death.
+- **Her application to join the Scottish nursing register**, in Ancestry’s “Scotland, Nursing Applications, 1921–1945”. It should say where she trained, which settles which hospital to ask. Look under Kelman and Finnarn, then in the “UK & Ireland, Nursing Registers, 1898–1968”.
+- **The wedding in the Aberdeen papers.** Search the [British Newspaper Archive](https://www.britishnewspaperarchive.co.uk/) for `Finnarn`, then for `Kelman` with `Palmerston Road`. The search is free and shows a line or two of each result. It has to be done by hand, because the site checks for robots.
+- **Kelman in the [Silver City Vault](https://www.silvercityvault.org.uk/)**, Aberdeen Libraries’ free index of local marriages, obituaries and deaths, 1855–1931. Also by hand.
+- **After the 1922 birth entry:** look for James’s trade and address in the Aberdeen directories on Archive.org. The log has what they show so far.
+- **Once we have grandparents:** [FreeCEN](https://www.freecen.org.uk/) has free census transcriptions, strongest for 1841 to 1871, and the [Aberdeen and North-East Scotland Family History Society](https://www.anesfhs.org.uk/) has an index of gravestones.
 
 ## Who were their parents?
 
@@ -26,7 +39,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 ## Other open questions
 
 - Were Rachel (Fisher) Cole and Rachel (Fisher) Clawson one woman? `lead-rachel-fisher`
-- When and where did Ora Finnarn and Georgia Reed marry, and when did they divorce? The best window left for the marriage is June 5 to December 26, 1917. `lead-georgia-monna-reed`
+- When and where did Ora Finnarn and Georgia Reed marry, and did they ever divorce? The 1930 census says divorced, but the court named her as his surviving spouse in 1983. The best window left for the marriage is June 5 to December 26, 1917. `lead-georgia-monna-reed`
 - When did Augustus Lephart first appear in Darke County records, and can his 1836 crossing on the *Henrietta* be verified? `lead-henrietta`
 - Where was Thomas Finnarn before his 1863 marriage? He was not found in the 1850 or 1860 census.
 - When did Theodore give up the livery, and did he run the garage that replaced it by March 1920? A 2021 column calls it Finnarn Garage by 1949. City directories and newspaper ads from 1914 on could show when that started, and whether Theodore Lincoln’s taxis ran from it.
@@ -47,7 +60,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 - Theodore Lincoln’s enlistment record in the National Archives database. We’ve only seen it summed up.
 - Greenville city directories from 1893 to 1920, and fire department records for Theodore.
 - Check Theodore Lincoln’s birth certificate for date, birthplace and parents, then his death certificate for the hospital. `lead-theodore-lincoln-vitals`
-- Ora Finnarn’s deeds in Neave Township, about 1929 to 1941, to place and date the farms the family says he bought.
+- How Theodore got his parts of lots 74 and 87 on Public Square. Lots 73 and 88 are book 152, page 19, at the [Recorder](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search), which opens any old page by number.
 
 **Bankson**
 
@@ -62,7 +75,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 - Mary O. Clawson’s 1887 birth register entry. Only the [index](https://www.familysearch.org/ark:/61903/1:1:X6NF-3Z3) has been seen.
 - The Lepharts in 1910, 1920 and 1940, where `Evelyn Lephart` is indexed.
 - Augustus and Henry Lephart in 1860, 1870 and 1880, and whether Augustus’s wife is called Katherine. The woman in the 1850 household is listed as 25.
-- The section 28 deeds, and the rest of Henry Lephart’s 1916 estate file, for who bought the farm. `lead-section-28`
+- The section 28 deeds, which the [Recorder’s old deed books](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search) may show free once we have a book and page, and the rest of Henry Lephart’s 1916 estate file, for who bought the farm. `lead-section-28`
 
 ## To ask the family for
 
@@ -70,7 +83,7 @@ What any reader could send is in the `gaps` of each chapter in [web/content/chap
 
 - From Holly: did Chic write “Very Dull Day,” which newspaper printed his letter, and did he ever speak of Gunskirchen?
 - Chic and Mary Evelyn’s marriage record, most likely April to August 1946.
-- From Ted: did Theodore Lincoln run the taxis by radio, and from the garage on the square? Which farms did Orie buy, and when?
+- From Ted: did Theodore Lincoln run the taxis by radio, and from the garage on the square? Did Orie buy any farms besides the one in Butler Township? Did Orie and Georgia ever divorce?
 
 ## Copies to save
 

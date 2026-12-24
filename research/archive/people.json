@@ -105,6 +105,7 @@
     "parents": ["theodore-finnarn", "mary-death"],
     "spouses": ["georgia-reed"],
     "born": "1895",
+    "died": "1982",
     "living": false
   },
   "georgia-reed": {

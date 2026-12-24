@@ -194,6 +194,72 @@ A ghost story with some history in it. Says the Finnarn law office stands where 
 
 Lists the 3,000-square-foot office building at 421 Public Square, completed in 2006 for Theodore O. Finnarn.
 
+### [Deed, William and Amanda Thompson to Theodore Finnarn, February 1, 1909](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search)
+
+`deed-theodore-lots-1909` · Darke County Recorder, deed book 152, page 19. Document ARCH1-000152-0019.
+
+Theodore bought parts of lots 73 and 88 in Greenville, on Public Square and South Broadway, for six thousand dollars. The deed doesn’t mention a livery or a house.
+
+### [Deed, the estate of Alfred Robeson to Theodore Finnarn, December 3, 1925](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search)
+
+`deed-theodore-robeson-1925` · Darke County Recorder, deed book 183, page 120, both sides. Document ARCH1-000183-0120.
+
+Sold at auction at the door of the courthouse in Greenville on November 21, 1925, between one and two in the afternoon. Theodore’s $12,050 was the highest bid. He got 100 acres in the southwest quarter of section 35, Neave Township, east of the Eaton and Greenville road, and 20 acres beside it.
+
+### [Deed, Emma S. Whittaker to Theodore Finnarn, March 1, 1929](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search)
+
+`deed-theodore-whittaker-1929` · Darke County Recorder, deed book 199, page 86. Document ARCH1-000199-0086.
+
+Thirteen fourteenths of 20 acres in the corner of sections 34 and 35, Neave Township, west of the road. The price is given as one dollar and other considerations, so we don’t know what he paid.
+
+### [Deed, George E. Miller to William Ora Finnarn, January 16, 1933](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search)
+
+`deed-ora-miller-1933` · Darke County Recorder, deed book 209, pages 198–199. Documents ARCH1-000209-0198 and ARCH1-000209-0199.
+
+Ora bought 97½ acres in the southwest quarter of section 2, Butler Township, on the Greenville and Eaton road, to have by March 1. The price is given as one dollar and other considerations, so we don’t know what he paid.
+
+### [Deed, the estate of Jacob Hangen to Theodore Finnarn, February 9, 1935](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search)
+
+`deed-theodore-hangen-1935` · Darke County Recorder, deed book 203, pages 311–312. Documents ARCH1-000203-0311 and ARCH1-000203-0312.
+
+Sold at auction on the farm on February 6, 1935. Theodore’s $3,200 was the highest bid for 75 acres, the west half of the northeast quarter of section 35, Neave Township. W. O. Finnarn signed as a witness.
+
+### [Deed, the estate of A. C. Robeson to Theodore Finnarn, June 4, 1937](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search)
+
+`deed-theodore-robeson-1937` · Darke County Recorder, deed book 218, pages 530–531. Documents ARCH1-000218-0530 and ARCH1-000218-0531.
+
+Sold at auction on May 29, 1937. Theodore’s $4,500 was the highest bid for 63.40 acres in the northwest quarter of section 35, Neave Township.
+
+### [Theodore Finnarn’s estate, transfer of land to Wm. O. Finnarn, June 20, 1950](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search)
+
+`transfer-theodore-finnarn-1950` · Darke County Recorder, probate case 23703, in deed book 258, pages 143–144. Documents ARCH1-000258-0143 and ARCH1-000258-0144.
+
+Theodore died December 12, 1949, without a will. Lists his lots in Greenville and four purchases in Neave Township, with the book and page of each deed. All of it went to his son, Wm. O. Finnarn. The acres in Neave add up to about 278.
+
+### [Deed, William O. Finnarn to his family, 1979](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search)
+
+`deed-ora-finnarn-1979` · Darke County Recorder, deed book 484, page 101.
+
+Five acres in the southwest quarter of section 35, Neave Township, described as part of the 100-acre tract that came to him in deed book 258, page 143. That is the tract his father bought in 1925.
+
+### [William O. Finnarn’s estate, transfer of land, July 25, 1983](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search)
+
+`transfer-ora-finnarn-1983` · Darke County Recorder, probate case 41592, in deed book 519, pages 44–45.
+
+He died October 28, 1982, with a will. Names Georgia Finnarn, of Piqua, as his surviving spouse, with the use of his Butler Township farm for her life. It is the 97½ acres he bought in 1933. The living people it names are left out here.
+
+### [Neave Township landowner map, 1967](https://web.archive.org/web/20020329085305/http://dcoweb.org:80/land/1967/neave6a.gif)
+
+`plat-1967-neave` · Town & Country Publishing farm plat book, scanned by Darke County OHGenWeb and kept by the Internet Archive.
+
+Shows William O. Finnarn with 138 and 132 acres in section 35, on both sides of the middle of the section and along US 127.
+
+### [Farm list for Darke County, 1967, Theodore L. Finnarn entry](https://web.archive.org/web/20020329090500/http://dcoweb.org:80/land/1967/own3a.gif)
+
+`owners-1967-finnarn` · Same plat book as the 1967 landowner map, D to G page.
+
+“Finnarn, Theodore L., 211 S. Broadway, Greenvlle, Neave, OP.” The page doesn’t explain its codes. OP probably means operator and OO owner and operator, since the map names his father as the owner.
+
 ## Death and McClellan
 
 ### [Marriage of William Death and Mary A. McClellan, Aug 16, 1862](https://www.familysearch.org/ark:/61903/3:1:9392-S53H-XX)
@@ -390,6 +456,21 @@ The ship’s published chronology gives the New York docking date. The passenger
 `passenger-jeannie-1946` · New York passenger arrivals, page 52, group 2-H, no. 32.
 
 Jeannie, 23, British, of 17 Palmerston Road, Aberdeen, dependent of Pfc. Theodore L. Finnarn, South Broadway, Greenville. The list gives an approximate sailing date of February 3, 1946. The film is labelled February 10.
+
+### [Post Office Aberdeen Directory, 1941–42, Palmerston Road](https://archive.org/details/postofficeab194142aber/page/575/mode/1up)
+
+`directory-aberdeen-1941` · Street directory, p. 575. Scan: National Library of Scotland, CC BY-NC-SA 2.5 Scotland.
+
+Lists the fishermen’s mission, a grocer, a coal depot, millers, three fish merchants and a fishcurer, among others. There is no entry for number 17 and no Kelman on the road. It leaves out many households.
+
+**Saved:** [Page 575, with Palmerston Road](records/1941-aberdeen-directory-p575.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 575, with Palmerston Road](records/1941-aberdeen-directory-p575.jpg)
+
+</details>
 
 ### [1950 U.S. Census, Ora W., Theodore L., and Jeannie Finnarn](https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157389/43290879-Ohio-157389-0027.jpg)
 
