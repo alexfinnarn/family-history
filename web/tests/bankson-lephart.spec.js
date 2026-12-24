@@ -154,21 +154,27 @@ test('words in the story open the page they rest on', async ({ page }) => {
   expect(page.problems).toEqual([]);
 });
 
-test('a recording loads, and stops when the reader moves on', async ({ page }) => {
+test('each recording loads, and stops when the reader moves on', async ({ page }) => {
   await offline(page);
   await page.goto(PAGE);
   await ready(page);
-  await read(page, '“Dunham, alias Singletary”');
-  const audio = shown(page).locator('audio');
-  await expect(audio).toBeVisible();
-  const src = await audio.evaluate(a => a.getAttribute('src').split('#')[0]);
-  expect((await page.request.get(src)).ok(), src).toBe(true);
-  await audio.evaluate(a => {
-    a.pause = () => (window.__paused = true);
-  });
-  await read(page, 'Roy, farm hand');
-  await expect(shown(page)).toHaveAttribute('data-name', 'roy');
-  expect(await page.evaluate(() => window.__paused)).toBe(true);
+  for (const [title, next, nextName] of [
+    ['“Dunham, alias Singletary”', 'Roy, farm hand', 'roy'],
+    ['“Ansonia Girl Wins”', 'Groceries and a waitress', 'greenville'],
+  ]) {
+    await read(page, title);
+    const audio = shown(page).locator('audio');
+    await expect(audio).toBeVisible();
+    const src = await audio.evaluate(a => a.getAttribute('src').split('#')[0]);
+    expect((await page.request.get(src)).ok(), src).toBe(true);
+    await audio.evaluate(a => {
+      window.__paused = false;
+      a.pause = () => (window.__paused = true);
+    });
+    await read(page, next);
+    await expect(shown(page)).toHaveAttribute('data-name', nextName);
+    expect(await page.evaluate(() => window.__paused), title).toBe(true);
+  }
 });
 
 test('engravings stand over the clerk’s words, dated, and open the whole page', async ({ page }) => {

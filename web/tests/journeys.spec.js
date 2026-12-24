@@ -193,29 +193,35 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
     });
 
     if (id === 'family') {
-      test('the meeting recording loads and pauses when scrolling away', async ({ page }) => {
+      test('every recording loads, links in the ledger, and pauses when scrolling away', async ({ page }) => {
         await open(page);
-        const audio = page.locator('#stage [data-pane="meeting"] audio');
-        await expect(audio).toHaveAttribute('preload', 'metadata');
-        const src = await audio.evaluate(a => a.getAttribute('src').split('#')[0]);
-        const reply = await page.request.get(src);
-        expect(reply.ok(), src).toBe(true);
+        for (const text of ['Met at Rosalie Childers’s birthday party', 'Both were laid off from factories here']) {
+          const item = page.locator('.ledger .facts > li', { hasText: text });
+          await expect(item.locator('.origins a').first()).toHaveAttribute('href', /\.mp3$/);
+        }
+        for (const pane of ['meeting', 'grocery', 'drivein']) {
+          const audio = page.locator(`#stage [data-pane="${pane}"] audio`);
+          await expect(audio).toHaveAttribute('preload', 'metadata');
+          const src = await audio.evaluate(a => a.getAttribute('src').split('#')[0]);
+          const reply = await page.request.get(src);
+          expect(reply.ok(), `${pane}: ${src}`).toBe(true);
 
-        const meetingIndex = await page.locator('.scene').evaluateAll(all => all.findIndex(s => s.dataset.media === 'meeting'));
-        expect(meetingIndex).toBeGreaterThanOrEqual(0);
-        await read(page, meetingIndex);
-        await arrived(page, { media: 'meeting' });
-        await audio.evaluate(a => {
-          window.__pausedCount = 0;
-          const orig = a.pause.bind(a);
-          a.pause = () => {
-            window.__pausedCount++;
-            return orig();
-          };
-        });
-        await read(page, meetingIndex + 1);
-        await arrived(page, await page.locator('.scene').nth(meetingIndex + 1).evaluate(s => ({ ...s.dataset })));
-        expect(await page.evaluate(() => window.__pausedCount)).toBeGreaterThan(0);
+          const index = await page.locator('.scene').evaluateAll((all, p) => all.findIndex(s => s.dataset.media === p), pane);
+          expect(index, pane).toBeGreaterThanOrEqual(0);
+          await read(page, index);
+          await arrived(page, { media: pane });
+          await audio.evaluate(a => {
+            window.__pausedCount = 0;
+            const orig = a.pause.bind(a);
+            a.pause = () => {
+              window.__pausedCount++;
+              return orig();
+            };
+          });
+          await read(page, index + 1);
+          await arrived(page, await page.locator('.scene').nth(index + 1).evaluate(s => ({ ...s.dataset })));
+          expect(await page.evaluate(() => window.__pausedCount), pane).toBeGreaterThan(0);
+        }
       });
     }
 

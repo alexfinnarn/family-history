@@ -148,7 +148,7 @@ export const CROPS: Record<CropName, Crop> = {
     source: 'lephart-contest-1946',
     title: 'Ansonia Girl Wins District Contest',
     words:
-      'Will compete for state declamation title. A Darke county girl, Mary Evelyn Lephart, of Ansonia, has qualified for the state finals in annual Prince of Peace declamation contests sponsored by the Ohio Council of Churches. She was adjudged the winner yesterday in a district contest at Bluffton in which seven counties were represented.',
+      'Will compete for state declamation title. A Darke county girl, Mary Evelyn Lephart, of Ansonia, has qualified for the state finals in annual Prince of Peace declamation contests sponsored by the Ohio Council of Churches.',
     label: 'Greenville Daily Advocate, January 14, 1946',
     more: 'See it larger',
     share: 0.55,
