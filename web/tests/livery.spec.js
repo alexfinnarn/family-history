@@ -96,6 +96,26 @@ test('pictures and pages fit the right-hand side, on short and narrow screens to
   }
 });
 
+test('the map years say what they are, and fit on narrow screens', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await ready(page);
+  await expect(page.getByRole('group', { name: 'Map from' })).toBeAttached();
+  await expect(page.getByText('Map from', { exact: true })).toBeVisible();
+  for (const [width, height] of [[1280, 800], [1000, 560], [390, 844], [320, 640], [568, 320]]) {
+    await page.setViewportSize({ width, height });
+    const cut = await page.evaluate(() => {
+      const tools = document.querySelector('#stage .tools').getBoundingClientRect();
+      const parts = [...document.querySelectorAll('#stage .tools :is(#map-from, button, .closer)')].map(el => ({ name: el.textContent.trim(), box: el.getBoundingClientRect() }));
+      return parts.flatMap(({ name, box }, i) => [
+        ...(box.left < tools.left - 1 || box.right > tools.right + 1 || box.top < tools.top - 1 || box.bottom > tools.bottom + 1 ? [`${name} is cut off`] : []),
+        ...parts.slice(i + 1).filter(({ box: b }) => box.left < b.right - 1 && b.left < box.right - 1 && box.top < b.bottom - 1 && b.top < box.bottom - 1).map(other => `${name} is over ${other.name}`),
+      ]);
+    });
+    expect(cut, `${width} by ${height}`).toEqual([]);
+  }
+});
+
 test('a book page opens in full, and closes from the keyboard', async ({ page }) => {
   await offline(page);
   await page.goto(PAGE);

@@ -14,15 +14,18 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
     </span>
   </p>
   <div class="tools">
-    <div class="years" role="group" aria-label="Year of the map">
-      {
-        YEARS.map(year => (
-          <button type="button" data-moment={year} aria-pressed="false">
-            <small>{SURVEYS[year].month}</small> {year}
-          </button>
-        ))
-      }
-      <button type="button" data-moment="today" aria-pressed="false">Today</button>
+    <div class="choose">
+      <span id="map-from">Map from</span>
+      <div class="years" role="group" aria-labelledby="map-from">
+        {
+          YEARS.map(year => (
+            <button type="button" data-moment={year} aria-pressed="false">
+              <small>{SURVEYS[year].month}</small> {year}
+            </button>
+          ))
+        }
+        <button type="button" data-moment="today" aria-pressed="false">Today</button>
+      </div>
     </div>
     <a class="closer" id="closer" href={SURVEYS['1910'].item} hidden>Look closer</a>
   </div>
@@ -99,6 +102,12 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
     border-top: 2px solid var(--ink);
     background: var(--sheet);
   }
+  .choose {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    line-height: 1.2;
+  }
   .years {
     display: flex;
     gap: 0.4rem;
@@ -137,6 +146,16 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
       padding: 0.2rem 0.5rem;
       flex-wrap: nowrap;
       gap: 0.25rem;
+    }
+    /* Over the years, since a phone has no room beside them. */
+    .choose {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0;
+    }
+    .choose > span {
+      padding-left: 0.55rem;
+      font-size: 0.9rem;
     }
     .years {
       gap: 0;
