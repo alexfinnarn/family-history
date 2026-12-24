@@ -38,6 +38,7 @@ test('someone off the direct line follows the relative who connects them', async
   for (const [id, trail, relation] of [
     ['tommy-finnarn', ['Family tree', 'Theodore Lincoln', 'Ora', 'Theodore', 'Tommy'], 'Child of Theodore and Mary'],
     ['martha-harthan', ['Family tree', 'Theodore Lincoln', 'Ora', 'Theodore', 'Martha'], 'Married to Theodore Finnarn'],
+    ['catherine-mcmanus', ['Family tree', 'Theodore Lincoln', 'Ora', 'Theodore', 'Thomas', 'Thomas, the elder', 'Catherine'], 'Married to Thomas Finnarn, the elder'],
   ]) {
     await page.goto(`/family/${id}/`);
     await expect(page.getByRole('navigation', { name: 'Breadcrumb' }).getByRole('listitem')).toHaveText(trail);
@@ -52,6 +53,14 @@ test('two entries that may be one person say so on both pages', async ({ page })
   await expect(page.locator('.same')).toContainText('Rachel (Fisher) Clawson');
 });
 
+test('shared facts name who they are about, and nicknames show in breadcrumbs', async ({ page }) => {
+  await page.goto('/family/abraham-lincoln-reed/');
+  await expect(page.locator('.facts > li').filter({ hasText: 'Born in Kansas' })).toContainText('Georgia (Reed) Finnarn');
+  await expect(page.locator('.facts > li').filter({ hasText: 'Died in Wayne Township' }).locator('div > p').first()).not.toContainText('Abraham Lincoln Reed');
+  await page.goto('/family/penina-bankson/');
+  await expect(page.getByRole('navigation', { name: 'Breadcrumb' }).locator('[aria-current="page"]')).toHaveText('Nina');
+});
+
 test('every link into the story opens a real passage, and every chapter links back', async ({ page, request }) => {
   const passages = {};
   for (const id of CHAPTERS) {
@@ -64,8 +73,10 @@ test('every link into the story opens a real passage, and every chapter links ba
       expect(html, `${href} mentions ${id}`).toContain(`/chapters/${id}/#`);
     }
   }
-  for (const id of Object.keys(people)) {
-    const html = await (await request.get(`/family/${id}/`)).text();
+  for (const id of Object.keys(people).filter(pid => people[pid].living !== true)) {
+    const res = await request.get(`/family/${id}/`);
+    expect(res.ok(), id).toBe(true);
+    const html = await res.text();
     for (const [, chapter, passage] of html.matchAll(/href="\/chapters\/([^/]+)\/#([^"]+)"/g)) {
       expect(passages[chapter], `${id}: ${passage}`).toContain(passage);
     }
@@ -73,7 +84,7 @@ test('every link into the story opens a real passage, and every chapter links ba
 });
 
 test('the pages fit small screens and pass the accessibility check', async ({ page }) => {
-  for (const path of ['/family/', '/family/thomas-finnarn/', '/family/clarissa-knowles/', '/family/rachel-fisher/']) {
+  for (const path of ['/family/', '/family/thomas-finnarn/', '/family/clarissa-knowles/', '/family/clara-knowles/', '/family/barzilia-bankson/', '/family/rachel-fisher/']) {
     await page.goto(path);
     for (const width of [1440, 1152, 390, 320]) {
       await page.setViewportSize({ width, height: 640 });

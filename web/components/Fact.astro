@@ -7,7 +7,7 @@ import Wall from './Wall.astro';
 
 interface Props {
   event: CollectionEntry<'events'>;
-  /** Say who it happened to. A person's own page doesn't need to. */
+  /** Say who it happened to. Single-person facts on that person's own page don't need to. */
   who?: boolean;
 }
 const { event, who = false } = Astro.props;

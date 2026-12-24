@@ -9,6 +9,7 @@
   },
   "thomas-finnarn-sr": {
     "name": "Thomas Finnarn, the elder",
+    "called": "Thomas, the elder",
     "family": "finnarn",
     "spouses": ["bridget-gannon", "catherine-mcmanus"],
     "living": false
@@ -155,6 +156,7 @@
   },
   "penina-bankson": {
     "name": "Penina (Harris) Bankson, called Nina",
+    "called": "Nina",
     "family": "bankson",
     "parents": ["henry-harris", "caroline-mearick"],
     "spouses": ["barzilia-bankson"],

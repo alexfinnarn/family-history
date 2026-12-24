@@ -40,14 +40,22 @@ for (const [id, trail] of trails) {
   for (const parent of parentsOf(nodes.get(id)!)) if (!trails.has(parent.id)) trails.set(parent.id, [...trail, parent]);
 }
 export const isAncestor = (person: Person) => trails.has(person.id);
+/** Generations in the longest direct line (including the grandparent). */
+export const maxDepth = Math.max(...[...trails.values()].map(trail => trail.length));
+
+function offLineLink(person: Person): { via: 'parent' | 'spouse'; link: Person } {
+  const parent = parentsOf(person).find(isAncestor);
+  if (parent) return { via: 'parent', link: parent };
+  const spouse = spousesOf(person).find(isAncestor);
+  if (spouse) return { via: 'spouse', link: spouse };
+  throw new Error(`“${person.id}” isn’t connected to the four grandparents, so the family tree can’t place them.`);
+}
 
 /** The breadcrumb. Anyone off the direct line follows the relative who connects them to it. */
 export function trailTo(person: Person): Person[] {
   const direct = trails.get(person.id);
   if (direct) return direct;
-  const link = [...parentsOf(person), ...spousesOf(person), ...childrenOf(person)].find(isAncestor);
-  if (!link) throw new Error(`“${person.id}” isn’t connected to the four grandparents, so the family tree can’t place them.`);
-  return [...trails.get(link.id)!, person];
+  return [...trails.get(offLineLink(person).link.id)!, person];
 }
 
 /** How they fit in, without guessing anything the archive doesn't say. */
@@ -58,14 +66,14 @@ export function relation(person: Person): string {
     if (!back) return 'One of the four grandparents';
     return `${trail[0].first}’s ${'great-'.repeat(Math.max(0, back - 2))}${back > 1 ? 'grand' : ''}parent`;
   }
-  const parents = parentsOf(person);
-  if (parents.length) return `Child of ${parents.map(p => p.first).join(' and ')}`;
-  return `Married to ${trail.at(-2)!.name}`;
+  const { via, link } = offLineLink(person);
+  if (via === 'parent') return `Child of ${parentsOf(person).map(p => p.first).join(' and ')}`;
+  return `Married to ${link.name}`;
 }
 
 const chapters = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
 for (const { id, body, data } of chapters) {
-  const passages = [...(body ?? '').matchAll(/<Scene\b[^>]*? title="([^"]*)"/g)].map(m => m[1]);
+  const passages = [...(body ?? '').matchAll(/<Scene\b[^>]*?\s+title="([^"]*)"/g)].map(m => m[1]);
   const listed = Object.keys(data.people);
   const missing = passages.find(title => !listed.includes(title));
   if (missing) throw new Error(`“${id}” doesn’t say who is in “${missing}”. Add it to the chapter’s people, with [] if it names nobody.`);

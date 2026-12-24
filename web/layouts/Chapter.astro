@@ -38,7 +38,7 @@ const people = peopleIn(chapter);
       <nav class="people" aria-labelledby="people">
         <h2 id="people">People in this chapter</h2>
         <ul>
-          {people.map(({ id, name }) => <li><a href={at(`/family/${id}/`)}>{name}</a></li>)}
+          {people.map(({ href, name }) => <li><a href={href}>{name}</a></li>)}
         </ul>
         <p><a href={at('/family/')}>The whole family tree</a></p>
       </nav>
@@ -108,7 +108,7 @@ const people = peopleIn(chapter);
   }
   .people h2 {
     margin: 0 0 0.75rem;
-    font-size: 1.35rem;
+    font-size: 1.2em;
     line-height: 1.3;
   }
   .people ul {

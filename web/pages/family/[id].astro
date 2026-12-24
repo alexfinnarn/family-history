@@ -106,7 +106,7 @@ const family = [
       facts.length > 0 && (
         <>
           <h2>What we know</h2>
-          <ul class="facts">{facts.map(event => <Fact event={event} />)}</ul>
+          <ul class="facts">{facts.map(event => <Fact event={event} who={event.data.people.length > 1} />)}</ul>
         </>
       )
     }
@@ -178,11 +178,13 @@ const family = [
     font-size: 1.05rem;
   }
   /* Two parents stay side by side on a phone, so there is one step back to each. */
-  .parents {
-    grid-template-columns: 1fr 1fr;
+  .parents:has(> :nth-child(2)) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
   .parents .card {
     padding-inline: 0.75rem;
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
   .grandparents {
     display: none;
