@@ -2,7 +2,6 @@ import type { Leg, View } from '../../lib/routes';
 
 // The 1914 county history names the stops. The lines between them are ours.
 export const LEGS = {
-  father: { from: 'elphin', to: 'new-york', via: [[-11, 54.6], [-35, 50], [-58, 42.5]], guess: true },
   dublin: { from: 'elphin', to: 'dublin' },
   liverpool: { from: 'dublin', to: 'liverpool' },
   ocean: { from: 'liverpool', to: 'new-orleans', via: [[-4.8, 53.6], [-6, 51.5], [-14, 47], [-42, 33.5], [-68, 26.8], [-78.6, 26.6], [-80.2, 24.6], [-83.5, 24.4], [-88.8, 28.6]], guess: true },
@@ -15,12 +14,6 @@ export const LEGS = {
 } satisfies Record<string, Leg>;
 
 export const VIEWS = {
-  atlantic: {
-    box: [-93, 34, 2, 57],
-    places: { elphin: 'top', 'new-york': 'bottom', cincinnati: 'top' },
-    now: ['father'],
-    label: 'From Elphin to New York. The book gives the two ends, not the way between, so the line is dashed.',
-  },
   crossing: {
     box: [-96, 20, 4, 57],
     places: { elphin: 'left', liverpool: 'bottom', 'new-orleans': 'top' },

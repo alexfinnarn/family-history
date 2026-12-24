@@ -93,11 +93,20 @@ Different in each: how the title is drawn, the stage, and a color or two from th
 
 **Engravings.** Where a passage has only words for its source, set a real engraving from a book of the time above them, like a plate in an old book, with `web/components/Plate.astro`. See `Court.astro` in `web/looks/bankson-lephart/`.
 
-- Use engravings printed near the year of the passage, from a public-domain scan. Don't draw our own: a first try with drawn icons looked modern and cartoonish.
+- Use engravings printed near the year of the passage, from a public-domain scan. Look for a real one before making one.
 - Say in the caption when it was engraved, and that it doesn't show the person.
 - A picture of the family's own town beats any other. Howe's *Historical Collections of Ohio* has them for most counties.
 - Leave a map or record alone where the story is pointing at it.
 - Save the whole page in `research/records/` (ask before downloading), and list the crop in `plates.json`. `web/tools/cut_papers.mjs` keeps the ink and drops the paper.
+
+**Scenes made with AI.** Where we can find no scan or engraving, Alex can have a scene generated to match the engravings. Use `web/components/Drawing.astro`. The prompts and the style are in `plans/illustrations.md`.
+
+- The component puts an asterisk after the caption, which leads to a note in “How we know.” Add `drawings: true` to the chapter so the note is there. Don't repeat “made with AI” in the caption, and never give it an engraving date or a link to a page.
+- It shows a kind of scene, never evidence, and never “this is Thomas.” Show family members from behind or far off. Leave out anyone living.
+- No documents, signs or lettering, and nothing a relative would remember the real look of.
+- Leave Tommy's notice, Gunskirchen and Ploesti without one.
+- Save originals in `web/drawings/`, never in `research/records/`. Until one is made, an empty box keeps its place. The GitHub build fails while a box is left.
+- A real photograph or engraving replaces it as soon as we have one.
 
 ## 7. Write it
 

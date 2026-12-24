@@ -123,6 +123,10 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
   await expect(ledger.locator('.facts')).toContainText('Family account');
   await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
   await expect(ledger).toContainText('No single record names both husbands');
+  await expect(ledger.locator('#drawn')).toContainText('made with AI');
+  const drawing = page.locator('#stage [data-drawing="directions"]');
+  await expect(drawing.locator('img')).toHaveAttribute('alt', /broken bridge/);
+  await expect(drawing.locator('.star')).toHaveAttribute('href', '#drawn');
   // Each fact and guess is linked to where it was found, not to a list at the end.
   await expect(ledger.locator('.facts > li:not(:has(.origins a))')).toHaveCount(0);
   // No leading period from events with empty people, and no leaked story-map pin notes.

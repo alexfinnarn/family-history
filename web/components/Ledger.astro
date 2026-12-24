@@ -7,7 +7,7 @@ import Wall from './Wall.astro';
 interface Props {
   chapter: CollectionEntry<'chapters'>;
 }
-const { events, guesses, sources } = Astro.props.chapter.data;
+const { events, guesses, sources, drawings } = Astro.props.chapter.data;
 
 type Cited = CollectionEntry<'sources'>['data'];
 const cite = async (refs: typeof sources): Promise<Cited[]> => (await getEntries(refs)).map(s => s.data);
@@ -51,6 +51,7 @@ const others = await cite(sources.filter(({ id }) => !placed.has(id)));
     it was. We’ve done the same with our facts, and linked each one to where we found it. FamilySearch asks for a free
     account.
   </p>
+  {drawings && <p class="drawn" id="drawn">* Pictures with this mark are imagined scenes made with AI, in the style of the old engravings. They show the time, not our family.</p>}
   <ul class="key">
     <li><Wall of="brick" />Brick: written in a record or published notice</li>
     <li><Wall of="frame" />Frame: the family’s own account</li>
@@ -130,6 +131,10 @@ const others = await cite(sources.filter(({ id }) => !placed.has(id)));
     display: grid;
     grid-template-columns: 2.25rem 1fr;
     gap: 0.9rem;
+  }
+  .drawn {
+    margin-top: 1rem;
+    font-style: italic;
   }
   .key {
     margin-block: 1.5rem;

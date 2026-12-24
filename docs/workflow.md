@@ -92,7 +92,7 @@ The [research skill](../.agents/skills/family-research/SKILL.md) covers where to
 - `web/pages/help.astro` — “Help fill the gaps”, made from the `gaps` in each chapter's frontmatter. The email address and the wording of the emails are in `web/lib/contact.ts`.
 - `web/looks/<id>/` — what makes one chapter look like its source: its title, and the stage beside the story.
 - `web/looks/livery/sheets.ts` — lines the old fire maps up with today's streets, and names the views a chapter's scenes can move to.
-- `web/tools/cut_papers.mjs` — cuts excerpts and engravings out of the scans.
+- `web/tools/cut_papers.mjs` — cuts excerpts and engravings out of the scans, and prints the AI pictures saved in `web/drawings/`.
 - `web/tools/cut_grain.mjs` — makes the paper every page is printed on, from the blank margins of a page in `research/records/`.
 - `web/tools/fetch_sheets.mjs` — downloads the map crops again if `web/looks/livery/sheet-crops.json` changes.
 - `web/tools/shoot_chapter.mjs` — photographs every passage on desktop and phone.

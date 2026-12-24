@@ -103,13 +103,13 @@ test('reloading keeps the passage in view, and non-scene hashes stay put', async
 });
 
 test('a missing photograph asks for itself, by email', async ({ page }) => {
-  for (const [id, wanted] of [['aberdeen', 1], ['family', 2]]) {
+  for (const [id, wanted] of [['aberdeen', 1], ['family', 3]]) {
     await page.goto(`/chapters/${id}/`);
     const frames = page.locator('#stage [data-wanted]');
     await expect(frames).toHaveCount(wanted);
     for (const frame of await frames.all()) {
-      const link = frame.locator('a');
-      await expect(link).toHaveAttribute('aria-label', /^Do you have this\? .+/);
+      const link = frame.locator('a[href^="mailto:"]');
+      expect(await link.evaluate(a => a.getAttribute('aria-label') ?? a.textContent)).toMatch(/^Do you have .+/);
       const { subject } = letter(await link.getAttribute('href'));
       expect(subject).toMatch(/^How we got to Greenville: /);
       expect(subject.endsWith(` - ${await frame.getAttribute('data-wanted')}`)).toBe(true);

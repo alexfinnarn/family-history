@@ -1,6 +1,7 @@
 ---
 // What the right-hand side shows when a passage isn't about the map.
 import { getEntry } from 'astro:content';
+import Drawing from '../../components/Drawing.astro';
 import Excerpt from '../../components/Excerpt.astro';
 import Noted from '../../components/Noted.astro';
 import PageCrop from '../../components/PageCrop.astro';
@@ -15,7 +16,7 @@ import Acres from './Acres.astro';
 import cuts from './crops.json';
 import plates from './plates.json';
 
-export const PANES = ['noch-crow', 'water-boy', 'square', 'elizabeth', 'wedding', 'citizen', 'acres', 'teacher'] as const;
+export const PANES = ['noch-crow', 'quay', 'water-boy', 'square', 'elizabeth', 'wedding', 'citizen', 'acres', 'teacher'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
@@ -28,6 +29,16 @@ const square = openPage(howe, 'Page 531, Historical Collections of Ohio, by Henr
 
 {
   name === 'noch-crow' && (
+    <Drawing
+      name="cottage"
+      alt="A low thatched cottage among small stone-walled fields, with smoke rising from its chimney"
+      caption="A farm in the west of Ireland. We don’t know what Thomas’s looked like."
+      leave="8rem"
+    />
+  )
+}
+{
+  name === 'noch-crow' && (
     <PageCrop
       image={p525}
       page={525}
@@ -35,6 +46,25 @@ const square = openPage(howe, 'Page 531, Historical Collections of Ohio, by Henr
       marks={[[532, 334, 290, 40]]}
       words="was born on a farm near Noch Crow, Elphin Parish, County Roscommon, Ireland, January 1, 1839, a son of Thomas and Bridget (Gannon) Finnarn. His mother died when he was six weeks old, and his father married Miss Catherine Mc-"
       original={history}
+    />
+  )
+}
+{
+  name === 'quay' && (
+    <Drawing
+      name="quay"
+      alt="A woman in a shawl and a small boy, seen from behind, hold hands on a quay beside one trunk, facing tall sailing ships"
+      caption="Leaving by ship in the 1840s."
+    />
+  )
+}
+{
+  name === 'water-boy' && (
+    <Drawing
+      name="water-boy"
+      alt="A boy, seen from behind, carries a bucket and dipper toward a line of men laying railroad track"
+      caption="A water boy on a railroad in the 1850s."
+      leave="6rem"
     />
   )
 }
@@ -91,6 +121,16 @@ const square = openPage(howe, 'Page 531, Historical Collections of Ohio, by Henr
     />
   )
 }
+{
+  name === 'wedding' && (
+    <Drawing
+      name="wedding"
+      alt="A couple, seen from behind, stand before a man holding a book in a plain farmhouse room"
+      caption="A wedding before a justice of the peace."
+      leave="11rem"
+    />
+  )
+}
 {name === 'wedding' && <Noted source="marriage-finnarn-mccabe-1863" title="Thomas Finnarn and Mrs. Elizabeth McCabe, March 12, 1863" />}
 {name === 'citizen' && <Noted source="naturalization-thomas-finnarn-1865" title="Thomas becomes a citizen, October 5, 1865" />}
 {
@@ -115,6 +155,16 @@ const square = openPage(howe, 'Page 531, Historical Collections of Ohio, by Henr
       marks={[[486, 2037, 730, 40], [196, 2081, 172, 40]]}
       words="in renting land. His wife, however, owned a tract of twenty five acres, to which they later added by purchase twenty-five acres, and finally bought fifty acres more. Through thrift and"
       original={history}
+    />
+  )
+}
+{
+  name === 'teacher' && (
+    <Drawing
+      name="school"
+      alt="A young teacher at a blackboard in a one-room school, with children sitting two to a desk around a stove"
+      caption="A country school in the 1880s. We don’t know which one was Theodore’s."
+      leave="9rem"
     />
   )
 }

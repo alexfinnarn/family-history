@@ -1,0 +1,87 @@
+---
+// A scene we imagined and had AI draw in the manner of the real engravings. The asterisk
+// after its caption leads to a note that says so, in the chapter's “How we know”, which
+// the chapter turns on with “drawings: true”. The originals are in web/drawings/, and
+// web/tools/cut_papers.mjs prints them. Until a picture is made, an empty box keeps its
+// place so the page can be fitted around it. The builds that check and publish the site
+// refuse to run with a box still in them.
+import { getEntry } from 'astro:content';
+import sharp from 'sharp';
+import { writeAbout } from '../lib/contact';
+import { at } from '../lib/site';
+
+interface Props {
+  /** The picture's file name in web/drawings/, without .png. */
+  name: string;
+  alt: string;
+  caption: string;
+  /** The height to keep for whatever else is on the stage with it. */
+  leave?: string;
+  /** Where a relative's photograph belongs instead: a passage in the chapter's gaps, and how to ask for it. */
+  wanted?: { chapter: string; passage: string; ask: string };
+}
+const { name, alt, caption, leave = '0rem', wanted } = Astro.props;
+const entry = wanted && (await getEntry('chapters', wanted.chapter));
+if (wanted && !entry?.data.gaps.some(g => g.passage === wanted.passage)) throw new Error(`“${wanted.chapter}” has no gap listed for “${wanted.passage}”.`);
+const made = await sharp(`web/public/papers/${name}.webp`).metadata().catch(() => undefined);
+if (!made && import.meta.env.CI) throw new Error(`“${name}” is still an empty box. Save web/drawings/${name}.png and run node web/tools/cut_papers.mjs.`);
+const { width, height } = made ?? { width: 1200, height: 900 };
+---
+
+<figure class="drawing" data-drawing={name} data-wanted={wanted?.passage} style={`--shape: ${width / height}; --leave: ${leave}`}>
+  {made ? <img src={at(`/papers/${name}.webp`)} width={width} height={height} alt={alt} /> : <div class="box">Picture to come: {name}</div>}
+  <figcaption>{caption}<a class="star" href="#drawn" title="Imagined and made with AI" aria-label="Imagined and made with AI. See the note.">*</a>
+    {wanted && entry && <a class="ask" href={writeAbout({ id: wanted.chapter, title: entry.data.title }, wanted.passage)}>{wanted.ask}</a>}
+    {Astro.slots.has('related') && <div class="related"><slot name="related" /></div>}
+  </figcaption>
+</figure>
+
+<style>
+  .drawing {
+    --high: calc(var(--room, 100rem) - var(--leave));
+    margin: 0;
+    text-align: center;
+  }
+  img,
+  .box {
+    display: block;
+    width: min(100%, 32rem, var(--high) * var(--shape));
+    height: auto;
+    margin-inline: auto;
+    aspect-ratio: var(--shape);
+  }
+  img {
+    mix-blend-mode: multiply;
+  }
+  .box {
+    display: grid;
+    place-items: center;
+    border: 1.5px dashed var(--ink);
+  }
+  figcaption {
+    margin-top: 0.7rem;
+    text-wrap: balance;
+  }
+  .ask {
+    display: block;
+    width: fit-content;
+    margin: 0.3rem auto 0;
+  }
+  /* Bigger to touch than it looks. */
+  .star {
+    margin: -0.6em -0.7em -0.6em 0;
+    padding: 0.6em 0.7em 0.6em 0.1em;
+    font-style: normal;
+    text-decoration: none;
+  }
+  /* A phone on its side: what shares the stage is beside it, not under it. */
+  @media (width < 60rem) and (height < 30rem) {
+    .drawing {
+      --high: calc(var(--room, 100rem) - 1.5rem);
+    }
+    figcaption {
+      margin-top: 0.4rem;
+      line-height: 1.25;
+    }
+  }
+</style>

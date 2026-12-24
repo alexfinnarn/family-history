@@ -17,5 +17,6 @@ The site tells them in a different order, set by `order` in each chapter: Thomas
 ## Still to do on built chapters
 
 - **Records we can’t show:** Thomas and Aberdeen print our notes from four FamilySearch pages (`web/components/Noted.astro`), and the Banksons quote the 1853 court record in our type. If one can be shown, list it in the source’s `files` and it takes the place of the notes. See [Scans to save](../research/next.md#scans-to-save).
-- **Photographs only the family has:** Jeannie in uniform, the chuck wagon and the Farmers Union each keep an empty frame with a “Do you have this?” link (`web/components/Wanted.astro`). When a picture arrives, save it, show it in place of the frame, and delete it from the chapter’s `gaps`.
+- **Photographs only the family has:** the Chuck Wagon keeps its empty frame with a “Do you have this?” link. The ward, radio taxi and Farmers Union drawings have their own links asking for real photographs. When a picture arrives, save it, show it in place of the frame or scene, and delete it from the chapter’s `gaps`.
+- **Passages with little to look at:** see [illustrations.md](illustrations.md) for the finished scenes and the Chuck Wagon prompt.
 - **Not in any chapter:** the Reeds, Riggins and Brandons, beyond Georgia's marriage and divorce.
