@@ -147,6 +147,14 @@
     "died": "2010",
     "living": false
   },
+  "helen-kelman": {
+    "name": "Helen (Kelman) Post",
+    "family": "kelman",
+    "parents": ["james-kelman", "isabelle-macdonald"],
+    "born": "1920",
+    "died": "2005",
+    "living": false
+  },
   "barzilia-bankson": {
     "name": "Barzilia Bankson",
     "family": "bankson",

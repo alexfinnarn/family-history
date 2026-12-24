@@ -46,6 +46,26 @@ Work highest-leverage records first—one marriage application or death certific
   - Online image cutoffs: births >100 yrs, marriages >75 yrs, deaths >50 yrs.
   - Pull a Scottish **birth certificate first**: it gives the parents' exact marriage date and address, which makes pulling their marriage certificate (naming both sets of parents and mothers' maiden surnames) and disambiguating common surnames like `Kelman` in censuses much faster.
 
+- **Look for the relatives, not only the person.** A sister’s, brother’s or in-law’s papers often answer what the person’s own don’t. A petition for citizenship gives the wedding date and place, the spouse’s birthplace, and the ship and day of arrival. A Social Security file names both parents.
+- **Rosters and passenger lists often leave the ship off the page.** Go to the first image of the volume for the cover sheet, then check that no other ship’s papers start before your page. If you can’t rule that out, it’s a guess: say so in the chapter’s `guesses`.
+- **Match people by number where you can.** An Army serial number, a certificate number or a street address ties two records together better than a name does.
+- **Directories have advertisements.** Look for an index to advertisers near the front, since machine-read text often skips display ads. Check whether another business has the same words or picture before saying the wording is the family’s.
+- **Newspapers:**
+  - The Library of Congress is free, but its search turns away fast or repeated requests. Ask for one page of results at a time, wait between requests, and stop if it refuses.
+  - Its machine-read text is poor. Search for likely misreadings of the surname too, and for the street or the business.
+  - Papers from after about 1920 are mostly on paid sites.
+- **Sites that check for robots** (Newspapers.com, the British Newspaper Archive and the Silver City Vault so far): don’t try to get past the check. Put the search in `next.md` with the link and the exact words to look for, so a person can do it by hand.
+- **A search result is only a lead,** even when it quotes the page. Log it as “seen only in search results.”
+
+### Before you cite a clipping
+
+1. Open the page image, not the machine-read text, and read the words around the ones you want.
+2. Find the heading the item sits under. In long lists it may be columns away.
+3. Write down the paper, date and page from the image itself.
+4. Check that a day of the week and a date agree.
+5. Say how you saw it in the log: **Read** (the page), **Transcript**, **Index**, or **Seen only in search results**.
+6. Before committing, check page numbers, sheet numbers and counts against the image once more.
+
 ## 4. Promote verified records
 
 1. Save original scans/photos into `records/` using descriptive kebab-case filenames (e.g., `1905-lephart-clawson-marriage.jpg`).

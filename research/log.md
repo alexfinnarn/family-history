@@ -513,3 +513,31 @@ The Library of Congress has it to 1918, and its search worked this time. We sear
 - **Read:** [the 1920 census](https://www.familysearch.org/ark:/61903/3:1:33S7-9RNX-9335), January 2, 1920. Theodore, 53, “auto garage,” an employer, at 211. Ora, 24, a mechanic working for wages, at 123, with Georgia and Theodore, one. So the garage on the March 1920 fire map was almost certainly Theodore’s.
 - **Read:** [his marriage to Libbie Death](https://www.familysearch.org/ark:/61903/3:1:9392-SP3X-Y8), January 20, 1889.
 - **Read:** [the 1930 census](https://www.familysearch.org/ark:/61903/3:1:33S7-9RZK-QD3), Greenville. Theodore, 63, with Martha, her sister Deena Harthan, and his grandson Theodore, 11. His occupation looks like “none.” **Index:** [1940](https://www.familysearch.org/ark:/61903/1:1:KWX3-8TP) has Theodore, 74, widowed, with Ora, 44, and Theodore L., 21.
+
+## The Aberdeen chapter’s open questions, December 24, 2026
+
+Alex asked about Ora and Georgia’s wedding and divorce, the dance, the day Jeannie reached Greenville, and whether any blocked Kelman source would open. He is pretty sure the dance was in England, near where Theodore was stationed.
+
+### Two weddings and three crossings
+
+- **Read:** [Helen (Kelman) Post’s petition for citizenship](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9Z-7H2Y-R), Kansas City, Kansas, no. 91. Jeannie’s sister Helen, a registered nurse, married Stanley Post in Aberdeen on **May 12, 1945**, the date Jeannie’s obituary gives for her own wedding. She landed in New York on March 1, 1946 on the *Queen Mary*.
+- **Index:** [Helen’s Social Security file](https://www.familysearch.org/ark:/61903/1:1:6KW3-XJL9) names her parents as James Kelman and Isabella McDonald, which agrees with Jeannie’s obituary. The [index to her own obituary](https://www.familysearch.org/ark:/61903/1:1:QKT7-W1FS) names Jeannie Kelman Finnarn as her sister. Stanley [left the Army](https://www.familysearch.org/ark:/61903/1:1:Q2Q4-N23L) on October 9, 1945. His unit wasn’t found. It might show where the two couples met.
+- **Read:** [an Army roster](https://www.familysearch.org/ark:/61903/3:1:3QS7-894G-24ND) filed under June 20, 1945, with Pfc. Theodore L. Finnarn, 211 S. Broadway, Greenville. The volume [opens with the *Queen Mary*’s papers](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94G-2CL2). His page is stamped 337. We looked at small pictures of most of the pages between and saw no other ship’s cover sheet, so he almost certainly crossed on it. The page gives his job by number, 650, which the [Army’s 1944 list](https://archive.org/details/TM12-427) calls telephone switchboard operator. That fits the family’s memory that he knew his radio system from the war, but doesn’t prove it.
+- **Index:** [his enlistment](https://www.familysearch.org/ark:/61903/1:1:K8G9-ZCG), October 27, 1941, at Fort Thomas, Kentucky. The serial number, 15068369, is also on the roster and on Jeannie’s passenger list, so all three are the same man.
+- **Published:** the American Air Museum names the plane that turned back from Ploesti as [“Warmaid,”](https://americanarchive.iwm.org.uk/archive/aircraft/41-24259) on loan from another group. It also says the 93rd [went back to Hardwick](https://americanarchive.iwm.org.uk/archive/unit/93rd-bomb-group), in Norfolk, on August 27, 1943.
+- **Not found:** the town or year of the dance, and the day Jeannie reached Greenville.
+
+### Ora and Georgia
+
+- **Not found:** a marriage or a divorce, by record search, by full-text search for `Finnarn` with `divorce`, or on the web. The Library of Congress has no Greenville paper after 1918, and its search was too busy to finish.
+- **Read:** [Ora’s 1942 draft card](https://www.familysearch.org/ark:/61903/3:1:S3HT-DY4S-YRB). He works for himself at 211 S. Broadway and names his father, not a wife, as the person who will always know his address.
+- **Index:** Georgia [died as Georgia Finnarn](https://www.familysearch.org/ark:/61903/1:1:VKG8-8NJ) in 1989 and is [buried in Versailles](https://www.familysearch.org/ark:/61903/1:1:QVVL-P85R).
+
+### The Kelmans
+
+- **Index, a long shot:** the [Aberdeen Sheriff Court’s paternity cases](https://www.scottishindexes.com/courtlongresults.aspx?bd=0&eyd=0&ep=Aberdeen) include an Isabella McDonald of Ellon against a James Kelman, ironmoulder, of Aberdeen, in 1904–1905 and 1905–1906. Only the names match. `lead-kelman-mcdonald-1904`
+- **Still blocked:** the British Newspaper Archive and the Silver City Vault both check for robots in the app’s browser too. Alex has the links to search by hand.
+
+### Found along the way: 1972
+
+- **Seen only in search results:** the [*Dayton Daily News*, November 10, 1972, page 61](https://www.newspapers.com/newspage/405089118/). Ted Finnarn of Greenville, 23, was the Democratic candidate for the 81st Ohio House seat and lost to Robert Netzley by nearly 10,000 votes. He complained of a card headed “Finnarn: Legalize Marijuana” that he said smeared him. Netzley denied the charges. This is the 1972 campaign we couldn’t find before.

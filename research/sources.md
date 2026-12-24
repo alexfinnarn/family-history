@@ -437,6 +437,34 @@ One stone for William O., Thomas, Mary E., Theodore and Martha L. It gives Thoma
 
 The widow of Thomas Finnarn, “a pioneer of Greenville and Darke County,” died Friday afternoon at 85. She left four sons: Henry McCabe, by her first marriage, Theodore and Lee, all of Greenville, and Harry of Dayton. The funeral was at Theodore’s house.
 
+### [Army roster of men landing in New York, June 20, 1945, Theodore L. Finnarn](https://www.familysearch.org/ark:/61903/3:1:3QS7-894G-24ND)
+
+`roster-theodore-lincoln-1945` · New York passenger lists, vol. 15018, stamped page 337, roster 10248-K.
+
+Pfc. Theodore L. Finnarn, Air Corps, of 211 S. Broadway, Greenville. The serial number, 15068369, is the one on his enlistment record. The page doesn’t name the ship. The volume opens with the Queen Mary, arriving June 20, 1945 from Greenock, Scotland, and we found no other ship’s cover sheet before this page.
+
+[The Queen Mary’s papers, which open the volume](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94G-2CL2)
+
+### [Army enlistment record, Theodore L. Finnarn, October 27, 1941](https://www.familysearch.org/ark:/61903/1:1:K8G9-ZCG)
+
+`enlistment-theodore-lincoln-1941` · World War II Army Enlistment Records, 1938–1946, index.
+
+Enlisted at Fort Thomas, Newport, Kentucky, in the Regular Army. Born 1918 in Ohio, living in Darke County, single, four years of high school, a welder or flame cutter. Serial number 15068369. The Army’s own punched card, as indexed. There is no page to see.
+
+### [Ohio death index, Georgia Finnarn, November 6, 1989](https://www.familysearch.org/ark:/61903/1:1:VKG8-8NJ)
+
+`death-georgia-finnarn-1989` · Ohio Department of Health, index.
+
+Born October 12, 1897 in Kansas, died in Darke County under the name Finnarn. The grave index puts her in Greenlawn Cemetery, Versailles. Ora is on his father’s stone in Greenville.
+
+[Find a Grave index, Greenlawn Cemetery, Versailles](https://www.familysearch.org/ark:/61903/1:1:QVVL-P85R)
+
+### [Ora Finnarn’s 1942 draft card](https://www.familysearch.org/ark:/61903/3:1:S3HT-DY4S-YRB)
+
+`draft-ora-finnarn-1942` · Fourth registration, serial no. U737, Darke County.
+
+William Ora Finnarn, 46, works for himself and lives at 211 S. Broadway. The person who will always know his address is his father, Theo. Finnarn, at the same house.
+
 ## Death and McClellan
 
 ### [Marriage of William Death and Mary A. McClellan, Aug 16, 1862](https://www.familysearch.org/ark:/61903/3:1:9392-S53H-XX)
@@ -663,6 +691,20 @@ Original schedule excerpt. Theodore L., 31, was the son of household head Ora W.
 ![Excerpt naming Ora W., Theodore L. and Jeannie Finnarn](records/1950-census-finnarn.jpg)
 
 </details>
+
+### [Helen (Kelman) Post’s petition for citizenship, Kansas](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9Z-7H2Y-R)
+
+`citizenship-helen-post` · U.S. District Court, Kansas City, Kansas, petition no. 91.
+
+Helen Post, a registered nurse, born in Aberdeen on January 16, 1920. She married Stanley, born in Moberly, Missouri, in Aberdeen on May 12, 1945. She sailed from Southampton and landed in New York on March 1, 1946, on the Queen Mary. She gives her age as 31, so the petition dates from about 1951.
+
+### [Social Security file of Helen I. (Kelman) Post](https://www.familysearch.org/ark:/61903/1:1:6KW3-XJL9)
+
+`ssn-helen-post` · Numident files, 1936–2007, index.
+
+Born in Aberdeen on January 16, 1920. Her parents are James Kelman and Isabella McDonald. The index to her obituary calls her a private duty nurse and names Jeannie Kelman Finnarn as her sister.
+
+[Obituary index, Washington Times, December 11, 2005](https://www.familysearch.org/ark:/61903/1:1:QKT7-W1FS)
 
 ## Bankson, Hendrickson and Harris
 
@@ -1413,3 +1455,26 @@ Landed at Le Havre February 6, 1945, the date on Chic’s discharge paper. First
 `ohio-constitution-1851`
 
 Gives the vote to “every white male citizen of the United States” aged twenty-one who had lived in the state a year.
+
+### [The Queen Mary arriving in New York, June 20, 1945](https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_20Jun1945_NewYork.jpeg)
+
+`queen-mary-photo-1945` · U.S. Navy photograph 80-GK-5645, National Archives. Public domain.
+
+The ship still has its gray wartime paint, and is bringing thousands of American troops home from Europe.
+
+[National Archives catalog](https://catalog.archives.gov/id/521011)
+
+**Saved:** [The Queen Mary off Manhattan, June 20, 1945](records/1945-queen-mary-new-york.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The Queen Mary off Manhattan, June 20, 1945](records/1945-queen-mary-new-york.jpg)
+
+</details>
+
+### [The 93rd Bomb Group’s stations](https://americanarchive.iwm.org.uk/archive/unit/93rd-bomb-group)
+
+`bomb-group-93-stations` · American Air Museum in Britain.
+
+The group returned from Libya to Hardwick, in Norfolk, on August 27, 1943 and flew from there until it went home in June 1945.

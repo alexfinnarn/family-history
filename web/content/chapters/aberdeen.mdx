@@ -3,7 +3,7 @@ title: Aberdeen and the war
 years: 1917 to 1946
 order: 3
 description: Theodore is from Greenville and Jeannie from Aberdeen. A war brings them together, and she crosses an ocean to live in his town.
-events: [jeannie-born, ora-draft-1917, ora-georgia-license, theodore-lincoln-born, georgia-1930-census, theodore-lincoln-enlisted, theodore-lincoln-missions, theodore-lincoln-ploesti, jeannie-theodore-met, theodore-lincoln-jeannie-married, queen-mary-docked, jeannie-ohio, ora-died]
+events: [helen-born, jeannie-born, ora-draft-1917, ora-georgia-license, theodore-lincoln-born, georgia-1930-census, theodore-lincoln-enlisted, theodore-lincoln-missions, theodore-lincoln-ploesti, jeannie-theodore-met, theodore-lincoln-jeannie-married, helen-married, theodore-lincoln-home, queen-mary-docked, jeannie-ohio, helen-new-york, ora-died]
 guesses:
   - claim: The Jeanie Kelman in Scotland’s 1922 birth index is our Jeannie.
     why: The name, year and part of Aberdeen fit. We haven’t seen the entry itself, which would name her parents.
@@ -11,10 +11,13 @@ guesses:
   - claim: Ora and Georgia married before Theodore’s birth in 1918.
     why: Ora said he was single on June 5, 1917. A paper that September lists their marriage license, the family puts their son’s birth in 1918, and the 1920 census calls them husband and wife. We haven’t found a record of the wedding.
     sources: [draft-ora-finnarn-1917, license-ora-georgia-1917, census-1920-finnarn, ohgenweb-2000]
+  - claim: Theodore came home on the Queen Mary.
+    why: His page is in a volume of New York arrivals that opens with that ship’s papers, for the same day. The page itself doesn’t name a ship.
+    sources: [roster-theodore-lincoln-1945]
   - claim: The Staff Sergeant Finnarn in the 1943 reports is our Theodore.
-    why: The reports give only a surname. A roster of the same crew has Theodore L. Finnarn of Greenville, Ohio, and his enlistment record is summed up as born in 1918, of Darke County.
-    sources: [sorties-93bg-1943, sortie-ploesti-1943, ploesti-roster, hardwick-finnarn]
-sources: [obit-jeannie-finnarn-2010, draft-ora-finnarn-1917, license-ora-georgia-1917, ohgenweb-2000, census-1920-finnarn, census-1930-reed, census-1950-finnarn, passenger-jeannie-1946, directory-aberdeen-1941, queen-mary-timeline, sorties-93bg-1943, sortie-ploesti-1943, ploesti-roster, hardwick-finnarn, hardwick-ploesti, aam-finnarn-photo, transfer-ora-finnarn-1983]
+    why: The reports give only a surname. A roster of the same crew has Theodore L. Finnarn of Greenville, Ohio, and his enlistment record has him born in 1918 and living in Darke County.
+    sources: [sorties-93bg-1943, sortie-ploesti-1943, ploesti-roster, enlistment-theodore-lincoln-1941]
+sources: [obit-jeannie-finnarn-2010, ssn-helen-post, citizenship-helen-post, draft-ora-finnarn-1917, license-ora-georgia-1917, ohgenweb-2000, census-1920-finnarn, census-1930-reed, census-1950-finnarn, death-georgia-finnarn-1989, enlistment-theodore-lincoln-1941, bomb-group-93-stations, roster-theodore-lincoln-1945, queen-mary-photo-1945, passenger-jeannie-1946, directory-aberdeen-1941, queen-mary-timeline, sorties-93bg-1943, sortie-ploesti-1943, ploesti-roster, hardwick-finnarn, hardwick-ploesti, aam-finnarn-photo, transfer-ora-finnarn-1983]
 drawings: true
 gaps:
   - passage: A nurse in wartime
@@ -22,26 +25,27 @@ gaps:
   - passage: Staff Sergeant Finnarn
     want: A photograph of Theodore in uniform.
   - passage: A dance somewhere
-    want: Where and when the dance was, or a story either of them told about it.
+    want: The town and the year of the dance, or a story either of them told about it.
     most:
       place: 3
       ask: How Jeannie and Theodore met, and anything she said about leaving Scotland.
   - passage: Four days
-    want: A wedding picture.
+    want: A wedding picture, of either sister.
     most:
       place: 1
       ask: Any photograph of Jeannie or Theodore Lincoln, most of all from the war or their wedding.
   - passage: The Queen Mary
-    want: Anything Jeannie said about leaving Scotland, the crossing, or her first months in Greenville.
+    want: Anything Jeannie said about leaving Scotland, the crossing, or the day she reached Greenville.
 people:
-  One of seven: [jeannie-kelman, james-kelman, isabelle-macdonald]
+  One of seven: [jeannie-kelman, helen-kelman, james-kelman, isabelle-macdonald]
   A boy in Greenville: [ora-finnarn, georgia-reed, theodore-lincoln-finnarn, eva-reed, theodore-finnarn]
-  A nurse in wartime: [jeannie-kelman]
+  A nurse in wartime: [jeannie-kelman, helen-kelman]
   Staff Sergeant Finnarn: [theodore-lincoln-finnarn]
   “Immediately after take off”: [theodore-lincoln-finnarn]
   A dance somewhere: [jeannie-kelman, theodore-lincoln-finnarn]
-  Four days: [jeannie-kelman, theodore-lincoln-finnarn, boyce-bankson]
-  The Queen Mary: [jeannie-kelman, thomas-finnarn]
+  Four days: [jeannie-kelman, theodore-lincoln-finnarn, helen-kelman, boyce-bankson]
+  Theodore goes first: [theodore-lincoln-finnarn, jeannie-kelman]
+  The Queen Mary: [jeannie-kelman, helen-kelman, thomas-finnarn]
   17 Palmerston Road: [jeannie-kelman, theodore-lincoln-finnarn, ora-finnarn]
   What we don’t know: [jeannie-kelman, james-kelman, theodore-lincoln-finnarn]
 ---
@@ -52,29 +56,27 @@ import Scene from '../../looks/aberdeen/Scene.astro';
 
 Jeannie Kelman is born in Aberdeen, Scotland, on September 29, 1922. Her parents are James and Isabelle. William, James, Nancy, Andy, Betty and Helen are her brothers and sisters.
 
-We know this from <Source id="obit-jeannie-finnarn-2010">her obituary</Source>. The Scottish birth index has a Jeanie Kelman, with one n, born in Aberdeen that year. She is most likely ours.
+We know this from <Source id="obit-jeannie-finnarn-2010">her obituary</Source>. <Source id="ssn-helen-post">Helen’s Social Security file</Source> names the same parents. The Scottish birth index has a Jeanie Kelman, with one n, born in Aberdeen that year. She is most likely ours.
 
 </Scene>
 
 <Scene media="ora" title="A boy in Greenville" turn="Our notes, and her census page">
 
-In June 1917 Ora Finnarn, Theodore’s son from the livery, <Source id="draft-ora-finnarn-1917">registers for the draft</Source>. He is 21, a laborer, and single. A <Source id="ohgenweb-2000">family account</Source> names Ora and Georgia Reed as the parents of Theodore Lincoln Finnarn, born in Greenville in 1918.
+In June 1917 Ora Finnarn, Theodore’s son from the livery, <Source id="draft-ora-finnarn-1917">registers for the draft</Source>. He is 21 and single. That September he and Georgia Reed, of Versailles, <Source id="license-ora-georgia-1917">take out a marriage license</Source>. Their son, <Source id="ohgenweb-2000">Theodore Lincoln Finnarn</Source>, is born in Greenville in 1918, and in January 1920 the <Source id="census-1920-finnarn">census</Source> finds the three of them at home.
 
-That September the Greenville paper <Source id="license-ora-georgia-1917">lists a marriage license</Source> for Ora, 22, now a liveryman, and Georgia M. Reed, 19, of Versailles. We haven’t found the wedding itself. In January 1920 the <Source id="census-1920-finnarn">census</Source> finds them at home with Theodore, who is one.
-
-We don’t know if they ever divorced. In 1930 the census <Source id="census-1930-reed">calls Georgia divorced</Source>. She is in Troy, in her brother’s house with their mother, and sells in a department store. In 1950 it <Source id="census-1950-finnarn">marks Ora as separated</Source>. Neither entry names the other spouse. But after Ora dies in 1982, the probate court <Source id="transfer-ora-finnarn-1983">names Georgia as his surviving spouse</Source>. His will leaves her the use of a farm for life.
+It doesn’t last, but we’ve found no divorce. In 1930 the census <Source id="census-1930-reed">calls Georgia divorced</Source>. She is in Troy, in her brother’s house with their mother, and sells in a department store. In 1950 it <Source id="census-1950-finnarn">marks Ora as separated</Source>. But when Ora dies in 1982, the probate court <Source id="transfer-ora-finnarn-1983">names Georgia as his surviving spouse</Source>, and his will leaves her the use of a farm for life. She <Source id="death-georgia-finnarn-1989">dies in 1989</Source>, still Georgia Finnarn.
 
 </Scene>
 
 <Scene media="nurse" title="A nurse in wartime" turn="A hospital ward in wartime">
 
-Jeannie serves in <Source id="obit-jeannie-finnarn-2010">Britain’s Nursing Corps</Source> during the war, and works as a nurse in England and Scotland. She turns 17 the month Britain enters it. Her obituary doesn’t name the towns.
+Jeannie serves in <Source id="obit-jeannie-finnarn-2010">Britain’s Nursing Corps</Source> during the war, and works as a nurse in England and Scotland. She turns 17 the month Britain enters it. Her obituary doesn’t name the towns. Her sister Helen, two years older, <Source id="citizenship-helen-post">is a nurse too</Source>.
 
 </Scene>
 
 <Scene view="missions" title="Staff Sergeant Finnarn" turn="Five missions, July 1943">
 
-A <Source id="hardwick-finnarn">summary of Theodore’s enlistment</Source> gives October 1941 and lists his trade as welder or flame cutter.
+Theodore <Source id="enlistment-theodore-lincoln-1941">enlists in October 1941</Source>, at Fort Thomas, Kentucky. The Army lists his trade as welder or flame cutter.
 
 The 93rd Bomb Group’s July reports give us a surname, Finnarn. A <Source id="ploesti-roster">roster of Lieutenant Howard Freese’s crew</Source> gives us a gunner named Theodore L. Finnarn of Greenville. That’s almost certainly our man, and the American Air Museum has <Source id="aam-finnarn-photo">a small picture of him</Source>. They fly a B-24, a bomber with four engines and ten men. The group’s home field is in England, but that summer it flies from Libya. Between July 2 and July 19, <Source id="sorties-93bg-1943">the crew’s reports</Source> put him over Italy five times.
 
@@ -90,9 +92,9 @@ They turn back. The group had 37 planes on that mission, and <Source id="hardwic
 
 <Scene media="dance" title="A dance somewhere" turn="A wartime dance">
 
-The family says Jeannie and Theodore met at a dance. We don’t know the town or the year.
+The family says Jeannie and Theodore met at a dance. One of their grandsons is pretty sure it was in England, somewhere near where Theodore was stationed.
 
-She nursed in England and Scotland, and his bomb group’s home field was in England. So it could have been in either country. Someone in the family may still know.
+That fits. Jeannie nursed in England, and at the end of August 1943 Theodore’s bomb group <Source id="bomb-group-93-stations">went back to Hardwick</Source>, its field in Norfolk. We don’t know the town or the year. Someone in the family may still know.
 
 </Scene>
 
@@ -100,13 +102,23 @@ She nursed in England and Scotland, and his bomb group’s home field was in Eng
 
 On Tuesday, May 8, 1945, the war in Europe is over. According to her obituary, that Saturday, May 12, <Source id="obit-jeannie-finnarn-2010">Jeannie and Theodore are married</Source> in Aberdeen.
 
+They aren’t the only ones. Helen marries an American too, Stanley Post of Missouri. <Source id="citizenship-helen-post">Her citizenship papers</Source> give the same city and the same day. We don’t know if the sisters shared a ceremony.
+
 Another Darke County soldier is in Europe that spring, with the infantry. Chic Bankson is the other grandfather in this story, and [his chapter](/chapters/bankson-lephart/) comes next.
+
+</Scene>
+
+<Scene media="arrival" title="Theodore goes first" turn="New York, June 20, 1945">
+
+Theodore goes home without her. Less than six weeks after the wedding, <Source id="roster-theodore-lincoln-1945">an Army list</Source> has him landing in New York on June 20, 1945, bound for 211 South Broadway, Greenville.
+
+This is the *Queen Mary* in New York that day, <Source id="queen-mary-photo-1945">bringing thousands of American troops home</Source>. He is almost certainly on board. His page doesn’t name a ship, but it’s filed with this one’s papers.
 
 </Scene>
 
 <Scene media="rail" title="The Queen Mary" turn="New York, from the rail">
 
-In February 1946, nine months after the wedding, <Source id="passenger-jeannie-1946">Jeannie crosses the ocean</Source> on the *Queen Mary*. She is 23. The ship <Source id="queen-mary-timeline">docks in New York on February 10</Source>, according to its published history. We don’t know which day Jeannie reached Greenville.
+In February 1946, nine months after the wedding, <Source id="passenger-jeannie-1946">Jeannie crosses the ocean</Source> on the *Queen Mary*. She is 23. The ship <Source id="queen-mary-timeline">docks in New York on February 10</Source>, according to its published history. Helen <Source id="citizenship-helen-post">follows on March 1</Source>, on the same ship. We don’t know which day Jeannie reached Greenville.
 
 About a hundred years earlier, [his great-grandfather](/chapters/thomas/) crossed the same ocean as a boy. That trip took seven and a half weeks.
 
@@ -118,13 +130,18 @@ The ship’s list has one line for her. It gives <Source id="passenger-jeannie-1
 
 In <Source id="directory-aberdeen-1941">Aberdeen’s 1941 directory</Source>, that road has a mission for deep-sea fishermen, a grocer, a coal depot, millers and three fish merchants. It doesn’t list number 17, or any Kelmans there.
 
-She is going to South Broadway, in Greenville. That’s the street where Ora was living when <Source id="draft-ora-finnarn-1917">he registered for the draft</Source> in 1917.
+She is going to South Broadway, in Greenville. Ora was living there when <Source id="draft-ora-finnarn-1917">he registered for the draft</Source> in 1917.
 
 </Scene>
 
 <Scene view="voyage" title="What we don’t know" turn="Aberdeen to Greenville">
 
-We don’t know what her father did for a living, or who her grandparents were. The records in Scotland should answer some of that.
+We don’t know what Jeannie’s father did for a living, or who her grandparents were. These places may be able to tell us, but someone has to ask, pay or search by hand:
+
+- [Scotland’s People](https://www.scotlandspeople.gov.uk/), for the birth, marriage and census records.
+- [NHS Grampian Archives](https://www.abdn.ac.uk/collections/our-collections/browse/archive-collections/nhs-grampian-archives/services-and-access/), for a file on Jeannie’s nurse training.
+- [The British Newspaper Archive](https://www.britishnewspaperarchive.co.uk/), for the two weddings.
+- [Newspapers.com](https://www.newspapers.com/paper/greenville-daily-advocate/22859/), for Greenville’s *Daily Advocate* in February 1946, when Jeannie arrived.
 
 If you have a wedding picture, a photograph of Jeannie in uniform, a letter, or a story one of them told about the war, we’d love to add it.
 

@@ -1680,5 +1680,99 @@
     "citation": "Richmond Palladium and Sun-Telegram, p. 3, Library of Congress",
     "url": "https://www.loc.gov/resource/sn86058226/1921-09-12/ed-1/?sp=3",
     "note": "The widow of Thomas Finnarn, “a pioneer of Greenville and Darke County,” died Friday afternoon at 85. She left four sons: Henry McCabe, by her first marriage, Theodore and Lee, all of Greenville, and Harry of Dayton. The funeral was at Theodore’s house."
+  },
+  "roster-theodore-lincoln-1945": {
+    "title": "Army roster of men landing in New York, June 20, 1945, Theodore L. Finnarn",
+    "kind": "travel",
+    "group": "finnarn",
+    "citation": "New York passenger lists, vol. 15018, stamped page 337, roster 10248-K",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894G-24ND",
+    "links": [
+      {
+        "label": "The Queen Mary’s papers, which open the volume",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94G-2CL2"
+      }
+    ],
+    "note": "Pfc. Theodore L. Finnarn, Air Corps, of 211 S. Broadway, Greenville. The serial number, 15068369, is the one on his enlistment record. The page doesn’t name the ship. The volume opens with the Queen Mary, arriving June 20, 1945 from Greenock, Scotland, and we found no other ship’s cover sheet before this page."
+  },
+  "enlistment-theodore-lincoln-1941": {
+    "title": "Army enlistment record, Theodore L. Finnarn, October 27, 1941",
+    "kind": "military",
+    "group": "finnarn",
+    "citation": "World War II Army Enlistment Records, 1938–1946, index",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:K8G9-ZCG",
+    "note": "Enlisted at Fort Thomas, Newport, Kentucky, in the Regular Army. Born 1918 in Ohio, living in Darke County, single, four years of high school, a welder or flame cutter. Serial number 15068369. The Army’s own punched card, as indexed. There is no page to see."
+  },
+  "queen-mary-photo-1945": {
+    "title": "The Queen Mary arriving in New York, June 20, 1945",
+    "kind": "photograph",
+    "group": "period",
+    "citation": "U.S. Navy photograph 80-GK-5645, National Archives. Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_20Jun1945_NewYork.jpeg",
+    "links": [
+      {
+        "label": "National Archives catalog",
+        "url": "https://catalog.archives.gov/id/521011"
+      }
+    ],
+    "files": [
+      {
+        "path": "records/1945-queen-mary-new-york.jpg",
+        "caption": "The Queen Mary off Manhattan, June 20, 1945"
+      }
+    ],
+    "note": "The ship still has its gray wartime paint, and is bringing thousands of American troops home from Europe."
+  },
+  "citizenship-helen-post": {
+    "title": "Helen (Kelman) Post’s petition for citizenship, Kansas",
+    "kind": "court",
+    "group": "kelman",
+    "citation": "U.S. District Court, Kansas City, Kansas, petition no. 91",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9Z-7H2Y-R",
+    "note": "Helen Post, a registered nurse, born in Aberdeen on January 16, 1920. She married Stanley, born in Moberly, Missouri, in Aberdeen on May 12, 1945. She sailed from Southampton and landed in New York on March 1, 1946, on the Queen Mary. She gives her age as 31, so the petition dates from about 1951."
+  },
+  "ssn-helen-post": {
+    "title": "Social Security file of Helen I. (Kelman) Post",
+    "kind": "vital",
+    "group": "kelman",
+    "citation": "Numident files, 1936–2007, index",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:6KW3-XJL9",
+    "links": [
+      {
+        "label": "Obituary index, Washington Times, December 11, 2005",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QKT7-W1FS"
+      }
+    ],
+    "note": "Born in Aberdeen on January 16, 1920. Her parents are James Kelman and Isabella McDonald. The index to her obituary calls her a private duty nurse and names Jeannie Kelman Finnarn as her sister."
+  },
+  "bomb-group-93-stations": {
+    "title": "The 93rd Bomb Group’s stations",
+    "kind": "military",
+    "group": "period",
+    "citation": "American Air Museum in Britain",
+    "url": "https://americanarchive.iwm.org.uk/archive/unit/93rd-bomb-group",
+    "note": "The group returned from Libya to Hardwick, in Norfolk, on August 27, 1943 and flew from there until it went home in June 1945."
+  },
+  "death-georgia-finnarn-1989": {
+    "title": "Ohio death index, Georgia Finnarn, November 6, 1989",
+    "kind": "vital",
+    "group": "finnarn",
+    "citation": "Ohio Department of Health, index",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:VKG8-8NJ",
+    "links": [
+      {
+        "label": "Find a Grave index, Greenlawn Cemetery, Versailles",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QVVL-P85R"
+      }
+    ],
+    "note": "Born October 12, 1897 in Kansas, died in Darke County under the name Finnarn. The grave index puts her in Greenlawn Cemetery, Versailles. Ora is on his father’s stone in Greenville."
+  },
+  "draft-ora-finnarn-1942": {
+    "title": "Ora Finnarn’s 1942 draft card",
+    "kind": "military",
+    "group": "finnarn",
+    "citation": "Fourth registration, serial no. U737, Darke County",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DY4S-YRB",
+    "note": "William Ora Finnarn, 46, works for himself and lives at 211 S. Broadway. The person who will always know his address is his father, Theo. Finnarn, at the same house."
   }
 }

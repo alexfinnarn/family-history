@@ -20,7 +20,7 @@
     "summary": "Georgia Monna Reed — born 1897-10-12 (Auburn, Shawnee County, Kansas), died 1989-11-06 (Greenville, Darke County, OH).",
     "warning": "Duplicated in the starter GEDCOM as two separate records: 'georgia reed' (linked as mother of Theodore Lincoln) and 'Georgia Monna Reed' (with dates). Merge once verified.",
     "verify_with": "The Darke County marriage return for a license printed on September 6, 1917. FamilySearch does not show June 5 to December 26, 1917 online. Any divorce case (if there was one), about 1918 to April 1930, in Darke or Miami County.",
-    "evidence": "The 1930 census places Georgia Finnarn with mother Eva Reed. The 1900 census lists Monna B., born October 1897, with Abraham L. and Eva B. Reed in Auburn Township. These support merging the two tree records. The license notice in the Greenville Journal of September 6, 1917 calls Georgia M. Reed a daughter of Abraham L. Reed, and the 1920 census has Georgia, born in Kansas, as Ora’s wife and young Theodore’s mother. The Ohio death index gives October 12, 1897 and November 6, 1989. Ora was single on June 5, 1917 and the indexes give Theodore Lincoln’s birth as August 7, 1918. No marriage appears in the transcripts of the Darke County film from December 26, 1917 to September 1918. No divorce was found by search. A 1960 estate account, seen as a transcript, still calls her Georgia Finnarn. Ora’s 1983 estate transfer, read in the original, names Georgia Finnarn of Piqua as his surviving spouse. So the court counted them as married when he died, whatever the 1930 census says. They may never have divorced, or may have married again."
+    "evidence": "The 1930 census places Georgia Finnarn with mother Eva Reed. The 1900 census lists Monna B., born October 1897, with Abraham L. and Eva B. Reed in Auburn Township. These support merging the two tree records. The license notice in the Greenville Journal of September 6, 1917 calls Georgia M. Reed a daughter of Abraham L. Reed, and the 1920 census has Georgia, born in Kansas, as Ora’s wife and young Theodore’s mother. The Ohio death index gives October 12, 1897 and November 6, 1989. Ora was single on June 5, 1917 and the indexes give Theodore Lincoln’s birth as August 7, 1918. No marriage appears in the transcripts of the Darke County film from December 26, 1917 to September 1918. No divorce was found by search, in December 2026 as before. She died in 1989 under the name Finnarn and is indexed in a Versailles cemetery, apart from Ora. A 1960 estate account, seen as a transcript, still calls her Georgia Finnarn. Ora’s 1983 estate transfer, read in the original, names Georgia Finnarn of Piqua as his surviving spouse. So the court counted them as married when he died, whatever the 1930 census says. They may never have divorced, or may have married again."
   },
   {
     "id": "lead-roy-bankson",
@@ -134,7 +134,18 @@
     "origin": "Scotland’s People statutory birth index, search result transcribed by a family researcher",
     "summary": "KELMAN, JEANIE, female, 1922, Rubislaw registration district, reference 168 / 3 / 799.",
     "evidence": "The name, year and Aberdeen district are consistent with Jeannie’s reported birth. The original image has yet to be obtained because the researcher could not buy credits.",
+    "corroboration": "Her sister Helen’s Social Security file names the parents as James Kelman and Isabella McDonald.",
     "verify_with": "Read Scotland’s People birth entry 1922/168-3/799. Compare the exact birth date and the parents’ names, then transcribe the birth address, father’s occupation and date and place of the parents’ marriage."
+  },
+  {
+    "id": "lead-kelman-mcdonald-1904",
+    "family": "kelman",
+    "kind": "record-lead",
+    "status": "open",
+    "origin": "Scottish Indexes, Aberdeen Sheriff Court paternity cases",
+    "summary": "Isabella McDonald, domestic servant, 4 Bridge Street, Ellon, brought a paternity case against James Kelman, ironmoulder, 49 Clifton Road, Aberdeen, in 1904–1905. A second entry, 1905–1906, has him at 17 Young Street.",
+    "evidence": "Only the names and the city match Jeannie’s parents, and both names are common there. The case is 15 years before Helen’s birth in 1920.",
+    "verify_with": "James’s occupation and the date of the parents’ marriage on Jeannie’s or Helen’s birth entry. Only if they fit, look for the court papers at National Records of Scotland."
   },
   {
     "id": "lead-bankson-parents",
