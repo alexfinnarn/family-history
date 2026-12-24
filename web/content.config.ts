@@ -73,8 +73,11 @@ const chapters = defineCollection({
     people: z.record(z.string(), z.array(z.string())),
     /** Whether it has scenes made with AI, so “How we know” explains their asterisk. */
     drawings: z.boolean().default(false),
-    /** What a relative could send us: the title of the passage it belongs to, and what's missing. */
-    gaps: z.array(z.object({ passage: z.string(), want: z.string() })).default([]),
+    /** What a relative could send us: the title of the passage it belongs to, and what's missing.
+     *  The few that matter most have a place in the help page's “Most wanted”, and what to ask for there. */
+    gaps: z
+      .array(z.object({ passage: z.string(), want: z.string(), most: z.object({ place: z.number(), ask: z.string() }).optional() }))
+      .default([]),
   }),
 });
 

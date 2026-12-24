@@ -11,6 +11,10 @@ for (const { id, body, data } of chapters) {
     if (!body?.includes(` title="${passage}"`)) throw new Error(`“${id}” lists a gap for “${passage}”, but has no passage with that title.`);
   }
 }
+// The few that would help most, picked by hand in the chapters' gaps.
+const most = chapters
+  .flatMap(({ id, data }) => data.gaps.flatMap(({ passage, most }) => (most ? [{ id, title: data.title, passage, ...most }] : [])))
+  .sort((a, b) => a.place - b.place);
 const description = 'Photographs, papers and stories that would fill what’s missing from the family history, and how to send them.';
 ---
 
@@ -20,9 +24,26 @@ const description = 'Photographs, papers and stories that would fill what’s mi
     <h1>Help fill the gaps</h1>
     <p class="lede">Most of what’s missing isn’t in an archive. It’s in somebody’s closet, or somebody’s memory.</p>
 
+    <h2>Most wanted</h2>
+    <ol class="list most">
+      {
+        most.map(({ id, title, passage, ask }) => (
+          <li>
+            <p>{ask}</p>
+            <p class="links">
+              <a href={writeAbout({ id, title }, passage)} aria-label={`Write to us about ${passage}`}>Write to us</a>
+              <span>
+                Goes with <a href={at(`/chapters/${id}/#${slug(passage)}`)}>{passage}</a>
+              </span>
+            </p>
+          </li>
+        ))
+      }
+    </ol>
+
     <h2>How to send something</h2>
     <p>
-      Find it in the list and choose “Write to us”. That starts an email that already says which part of the story it’s about. Attach a photo, or just
+      Find it above, or in the full list below, and choose “Write to us”. That starts an email that already says which part of the story it’s about. Attach a photo, or just
       tell us what you remember. A phone picture of a photograph is fine.
     </p>
     <p>If no email opens, or it’s about something else, write to <a href={write}>{CONTACT}</a>.</p>
@@ -38,7 +59,7 @@ const description = 'Photographs, papers and stories that would fill what’s mi
       chapters.map(({ id, data }) => (
         <section id={id} aria-labelledby={`${id}-title`}>
           <h2 id={`${id}-title`}>{data.title}</h2>
-          <ul class="gaps">
+          <ul class="list gaps">
             {data.gaps.map(({ passage, want }) => (
               <li>
                 <p>{want}</p>
@@ -97,24 +118,38 @@ const description = 'Photographs, papers and stories that would fill what’s mi
     margin: 0 0 1.1em;
     padding-left: 1.4em;
   }
-  .gaps {
+  .list {
     margin: 0;
     padding: 0;
     list-style: none;
   }
-  .gaps li {
+  .list li {
     padding-block: 1.1rem;
   }
-  .gaps li:first-child {
+  .list li:first-child {
     padding-top: 0;
   }
-  .gaps li + li {
+  .list li + li {
     border-top: 1.5px solid var(--rule);
   }
-  .gaps p {
+  .list p {
     margin: 0;
   }
-  .gaps .links {
+  .most {
+    counter-reset: most;
+  }
+  .most li {
+    position: relative;
+    padding-left: 2.25rem;
+    counter-increment: most;
+  }
+  .most li::before {
+    content: counter(most) '.';
+    position: absolute;
+    left: 0;
+    font-weight: 700;
+  }
+  .list .links {
     display: flex;
     flex-wrap: wrap;
     gap: 0.2rem 1.75rem;

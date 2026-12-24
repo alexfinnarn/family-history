@@ -81,9 +81,11 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 What any reader could send is in the `gaps` of each chapter in [web/content/chapters/](../web/content/chapters/), which the site’s “Help fill the gaps” page and its email links are made from. Add new ones there. These are the ones to ask particular people:
 
-- From Holly: did Chic write “Very Dull Day,” which newspaper printed his letter, and did he ever speak of Gunskirchen?
+- From Holly: did Chic write “Very Dull Day,” which newspaper printed his letter, and did he ever speak of Gunskirchen? Which years did he run the Chuck Wagon, and what did it look like?
 - Chic and Mary Evelyn’s marriage record, most likely April to August 1946.
 - From Ted: did Theodore Lincoln run the taxis by radio, and from the garage on the square? Did Orie buy any farms besides the one in Butler Township? Did Orie and Georgia ever divorce?
+- From Ted and Holly: which campaign did they meet on, and was it 1972? Which race had the slogan “Lincoln had a beard,” was it 1978, and did he win? Does anyone have a poster, a button, an ad or a photograph? And was the slogan only about the president, or also a nod to his father’s middle name?
+- After asking them: search the *Daily Advocate* on [Newspapers.com](https://www.newspapers.com/) by hand for `Finnarn`, first in November 1978 for the result of the judge’s race and any ads, then in April to November 1972.
 
 ## Copies to save
 

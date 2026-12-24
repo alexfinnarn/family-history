@@ -47,6 +47,16 @@ test('every gap starts an email named for its chapter and passage, and links to 
   }
 });
 
+test('the most wanted come first, and each is also in the full list', async ({ page }) => {
+  await page.goto('/help/');
+  await expect(page.locator('h2').first()).toHaveText('Most wanted');
+  const mails = selector => page.locator(`${selector} a[href^="mailto:"]`).evaluateAll(all => all.map(a => a.getAttribute('href')));
+  const most = await mails('.most li');
+  expect(most).toHaveLength(5);
+  expect(new Set(most).size).toBe(5);
+  expect(await mails('.gaps li')).toEqual(expect.arrayContaining(most));
+});
+
 for (const id of CHAPTERS) {
   test(`${id}: every passage has its own address, and a link opens on it`, async ({ page }) => {
     await page.goto(`/chapters/${id}/`);
