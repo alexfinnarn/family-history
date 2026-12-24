@@ -5,7 +5,7 @@ const sources = require('../../research/archive/sources.json');
 // The chapters that share PaneStage.astro: a map of the journey, with pages, pictures and
 // our notes laid over it.
 const CHAPTERS = {
-  thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 13 },
+  thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 15 },
   aberdeen: { title: 'Aberdeen and the war', passages: 10 },
   family: { title: 'One family in Darke County', passages: 11 },
 };
@@ -133,7 +133,7 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
     test('a record we can’t show has our notes, says they are ours, and links to the original', async ({ page }) => {
       await page.goto(PAGE);
       const notes = page.locator('#stage [data-noted]');
-      await expect(notes).toHaveCount({ thomas: 2, aberdeen: 2, family: 0 }[id]);
+      await expect(notes).toHaveCount({ thomas: 3, aberdeen: 2, family: 0 }[id]);
       for (const noted of await notes.all()) {
         const source = sources[await noted.getAttribute('data-noted')];
         expect(source.files ?? [], source.title).toEqual([]); // Once a copy is saved, it is shown instead.

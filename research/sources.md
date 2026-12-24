@@ -107,7 +107,7 @@ Thomas, 40, farmer, he and both parents born in Ireland. Elizabeth, 44, Theodore
 
 `death-thomas-finnarn-1920` · Greenville, Darke County, Ohio, Ohio Deaths 1908–1953, 1920, image 1519 of 3,303. Indexed as Thomas Finnam.
 
-Born January 1, 1839 in Ireland; died October 14, 1920 of heart disease, aged 81, married, retired, of 211 S. Broadway. Buried October 16 in Greenville Cemetery. Informant Theo Finnarn, who gave “Don’t know” for the father’s name. The Ohio death index has April 14 and the cemetery index October 15; the certificate overrules both.
+Born January 1, 1839 in Ireland; died October 14, 1920 of heart disease, aged 81, married, retired, of 211 S. Broadway. Buried October 16 in Greenville Cemetery. Informant Theo Finnarn, who gave “Don’t know” for the father’s name.
 
 [Ohio death index](https://www.familysearch.org/ark:/61903/1:1:VK57-84B) · [Cemetery index](https://www.familysearch.org/ark:/61903/1:1:QK1F-49SC)
 

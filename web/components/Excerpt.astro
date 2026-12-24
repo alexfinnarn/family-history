@@ -20,7 +20,7 @@ export interface Crop {
 interface Props extends Crop {
   /** Its name in the look's crops.json, and what that says about it. */
   name: string;
-  cut: { box: number[]; marks: number[][]; phone?: number };
+  cut: { box: number[]; marks: number[][]; phone?: number; ink?: number[] };
 }
 const { name, cut, scan, source, title, words, label, share = 1 } = Astro.props;
 const entry = await getEntry('sources', source);
@@ -38,7 +38,7 @@ const open = openPage(scan, title, entry.data.url);
     style={`--shape: ${w} / ${h}; --phone-shape: ${phone} / ${h}; --phone-wide: ${pct(w / phone)}`}
   >
     <span class="whole" style={`aspect-ratio: ${w} / ${h}`}>
-      <img src={at(`/papers/${name}.webp`)} width={w} height={h} alt={`${title}: ${words}`} />
+      <img src={at(`/papers/${name}.webp`)} width={w} height={h} class:list={{ printed: cut.ink }} alt={`${title}: ${words}`} />
       {
         marks.map(([mx, my, mw, mh]) => (
           <i class="mark" style={`left:${pct((mx - x) / w)};top:${pct((my - y) / h)};width:${pct(mw / w)};height:${pct(mh / h)}`} />
@@ -71,6 +71,10 @@ const open = openPage(scan, title, entry.data.url);
     display: block;
     width: 100%;
     height: 100%;
+  }
+  /* Only the ink is left, so it prints on our page. */
+  .printed {
+    mix-blend-mode: multiply;
   }
   .mark {
     position: absolute;
