@@ -86,11 +86,30 @@ Calls him a native of Ireland, more than 23 years old. It does not say when or w
 
 License and marriage on the same day, by a justice of the peace.
 
-### [1880 U.S. Census, Thomas Finnarn household](https://www.familysearch.org/ark:/61903/3:1:33S7-9YBL-63R)
+### [1880 U.S. Census, Thomas Finnarn household](https://archive.org/details/10thcensus1010unit/page/n412/mode/1up)
 
-`census-1880-finnarn` · German Township, Darke County, Ohio, ED 59, page 35.
+`census-1880-finnarn` · German Township, Darke County, Ohio, T9 roll 1010, ED 59, page 35.
 
 Thomas, 40, farmer, he and both parents born in Ireland. Elizabeth, 44, Theodore, 14, Levi, 12, Irvin, 10, Niney, 8, and Effie, 5. The household continues on the next page.
+
+[The same page at FamilySearch](https://www.familysearch.org/ark:/61903/3:1:33S7-9YBL-63R)
+
+**Saved:** [Thomas Finnarn’s household is on lines 44–50](records/1880-census-finnarn.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Thomas Finnarn’s household is on lines 44–50](records/1880-census-finnarn.jpg)
+
+</details>
+
+### [Ohio death index, Thomas Finnarn, 1920](https://www.familysearch.org/ark:/61903/1:1:VK57-84B)
+
+`death-index-thomas-finnarn-1920`
+
+Index only; the certificate has not been read. This index gives April 14, 1920 and the cemetery index gives October 15, 1920.
+
+[Cemetery index](https://www.familysearch.org/ark:/61903/1:1:QK1F-49SC)
 
 ### [Death certificate of Elizabeth Finnarn, Sept 9, 1921](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-9LXG)
 
@@ -203,11 +222,22 @@ A widow, born January 7, 1842 in Darke County. Father William D. McClellan, moth
 
 ## Reed, Brandon and Riggin
 
-### [1930 U.S. Census, Leslie Reed household](https://www.familysearch.org/ark:/61903/3:1:33S7-9RC2-QYT)
+### [1930 U.S. Census, Leslie Reed household](https://archive.org/details/ohiocensus00reel1849/page/n94/mode/1up)
 
-`census-1930-reed` · Troy, Miami County, Ohio, ED 55-6, household 97, lines 3–11.
+`census-1930-reed` · Troy, Miami County, Ohio, T626 roll 1849, ED 55-6, household 97, lines 3–11.
 
-Georgia Finnarn, 33, divorced, born in Kansas, is listed as sister of the head. Eva Reed, 60, widowed, is his mother.
+Georgia Finnarn, 33, divorced, born in Kansas, a saleswoman in a department store, is listed as sister of the head. Eva Reed, 60, widowed, is his mother.
+
+[The same page at FamilySearch](https://www.familysearch.org/ark:/61903/3:1:33S7-9RC2-QYT)
+
+**Saved:** [Leslie Reed’s household, with Georgia Finnarn on line 6](records/1930-census-reed.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Leslie Reed’s household, with Georgia Finnarn on line 6](records/1930-census-reed.jpg)
+
+</details>
 
 ### [1900 U.S. Census, Abraham L. Reed household](https://www.familysearch.org/ark:/61903/3:1:S3HY-DCRW-HP1)
 
@@ -280,11 +310,22 @@ Names Elizabeth (Knee) Finnarn’s parents, brothers and sister, and traces the 
 
 </details>
 
-### [1850 U.S. Census, Henry Knee household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2DD)
+### [1850 U.S. Census, Henry Knee household](https://archive.org/details/populationschedu0674unix/page/n291/mode/1up)
 
-`census-1850-knee` · German Township, Darke County, Ohio, dwelling 193, family 201, December 4, 1850.
+`census-1850-knee` · German Township, Darke County, Ohio, dwelling 193, family 201, M432 roll 674, December 4, 1850.
 
 Henry, 47, farmer, and Christina, 39, both born in Pennsylvania, with Cyrus, Jacob, Elizabeth, 14, and Sarah, 11. George Knee, 85, born in Maryland, lived with them. The schedule gives no relationships.
+
+[The same page at FamilySearch](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2DD)
+
+**Saved:** [Henry Knee’s household is on lines 25–31](records/1850-census-knee.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Henry Knee’s household is on lines 25–31](records/1850-census-knee.jpg)
+
+</details>
 
 ### [Marriage license of John McCabe and Elizabeth Knee, Aug 10, 1852](https://www.familysearch.org/ark:/61903/3:1:9392-S537-PZ)
 
@@ -348,7 +389,7 @@ The ship’s published chronology gives the New York docking date. The passenger
 
 `passenger-jeannie-1946` · New York passenger arrivals, page 52, group 2-H, no. 32.
 
-Jeannie, 23, British, of 17 Palmerston Road, Aberdeen, dependent of Pfc. Theodore L. Finnarn of Greenville. The list gives an approximate sailing date of February 3, 1946. The film is labelled February 10.
+Jeannie, 23, British, of 17 Palmerston Road, Aberdeen, dependent of Pfc. Theodore L. Finnarn, South Broadway, Greenville. The list gives an approximate sailing date of February 3, 1946. The film is labelled February 10.
 
 ### [1950 U.S. Census, Ora W., Theodore L., and Jeannie Finnarn](https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-157389/43290879-Ohio-157389-0027.jpg)
 
@@ -375,11 +416,22 @@ Recites the indenture of December 25, 1833. The Greenville Township trustees bou
 
 [Pages 534–535](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNSH)
 
-### [1850 U.S. Census, Benjamin Murphey household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2JV)
+### [1850 U.S. Census, Benjamin Murphey household](https://archive.org/details/populationschedu0674unix/page/n101/mode/1up)
 
-`census-1850-murphy` · Greenville Township, Darke County, Ohio, dwelling 244, family 250.
+`census-1850-murphy` · Greenville Township, Darke County, Ohio, M432 roll 674, dwelling 244, family 250.
 
-Benjamin, 69, and Margaret, 70, both born in Pennsylvania, with Abraham Banxston, 18, born in Ohio.
+Benjamin, 69, and Margaret, 70, both born in Pennsylvania, with Abraham Banxston, 18, born in Ohio. Abraham had been at school within the year. The schedule gives no relationships.
+
+[The same page at FamilySearch](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2JV)
+
+**Saved:** [Benjamin Murphey, Margaret and Abraham are on lines 25–27](records/1850-census-murphy.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Benjamin Murphey, Margaret and Abraham are on lines 25–27](records/1850-census-murphy.jpg)
+
+</details>
 
 ### [Marriage of Abraham Bankson and Sarah Ann Hendrickson, Nov 9, 1852](https://www.familysearch.org/ark:/61903/3:1:9392-S537-N4)
 
@@ -387,11 +439,28 @@ Benjamin, 69, and Margaret, 70, both born in Pennsylvania, with Abraham Banxston
 
 License and marriage on the same day.
 
-### [1860 U.S. Census, Martin Brady household](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBS8-9X3W)
+### [1860 U.S. Census, Martin Brady household](https://archive.org/details/populationschedu956unit/page/n398/mode/1up)
 
-`census-1860-brady` · Washington Township, Darke County, Ohio, page 146, dwelling 1048, family 1067.
+`census-1860-brady` · Washington Township, Darke County, Ohio, M653 roll 956, page 146, dwelling 1048, family 1067.
 
-Lists Brazill, 3, with Martin Brady and Sarah J., 27. Brazill and Jane Hendrickson are in the next dwelling. The schedule gives no relationships.
+Martin Brady, 40, farmer, with Sarah J., 27, Margret J., 5, Brazill, 3, and Sarah Vantilburgh, 51. Brazill and Jane Hendrickson are in the next dwelling. The schedule gives no relationships.
+
+[The same page at FamilySearch](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBS8-9X3W)
+
+**Saved:** [The Hendricksons are on lines 10–12 and Martin Brady’s household on lines 13–17](records/1860-census-brady.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The Hendricksons are on lines 10–12 and Martin Brady’s household on lines 13–17](records/1860-census-brady.jpg)
+
+</details>
+
+### [Cemetery index, Abraham W. Bankson](https://www.familysearch.org/ark:/61903/1:1:QVVB-13QK)
+
+`grave-abraham-bankson` · Find a Grave index at FamilySearch, Sharpeye Cemetery, Darke County, Ohio.
+
+Index only; the stone has not been seen. May 30, 1831 to September 28, 1859.
 
 ### [Marriage of B. H. Bankson and Penina E. Harris, Oct 5, 1882](https://www.familysearch.org/ark:/61903/3:1:S3HY-DYQ1-6S)
 
@@ -731,11 +800,22 @@ Asa Cole, farmer, born in New Jersey, Rachel, 28, and Mary E., 8. The household 
 
 [Next page](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-2JV)
 
-### [1860 U.S. Census, Rachel Cole household](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBS8-98Q4)
+### [1860 U.S. Census, Rachel Cole household](https://archive.org/details/populationschedu956unit/page/n273/mode/1up)
 
-`census-1860-cole` · Greenville Township, Darke County, Ohio, page 21.
+`census-1860-cole` · Greenville Township, Darke County, Ohio, M653 roll 956, page 21, dwelling 148.
 
 Rachel Cole, 39, with Sarah J., 15, and Martha A., 6. No husband is listed.
+
+[The same page at FamilySearch](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBS8-98Q4)
+
+**Saved:** [Rachel Cole’s household is on lines 1–3](records/1860-census-cole.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Rachel Cole’s household is on lines 1–3](records/1860-census-cole.jpg)
+
+</details>
 
 ## Lephart and Moyer
 

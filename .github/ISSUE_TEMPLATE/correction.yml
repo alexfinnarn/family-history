@@ -1,0 +1,34 @@
+name: Correction or record
+description: Something in the story is wrong, or you've found a record that adds to it.
+title: "How We Got Here: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public as soon as you post them. Please don't include photographs, addresses, birth dates or other private details of anyone living. [Email those instead](https://alexfinnarn.github.io/family-history/help/).
+  - type: input
+    id: passage
+    attributes:
+      label: Which part of the story?
+      description: Open the passage and copy the address from your browser. It links straight to that passage.
+      placeholder: https://alexfinnarn.github.io/family-history/chapters/livery/#tommy
+  - type: textarea
+    id: found
+    attributes:
+      label: What's wrong, or what did you find?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: How do you know?
+      description: A link to the record, a citation, or who told you. A family memory is welcome. Just say that's what it is.
+    validations:
+      required: true
+  - type: checkboxes
+    id: living
+    attributes:
+      label: Privacy
+      options:
+        - label: This has no private details about anyone living.
+          required: true

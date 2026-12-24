@@ -1,5 +1,6 @@
 ---
 import type { HTMLAttributes } from 'astro/types';
+import { slug } from '../lib/site';
 
 // One passage of a chapter. Any data-* attributes are read by that chapter's stage.
 interface Props extends HTMLAttributes<'section'> {
@@ -10,7 +11,7 @@ interface Props extends HTMLAttributes<'section'> {
 const { title, turn, ...cues } = Astro.props;
 ---
 
-<section class="scene" {...cues}>
+<section class="scene" id={slug(title)} {...cues}>
   <h2>{title}</h2>
   <slot />
   {

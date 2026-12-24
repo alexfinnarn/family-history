@@ -1,38 +1,28 @@
 ---
 // What the right-hand side shows when a passage isn't about the map.
 import Excerpt from '../../components/Excerpt.astro';
-import Mount from '../../components/Mount.astro';
+import Noted from '../../components/Noted.astro';
+import Wanted from '../../components/Wanted.astro';
+import reed1930 from '../../../research/records/1930-census-reed.jpg';
 import ploesti from '../../../research/records/1943-sortie-report-ploesti.jpg';
 import cuts from './crops.json';
 import May1945 from './May1945.astro';
 
-export const PANES = ['ora', 'nurse', 'ploesti', 'dance', 'may', 'list'] as const;
+export const PANES = ['ora', 'nurse', 'ploesti', 'may', 'list'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
 }
 const { name } = Astro.props;
 const report = { scan: ploesti, source: 'sortie-ploesti-1943', title: 'Sortie report, August 1, 1943' };
+const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, April 1930' };
 ---
 
-{name === 'ora' && <div class="pair"><Mount source="draft-ora-finnarn-1917" title="Ora’s draft card, June 5, 1917" shape={2.4} /><Mount source="census-1930-reed" title="Georgia in the 1930 census" shape={2.4} /></div>}
-{name === 'nurse' && <Mount title="Jeannie in uniform" shape={0.85}>If the family has a photograph from these years, it goes here.</Mount>}
+{name === 'ora' && <Noted source="draft-ora-finnarn-1917" title="Ora’s draft card, June 5, 1917" />}
+{name === 'ora' && <Excerpt {...troy} name="reed-1930" cut={cuts['reed-1930']} words="Leslie Reed, head, 31, single; Eva, mother, 60, widowed; Bernice Jarrett, sister, 35, divorced; Georgia Finnarn, sister, 33, divorced" />}
+{name === 'ora' && <Excerpt {...troy} name="reed-job" cut={cuts['reed-job']} share={0.75} words="Saleswoman, department store" label="Georgia in the 1930 census" />}
+{name === 'nurse' && <Wanted chapter="aberdeen" passage="A nurse in wartime" title="Jeannie in uniform" shape={0.85} />}
 {name === 'ploesti' && <Excerpt {...report} name="ploesti-crew" cut={cuts['ploesti-crew']} words="Captain 1st Lt. Freese. Crew 1st Lt. Kemp, 1st Lt. Yerman, 1st Lt. Reynolds, T/Sgt. Lunt, top turret, S/Sgt. Street, right waist gun, S/Sgt. Finnarn, left waist gun, S/Sgt. Sutter, tail gun, T/Sgt. McBryan, radio" />}
 {name === 'ploesti' && <Excerpt {...report} name="ploesti-words" cut={cuts['ploesti-words']} words="Immediately after take off, gas leak. Bombs jettisoned." label="The report on Theodore’s plane, August 1, 1943" />}
-{name === 'dance' && <Mount source="aam-finnarn-photo" title="Theodore L. Finnarn, 93rd Bomb Group" shape={0.85}>His picture is on the American Air Museum’s page.</Mount>}
 {name === 'may' && <May1945 />}
-{name === 'list' && <Mount source="passenger-jeannie-1946" title="The Queen Mary’s passenger list, February 1946" />}
-
-<style>
-  .pair {
-    display: grid;
-    gap: 1.5rem;
-    --room: calc((100cqh - 9rem) / 2);
-  }
-  @media (width < 60rem) and (height < 30rem) {
-    .pair {
-      grid-template-columns: 1fr 1fr;
-      --room: calc(100cqh - 5rem);
-    }
-  }
-</style>
+{name === 'list' && <Noted source="passenger-jeannie-1946" title="The Queen Mary’s passenger list, February 1946" />}

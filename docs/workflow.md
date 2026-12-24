@@ -87,7 +87,9 @@ The [research skill](../.agents/skills/family-research/SKILL.md) covers where to
 - `web/content/chapters/*.mdx` — one file per chapter: the prose, plus the events, sources and guesses it relies on.
 - `web/components/Source.astro` — links words in the story to the page they rest on.
 - `web/components/PaneStage.astro` — the stage for a chapter that moves between a map of a journey and other things. `web/lib/routes.ts` and the chapter's `routes.ts` say what the map shows.
-- `web/components/Mount.astro` — an empty place for a record or photograph we don't have. It shows the scan by itself once the source lists one in `files`.
+- `web/components/Noted.astro` — our notes from a record we've read but can't show, taken from the source's `note`. It shows the scan by itself once the source lists one in `files`.
+- `web/components/Wanted.astro` — an empty frame for a photograph only a relative could have, with a link to email it.
+- `web/pages/help.astro` — “Help fill the gaps”, made from the `gaps` in each chapter's frontmatter. The email address and the wording of the emails are in `web/lib/contact.ts`.
 - `web/looks/<id>/` — what makes one chapter look like its source: its title, and the stage beside the story.
 - `web/looks/livery/sheets.ts` — lines the old fire maps up with today's streets, and names the views a chapter's scenes can move to.
 - `web/tools/cut_papers.mjs` — cuts excerpts and engravings out of the scans.

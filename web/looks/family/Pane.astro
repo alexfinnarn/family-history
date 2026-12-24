@@ -1,7 +1,7 @@
 ---
 // What the right-hand side shows when a passage isn't about the map.
 import Excerpt from '../../components/Excerpt.astro';
-import Mount from '../../components/Mount.astro';
+import Wanted from '../../components/Wanted.astro';
 import finnarn1950 from '../../../research/records/1950-census-finnarn.jpg';
 import BanksonExcerpt from '../bankson-lephart/Excerpt.astro';
 import cuts from './crops.json';
@@ -22,6 +22,6 @@ const page = { scan: finnarn1950, source: 'census-1950-finnarn', title: 'Greenvi
 {name === 'grocery' && <BanksonExcerpt name="bankson-1950" />}
 {name === 'grocery' && <BanksonExcerpt name="jobs-1950" />}
 {name === 'meeting' && <Recording />}
-{name === 'wagon' && <Mount title="Chic’s Chuck Wagon">If anyone has a picture of the wagon, a menu or a sign, it goes here.</Mount>}
-{name === 'union' && <Mount title="A Farmers Union meeting">A photograph, a program or a convention badge would go here.</Mount>}
+{name === 'wagon' && <Wanted chapter="family" passage="Chic’s Chuck Wagon" />}
+{name === 'union' && <Wanted chapter="family" passage="The Farmers Union" />}
 {name === 'lines' && <Lines />}

@@ -70,7 +70,9 @@ Choose the stage by asking what the document is good for:
 - **A journey:** follow the route on a map from the time. Until we have one, `web/components/PaneStage.astro` draws the route on a plain map, dashed where the source doesn't say how they traveled. See `web/looks/thomas/`.
 - **Several papers or photographs:** change from one to the next as the story reaches them.
 - **A single short document:** show it on the stage while its passage is read, like Tommy's notice, then go back to the map. See `Media.astro` in `web/looks/livery/`.
-- **A record or photograph we don't have yet:** keep its place with `web/components/Mount.astro`, an empty album mount. Say what goes there. Given a source, it links to the original and shows our scan by itself once one is saved. Use a few, not a chapter of them, and list what's wanted in `research/next.md`.
+- **A record we've read but can't show:** use `web/components/Noted.astro`. It prints the source's `note` from the archive, says the words are ours, links to the original, and shows our scan by itself once one is saved. Look for the same page on Archive.org first.
+- **A photograph only a relative could have:** add it to the chapter's `gaps` and keep its place with `web/components/Wanted.astro`, an empty frame with a “Do you have this?” link that starts an email. Use a few, not a chapter of them.
+- **Anything else a relative could tell us:** add it to `gaps` too, with the title of its passage. The “Help fill the gaps” page lists them all.
 - **No document yet:** no stage and no special look. Leave the chapter out of `LOOKS` and it becomes a plain page of the book.
 
 Match the mood too. Tommy's notice stands alone, with no picture.
@@ -105,12 +107,13 @@ Different in each: how the title is drawn, the stage, and a color or two from th
 - Don't tell the reader how to feel. The facts will do it.
 - Link the words that make a claim to their source with `<Source id="…">`. It opens our saved page, or the archive's if we have none. Add `page="…"` when the source has several pages in its `files`, and check that the page says it. Give each guess its `sources` too.
 - Explain a term where it first appears ("The crossed lines are how these maps mark a stable").
-- End with what we don't know and what a relative could send us. Credit whoever found the source.
+- A passage's title is also its address (`#daddy-holbrook`), and emails link to it, so don't rename one after it's published without a reason.
+- End with what we don't know and what a relative could send us, and link to `/help/#<id>`. Credit whoever found the source.
 - No exact birth or marriage dates, or other private details, for living people.
 
 ## 8. Build it
 
-1. `web/content/chapters/<id>.mdx`: frontmatter (`title`, `years`, `order`, `description`, `events`, `guesses`, `sources`), then `<Scene title="…" data-…>` passages. Unknown ids fail the build, on purpose.
+1. `web/content/chapters/<id>.mdx`: frontmatter (`title`, `years`, `order`, `description`, `events`, `guesses`, `sources`, `gaps`), then `<Scene title="…" data-…>` passages. Unknown ids fail the build, on purpose.
 2. `web/looks/<id>/Title.astro` and `Stage.astro`. Give the stage the class `stage`. Use `onReading` from `web/scripts/reading.ts` to follow the reader.
 3. Add both to `LOOKS` in `web/pages/chapters/[id].astro`. The stage's script adds `has-stage` to `<html>` once it can run. Until then readers get the story in one column, so give each passage a still picture to fall back on.
 4. Excerpts from other scans: cut small files from `research/records/` with a script like `web/tools/cut_papers.mjs`, and use `Excerpt.astro` in `web/looks/bankson-lephart/` as the pattern. If a map or scan is sold or watermarked, draw the few parts you need, say it is our drawing, and link to the original.

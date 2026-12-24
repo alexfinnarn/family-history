@@ -1,6 +1,8 @@
 import type { Crop } from '../../components/Excerpt.astro';
 import boxes from './crops.json';
 import census1850Lephart from '../../../research/records/1850-census-lephart.jpg';
+import census1850Murphy from '../../../research/records/1850-census-murphy.jpg';
+import census1860Brady from '../../../research/records/1860-census-brady.jpg';
 import census1850Moyer from '../../../research/records/1850-census-moyer.jpg';
 import history259 from '../../../research/records/1900-darke-county-p259.jpg';
 import directory289 from '../../../research/records/1910-darke-rural-directory-p289.jpg';
@@ -40,6 +42,20 @@ export const CROPS: Record<CropName, Crop> = {
     title: 'Washington Township, Darke County, November 28, 1850',
     words: 'Barzillai Hendrickson, 46, farmer',
     label: 'The last line of Sarah’s page',
+  },
+  'murphy-1850': {
+    scan: census1850Murphy,
+    source: 'census-1850-murphy',
+    title: 'Greenville Township, Darke County, August 1850',
+    words: 'Benjamin Murphey, 69; Margaret Murphey, 70; Abraham Banxston, 18',
+    label: 'Abraham at 18, in Murphy’s house, 1850',
+  },
+  'brady-1860': {
+    scan: census1860Brady,
+    source: 'census-1860-brady',
+    title: 'Washington Township, Darke County, 1860',
+    words: 'Brazill Hendrickson, 55; Jane, 55; Mary J., 14. In the next house, Martin Brady, 40; Sarah J., 27; Margret J., 5; Brazill, 3',
+    label: 'Brazill at three, in Brady’s house, 1860',
   },
   'history-horse': {
     scan: history259,
@@ -162,6 +178,7 @@ export const PAPERS = {
   bound: 'court',
   trial: 'court',
   seven: ['lephart-1850', 'moyer-1850', 'hendrickson-1850'],
+  brazill: ['murphy-1850', 'brady-1860'],
   history: ['history-horse', 'history-brick'],
   farms: ['directory-lephart'], // Above a drawing of the land.
   roy: ['directory-bankson', 'directory-roy'],

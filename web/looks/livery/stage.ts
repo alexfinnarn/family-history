@@ -5,7 +5,7 @@ import {
   outline, place, type Moment, type View, type ViewName, type Year,
 } from './sheets';
 import { at } from '../../lib/site';
-import { narrow, onReading } from '../../scripts/reading';
+import { narrow, onReading, showStage } from '../../scripts/reading';
 
 const root = document.documentElement;
 const stage = document.querySelector<HTMLElement>('#stage')!;
@@ -63,7 +63,7 @@ function camera({ year, box: [x, y, w, h] }: View) {
 function start(style: StyleSpecification) {
   // The stage needs its size before the map can measure it, so show it now that
   // streets() has resolved and put the still pictures back if the map can't run.
-  root.classList.add('has-stage');
+  showStage();
   const hasStreets = style.layers.length > 0;
   const map = new maplibregl.Map({
     container: 'map',

@@ -1,4 +1,4 @@
-import { onReading } from '../../scripts/reading';
+import { onReading, showStage } from '../../scripts/reading';
 
 const stage = document.querySelector<HTMLElement>('#stage')!;
 const papers = [...stage.querySelectorAll<HTMLElement>('.paper')];
@@ -8,6 +8,6 @@ function show(name: string) {
 }
 
 show('township');
-document.documentElement.classList.add('has-stage');
+showStage();
 stage.dataset.ready = '';
 onReading([...document.querySelectorAll<HTMLElement>('[data-paper]')], passage => show(passage.dataset.paper!));

@@ -1,0 +1,133 @@
+---
+// Everything the chapters are missing, and how to send it. Each chapter lists its own gaps.
+import { getCollection } from 'astro:content';
+import Page from '../layouts/Page.astro';
+import { CONTACT, ISSUES, write, writeAbout } from '../lib/contact';
+import { at, slug } from '../lib/site';
+
+const chapters = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order).filter(c => c.data.gaps.length);
+for (const { id, body, data } of chapters) {
+  for (const { passage } of data.gaps) {
+    if (!body?.includes(` title="${passage}"`)) throw new Error(`“${id}” lists a gap for “${passage}”, but has no passage with that title.`);
+  }
+}
+const description = 'Photographs, papers and stories that would fill what’s missing from the family history, and how to send them.';
+---
+
+<Page title="Help fill the gaps | How we got to Greenville" description={description}>
+  <main>
+    <p class="running-head"><a href={at('/')}>How we got to Greenville</a></p>
+    <h1>Help fill the gaps</h1>
+    <p class="lede">Most of what’s missing isn’t in an archive. It’s in somebody’s closet, or somebody’s memory.</p>
+
+    <h2>How to send something</h2>
+    <p>
+      Find it in the list and choose “Write to us”. That starts an email that already says which part of the story it’s about. Attach a photo, or just
+      tell us what you remember. A phone picture of a photograph is fine.
+    </p>
+    <p>If no email opens, or it’s about something else, write to <a href={write}>{CONTACT}</a>.</p>
+    <p>It helps to know:</p>
+    <ul class="ask">
+      <li>who is in it, and roughly when it was</li>
+      <li>who has the original</li>
+      <li>whether it’s OK to put on this website, where anyone can see it</li>
+    </ul>
+    <p>Nothing you send goes on the site until we’ve asked you. We leave out private details about people who are living.</p>
+
+    {
+      chapters.map(({ id, data }) => (
+        <section id={id} aria-labelledby={`${id}-title`}>
+          <h2 id={`${id}-title`}>{data.title}</h2>
+          <ul class="gaps">
+            {data.gaps.map(({ passage, want }) => (
+              <li>
+                <p>{want}</p>
+                <p class="links">
+                  <a href={writeAbout({ id, title: data.title }, passage)} aria-label={`Write to us about ${passage}`}>Write to us</a>
+                  <span>
+                    Goes with <a href={at(`/chapters/${id}/#${slug(passage)}`)}>{passage}</a>
+                  </span>
+                </p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+
+    <h2>Corrections and records</h2>
+    <p>
+      If you’ve found a mistake or a record and you use GitHub, you can <a href={ISSUES}>open an issue</a>. Issues are public straight away, so please
+      email anything about people who are living.
+    </p>
+  </main>
+</Page>
+
+<style>
+  main {
+    max-width: 44rem;
+    margin-inline: auto;
+    padding: 1.25rem clamp(1.25rem, 4vw, 3.5rem) 5rem;
+  }
+  .running-head {
+    margin: 0;
+    font-size: 1.1rem;
+    text-align: center;
+  }
+  h1 {
+    margin: clamp(2.5rem, 6vw, 4rem) 0 0;
+    font-size: clamp(2.25rem, 1.5rem + 3vw, 3.5rem);
+    line-height: 1.1;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .lede {
+    text-align: center;
+    text-wrap: balance;
+  }
+  h2 {
+    margin: clamp(2.5rem, 6vw, 3.5rem) 0 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--ink);
+    font-size: 1.4rem;
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  .ask {
+    margin: 0 0 1.1em;
+    padding-left: 1.4em;
+  }
+  .gaps {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .gaps li {
+    padding-block: 1.1rem;
+  }
+  .gaps li:first-child {
+    padding-top: 0;
+  }
+  .gaps li + li {
+    border-top: 1.5px solid var(--rule);
+  }
+  .gaps p {
+    margin: 0;
+  }
+  .gaps .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 1.75rem;
+    margin-top: 0.4rem;
+    font-size: 1.05rem;
+  }
+  .links > a {
+    font-weight: 700;
+  }
+  .links span {
+    font-style: italic;
+  }
+  a {
+    overflow-wrap: anywhere;
+  }
+</style>

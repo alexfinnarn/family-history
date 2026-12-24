@@ -19,7 +19,7 @@ const places = defineCollection({
 const files = z.array(z.object({ path: z.string(), caption: z.string() })).default([]);
 const sources = defineCollection({
   loader: archive('sources'),
-  schema: z.object({ title: z.string(), kind: z.string(), url: z.url().optional(), files }),
+  schema: z.object({ title: z.string(), kind: z.string(), url: z.url().optional(), citation: z.string().optional(), note: z.string().optional(), files }),
 });
 const events = defineCollection({
   loader: archive('events'),
@@ -49,6 +49,8 @@ const chapters = defineCollection({
       .array(z.object({ claim: z.string(), why: z.string(), sources: z.array(reference('sources')).default([]) }))
       .default([]),
     sources: z.array(reference('sources')),
+    /** What a relative could send us: the title of the passage it belongs to, and what's missing. */
+    gaps: z.array(z.object({ passage: z.string(), want: z.string() })).default([]),
   }),
 });
 
