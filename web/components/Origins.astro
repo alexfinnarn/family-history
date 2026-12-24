@@ -10,9 +10,9 @@ interface Props {
 }
 const { of, label = true } = Astro.props;
 const sources = await Promise.all(
-  of.map(async ({ title, url, files }) => {
+  of.map(async ({ title, url, links, files }) => {
     const image = url ? undefined : await scan(files[0]?.path);
-    return { title, link: image ? openPage(image, title) : url && { href: url } };
+    return { title, link: image ? openPage(image, title) : url && { href: url }, links };
   }),
 );
 ---
@@ -20,10 +20,16 @@ const sources = await Promise.all(
 {
   sources.length > 0 && (
     <ul class="origins" aria-label="Sources">
-      {sources.map(({ title, link }) => (
+      {sources.map(({ title, link, links }) => (
         <li>
           {label && 'From '}
           {link ? <a {...link}>{title}</a> : title}
+          {links.map(extra => (
+            <>
+              {' · '}
+              <a href={extra.url} aria-label={`${extra.label} (${title})`}>{extra.label}</a>
+            </>
+          ))}
         </li>
       ))}
     </ul>

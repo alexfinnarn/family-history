@@ -1,0 +1,87 @@
+---
+// A place kept for a photograph only a relative could have, like an empty mount in an
+// album. It says what goes there and how to send it, from the chapter's own list of gaps.
+import { getEntry } from 'astro:content';
+import { writeAbout } from '../lib/contact';
+
+interface Props {
+  chapter: string;
+  /** The title of the passage it belongs to, as in the chapter's gaps. */
+  passage: string;
+  /** What goes here, when the passage's title doesn't say. */
+  title?: string;
+  /** Width over height. */
+  shape?: number;
+}
+const { chapter, passage, title = passage, shape = 1.5 } = Astro.props;
+const entry = await getEntry('chapters', chapter);
+const gap = entry?.data.gaps.find(g => g.passage === passage);
+if (!entry || !gap) throw new Error(`“${chapter}” has no gap listed for “${passage}”.`);
+---
+
+<figure class="mount" data-wanted={passage}>
+  <div class="empty" style={`--shape: ${shape}`}>
+    <i /><i /><i /><i />
+    <p>
+      <strong>{title}</strong>
+      <span>{gap.want}</span>
+      <a href={writeAbout({ id: chapter, title: entry.data.title }, passage)} aria-label={`Do you have this? ${title}`}>Do you have this?</a>
+    </p>
+  </div>
+</figure>
+
+<style>
+  .mount {
+    margin: 0;
+    text-align: center;
+  }
+  .empty {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: min(100%, 32rem, max(15rem, var(--room, 100rem) * var(--shape)));
+    min-height: min(32rem / var(--shape), var(--room, 100rem), 70cqi / var(--shape) + 3rem);
+    margin-inline: auto;
+    padding: 1.5rem 2rem;
+    border: 1.5px dashed var(--ink);
+    background: rgb(var(--shade) / 0.07);
+  }
+  /* Paper corners, the kind that hold a photograph in an album. */
+  i {
+    position: absolute;
+    width: 2.2rem;
+    aspect-ratio: 1;
+    background: var(--ink);
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+  }
+  i:nth-of-type(1) {
+    inset: -5px auto auto -5px;
+  }
+  i:nth-of-type(2) {
+    inset: -5px -5px auto auto;
+    rotate: 90deg;
+  }
+  i:nth-of-type(3) {
+    inset: auto -5px -5px auto;
+    rotate: 180deg;
+  }
+  i:nth-of-type(4) {
+    inset: auto auto -5px -5px;
+    rotate: 270deg;
+  }
+  .empty p {
+    display: grid;
+    justify-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.35;
+    text-align: center;
+    text-indent: 0;
+    text-wrap: balance;
+    hyphens: none;
+  }
+  span {
+    font-style: italic;
+  }
+</style>

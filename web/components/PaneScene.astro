@@ -29,6 +29,9 @@ const { title, turn, view, media, drawn, Pane } = Astro.props;
   .still {
     margin-top: 1.5rem;
   }
+  .still > :global(* + *) {
+    margin-top: 1.5rem;
+  }
   :global(.has-stage) .still {
     display: none;
   }

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Send a photograph or a family story
+    url: https://alexfinnarn.github.io/family-history/help/
+    about: See what's missing and send it by email. You don't need a GitHub account, and it stays private until you agree to it being shown.

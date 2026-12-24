@@ -1,15 +1,18 @@
 ---
 // What the right-hand side shows when a passage isn't about the map.
 import { getEntry } from 'astro:content';
-import Mount from '../../components/Mount.astro';
+import Excerpt from '../../components/Excerpt.astro';
+import Noted from '../../components/Noted.astro';
 import PageCrop from '../../components/PageCrop.astro';
 import Plate from '../../components/Plate.astro';
 import { openPage } from '../../lib/scans';
+import knee1850 from '../../../research/records/1850-census-knee.jpg';
 import p346 from '../../../research/records/1914-darke-county-p346.jpg';
 import p525 from '../../../research/records/1914-darke-county-p525.jpg';
 import p526 from '../../../research/records/1914-darke-county-p526.jpg';
 import howe from '../../../research/records/1886-howe-broadway-greenville.jpg';
 import Acres from './Acres.astro';
+import cuts from './crops.json';
 import plates from './plates.json';
 
 export const PANES = ['noch-crow', 'water-boy', 'square', 'elizabeth', 'wedding', 'citizen', 'acres', 'teacher'] as const;
@@ -74,9 +77,22 @@ const square = openPage(howe, 'Page 531, Historical Collections of Ohio, by Henr
     />
   )
 }
-{name === 'elizabeth' && <Mount source="census-1850-knee" title="The Knee household in the 1850 census" shape={2.2} />}
-{name === 'wedding' && <Mount source="marriage-finnarn-mccabe-1863" title="Thomas and Elizabeth in the county marriage book, March 12, 1863" />}
-{name === 'citizen' && <Mount source="naturalization-thomas-finnarn-1865" title="Thomas becomes a citizen, October 5, 1865" shape={2} />}
+{
+  name === 'elizabeth' && (
+    <Excerpt
+      name="knee-1850"
+      cut={cuts['knee-1850']}
+      share={0.8}
+      scan={knee1850}
+      source="census-1850-knee"
+      title="German Township, Darke County, December 4, 1850"
+      words="Henry Knee, 47; Christina, 39; Cyrus, 18; Jacob, 16; Elizabeth, 14; Sarah, 11; and George, 85"
+      label="Elizabeth at 14, with her family, 1850"
+    />
+  )
+}
+{name === 'wedding' && <Noted source="marriage-finnarn-mccabe-1863" title="Thomas Finnarn and Mrs. Elizabeth McCabe, March 12, 1863" />}
+{name === 'citizen' && <Noted source="naturalization-thomas-finnarn-1865" title="Thomas becomes a citizen, October 5, 1865" />}
 {
   name === 'citizen' && (
     <PageCrop

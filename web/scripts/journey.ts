@@ -3,7 +3,7 @@
 import maplibregl, { type GeoJSONSource, type LayerSpecification, type StyleSpecification } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import type { Drawn, Point } from '../lib/routes';
-import { narrow, onReading } from './reading';
+import { narrow, onReading, showStage } from './reading';
 
 const root = document.documentElement;
 const stage = document.querySelector<HTMLElement>('#stage')!;
@@ -64,7 +64,7 @@ function upTo(points: Point[], share: number): Point[] {
 const basemap = land();
 
 function start() {
-  root.classList.add('has-stage');
+  showStage();
   const first = document.querySelector<HTMLElement>('[data-view]')?.dataset.view ?? Object.keys(views)[0];
   let view = views[first];
   let markers: maplibregl.Marker[] = [];
@@ -164,7 +164,7 @@ function start() {
     showView(first);
     stage.dataset.ready = '';
 
-    onReading([...document.querySelectorAll<HTMLElement>('[data-view], [data-media]')], passage => {
+    onReading([...document.querySelectorAll<HTMLElement>('.opening [data-view], .scene')], passage => {
       const { media, view: next } = passage.dataset;
       for (const pane of panes) {
         const shown = pane.dataset.pane === media;

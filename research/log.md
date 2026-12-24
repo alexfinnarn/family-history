@@ -53,7 +53,7 @@ Rereading scans already in `records/` turned up details that had not been record
 
 ## FamilySearch lookups, December 22, 2026
 
-Searched while signed in to FamilySearch. **Read** means the original page image was read. **Index** means only the index entry was seen, so the claim stays a lead. No scans have been saved to `records/` yet. [Scans to save](next.md#scans-to-save) lists them with links and planned file names.
+Searched while signed in to FamilySearch. **Read** means the original page image was read. **Index** means only the index entry was seen, so the claim stays a lead. No scans have been saved to `records/` yet. Why, and what could still be saved, is in [Scans to save](next.md#scans-to-save).
 
 ### Barzilia Bankson’s parents
 
@@ -324,3 +324,16 @@ Holly sent these to the family for Veterans Day 2026, and Alex photographed the 
 ## Boyce’s paternal line, December 23, 2026
 
 Rechecked [Boyce’s obituary](https://www.tributefuneralhomes.com/obituaries/boyce-h-chic-bankson) and the saved 1930, 1900 and 1910 census pages. The parentage chain back to Abraham rests most heavily on Irvin Bankson’s report on Barzilia’s 1929 death certificate. Matching that Abraham to the Murphy plaintiff is a separate inference from name, county and timing. The November 5 hearing and November 9 marriage are four days apart. No new document linking those two appearances surfaced in a public web search for Abraham Bankson with Hendrickson, Brady and Murphy. The FamilySearch court and certificate images did not reopen in this pass. See the earlier original readings above.
+
+## Census pages from Archive.org, December 23, 2026
+
+FamilySearch’s [terms](https://www.familysearch.org/legal/terms) don’t allow its images to be posted on another site without written permission. Archive.org has the same census microfilm, so six pages already read on FamilySearch were found there and saved. All six match what was noted from FamilySearch. **Read** again in these copies:
+
+- [1850, Henry Knee](records/1850-census-knee.jpg), M432 roll 674, scan n291, lines 25–31.
+- [1850, Benjamin Murphey](records/1850-census-murphy.jpg), the same roll, scan n101, lines 25–27, August 30, 1850. Abraham “Banxston” is marked as having been at school within the year.
+- [1860, Rachel Cole](records/1860-census-cole.jpg), M653 roll 956, scan n273, page 21, lines 1–3.
+- [1860, Martin Brady](records/1860-census-brady.jpg), the same roll, scan n398, lines 13–17. Besides Brazill, 3, the house has **Margret J., 5**, and **Sarah Vantilburgh, 51**, which weren’t noted before. An index gives Jane Hendrickson’s maiden name as Vantilburg, so this ties the Hendricksons next door more closely to Sarah J. Margret may be another child of Abraham and Sarah Ann. Nothing says so.
+- [1880, Thomas Finnarn](records/1880-census-finnarn.jpg), T9 roll 1010, scan n412, lines 44–50.
+- [1930, Leslie Reed](records/1930-census-reed.jpg), T626 roll 1849, scan n94, lines 3–11. Georgia Finnarn, on line 6, was a saleswoman in a department store.
+
+**Settled by the family:** the 211 in the 1950 census is 211 South Broadway. Alex confirmed it on December 23, 2026. The full sheet at the National Archives, which may show the street, wouldn’t open in our browser.

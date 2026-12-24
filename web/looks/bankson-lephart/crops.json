@@ -2,6 +2,8 @@
   "lephart-1850": {"file": "1850-census-lephart.jpg", "box": [320, 2205, 1180, 360], "marks": [[492, 2330, 600, 56]], "phone": 820},
   "moyer-1850": {"file": "1850-census-moyer.jpg", "box": [350, 750, 1180, 520], "marks": [[560, 1100, 560, 54]], "phone": 820},
   "hendrickson-1850": {"file": "1850-census-moyer.jpg", "box": [350, 3005, 1180, 85], "marks": [], "phone": 820},
+  "murphy-1850": {"file": "1850-census-murphy.jpg", "box": [365, 2070, 785, 190], "marks": [[550, 2200, 440, 50]]},
+  "brady-1860": {"file": "1860-census-brady.jpg", "box": [350, 1185, 680, 400], "marks": [[515, 1532, 430, 48]]},
   "history-horse": {"file": "1900-darke-county-p259.jpg", "box": [975, 1055, 870, 330], "marks": [[985, 1335, 855, 48]]},
   "history-brick": {"file": "1900-darke-county-p259.jpg", "box": [85, 1820, 870, 435], "marks": []},
   "directory-lephart": {"file": "1910-darke-rural-directory-p289.jpg", "box": [1160, 935, 1140, 190], "marks": [[1262, 1003, 580, 52]]},

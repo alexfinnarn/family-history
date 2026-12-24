@@ -131,7 +131,7 @@ const { Pane, panes, views } = Astro.props;
   .pane :global(figure) {
     margin: 0;
   }
-  .fit > :global(* + figure:is(figure)) {
+  .fit > :global(* + *) {
     margin-top: 1.5rem;
   }
   @media (width < 60rem) {
@@ -187,7 +187,7 @@ const { Pane, panes, views } = Astro.props;
       gap: 1.5rem;
       align-items: center;
     }
-    .fit > :global(* + figure:is(figure)) {
+    .fit > :global(* + *) {
       margin-top: 0;
     }
   }

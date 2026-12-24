@@ -3,10 +3,10 @@ const { default: AxeBuilder } = require('@axe-core/playwright');
 const sources = require('../../research/archive/sources.json');
 
 // The chapters that share PaneStage.astro: a map of the journey, with pages, pictures and
-// empty mounts laid over it.
+// our notes laid over it.
 const CHAPTERS = {
   thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 13 },
-  aberdeen: { title: 'Aberdeen and the war', passages: 10 },
+  aberdeen: { title: 'Aberdeen and the war', passages: 9 },
   family: { title: 'One family in Darke County', passages: 9 },
 };
 const PLAIN = { version: 8, sources: {}, layers: [] };
@@ -57,6 +57,15 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
       expect(problems).toEqual([]);
     });
 
+    test('the map goes back to where it began at the top of the page', async ({ page }) => {
+      test.skip(page.viewportSize().width < 960, 'On a phone the words cover the map there.');
+      await open(page);
+      const first = await page.locator('.opening [data-view]').getAttribute('data-view');
+      await read(page, 4);
+      await page.evaluate(() => scrollTo(0, 0));
+      await arrived(page, { view: first });
+    });
+
     test('everything fits the stage, on short and narrow screens too', async ({ page }) => {
       await open(page);
       for (const [width, height] of [[1280, 800], [1000, 560], [390, 844], [360, 640], [320, 640], [740, 360], [568, 320]]) {
@@ -64,7 +73,7 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
         const cut = await page.evaluate(() => {
           const stage = document.querySelector('#stage').getBoundingClientRect();
           return [...document.querySelectorAll('#stage .pane')].flatMap(pane =>
-            [...pane.querySelectorAll('figure, figcaption, .empty, .empty p, .plate, .crop, .excerpt, li, table, svg')]
+            [...pane.querySelectorAll('figure, figcaption, .notes, .notes p, .empty, .empty p, .plate, .crop, .excerpt, li, table, svg')]
               .filter(el => el.offsetParent !== null || el.matches('svg'))
               .filter(el => {
                 const box = el.getBoundingClientRect();
@@ -75,6 +84,15 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
         });
         expect(cut, `${width} by ${height}`).toEqual([]);
         expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+        if (id === 'aberdeen' && width < 960 && height < 480) {
+          const grouped = await page.evaluate(() => {
+            const pane = document.querySelector('#stage [data-pane="ora"]');
+            const noted = pane.querySelector('.noted').getBoundingClientRect();
+            const group = pane.querySelector('.group').getBoundingClientRect();
+            return group.left >= noted.right - 1 && Math.abs(group.top - noted.top) < group.height;
+          });
+          expect(grouped, `ora pane side-by-side at ${width} by ${height}`).toBe(true);
+        }
       }
     });
 
@@ -110,15 +128,16 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
       }
     });
 
-    test('an empty mount says so, links to the original, and fills once a copy is saved', async ({ page }) => {
+    test('a record we can’t show has our notes, says they are ours, and links to the original', async ({ page }) => {
       await page.goto(PAGE);
-      const mounts = page.locator('#stage [data-awaiting]');
-      expect(await mounts.count()).toBeGreaterThan(0);
-      for (const mount of await mounts.all()) {
-        const source = sources[await mount.getAttribute('data-awaiting')];
-        if (!source) continue; // Something for the family to find, with no source yet.
-        expect(source.files ?? [], source.title).toEqual([]);
-        await expect(mount.locator('a')).toHaveAttribute('href', source.url);
+      const notes = page.locator('#stage [data-noted]');
+      await expect(notes).toHaveCount({ thomas: 2, aberdeen: 2, family: 0 }[id]);
+      for (const noted of await notes.all()) {
+        const source = sources[await noted.getAttribute('data-noted')];
+        expect(source.files ?? [], source.title).toEqual([]); // Once a copy is saved, it is shown instead.
+        await expect(noted.locator('.notes p')).toHaveText(source.note);
+        await expect(noted).toContainText('Our notes, not the record’s own words');
+        await expect(noted.locator('a')).toHaveAttribute('href', source.url);
       }
     });
 

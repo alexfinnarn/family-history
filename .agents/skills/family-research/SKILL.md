@@ -37,6 +37,7 @@ Work highest-leverage records first—one marriage application or death certific
   - **Library of Congress / Ohio Memory:** historic maps, Sanborn sheets, county atlases.
 - **FamilySearch (free login required):**
   - Pause for user login if needed rather than relying on index snippets alone.
+  - **Read there, but don't save its images in the repo.** Its terms don't allow posting them on another site, and the repo is public. Look for census pages on Archive.org: `populationschedu0674unix` is Darke County in 1850, `populationschedu956unit` in 1860 and `10thcensus1010unit` in 1880. A page is at `/page/n412/mode/1up`.
   - Darke County catalog `37784` ends at **1911**. For post-1911 marriages, search *Ohio, County Marriages, 1789–2016*.
   - *Ohio Deaths, 1908–1953* includes original death certificate scans; post-1953 Ohio deaths are index-only online.
   - County deeds and probate films are often unindexed or affiliate-library restricted—skip when under a tight deadline unless essential.
