@@ -1,7 +1,9 @@
 // Cut the excerpts and engravings the chapters show out of the full scans in research/records/.
-// Run again after changing a crops.json or plates.json in web/looks/:
+// Run again after changing a crops.json or plates.json in web/looks/, or adding a drawing:
 //
 //   node web/tools/cut_papers.mjs
+//
+// It also prints the pictures in web/drawings/.
 //
 // Boxes are x, y, width, height in the scan's own pixels. "phone" is how much of that width
 // a phone shows, from the left, where the rest is empty columns.
@@ -35,6 +37,23 @@ for (const [name, { file, box, ink }] of Object.entries(plates)) {
     .extract({ left, top, width, height })
     .greyscale()
     .linear(...ink)
+    .resize({ width: 1200, withoutEnlargement: true })
+    .webp({ quality: 70 })
+    .toFile(`${OUT}/${name}.webp`);
+  console.log(`${name}: ${width} × ${height}, ${Math.round(size / 1024)} KB`);
+}
+
+// Our own drawings, made with AI, go through the same press. One that prints too dark or
+// too faint can have its own "ink" here, by name.
+const DRAWINGS = 'web/drawings';
+const INK = {};
+for (const file of await readdir(DRAWINGS).catch(() => [])) {
+  if (!file.endsWith('.png')) continue;
+  const name = file.slice(0, -4);
+  const { width, height, size } = await sharp(`${DRAWINGS}/${file}`)
+    .flatten({ background: '#fff' })
+    .greyscale()
+    .linear(...(INK[name] ?? [1.4, -40]))
     .resize({ width: 1200, withoutEnlargement: true })
     .webp({ quality: 70 })
     .toFile(`${OUT}/${name}.webp`);

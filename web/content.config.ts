@@ -57,6 +57,8 @@ const chapters = defineCollection({
       .array(z.object({ claim: z.string(), why: z.string(), sources: z.array(reference('sources')).default([]) }))
       .default([]),
     sources: z.array(reference('sources')),
+    /** Whether it has scenes made with AI, so “How we know” explains their asterisk. */
+    drawings: z.boolean().default(false),
     /** What a relative could send us: the title of the passage it belongs to, and what's missing. */
     gaps: z.array(z.object({ passage: z.string(), want: z.string() })).default([]),
   }),

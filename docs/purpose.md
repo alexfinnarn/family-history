@@ -21,7 +21,7 @@ It does two jobs, and the folders follow them:
 
 **Protect the living.** No exact birth or marriage dates, Social Security numbers or other private details for anyone living. The checks catch exact dates and Social Security numbers in the archive, and the rest is up to us.
 
-**Let the documents speak.** Show the real scan. Never fake a document or age one, and never let our words pass for its words.
+**Let the documents speak.** Show the real scan. Never fake a document or age one, and never let our words pass for its words. Where there is nothing to show, a picture made with AI can set the scene. It always has an asterisk, and a note at the end of the chapter says what that means. It is never evidence.
 
 ## How the two sides fit together
 

@@ -6,7 +6,7 @@ const sources = require('../../research/archive/sources.json');
 // our notes laid over it.
 const CHAPTERS = {
   thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 13 },
-  aberdeen: { title: 'Aberdeen and the war', passages: 9 },
+  aberdeen: { title: 'Aberdeen and the war', passages: 10 },
   family: { title: 'One family in Darke County', passages: 9 },
 };
 const PLAIN = { version: 8, sources: {}, layers: [] };
@@ -140,6 +140,37 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
         await expect(noted.locator('a')).toHaveAttribute('href', source.url);
       }
     });
+
+    test('a scene we imagined says so, and never passes for a real engraving', async ({ page }) => {
+      await page.goto(PAGE);
+      const drawings = page.locator('#stage [data-drawing]');
+      await expect(drawings).toHaveCount({ thomas: 5, aberdeen: 3, family: 4 }[id]);
+      const note = page.locator('.ledger #drawn');
+      await expect(note).toHaveCount((await drawings.count()) ? 1 : 0);
+      if (await note.count()) await expect(note).toContainText('made with AI');
+      for (const drawing of await drawings.all()) {
+        const star = drawing.locator('.star');
+        await expect(drawing.locator('[data-zoom]:not(.related *)')).toHaveCount(0);
+        await expect(star).toHaveText('*');
+        await expect(star).toHaveAttribute('aria-label', /made with AI/);
+        await expect(star).toHaveAttribute('href', '#drawn');
+        const picture = drawing.locator('img');
+        if (await picture.count()) {
+          await expect(picture).toHaveAttribute('alt', /\w/);
+          expect(await picture.evaluate(img => img.decode().then(() => img.naturalWidth))).toBeGreaterThan(1000);
+        }
+      }
+    });
+
+    if (id === 'thomas') {
+      test('the asterisk leads to its note', async ({ page }) => {
+        await open(page);
+        const wants = await read(page, 1);
+        await arrived(page, wants);
+        await page.locator('#stage .pane[data-shown] .star').click();
+        await expect(page.locator('#drawn')).toBeInViewport();
+      });
+    }
 
     test('facts and guesses are all listed', async ({ page }) => {
       await page.goto(PAGE);

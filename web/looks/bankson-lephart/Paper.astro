@@ -1,6 +1,7 @@
 ---
 // One thing for the reader to look at, on the stage or, without it, in the story.
 import Court from './Court.astro';
+import Drawing from '../../components/Drawing.astro';
 import Excerpt from './Excerpt.astro';
 import Land from './Land.astro';
 import Tree from './Tree.astro';
@@ -14,14 +15,19 @@ const paper = PAPERS[name];
 const crops: readonly CropName[] = typeof paper === 'string' ? [] : paper;
 const height = (phone: boolean) => crops.reduce((all, crop) => all + tall(crop, phone), 0);
 // A drawing's height for its width; the chart and court record size themselves.
-const drawn = name === 'farms' ? 330 / 462 : name === 'township' ? 935 / 945 : 0;
+const drawn = name === 'farms' ? 330 / 462 : name === 'township' ? 935 / 945 : name === 'letter' ? 0.75 : 0;
 const labels = crops.filter(crop => CROPS[crop].label).length + (drawn ? 2 : 0); // A drawing's caption can take two lines.
 const fit = `--tall: ${height(false) + drawn}; --tall-phone: ${height(true) + drawn}; --labels: ${labels}; --gaps: ${crops.length + 1}`;
 ---
 
 <div class:list={['paper', { measured: crops.length > 0 || drawn > 0 }]} data-name={name} style={fit}>
   <div class="fit">
-    {crops.map(crop => <Excerpt name={crop} />)}
+    {name === 'letter' ? (
+      <>
+        <Drawing name="directions" alt="Beside a broken bridge, a German soldier points the way for American soldiers in a jeep and a truck" caption="The scene in Chic’s letter." />
+        <div class="clipping">{crops.map(crop => <Excerpt name={crop} />)}</div>
+      </>
+    ) : crops.map(crop => <Excerpt name={crop} />)}
     {(name === 'bound' || name === 'trial') && <Court part={name} />}
     {(name === 'farms' || name === 'township') && <Land near={name === 'farms'} />}
     {name === 'rachels' && <Tree />}
@@ -29,9 +35,15 @@ const fit = `--tall: ${height(false) + drawn}; --tall-phone: ${height(true) + dr
 </div>
 
 <style>
-  .fit {
+  .fit,
+  .clipping {
     display: grid;
     gap: 0.8rem;
+  }
+  @media (width < 60rem) and (height < 30rem) {
+    .paper[data-name='letter'] .fit {
+      --room: calc(100cqh - 4rem);
+    }
   }
   /* A portrait stands in the middle of the page. */
   .paper:is([data-name='soldier'], [data-name='drawing']) :global(figure) {

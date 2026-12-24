@@ -1,9 +1,10 @@
 ---
 // What the right-hand side shows when a passage isn't about the map.
 import Excerpt from '../../components/Excerpt.astro';
+import Drawing from '../../components/Drawing.astro';
+import Source from '../../components/Source.astro';
 import Wanted from '../../components/Wanted.astro';
 import finnarn1950 from '../../../research/records/1950-census-finnarn.jpg';
-import BanksonExcerpt from '../bankson-lephart/Excerpt.astro';
 import cuts from './crops.json';
 import Lines from './Lines.astro';
 import Recording from './Recording.astro';
@@ -17,11 +18,33 @@ const { name } = Astro.props;
 const page = { scan: finnarn1950, source: 'census-1950-finnarn', title: 'Greenville, April 1950' };
 ---
 
-{name === 'taxi' && <Excerpt {...page} name="finnarn-1950" cut={cuts['finnarn-1950']} words="Ora W. Finnarn, head, 54, separated, Ohio; Theodore L., son, 31, married, Ohio; Jeannie, daughter-in-law, 27, married, Scotland" />}
-{name === 'taxi' && <Excerpt {...page} name="taxi-1950" cut={cuts['taxi-1950']} share={0.7} words="Runs taxi service, taxi service" label="Theodore’s work, from the same line" />}
-{name === 'grocery' && <BanksonExcerpt name="bankson-1950" />}
-{name === 'grocery' && <BanksonExcerpt name="jobs-1950" />}
+{name === 'taxi' && (
+  <Drawing name="taxi" alt="A driver holds a radio microphone as seen from the back seat, with a wet street beyond the windshield" caption="A radio taxi around 1950." leave="8rem"
+    wanted={{ chapter: 'family', passage: '“Runs taxi service”', ask: 'Do you have a picture of Theodore’s taxi?' }} />
+)}
+{name === 'taxi' && (
+  <div class="census">
+    <Excerpt {...page} name="finnarn-1950" cut={cuts['finnarn-1950']} words="Ora W. Finnarn, head, 54, separated, Ohio; Theodore L., son, 31, married, Ohio; Jeannie, daughter-in-law, 27, married, Scotland" />
+    <Excerpt {...page} name="taxi-1950" cut={cuts['taxi-1950']} share={0.7} words="Runs taxi service, taxi service" label="Theodore’s work, from the same line" />
+  </div>
+)}
+{name === 'grocery' && (
+  <Drawing name="grocery" alt="Through a shop window, a man in an apron stocks shelves lined with tins" caption="A grocery around 1950. We don’t know which one Chic worked in.">
+    <Source slot="related" id="census-1950-boyce-bankson">See the census</Source>
+  </Drawing>
+)}
+{name === 'meeting' && <Drawing name="car" alt="Five teenagers ride in a sedan down a dusty road between cornfields, seen from behind" caption="Four or five to a car." leave="11rem" />}
 {name === 'meeting' && <Recording />}
 {name === 'wagon' && <Wanted chapter="family" passage="Chic’s Chuck Wagon" />}
-{name === 'union' && <Wanted chapter="family" passage="The Farmers Union" />}
+{name === 'union' && (
+  <Drawing name="hall" alt="Rows of people on folding chairs face a lectern while a woman stands to speak" caption="A farmers’ convention." leave="2rem"
+    wanted={{ chapter: 'family', passage: 'The Farmers Union', ask: 'Do you have a picture from one of the conventions?' }} />
+)}
 {name === 'lines' && <Lines />}
+
+<style>
+  .census {
+    display: grid;
+    gap: 0.8rem;
+  }
+</style>
