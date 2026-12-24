@@ -1,7 +1,8 @@
 ---
-import { getCollection, type CollectionEntry } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
 import Page from './Page.astro';
 import Ledger from '../components/Ledger.astro';
+import Nearby from '../components/Nearby.astro';
 import Viewer from '../components/Viewer.astro';
 import { peopleIn } from '../lib/family';
 import { at } from '../lib/site';
@@ -11,12 +12,6 @@ interface Props {
 }
 const { chapter } = Astro.props;
 const { title, years, description } = chapter.data;
-const all = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
-const here = all.findIndex(c => c.id === chapter.id);
-const nearby = [
-  { label: 'Before this', to: all[here - 1] },
-  { label: 'Next', to: all[here + 1] },
-].filter(({ to }) => to);
 const people = peopleIn(chapter);
 ---
 
@@ -34,6 +29,7 @@ const people = peopleIn(chapter);
     <slot name="stage" />
     <article class="story">
       <slot />
+      <Nearby chapter={chapter.id} label="Go on reading" />
       <Ledger chapter={chapter} />
       <nav class="people" aria-labelledby="people">
         <h2 id="people">People in this chapter</h2>
@@ -42,16 +38,7 @@ const people = peopleIn(chapter);
         </ul>
         <p><a href={at('/family/')}>The whole family tree</a></p>
       </nav>
-      <nav class="nearby" aria-label="Chapters">
-        {
-          nearby.map(({ label, to }) => (
-            <p>
-              {label}: <a href={at(`/chapters/${to.id}/`)}>{to.data.title}</a>, {to.data.years}
-            </p>
-          ))
-        }
-        <p><a href={at('/')}>All the chapters</a></p>
-      </nav>
+      <Nearby chapter={chapter.id} label="Chapters" />
     </article>
   </main>
   <Viewer />
@@ -123,13 +110,6 @@ const people = peopleIn(chapter);
   }
   .people p {
     margin: 0;
-  }
-  .nearby {
-    padding-block: 1.5rem 4rem;
-    border-top: 1.5px solid var(--ink);
-  }
-  .nearby p {
-    margin: 0 0 0.5rem;
   }
   .spread :global(.stage) {
     position: sticky;

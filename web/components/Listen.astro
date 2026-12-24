@@ -1,0 +1,55 @@
+---
+// A piece of a family recording. It starts and stops at the times given, and the player
+// still reaches the rest of it. The page that shows it stops it when the reader moves on.
+import { getEntry } from 'astro:content';
+import { sound } from '../lib/scans';
+
+interface Props {
+  /** The source whose first file is the recording. */
+  source: string;
+  /** Where to begin and end, in seconds. */
+  from: number;
+  to: number;
+  /** What is being told, for the player's name. */
+  label: string;
+  caption: string;
+  quote?: string;
+}
+const { source, from, to, label, caption, quote } = Astro.props;
+const entry = await getEntry('sources', source);
+const src = sound(entry?.data.files[0]?.path);
+if (!src) throw new Error(`“${source}” has no recording saved.`);
+---
+
+<figure class="listen">
+  {quote && <blockquote>{quote}</blockquote>}
+  <audio controls preload="metadata" src={`${src}#t=${from},${to}`} aria-label={label}></audio>
+  <figcaption>{caption}</figcaption>
+</figure>
+
+<style>
+  .listen {
+    width: min(100%, 32rem);
+    margin: 0;
+    justify-self: center;
+    text-align: center;
+  }
+  blockquote {
+    margin: 0 0 1.25rem;
+    padding: 1.25rem 0;
+    border-block: 1.5px solid var(--ink);
+    font-size: clamp(1.3rem, 7cqi, 2rem);
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  audio {
+    display: block;
+    width: 100%;
+    height: 2.75rem;
+    margin-bottom: 0.4rem;
+  }
+  figcaption {
+    font-style: italic;
+    line-height: 1.3;
+  }
+</style>

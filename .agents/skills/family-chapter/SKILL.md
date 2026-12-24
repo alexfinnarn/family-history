@@ -150,6 +150,18 @@ Open both sheets and go through every passage. Ask:
 
 Then read the text once more against the source, word by word.
 
+## Going over a finished chapter
+
+When a reader sends notes on a chapter that’s already built:
+
+1. List every “we don’t know” in it, along with its `gaps`, `guesses` and the reader’s notes. That list is the research plan.
+2. Research with the `family-research` skill and log each batch as you go, including what you didn’t find.
+3. Rewrite the passages the findings change, and keep their titles. Add a passage only for something new to look at.
+4. A relative’s “I’m pretty sure” goes in as family memory, in their words, beside what the records say.
+5. When only a person can go further, name the places to ask in the last passage, with links.
+6. Move anything found about another chapter’s people to the log and `next.md`, and fix that chapter’s facts if they are now wrong.
+7. Update the counts in the tests (passages, facts, links), then look at desktop and phone before running everything.
+
 ## 10. Test it
 
 Add `web/tests/<id>.spec.js`; Playwright picks it up by itself. Copy from `livery.spec.js`. Cover: the stage follows the story, quoted words match what's on file, nothing is cut off on short or narrow screens, facts and guesses are listed, axe finds nothing, and the story reads without JavaScript.

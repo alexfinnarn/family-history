@@ -6,7 +6,8 @@
 // It also prints the pictures in web/drawings/.
 //
 // Boxes are x, y, width, height in the scan's own pixels. "phone" is how much of that width
-// a phone shows, from the left, where the rest is empty columns.
+// a phone shows, from the left, where the rest is empty columns. "ink" is for a page whose
+// paper photographed dark: it keeps the print and drops the paper, as for engravings below.
 import { mkdir, readdir, readFile } from 'node:fs/promises';
 import sharp from 'sharp';
 
@@ -17,10 +18,10 @@ const gather = async name =>
   Object.assign({}, ...(await Promise.all(LOOKS.map(async look => JSON.parse(await readFile(`web/looks/${look}/${name}`, 'utf8').catch(() => '{}'))))));
 const crops = await gather('crops.json');
 await mkdir(OUT, { recursive: true });
-for (const [name, { file, box }] of Object.entries(crops)) {
+for (const [name, { file, box, ink }] of Object.entries(crops)) {
   const [left, top, width, height] = box;
-  const { size } = await sharp(`research/records/${file}`)
-    .extract({ left, top, width, height })
+  const cut = sharp(`research/records/${file}`).extract({ left, top, width, height });
+  const { size } = await (ink ? cut.greyscale().linear(...ink) : cut)
     .resize({ width: 1400, withoutEnlargement: true })
     .webp({ quality: 82 })
     .toFile(`${OUT}/${name}.webp`);

@@ -6,23 +6,26 @@ import Noted from '../../components/Noted.astro';
 import palmerston from '../../../research/records/1941-aberdeen-directory-p575.jpg';
 import reed1930 from '../../../research/records/1930-census-reed.jpg';
 import ploesti from '../../../research/records/1943-sortie-report-ploesti.jpg';
+import queenMary from '../../../research/records/1945-queen-mary-new-york.jpg';
+import warBrides from '../../../research/records/1946-war-brides.jpg';
 import cuts from './crops.json';
 import May1945 from './May1945.astro';
 
-export const PANES = ['ora', 'nurse', 'ploesti', 'dance', 'may', 'rail', 'list'] as const;
+export const PANES = ['ora', 'nurse', 'ploesti', 'patient', 'may', 'arrival', 'brides', 'rail', 'list'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
 }
 const { name } = Astro.props;
 const report = { scan: ploesti, source: 'sortie-ploesti-1943', title: 'Sortie report, August 1, 1943' };
+const brides = { scan: warBrides, source: 'war-brides-1946', title: 'Greenville’s war brides, February 1946', more: 'See the whole article' };
 const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, April 1930' };
 ---
 
 {name === 'ora' && <Noted source="draft-ora-finnarn-1917" title="Ora’s draft card, June 5, 1917" />}
 {name === 'ora' && (
   <div class="group">
-    <Excerpt {...troy} name="reed-1930" cut={cuts['reed-1930']} words="Leslie Reed, head, 31, single; Eva, mother, 60, widowed; Bernice Jarrett, sister, 35, divorced; Georgia Finnarn, sister, 33, divorced" />
+    <Excerpt {...troy} name="reed-1930" cut={cuts['reed-1930']} words="Leslie Reed, head; Eva, mother; Bernice Jarrett, sister; Georgia Finnarn, sister" />
     <Excerpt {...troy} name="reed-job" cut={cuts['reed-job']} share={0.75} words="Saleswoman, department store" label="Georgia in the 1930 census" />
   </div>
 )}
@@ -39,16 +42,23 @@ const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, A
 }
 {name === 'ploesti' && <Excerpt {...report} name="ploesti-crew" cut={cuts['ploesti-crew']} words="Captain 1st Lt. Freese. Crew 1st Lt. Kemp, 1st Lt. Yerman, 1st Lt. Reynolds, T/Sgt. Lunt, top turret, S/Sgt. Street, right waist gun, S/Sgt. Finnarn, left waist gun, S/Sgt. Sutter, tail gun, T/Sgt. McBryan, radio" />}
 {name === 'ploesti' && <Excerpt {...report} name="ploesti-words" cut={cuts['ploesti-words']} words="Immediately after take off, gas leak. Bombs jettisoned." label="The report on Theodore’s plane, August 1, 1943" />}
-{
-  name === 'dance' && (
-    <Drawing
-      name="dance"
-      alt="Couples fill a wartime dance hall while a man in uniform and a woman in a light dress stand at the edge of the floor, seen from behind"
-      caption="A wartime dance. We don’t know where or when theirs was."
-    />
-  )
-}
+{name === 'patient' && (
+  <div class="clipping">
+    <Excerpt {...brides} name="patient" cut={cuts.patient} words="Mrs. Finnarn, the former Jean Kelman, is a 23-year-old nurse from Aberdeen, Scotland, who first met her husband when he was confined to a hospital in Norwich, England. A romance springing from their relationship as patient and nurse was consummated in their marriage on May 12, 1945." label="Greenville Daily Advocate, February 8, 1946" />
+  </div>
+)}
+{name === 'brides' && (
+  <div class="clipping two">
+    <Excerpt {...brides} name="brides-head" cut={cuts['brides-head']} words="Greenville’s first British war brides will arrive soon" />
+    <Excerpt {...brides} name="brides-words" cut={cuts['brides-words']} words="Two of Greenville’s first war brides will arrive in this country from overseas either Saturday or Sunday aboard the huge British liner Queen Mary, and will soon take up their residence in Greenville." label="Greenville Daily Advocate, February 8, 1946" />
+  </div>
+)}
 {name === 'may' && <May1945 />}
+{name === 'arrival' && (
+  <div class="arrival">
+    <Excerpt name="queen-mary-1945" cut={cuts['queen-mary-1945']} scan={queenMary} source="queen-mary-photo-1945" title="The Queen Mary arriving in New York, June 20, 1945" words="A gray ocean liner with three funnels, its decks crowded with soldiers, steams past the Empire State Building with two tugboats alongside" label="U.S. Navy photograph, June 20, 1945" more="See the whole photograph" />
+  </div>
+)}
 {
   name === 'rail' && (
     <Drawing
@@ -66,6 +76,20 @@ const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, A
 )}
 
 <style>
+  .clipping {
+    width: min(100%, 32rem);
+    margin-inline: auto;
+  }
+  .two {
+    display: grid;
+    gap: 0.8rem;
+    width: min(100%, 32rem, var(--room, 100rem) * 0.9);
+  }
+  /* As wide as the column, or as tall as the room there is. */
+  .arrival {
+    width: min(100%, var(--room, 100rem) * 1.34);
+    margin-inline: auto;
+  }
   .group {
     display: grid;
     gap: 0.8rem;

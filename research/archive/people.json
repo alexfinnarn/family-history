@@ -5,6 +5,7 @@
     "parents": ["thomas-finnarn-sr", "bridget-gannon"],
     "spouses": ["elizabeth-knee"],
     "born": "1839",
+    "died": "1920",
     "living": false
   },
   "thomas-finnarn-sr": {
@@ -114,6 +115,7 @@
     "parents": ["abraham-lincoln-reed", "eva-reed"],
     "spouses": ["ora-finnarn"],
     "born": "1897",
+    "died": "1989",
     "living": false
   },
   "theodore-lincoln-finnarn": {
@@ -129,6 +131,7 @@
     "name": "James Kelman",
     "family": "kelman",
     "spouses": ["isabelle-macdonald"],
+    "died": "1961",
     "living": false
   },
   "isabelle-macdonald": {
@@ -144,6 +147,14 @@
     "spouses": ["theodore-lincoln-finnarn"],
     "born": "1922",
     "died": "2010",
+    "living": false
+  },
+  "helen-kelman": {
+    "name": "Helen (Kelman) Post",
+    "family": "kelman",
+    "parents": ["james-kelman", "isabelle-macdonald"],
+    "born": "1920",
+    "died": "2005",
     "living": false
   },
   "barzilia-bankson": {

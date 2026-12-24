@@ -10,25 +10,25 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 **Buy before April 1, 2027.** An image costs 6 credits (£1.50) now, and is [expected to cost 10 (£2.50)](https://www.scotlandspeople.gov.uk/news-and-articles/changes-coming-scotlands-people-services) from that day, if the Scottish Parliament approves. The smallest bundle is 30 credits (£7.50). **We can show these.** Its [copyright page](https://www.scotlandspeople.gov.uk/content/copyright) allows up to 20 images on one website without written permission, if we credit National Records of Scotland. Catholic registers are the exception.
 
-1. **Jeannie’s 1922 birth entry**, `1922/168-3/799`, under the spelling `JEANIE` (`lead-jeannie-kelman-birth`). Compare the reported September 29 birth date and the parents’ names. Copy out the birth address, James’s occupation, Isabelle’s full name and maiden surname, and the date and place of the parents’ marriage. [Birth search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-births)
+1. **Jeannie’s 1922 birth entry**, `1922/168-3/799`, under the spelling `JEANIE` (`lead-jeannie-kelman-birth`). If it isn’t hers, use Helen’s birth, January 16, 1920, which has the same parents. Compare the reported September 29 birth date and the parents’ names. Copy out the birth address, James’s occupation, Isabelle’s full name and maiden surname, and the date and place of the parents’ marriage. [Birth search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-births)
 2. **James Kelman and Isabelle MacDonald’s marriage**, using that date and place. It should name both sets of parents, with maiden names and occupations. Try Isabel and Isabella, and McDonald. [Marriage search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-marriages)
-3. **Jeannie and Theodore Lincoln’s marriage**, Aberdeen, 1945. Check the reported May 12 date. This one doesn’t depend on the others.
+3. **Jeannie and Theodore Lincoln’s marriage**, Aberdeen, 1945. Check the reported May 12 date. Helen Kelman married Stanley Post in Aberdeen the same day, so look at both entries, for the church, the witnesses and where each man was serving. That could say where the couples met. This one doesn’t depend on the others.
 4. **The Kelmans in the 1921 census**, using the birth address and James’s occupation. The *Queen Mary* list gives 17 Palmerston Road in 1946. Then work back through 1911, 1901 and 1891.
-5. **James and Isabelle’s deaths.** Scottish death entries name both parents, so each could add a generation. Images stop 50 years back. The index is free, and from 1974 it gives the mother’s maiden name when the informant knew it. [Death search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths)
+5. **James and Isabelle’s deaths.** James Kelman died in Aberdeen on March 9, 1961 (per the Greenville *Daily Advocate*, March 10, 1961). Scottish death entries name both parents, so each could add a generation. Images stop 50 years back. The index is free, and from 1974 it gives the mother’s maiden name when the informant knew it. [Death search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths)
 6. **The Kelmans in the valuation rolls** for 1920, 1925, 1930, 1935 and 1940, 2 credits each. They name the tenant of each house, and often his trade. The search can’t take a house number, so look for James Kelman in Aberdeen once we know his trade or street. [Valuation roll search](https://www.scotlandspeople.gov.uk/search-records/tax-records/vr)
 
 ## Jeannie’s nursing, and the Kelmans in Aberdeen
 
 - **Her nurse training file** (`lead-jeannie-nurse-training`). If she trained at Aberdeen Royal Infirmary, the register has her home address, next of kin, previous occupation and possibly her photograph. The volumes to ask for are [GRHB 1/6/9](https://calm.abdn.ac.uk/archives/rdf/catalog/GRHB%201/6/9), 1939–1942, and [GRHB 1/6/10](https://calm.abdn.ac.uk/archives/rdf/catalog/GRHB%201/6/10), 1942–1945. If she isn’t there, try the probationers at Woodend Hospital (GRHB 4) and the City Hospital (GRHB 3/2). [NHS Grampian Archives](https://www.abdn.ac.uk/collections/our-collections/browse/archive-collections/nhs-grampian-archives/services-and-access/) wants a form and proof of her death.
 - **Her application to join the Scottish nursing register**, in Ancestry’s “Scotland, Nursing Applications, 1921–1945”. It should say where she trained, which settles which hospital to ask. Look under Kelman and Finnarn, then in the “UK & Ireland, Nursing Registers, 1898–1968”.
-- **The wedding in the Aberdeen papers.** Search the [British Newspaper Archive](https://www.britishnewspaperarchive.co.uk/) for `Finnarn`, then for `Kelman` with `Palmerston Road`. The search is free and shows a line or two of each result. It has to be done by hand, because the site checks for robots.
+- **The wedding in the Aberdeen papers.** Search the [British Newspaper Archive](https://www.britishnewspaperarchive.co.uk/) for `Finnarn`, then for `Kelman` with `Palmerston Road`, then `Kelman` with `Post`, since two sisters married on May 12, 1945. The search is free and shows a line or two of each result. It has to be done by hand, because the site checks for robots.
 - **Kelman in the [Silver City Vault](https://www.silvercityvault.org.uk/)**, Aberdeen Libraries’ free index of local marriages, obituaries and deaths, 1855–1931. Also by hand.
-- **After the 1922 birth entry:** look for James’s trade and address in the Aberdeen directories on Archive.org. The log has what they show so far.
+- **After the 1922 birth entry:** if James was an ironmoulder, see `lead-kelman-mcdonald-1904`. Look for James’s trade and address in the Aberdeen directories on Archive.org. The log has what they show so far.
 - **Once we have grandparents:** [FreeCEN](https://www.freecen.org.uk/) has free census transcriptions, strongest for 1841 to 1871, and the [Aberdeen and North-East Scotland Family History Society](https://www.anesfhs.org.uk/) has an index of gravestones.
 
 ## Who were their parents?
 
-- **Abraham Bankson**, born 1831, and why the township bound him out in 1833. Edward Bankson and Margaret Turnpaw are candidates. Next: Warren County probate and guardianship papers for the older Abraham Bankson who died there in 1821, and any for Edward. `lead-abraham-bankson-parents`
+- **Abraham Bankson**, born 1831, and why the township bound him out in 1833. Edward Bankson and Margaret Turnpaw are candidates. Full-text search of Warren, Clinton and Shelby counties found nothing that names him. Next: the original 1833 indenture or the Greenville Township trustees’ book, if either survives, and the older Abraham Bankson’s 1821 estate in Warren County. `lead-abraham-bankson-parents`
 - **Sarah Ann Hendrickson:** were they Barzilla and Jane? `lead-hendrickson-parents`
 - **Henry B. Harris:** were they Nathaniel and Penina? `lead-henry-harris-parents`
 - **Finley Reed, Albert Riggin and Alice Brandon:** Allen and Mary Reed and Nehemiah and Sarah Riggin fit the first two, but no record says so. Alice’s are unknown. `lead-reed-riggin`
@@ -39,10 +39,9 @@ Image credits can’t be bought until then. The free index searches can go ahead
 ## Other open questions
 
 - Were Rachel (Fisher) Cole and Rachel (Fisher) Clawson one woman? `lead-rachel-fisher`
-- When and where did Ora Finnarn and Georgia Reed marry, and did they ever divorce? The 1930 census says divorced, but the court named her as his surviving spouse in 1983. The best window left for the marriage is June 5 to December 26, 1917. `lead-georgia-monna-reed`
+- When and where did Ora Finnarn and Georgia Reed marry? The *Greenville Journal* of September 6, 1917 lists their license, so the return to ask the Darke County Probate Court for is from about September 1917. `lead-georgia-monna-reed`
 - When did Augustus Lephart first appear in Darke County records, and can his 1836 crossing on the *Henrietta* be verified? `lead-henrietta`
 - Where was Thomas Finnarn before his 1863 marriage? He was not found in the 1850 or 1860 census.
-- When did Theodore give up the livery, and did he run the garage that replaced it by March 1920? A 2021 column calls it Finnarn Garage by 1949. City directories and newspaper ads from 1914 on could show when that started, and whether Theodore Lincoln’s taxis ran from it.
 - Was John McCabe, Elizabeth Knee’s first husband, a brother of Samuel B. McCabe?
 - Where in Pennsylvania did the Knee and Harp families come from?
 - Was Mary (McClellan) Death related to Ora O. McClellan? He was born in German Township and served in the Greenville fire department alongside Theodore.
@@ -51,16 +50,17 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 **Finnarn and Kelman**
 
-- Tommy (born about 1892, died 1897) and Mary (Death) Finnarn (died 1900) in the Darke County births, marriages and deaths, 1817–1911. [FamilySearch catalog](https://www.familysearch.org/search/catalog/37784). The index has neither under Finnarn, so the 1888–1903 death register has to be read page by page.
+- Tommy (1892 to September 23, 1897) and Mary (Death) Finnarn (died March 21, 1900) in the Darke County births, marriages and deaths, 1817–1911. [FamilySearch catalog](https://www.familysearch.org/search/catalog/37784). Their gravestone gives the dates. The register might give Mary’s cause of death. Neither is indexed under Finnarn, so it has to be read page by page.
 - The 1900 census, which should show Ora at home with Theodore (not indexed under Finnarn or Finn*), and the original 1910 census image for Greenville Ward 1 (`1,7884::141021555`, indexed “Finnan”). `lead-finnan-1910`
-- Thomas’s 1920 death certificate, and obituaries for Thomas and Theodore. Two indexes give Thomas different death dates.
+- Obituaries for Thomas, about October 14 to 21, 1920, and Mary, March 1900. Thomas’s might say where the farm was or name the ship. The Library of Congress has the *Greenville Journal* only to 1918. The *Advocate*, the *Democrat* and the *Tribune* are on [Newspapers.com](https://www.newspapers.com/paper/greenville-daily-advocate/22859/), which is paid.
 - Ora’s 1982 Ohio death certificate. `lead-ora-dates`
-- Thomas’s baptism in the [Elphin Catholic registers](https://registers.nli.ie/parishes/0556), 1825–1843. The [NLI catalog result for film 04609/06](https://registers.nli.ie/registers/vtls000633954) lists two series of dates. Check both around January 1839 for Thomas, son of Thomas and Bridget Gannon, allowing for spellings such as Finneran.
-- Theodore Lincoln’s notice in the *Daily Advocate*, [February 12, 2003](https://www.newspapers.com/newspage/651762834/). A search result says it gives his address as 211 S. Broadway, the address on Ora’s 1917 draft card. The site blocked us from opening the page.
-- Theodore Lincoln’s enlistment record in the National Archives database. We’ve only seen it summed up.
-- Greenville city directories from 1893 to 1920, and fire department records for Theodore.
+- Thomas’s baptism in the [Elphin Catholic registers](https://registers.nli.ie/parishes/0556), 1825–1843. The [NLI catalog result for film 04609/06](https://registers.nli.ie/registers/vtls000633954) lists two series of dates. Check both around January 1839 for Thomas, son of Thomas and Bridget Gannon, allowing for spellings such as Finneran. Note the townland if one is given: Knockavurre or Camoge would settle “Noch Crow.” The site stops automated visitors, so it has to be opened by hand.
+- **Which section Thomas’s farm was in.** Look for T. Finnarn, H. Knee and A. Bowman southeast of Palestine on a German Township landowner map: the 1875 and 1888 atlases (both on Ancestry) or the 1910 plat book on [Historic Map Works](https://www.historicmapworks.com/Map/US/180251/Brown/Darke+County+1910/Ohio/), which has the page for Brown Township. FamilySearch’s full-text search has no Finnarn deed, so the next step there is to start with sections 1 and 2, Township 10, Range 1 East, where Abraham Bowman owned land in 1877, and page through the county’s deed index films, under Finnarn, McCabe and Knee, for a book and page to open at the Recorder’s site.
+- **The ship to New Orleans.** The index has been searched without luck. What’s left is reading the New Orleans lists of ships from Liverpool page by page, from September 1844 to March 1846, for a woman Catherine with a boy Thomas of five to seven. It is a long job and the list may not survive.
+- Theodore Lincoln’s appointment to a Feed Grains Council under President Kennedy, about 1961 to 1963. Try the Department of Agriculture’s press releases and the JFK Library’s name files.
+- Fire department records for Theodore, 1897 to 1904, and any Greenville city directory from 1917 on that names the garage.
 - Check Theodore Lincoln’s birth certificate for date, birthplace and parents, then his death certificate for the hospital. `lead-theodore-lincoln-vitals`
-- How Theodore got his parts of lots 74 and 87 on Public Square. Lots 73 and 88 are book 152, page 19, at the [Recorder](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search), which opens any old page by number.
+- How Theodore got his parts of lots 74 and 87 on Public Square. In December 1910 he [sued Wm. Ludy and others](https://www.loc.gov/resource/sn83035565/1910-12-01/ed-1/?sp=4) “for declaration of trust,” case 19430, which may be about this land. The common pleas file would say. Lots 73 and 88 are book 152, page 19, at the [Recorder](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search), which opens any old page by number.
 
 **Bankson**
 
@@ -71,6 +71,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 **Lephart and Clawson**
 
+- The Dunhams between James, who kept a tavern at Ansonia, and Jonathan Singletary Dunham of Woodbridge, New Jersey. Mary Evelyn said her line came through Jonathan’s son Nathaniel. James’s parents are the next step.
 - Alice Clawson’s 1962 death certificate, as a second source for her parents.
 - Mary O. Clawson’s 1887 birth register entry. Only the [index](https://www.familysearch.org/ark:/61903/1:1:X6NF-3Z3) has been seen.
 - The Lepharts in 1910, 1920 and 1940, where `Evelyn Lephart` is indexed.
@@ -81,11 +82,11 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 What any reader could send is in the `gaps` of each chapter in [web/content/chapters/](../web/content/chapters/), which the site’s “Help fill the gaps” page and its email links are made from. Add new ones there. These are the ones to ask particular people:
 
-- From Holly: did Chic write “Very Dull Day,” which newspaper printed his letter, and did he ever speak of Gunskirchen? Which years did he run the Chuck Wagon, and what did it look like?
-- Chic and Mary Evelyn’s marriage record, most likely April to August 1946.
-- From Ted: did Theodore Lincoln run the taxis by radio, and from the garage on the square? Did Orie buy any farms besides the one in Butler Township? Did Orie and Georgia ever divorce?
-- From Ted and Holly: which campaign did they meet on, and was it 1972? Which race had the slogan “Lincoln had a beard,” was it 1978, and did he win? Does anyone have a poster, a button, an ad or a photograph? And was the slogan only about the president, or also a nod to his father’s middle name?
-- After asking them: search the *Daily Advocate* on [Newspapers.com](https://www.newspapers.com/) by hand for `Finnarn`, first in November 1978 for the result of the judge’s race and any ads, then in April to November 1972.
+- From Holly: which newspaper printed Chic’s letter and his poem, and did he ever speak of Gunskirchen? Did he run the Chuck Wagon before 1971 or after 1974, and what did it look like? When were the recordings of Mary Evelyn made, and are there more?
+- Chic and Mary Evelyn’s marriage record, most likely April to August 1946. The *Daily Advocate* searches didn’t find it, so the probate court’s marriage book is next.
+- From Ted: was the 1966 barn fire at 3153 or at the Butler Township farm? Does he have anything about his father’s Feed Grains Council? Did Orie buy any farms besides the one in Butler Township? Does he have the pictures of the double wedding in Aberdeen, or Theodore Lincoln’s discharge papers? The papers should give the dates he left for Europe and came back.
+- From Ted and Holly: which campaign did they meet on, and was it 1972? (He ran for the Ohio House that November; see the log.) Which race had the slogan “Lincoln had a beard,” was it 1978, and did he win? Does anyone have a poster, a button, an ad or a photograph? And was the slogan only about the president, or also a nod to his father’s middle name?
+- After asking them: search the *Daily Advocate* on [Newspapers.com](https://www.newspapers.com/) by hand for `Finnarn`, first in November 1978 for the result of the judge’s race and any ads, then in October and November 1972. Alex doesn’t want more on the politics for now.
 
 ## Copies to save
 

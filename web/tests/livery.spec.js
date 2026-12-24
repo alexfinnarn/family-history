@@ -58,8 +58,13 @@ test('a picture or page covers the map only while its passage is read', async ({
     ['Next door to the horses', null],
     ['Tommy', 'notice'],
     ['He buys a stable of his own', null],
+    ['“My barn is kept in a sanitary condition”', 'ad'],
+    ['“Theo. Finnarn, livery”', 'county'],
     ['“The most modern vehicles”', 'vehicles'],
     ['Then the cars come', null],
+    ['Speed committee', 'races'],
+    ['One stone', 'stone'],
+    ['Where it stood', null],
   ]) {
     await read(page, title);
     await expect(pane).toHaveCount(name ? 1 : 0);
@@ -81,7 +86,7 @@ test('pictures and pages fit the right-hand side, on short and narrow screens to
     const cut = await page.evaluate(() => {
       const stage = document.querySelector('#stage').getBoundingClientRect();
       return [...document.querySelectorAll('#stage .pane')].flatMap(pane =>
-        [...pane.querySelectorAll('figure, figcaption, .column, .line, .plate, .crop')]
+        [...pane.querySelectorAll('figure, figcaption, .column, .line, .plate, .crop, .excerpt, .empty, .empty p')]
           .filter(el => el.offsetParent)
           .filter(el => {
             const box = el.getBoundingClientRect();
@@ -93,6 +98,26 @@ test('pictures and pages fit the right-hand side, on short and narrow screens to
     expect(cut, `${width} by ${height}`).toEqual([]);
     const plates = await page.locator('#stage .plate').evaluateAll(all => all.map(p => p.offsetWidth));
     expect(Math.min(...plates), `${width} by ${height}`).toBeGreaterThan(110);
+  }
+});
+
+test('the map years say what they are, and fit on narrow screens', async ({ page }) => {
+  await offline(page);
+  await page.goto(PAGE);
+  await ready(page);
+  await expect(page.getByRole('group', { name: 'Map from' })).toBeAttached();
+  await expect(page.getByText('Map from', { exact: true })).toBeVisible();
+  for (const [width, height] of [[1280, 800], [1000, 560], [390, 844], [320, 640], [568, 320]]) {
+    await page.setViewportSize({ width, height });
+    const cut = await page.evaluate(() => {
+      const tools = document.querySelector('#stage .tools').getBoundingClientRect();
+      const parts = [...document.querySelectorAll('#stage .tools :is(#map-from, button, .closer)')].map(el => ({ name: el.textContent.trim(), box: el.getBoundingClientRect() }));
+      return parts.flatMap(({ name, box }, i) => [
+        ...(box.left < tools.left - 1 || box.right > tools.right + 1 || box.top < tools.top - 1 || box.bottom > tools.bottom + 1 ? [`${name} is cut off`] : []),
+        ...parts.slice(i + 1).filter(({ box: b }) => box.left < b.right - 1 && b.left < box.right - 1 && box.top < b.bottom - 1 && b.top < box.bottom - 1).map(other => `${name} is over ${other.name}`),
+      ]);
+    });
+    expect(cut, `${width} by ${height}`).toEqual([]);
   }
 });
 
@@ -128,7 +153,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   await page.goto(PAGE);
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The livery on Public Square');
   const ledger = page.locator('.ledger');
-  await expect(ledger.locator('.facts > li')).toHaveCount(14);
+  await expect(ledger.locator('.facts > li')).toHaveCount(28);
   await expect(ledger.locator('.facts')).toContainText('Documented record');
   await expect(ledger.locator('.facts')).toContainText('Family account');
   await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
@@ -137,7 +162,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   for (const sheet of ['003', '004', '005', '006']) {
     await expect(ledger.locator(`a[href*="loc.gov/item/sanborn06719_${sheet}"]`).first()).toBeVisible();
   }
-  await expect(page.locator('.scene a.source')).toHaveCount(16);
+  await expect(page.locator('.scene a.source')).toHaveCount(33);
   const details = await ledger.locator('.facts p').allTextContents();
   expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
   const notes = await ledger.locator('.facts .note').allTextContents();
@@ -173,7 +198,11 @@ test('has no accessibility violations axe can find', async ({ page }) => {
   for (const [title, name] of [
     ['Into town', 'broadway'],
     ['Tommy', 'notice'],
+    ['“My barn is kept in a sanitary condition”', 'ad'],
+    ['“Theo. Finnarn, livery”', 'county'],
     ['“The most modern vehicles”', 'vehicles'],
+    ['Speed committee', 'races'],
+    ['One stone', 'stone'],
   ]) {
     await read(page, title);
     await expect(page.locator('#stage .pane[data-shown]')).toHaveAttribute('data-pane', name);
@@ -188,7 +217,7 @@ test.describe('without JavaScript', () => {
     await page.goto(PAGE);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     await expect(page.locator('#stage')).toBeHidden();
-    await expect(page.locator('.still img')).toHaveCount(4);
+    await expect(page.locator('.still img')).toHaveCount(5);
     await expect(page.locator('.still img').first()).toBeVisible();
     await expect(page.locator('a.crop').first()).toHaveAttribute('href', /\.jpg$/);
   });

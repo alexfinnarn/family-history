@@ -113,7 +113,7 @@ test('reloading keeps the passage in view, and non-scene hashes stay put', async
 });
 
 test('a missing photograph asks for itself, by email', async ({ page }) => {
-  for (const [id, wanted] of [['aberdeen', 1], ['family', 3]]) {
+  for (const [id, wanted] of [['livery', 1], ['aberdeen', 1], ['family', 2]]) {
     await page.goto(`/chapters/${id}/`);
     const frames = page.locator('#stage [data-wanted]');
     await expect(frames).toHaveCount(wanted);

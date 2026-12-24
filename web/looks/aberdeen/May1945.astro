@@ -17,7 +17,7 @@ const weeks = Array.from({ length: cells.length / 7 }, (_, w) => cells.slice(w *
       {weeks.map(week => <tr>{week.map(d => <td class:list={{ victory: d === 8, wedding: d === 12 }}>{d}{d && NOTES[d] && <small>{NOTES[d]}</small>}</td>)}</tr>)}
     </tbody>
   </table>
-  <figcaption>Our own calendar. Blue, underlined, is V-E Day and pink, boxed, is the wedding, a date from Jeannie’s obituary.</figcaption>
+  <figcaption>Our own calendar. Blue, underlined, is V-E Day and pink, boxed, is the day both sisters married.</figcaption>
 </figure>
 
 <style>

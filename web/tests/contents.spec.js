@@ -23,7 +23,16 @@ test('the front page lists every chapter, in order, and each links back', async 
     await page.getByRole('link', { name: 'How we got to Greenville' }).click();
     await expect(page).toHaveURL('/');
     await page.goto(href);
-    await page.getByRole('link', { name: 'All the chapters' }).click();
+    // The way on comes when the story ends, before the sources, and again at the foot.
+    const ways = page.locator('.story > nav.nearby');
+    await expect(ways).toHaveCount(2);
+    await expect(page.locator('.scene + nav.nearby + .ledger')).toHaveCount(1);
+    const at = hrefs.indexOf(href);
+    const near = [hrefs[at - 1], hrefs[at + 1], '/'].filter(Boolean);
+    for (const way of await ways.all()) {
+      expect(await way.locator('a').evaluateAll(all => all.map(a => a.getAttribute('href')))).toEqual(near);
+    }
+    await ways.first().getByRole('link', { name: 'All the chapters' }).click();
     await expect(page).toHaveURL('/');
   }
 });

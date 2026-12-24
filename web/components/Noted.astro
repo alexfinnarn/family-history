@@ -84,6 +84,17 @@ if (!image && !(note && url)) throw new Error(`“${source}” has no page to sh
     height: auto;
     max-height: var(--room, 80vh);
   }
+  /* A small upright phone, where long notes share the screen with a page. */
+  @media (width < 60rem) and (height >= 30rem) and (height < 42rem) {
+    .notes {
+      padding: 0.6rem 0.8rem;
+      font-size: 0.95rem;
+      line-height: 1.3;
+    }
+    figcaption {
+      font-size: 0.9rem;
+    }
+  }
   @media (width < 60rem) and (height < 30rem) {
     .notes {
       padding: 0.6rem 0.8rem;

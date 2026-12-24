@@ -1,8 +1,6 @@
 ---
-import Media from './Media.astro';
+import Media, { MEDIA } from './Media.astro';
 import { SURVEYS, YEARS } from './sheets';
-
-const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
 ---
 
 <div class="stage" id="stage">
@@ -14,15 +12,18 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
     </span>
   </p>
   <div class="tools">
-    <div class="years" role="group" aria-label="Year of the map">
-      {
-        YEARS.map(year => (
-          <button type="button" data-moment={year} aria-pressed="false">
-            <small>{SURVEYS[year].month}</small> {year}
-          </button>
-        ))
-      }
-      <button type="button" data-moment="today" aria-pressed="false">Today</button>
+    <div class="choose">
+      <span id="map-from">Map from</span>
+      <div class="years" role="group" aria-labelledby="map-from">
+        {
+          YEARS.map(year => (
+            <button type="button" data-moment={year} aria-pressed="false">
+              <small>{SURVEYS[year].month}</small> {year}
+            </button>
+          ))
+        }
+        <button type="button" data-moment="today" aria-pressed="false">Today</button>
+      </div>
     </div>
     <a class="closer" id="closer" href={SURVEYS['1910'].item} hidden>Look closer</a>
   </div>
@@ -41,6 +42,7 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
   .pane {
     --under: 6rem;
     --plate-height: calc(100cqh - 4rem - var(--under));
+    --room: var(--plate-height);
     position: absolute;
     inset: 0;
     z-index: 3;
@@ -61,16 +63,7 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
     transition: opacity 0.5s;
   }
   .pane[data-pane='vehicles'] {
-    --under: 27rem;
-  }
-  /* The story quotes the misprint, so a short pane can do without it. */
-  @container (height < 42rem) {
-    .pane :global(.slip) {
-      display: none;
-    }
-    .pane[data-pane='vehicles'] {
-      --under: 18rem;
-    }
+    --under: 16rem;
   }
   .map {
     position: absolute;
@@ -98,6 +91,12 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
     padding: 0.6rem 1rem;
     border-top: 2px solid var(--ink);
     background: var(--sheet);
+  }
+  .choose {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    line-height: 1.2;
   }
   .years {
     display: flex;
@@ -137,6 +136,16 @@ const MEDIA = ['broadway', 'notice', 'vehicles'] as const;
       padding: 0.2rem 0.5rem;
       flex-wrap: nowrap;
       gap: 0.25rem;
+    }
+    /* Over the years, since a phone has no room beside them. */
+    .choose {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0;
+    }
+    .choose > span {
+      padding-left: 0.55rem;
+      font-size: 0.9rem;
     }
     .years {
       gap: 0;

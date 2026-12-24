@@ -2,27 +2,38 @@
 // Words in the story that link to what they rest on. If we have the page saved it opens
 // here, and otherwise the link goes to the archive that holds it.
 import { getEntry } from 'astro:content';
-import { scan } from '../lib/scans';
+import { scan, sound } from '../lib/scans';
 
 interface Props {
   /** An id from research/archive/sources.json, also listed in the chapter's sources. */
   id: string;
   /** The page to open, when the source has several: one of its files, without records/ or .jpg. */
   page?: string;
+  /** The label of one of the source's extra links, when citing that instead of the main url/file. */
+  link?: string;
+  /** Where a recording should begin, in seconds. */
+  at?: number;
 }
-const { id, page } = Astro.props;
+const { id, page, link, at } = Astro.props;
 const source = await getEntry('sources', id);
 if (!source) throw new Error(`No source is called “${id}”.`);
-const { title, url, files } = source.data;
+const { title, url, links, files } = source.data;
+const extra = link ? links.find(({ label }) => label === link) : undefined;
+if (link && !extra) throw new Error(`“${id}” has no extra link called “${link}”.`);
 const file = page ? files.find(({ path }) => path === `records/${page}.jpg`) : files[0];
-const image = await scan(file?.path);
+const image = extra ? undefined : await scan(file?.path);
+const audio = extra ? undefined : sound(file?.path);
 if (page && !image) throw new Error(`“${id}” doesn’t list records/${page}.jpg in its files, so it can’t open it.`);
-if (!image && !url) throw new Error(`“${id}” has no page or link to open.`);
+if (!extra && !image && !audio && !url) throw new Error(`“${id}” has no page or link to open.`);
 ---
 
 {
-  image ? (
+  extra ? (
+    <a class="source" href={extra.url} title={extra.label}><slot /></a>
+  ) : image ? (
     <a class="source" href={image.src} data-zoom={image.src} data-title={title} data-original={url} title={title}><slot /></a>
+  ) : audio ? (
+    <a class="source" href={at ? `${audio}#t=${at}` : audio} title={title}><slot /></a>
   ) : (
     <a class="source" href={url} title={title}><slot /></a>
   )

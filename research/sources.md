@@ -103,13 +103,21 @@ Thomas, 40, farmer, he and both parents born in Ireland. Elizabeth, 44, Theodore
 
 </details>
 
-### [Ohio death index, Thomas Finnarn, 1920](https://www.familysearch.org/ark:/61903/1:1:VK57-84B)
+### [Death certificate of Thomas Finnarn, Oct 14, 1920](https://www.familysearch.org/ark:/61903/3:1:33S7-9PK4-QCDF)
 
-`death-index-thomas-finnarn-1920`
+`death-thomas-finnarn-1920` · Greenville, Darke County, Ohio, Ohio Deaths 1908–1953, 1920, image 1519 of 3,303. Indexed as Thomas Finnam.
 
-Index only; the certificate has not been read. This index gives April 14, 1920 and the cemetery index gives October 15, 1920.
+Born January 1, 1839 in Ireland; died October 14, 1920 of heart disease, aged 81, married, retired, of 211 S. Broadway. Buried October 16 in Greenville Cemetery. Informant Theo Finnarn, who gave “Don’t know” for the father’s name.
 
-[Cemetery index](https://www.familysearch.org/ark:/61903/1:1:QK1F-49SC)
+[Ohio death index](https://www.familysearch.org/ark:/61903/1:1:VK57-84B) · [Cemetery index](https://www.familysearch.org/ark:/61903/1:1:QK1F-49SC)
+
+### [Darke County tax receipts printed with Theo. Finnarn’s name, 1926](https://www.familysearch.org/ark:/61903/3:1:3QHN-B3YB-KQCS)
+
+`tax-receipts-theodore-1926` · Darke County, Ohio, probate estate case files 1818–1940.
+
+Two receipts from the Treasurer’s Office for the last half of 1925’s taxes, printed “Theo. Finnarn, County Treasurer.” One is stamped June 23. A machine transcript of a third receipt, for the first half of 1923, also has his name as treasurer.
+
+[A second receipt](https://www.familysearch.org/ark:/61903/3:1:3QHN-G3B3-VV7)
 
 ### [Death certificate of Elizabeth Finnarn, Sept 9, 1921](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-9LXG)
 
@@ -259,6 +267,386 @@ Shows William O. Finnarn with 138 and 132 acres in section 35, on both sides of 
 `owners-1967-finnarn` · Same plat book as the 1967 landowner map, D to G page.
 
 “Finnarn, Theodore L., 211 S. Broadway, Greenvlle, Neave, OP.” The page doesn’t explain its codes. OP probably means operator and OO owner and operator, since the map names his father as the owner.
+
+### [A Pictorial Outline History of Darke County, Ohio (1890), p. 196](https://archive.org/details/pictoutdarkeco/page/n207/mode/1up)
+
+`darke-1890-bowman` · George W. Wolfe, Lyon & Ickes, Newark, Ohio. Sketch of David P. Bowman.
+
+Says David P. Bowman was born January 16, 1841 “on a farm now owned by Thomas Finnarn, a few miles southeast of Palestine, in German township.” His parents were Abraham and Mary Bowman. It doesn’t say how much of Thomas’s land this was, or when he got it.
+
+**Saved:** [Page 196 of the 1890 county history](records/1890-pictorial-darke-county-p196.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 196 of the 1890 county history](records/1890-pictorial-darke-county-p196.jpg)
+
+</details>
+
+### [Marriage license of William Ora Finnarn and Georgia M. Reed, Greenville Journal, Sept 6, 1917](https://www.loc.gov/resource/sn83035565/1917-09-06/ed-1/?sp=1)
+
+`license-ora-georgia-1917` · Page 1, Library of Congress.
+
+“Wm. O. Finnarn, 22, liveryman, Greenville, son of Theodore Finnarn, and Georgia M. Reed, 19, Versailles, daughter of Abraham L. Reed.” It lists licenses, so it doesn’t give a wedding date.
+
+[The Arcanum Times, typed extract](https://archive.org/details/arcanumweeklytim00schi_11/page/n199/mode/1up)
+
+**Saved:** [The license in the court news](records/1917-greenville-journal-license.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The license in the court news](records/1917-greenville-journal-license.jpg)
+
+</details>
+
+### [Finnerans in Elphin parish, Griffith’s Valuation, 1850s](https://leitrim-roscommon.com/GRIFFITH/lrgrif.html)
+
+`griffith-elphin-finneran` · Leitrim-Roscommon Griffith’s database, surname Finneran, County Roscommon.
+
+A transcription; the original pages have not been read. In Elphin parish it lists Edward and Thomas Finneran in Camoge, James in Flaskagh More, and Johns in Corracreigh and Tullyloyd. None is tied to Thomas.
+
+### [Knockavurre townland, Elphin parish, County Roscommon](https://www.townlands.ie/roscommon/roscommon/elphin/cloonyquin/knockavurre/)
+
+`townland-knockavurre` · Townlands.ie, from OpenStreetMap.
+
+121 acres, about five miles southwest of Elphin town. It borders Camoge. It is the only townland with Knock in its name in the civil parishes of Elphin, Creeve, Kilmacumsy and Shankill. Also spelled Knockavurrea.
+
+### [Robinson’s Darke County rural directory (1910), Theo. Finnarn’s advertisement](https://archive.org/details/robinsonsdarkeco00robi/page/n21/mode/1up)
+
+`directory-1910-finnarn` · Greenville business directory, p. 18; listings on pp. 23 and 51.
+
+A full page for “Theo. Finnarn, Livery and Feed Stables,” Home Phone No. 81. Page 23 lists his livery at 20 Public Square, and page 51 has him as a liveryman at 226 West Fourth with Martha and Ora. Aaron Newcomer’s stable in Arcanum has the same wording and the same picture on page 144, so both were probably the publisher’s.
+
+[Livery listing, p. 23](https://archive.org/details/robinsonsdarkeco00robi/page/n26/mode/1up) · [Home listing, p. 51](https://archive.org/details/robinsonsdarkeco00robi/page/n54/mode/1up) · [Aaron Newcomer’s advertisement, p. 144](https://archive.org/details/robinsonsdarkeco00robi/page/n149/mode/1up)
+
+**Saved:** [Page 18, Theo. Finnarn’s advertisement](records/1910-darke-rural-directory-p18.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 18, Theo. Finnarn’s advertisement](records/1910-darke-rural-directory-p18.jpg)
+
+</details>
+
+### [Farm Journal directory of Darke County (1916), Theo. Finnarn’s advertisement](https://archive.org/details/farmjournalrural00unse_0/page/n504/mode/1up)
+
+`directory-1916-finnarn` · Classified business directory, p. 249; listing on p. 258.
+
+“Theo. Finnarn, Livery and Feed Stables. Phone 81. Auto Livery. Northeast cor. Public Square, Greenville, Ohio.” Page 258 gives the address as 20 Public Square.
+
+[Livery listing, p. 258](https://archive.org/details/farmjournalrural00unse_0/page/n522/mode/1up)
+
+**Saved:** [Page 249, with Theo. Finnarn’s advertisement](records/1916-darke-farm-directory-p249.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 249, with Theo. Finnarn’s advertisement](records/1916-darke-farm-directory-p249.jpg)
+
+</details>
+
+### [Darke County’s livery bills, Greenville Journal, Nov 10, 1910](https://www.loc.gov/resource/sn83035565/1910-11-10/ed-1/?sp=8)
+
+`journal-county-livery-1910` · Commissioners’ Report, p. 8, Library of Congress.
+
+Lists 23 payments to Theo. Finnarn under “Livery for Surveyor” and two under “Livery for Sheriff,” from $1.50 to $49.50. By our reading they come to about $258. Some figures are faint.
+
+**Saved:** [Part of the county’s bills, with Theodore’s at the foot](records/1910-greenville-journal-county-livery.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Part of the county’s bills, with Theodore’s at the foot](records/1910-greenville-journal-county-livery.jpg)
+
+</details>
+
+### [An accident in Theo Finnarn’s livery barn, Greenville Journal, Feb 11, 1915](https://www.loc.gov/resource/sn83035565/1915-02-11/ed-1/?sp=5)
+
+`journal-livery-barn-1915` · Page 5, Library of Congress.
+
+Frank K. Brown of Union City was caught under an elevator in the barn and painfully injured. He “had a narrow escape from being crushed to death.”
+
+**Saved:** [The notice of the accident](records/1915-greenville-journal-livery-barn.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The notice of the accident](records/1915-greenville-journal-livery-barn.jpg)
+
+</details>
+
+### [New members of the Fair Board, Greenville Journal, Sept 3, 1914](https://www.loc.gov/resource/sn83035565/1914-09-03/ed-1/?sp=5)
+
+`journal-fair-board-1914` · Page 5, Library of Congress.
+
+Theodore Finnarn was elected “last Friday” with 389 votes. The old board disputed the election, and he was seated in January 1915.
+
+[The dispute settled, January 14, 1915](https://www.loc.gov/resource/sn83035565/1915-01-14/ed-1/?sp=5)
+
+### [Candidates for county treasurer, Greenville Journal, May 23, 1918](https://www.loc.gov/resource/sn83035565/1918-05-23/ed-1/?sp=5)
+
+`journal-treasurer-1918` · Page 5, Library of Congress.
+
+“Dan Brown and Theodore Finnarn are candidates for county treasurer.” It follows news of the Democratic ticket but doesn’t give their party.
+
+### [“Horse Race Series,” Richmond Palladium, May 19, 1921](https://www.loc.gov/resource/sn86058226/1921-05-19/ed-1/?sp=3)
+
+`palladium-matinee-club-1921` · Richmond Palladium and Sun-Telegram, p. 3, Library of Congress.
+
+The Darke County Matinee Club, which ran horse races at the fairgrounds, elected officers. Theodore Finnarn was on its speed committee.
+
+**Saved:** [The Matinee Club’s officers and committees](records/1921-palladium-matinee-club.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The Matinee Club’s officers and committees](records/1921-palladium-matinee-club.jpg)
+
+</details>
+
+### [Marriage license of Theodore Finnarn and Martha L. Harthan, Greenville Journal, Oct 31, 1907](https://www.loc.gov/resource/sn83035565/1907-10-31/ed-1/?sp=5)
+
+`license-theodore-martha-1907` · Page 5, Library of Congress.
+
+“Theodore Finnarn, 41, liveryman, and Martha L. Harthan, 34, both of Greenville.”
+
+### [1920 U.S. Census, Theodore Finnarn and Ora Finnarn households](https://www.familysearch.org/ark:/61903/3:1:33S7-9RNX-9335)
+
+`census-1920-finnarn` · Greenville Ward 4, Darke County, Ohio, ED 104, sheet 1B, lines 51 and 72.
+
+Enumerated January 2, 1920. Theodore, 53, owned number 211 and was an employer in the trade “auto garage.” Martha was 46. Ora, 24, rented number 123 and worked for wages as a mechanic. With him were Georgia, 22, born in Kansas, and their son Theodore, one. It doesn’t name the garage, or say where either man worked.
+
+### [Marriage of Theodore Finnarn and Libbie Death, Jan 20, 1889](https://www.familysearch.org/ark:/61903/3:1:9392-SP3X-Y8)
+
+`marriage-finnarn-death-1889` · Darke County, Ohio, marriage records 1886–1890, vol. G, p. 340, no. 980.
+
+The license was issued January 19, 1889, and they married the next day. It calls her Libbie. The index to Ora’s 1895 birth names his mother Elizabeth Death. The 1914 county history calls her Mary E. Death, so Libbie was most likely her middle name, Elizabeth.
+
+[Ora’s birth, index](https://www.familysearch.org/ark:/61903/1:1:X6XN-D8Z)
+
+### [Finnarn gravestone, Greenville Union Cemetery](https://www.findagrave.com/memorial/152388827/thomas-finnarn)
+
+`grave-finnarn-greenville` · Section 2, Lot 12. Photographs by a Find a Grave member, 2015.
+
+One stone for William O., Thomas, Mary E., Theodore and Martha L. It gives Thomas’s dates as 1892 and September 23, 1897, and Mary E.’s death as March 21, 1900. A trotting horse is carved at the left and a building at the right. The photographs are too small to read the building’s sign. The website lists Mary as a baby born and died that day. The stone gives no birth date for her, and she fits Theodore’s first wife.
+
+### [Death of Elizabeth McCabe Finnarn, Richmond Palladium, Sept 12, 1921](https://www.loc.gov/resource/sn86058226/1921-09-12/ed-1/?sp=3)
+
+`obit-elizabeth-finnarn-1921` · Richmond Palladium and Sun-Telegram, p. 3, Library of Congress.
+
+The widow of Thomas Finnarn, “a pioneer of Greenville and Darke County,” died Friday afternoon at 85. She left four sons: Henry McCabe, by her first marriage, Theodore and Lee, all of Greenville, and Harry of Dayton. The funeral was at Theodore’s house.
+
+### [Army roster of men landing in New York, June 20, 1945, Theodore L. Finnarn](https://www.familysearch.org/ark:/61903/3:1:3QS7-894G-24ND)
+
+`roster-theodore-lincoln-1945` · New York passenger lists, vol. 15018, stamped page 337, roster 10248-K.
+
+Pfc. Theodore L. Finnarn, Air Corps, of 211 S. Broadway, Greenville. The serial number, 15068369, is the one on his enlistment record. The page doesn’t name the ship. The volume opens with the Queen Mary, arriving June 20, 1945 from Greenock, Scotland, and we found no other ship’s cover sheet before this page.
+
+[The Queen Mary’s papers, which open the volume](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94G-2CL2)
+
+### [Army enlistment record, Theodore L. Finnarn, October 27, 1941](https://www.familysearch.org/ark:/61903/1:1:K8G9-ZCG)
+
+`enlistment-theodore-lincoln-1941` · World War II Army Enlistment Records, 1938–1946, index.
+
+Enlisted at Fort Thomas, Newport, Kentucky, in the Regular Army. Born 1918 in Ohio, living in Darke County, single, four years of high school, a welder or flame cutter. Serial number 15068369. The Army’s own punched card, as indexed. There is no page to see.
+
+### [Ohio death index, Georgia Finnarn, November 6, 1989](https://www.familysearch.org/ark:/61903/1:1:VKG8-8NJ)
+
+`death-georgia-finnarn-1989` · Ohio Department of Health, index.
+
+Born October 12, 1897 in Kansas, died in Darke County under the name Finnarn. The grave index puts her in Greenlawn Cemetery, Versailles. Ora is on his father’s stone in Greenville.
+
+[Find a Grave index, Greenlawn Cemetery, Versailles](https://www.familysearch.org/ark:/61903/1:1:QVVL-P85R)
+
+### [Ora Finnarn’s 1942 draft card](https://www.familysearch.org/ark:/61903/3:1:S3HT-DY4S-YRB)
+
+`draft-ora-finnarn-1942` · Fourth registration, serial no. U737, Darke County.
+
+William Ora Finnarn, 46, works for himself and lives at 211 S. Broadway. The person who will always know his address is his father, Theo. Finnarn, at the same house.
+
+### [“Netzley Counters Finnarn’s Charge,” Dayton Daily News, November 10, 1972](https://www.newspapers.com/newspage/405089118/)
+
+`ddn-1972-finnarn-netzley` · Dayton Daily News, November 10, 1972, p. 61. Clipped by Alex Finnarn.
+
+Ted Finnarn of Greenville, 23, a Democrat, lost the 81st Ohio House seat to Robert Netzley by nearly 10,000 votes. He said green cards titled “Finnarn: Legalize Marijuana” had smeared him and didn’t say who made them. Netzley said the leaflet he saw was only Ted’s own letter to the Greenville Daily Advocate, written July 23. The ad that reprints it gives the year as 1971.
+
+**Saved:** [The article, joined from two pictures](records/1972-ddn-finnarn-netzley.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The article, joined from two pictures](records/1972-ddn-finnarn-netzley.jpg)
+
+</details>
+
+### [“Greenville’s First British War Brides Will Arrive Soon,” February 8, 1946](https://www.newspapers.com/image/651199432/)
+
+`war-brides-1946` · Greenville Daily Advocate, Friday, February 8, 1946, p. 1.
+
+Mrs. Jean Finnarn, 23, a nurse from Aberdeen, first met her husband when he was in a hospital in Norwich, England. They married on May 12, 1945 at the Presbyterian Church, Aberdeen, in a double ceremony with her sister Helen and Stanley E. Post of Kansas City. The headline says both of Greenville’s couples were wed in Norwich, but the story puts only the other couple’s wedding there. She is due “either Saturday or Sunday” on the Queen Mary, which docked on Sunday, February 10.
+
+**Saved:** [The article, joined from two pictures](records/1946-war-brides.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The article, joined from two pictures](records/1946-war-brides.jpg)
+
+</details>
+
+### [“Theo Finnarn Dead; Former Treasurer of Darke County,” December 13, 1949](https://www.newspapers.com/image/651235141/)
+
+`obit-theodore-finnarn-1949` · Greenville Daily Advocate, December 13, 1949, p. 1.
+
+He was in the fire department from 1897 to 1904, then ran a livery for fifteen years, with stables on the Public Square “at the present site of the Finnarn taxi service.” He won the county treasurer’s office in 1923 and served two terms. He was an Odd Fellow for about fifty years and a member of the West Zion church. Survivors were his son Ora, his grandson Ted, two great-grandchildren and his brother Harry.
+
+**Saved:** [The obituary, joined from two pictures](records/1949-obituary-theodore-finnarn.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The obituary, joined from two pictures](records/1949-obituary-theodore-finnarn.jpg)
+
+</details>
+
+### [“Cab Company Offers Civil Defense Aid,” December 20, 1950](https://www.newspapers.com/image/651233661/)
+
+`finnarn-cab-civil-defense` · Greenville Daily Advocate, December 20, 1950, p. 1.
+
+The Finnarn Cab Service offers the police its ten cabs, eight of them with radios, for an air raid or another emergency. Ted Finnarn, the manager, says the police radio would be linked to his office and to an underground station being set up.
+
+**Saved:** [The article](records/1950-finnarn-cab-civil-defense.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The article](records/1950-finnarn-cab-civil-defense.jpg)
+
+</details>
+
+### Robert Netzley’s campaign ad, 1972
+
+`netzley-ad-1972` · Unnamed newspaper, October or November 1972. Clipped by Alex Finnarn. The clipping doesn’t show the paper’s name, date or page.
+
+Reprints a letter to the Greenville Advocate, dated there July 23, 1971, from Ted Finnarn, Netzley’s opponent for the Ohio House.
+
+**Saved:** [The ad, joined from two pictures](records/1972-netzley-ad.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The ad, joined from two pictures](records/1972-netzley-ad.jpg)
+
+</details>
+
+### [“Something New for Greenville! Finnarn’s Radio Cab Service,” May 2, 1947](https://www.newspapers.com/image/651219121/)
+
+`radio-cab-ad-1947` · Greenville Daily Advocate, May 2, 1947, p. 6.
+
+A cartoon in three steps: a customer phones 61, a dispatcher at the taxi office broadcasts the order, and a radio cab picks the customer up “within 5 minutes or less.” The radios are still being put in. It ran again on May 7.
+
+**Saved:** [The ad](records/1947-finnarn-radio-cab-ad.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The ad](records/1947-finnarn-radio-cab-ad.jpg)
+
+</details>
+
+### [“Convenient Fire,” February 19, 1946](https://www.newspapers.com/image/651199968/)
+
+`garage-fire-1946` · Greenville Daily Advocate, February 19, 1946, p. 1.
+
+The day before, at 12:30 p.m., firefighters were called to Finnarn’s Garage, “just two doors north of the fire station.” Mechanics were washing car parts in gasoline and some of it exploded. It was put out quickly, with no damage.
+
+### [Theodore L. Finnarn’s obituary, February 10, 2003](https://www.newspapers.com/image/651762718/)
+
+`obit-theodore-lincoln-finnarn-2003` · Greenville Daily Advocate, February 10, 2003, p. 5.
+
+Born August 7, 1918, in Greenville, and died February 8, 2003, at Good Samaritan Hospital, Dayton. He owned and managed Finnarn’s Taxi and Rent-a-Car from 1945 to 1952, in the same building as the old livery, and “pioneered” two-way radio cabs. He farmed with his father and son as “Finnarn Farms” in Neave and Butler townships and kept registered Shorthorn and Hereford cattle. It says President Kennedy appointed him to a special Feed Grains Council in the early 1960s, that he founded a health insurance co-op with the Darke County Farmers Union in the late 1950s, and that he married Jeannie in Aberdeen on May 12, 1945. Our copy stops where the names of living relatives begin.
+
+**Saved:** [The first column](records/2003-obituary-theodore-lincoln-finnarn.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The first column](records/2003-obituary-theodore-lincoln-finnarn.jpg)
+
+</details>
+
+### [“Farmers Union Delegates in Columbus,” February 19, 1980](https://www.newspapers.com/image/653503266/)
+
+`farmers-union-photo-1980` · Greenville Daily Advocate, February 19, 1980, p. 17.
+
+The county’s delegates to the Ohio Farmers Union convention, with Joseph Fichter, its president emeritus. The caption names Jean, Holly, Ted Sr. and Ted Finnarn Jr. among them.
+
+**Saved:** [The photograph and its caption](records/1980-farmers-union-delegates.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The photograph and its caption](records/1980-farmers-union-delegates.jpg)
+
+</details>
+
+### [“Darke Union Has Two Delegates,” March 10, 1961](https://www.newspapers.com/image/652346584/)
+
+`farmers-union-1961` · Greenville Daily Advocate, March 10, 1961, p. 1.
+
+Ted Finnarn and Ralph Rismiller will go to the National Farmers Union’s convention in Washington, D.C., March 12 to 16, the first the union has held in the capital. President Kennedy was invited to speak. It doesn’t say whether he came.
+
+### [“Darke Farmers Attend Meeting,” February 15, 1963](https://www.newspapers.com/image/652303305/)
+
+`farmers-union-1963` · Greenville Daily Advocate, February 15, 1963, p. 7.
+
+Theodore Finnarn is president of the Darke County Farmers Union and one of four who went to its regional conference in Erie, Pennsylvania.
+
+### [The Farmers Union’s dairy “fly-in,” March 29, 1967](https://www.newspapers.com/image/652923683/)
+
+`farmers-union-1967` · Greenville Daily Advocate, March 29, 1967, p. 1.
+
+Dairy farmers will fly to Washington on April 2 to ask for higher support prices. Theodore Finnarn speaks as the county union’s president. He is called president on November 26, 1965, page 12, and February 6, 1967, page 3, as well.
+
+### [“Finnarns Participate in Fly-In Calling for NAFTA’s Defeat,” September 25, 1993](https://www.newspapers.com/image/651763678/)
+
+`farmers-union-1993` · Greenville Daily Advocate, September 25, 1993, p. 6.
+
+Ted and Jean Finnarn were among 240 Farmers Union members, 20 of them from Ohio, who went to Washington to talk about the North American Free Trade Agreement, health care and farm income.
+
+### [“Local Attorney Named to Board,” March 12, 1977](https://www.newspapers.com/image/653210714/)
+
+`finnarn-farms-1977` · Greenville Daily Advocate, March 12, 1977, p. 13.
+
+A story about Ted Finnarn. It says the family farms over 400 acres between father, son and grandfather, Ora Finnarn of Greenville.
+
+### [Finnarn Farms’ ad for a Hereford bull, November 25, 1977](https://www.newspapers.com/image/653146180/)
+
+`hereford-ad-1977` · Greenville Daily Advocate, November 25, 1977, p. 16.
+
+A registered Polled Hereford herd bull, H.F. Pawnee Lad, calved November 4, 1972, about 1,600 pounds, $600. It ran through December 1.
+
+### [Public sale on “the Finnarn Farm,” November 20, 1956](https://www.newspapers.com/image/651464860/)
+
+`finnarn-farm-sale-1956` · Greenville Daily Advocate, November 20, 1956, p. 3.
+
+Mr. and Mrs. F. D. Hopper sell their stock and equipment: 11 cattle, 16 hogs, 125 hens, a milking machine and two tractors. The farm is on Route 127, six miles south of Greenville, three miles west of Arcanum and one mile north. That fits the land at 3153.
+
+### [“Darke Firemen Keep Busy With Two Area Fires,” July 9, 1966](https://www.newspapers.com/image/652752386/)
+
+`barn-fire-1966` · Greenville Daily Advocate, July 9, 1966, p. 1.
+
+On Friday, July 8, a tobacco shed, a barn and a cow shed were leveled on the Ora Finnarn farm, six miles south of Greenville on Route 127. Ora was leasing it to Paul Baker. A corn planter, a truck, two wagons and about ten tons of hay were lost too.
+
+**Saved:** [The story, down to the last line about this farm](records/1966-barn-fire.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The story, down to the last line about this farm](records/1966-barn-fire.jpg)
+
+</details>
 
 ## Death and McClellan
 
@@ -486,6 +874,26 @@ Original schedule excerpt. Theodore L., 31, was the son of household head Ora W.
 ![Excerpt naming Ora W., Theodore L. and Jeannie Finnarn](records/1950-census-finnarn.jpg)
 
 </details>
+
+### [Helen (Kelman) Post’s petition for citizenship, Kansas](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9Z-7H2Y-R)
+
+`citizenship-helen-post` · U.S. District Court, Kansas City, Kansas, petition no. 91.
+
+Helen Post, a registered nurse, born in Aberdeen on January 16, 1920. She married Stanley, born in Moberly, Missouri, in Aberdeen on May 12, 1945. She sailed from Southampton and landed in New York on March 1, 1946, on the Queen Mary. She gives her age as 31, so the petition dates from about 1951.
+
+### [Social Security file of Helen I. (Kelman) Post](https://www.familysearch.org/ark:/61903/1:1:6KW3-XJL9)
+
+`ssn-helen-post` · Numident files, 1936–2007, index.
+
+Born in Aberdeen on January 16, 1920. Her parents are James Kelman and Isabella McDonald. The index to her obituary calls her a private duty nurse and names Jeannie Kelman Finnarn as her sister.
+
+[Obituary index, Washington Times, December 11, 2005](https://www.familysearch.org/ark:/61903/1:1:QKT7-W1FS)
+
+### [“Received Word of Death of Father,” March 10, 1961](https://www.newspapers.com/image/652346584/)
+
+`james-kelman-death-1961` · Greenville Daily Advocate, March 10, 1961, p. 1.
+
+James Kelman, the father of Mrs. Theodore Finnarn of 211 South Broadway, died in Aberdeen on Thursday, which was March 9.
 
 ## Bankson, Hendrickson and Harris
 
@@ -778,7 +1186,7 @@ Corporal, Cannon Company, 5th Infantry Regiment, 71st Division, fire control ins
 
 `clipping-boyce-bankson-1945` · Newspaper and date not shown. Sent by Holly Finnarn, Veterans Day 2026.
 
-Prints part of a letter to his mother, Mrs. Roy Bankson of Ansonia, from Germany with the 71st Division, so about March to May 1945. He enclosed the poem “Very Dull Day.” The clipping doesn’t say who wrote it.
+Prints part of a letter to his mother, Mrs. Roy Bankson of Ansonia, from Germany with the 71st Division, so about March to May 1945. He enclosed the poem “Very Dull Day.” The clipping doesn’t say who wrote it, but the family says Chic did.
 
 **Saved:** [Clipping with Chic’s letter to his mother and the poem “Very Dull Day”](records/1945-clipping-boyce-bankson.jpg)
 
@@ -818,6 +1226,116 @@ Signed with initials that look like W.K.P. The two stars drawn on his ribbon mat
 ![Ink portrait marked Augsburg, Germany, 14 Sept 45](records/1945-drawing-boyce-bankson.jpg)
 
 </details>
+
+### [“50th Wedding Anniversary,” Mr. and Mrs. Frank L. Robbins, March 6, 1948](https://www.newspapers.com/image/651232860/)
+
+`robbins-anniversary-1948` · Greenville Daily Advocate, March 6, 1948, p. 6.
+
+Frank and Gertrude Robbins had over eighty guests at their house in Union City, Indiana. They included their one daughter, Mrs. Roy Bankson, with Roy and four of the children, Mr. and Mrs. Boyce Bankson, and Mrs. Fred Lephart. The napkins, as printed, say 1891 to 1948, but the couple married on February 15, 1898, which makes fifty years. The saved picture leaves out the middle of the guest list and stops before Roy Bankson’s full line and Mrs. Fred Lephart; the full list is on the linked Newspapers.com page.
+
+**Saved:** [The start of the article and the part of the guest list naming Boyce Bankson](records/1948-robbins-anniversary.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The start of the article and the part of the guest list naming Boyce Bankson](records/1948-robbins-anniversary.jpg)
+
+</details>
+
+### [Public sale with “Lunch by Chic’s Chuck Wagon,” January 21, 1974](https://www.newspapers.com/image/653099707/)
+
+`chuck-wagon-1974` · Greenville Daily Advocate, January 21, 1974, p. 11.
+
+Mr. and Mrs. Glen Mote’s farm sale near Coletown, set for February 2. The wagon is also named in sale notices on April 28, 1972, page 10, August 3, 1973, page 7, and January 29, 1974, page 15.
+
+**Saved:** [The notice](records/1974-chuck-wagon-sale.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The notice](records/1974-chuck-wagon-sale.jpg)
+
+</details>
+
+### [Public sale with “Lunch: Bankson’s Chuck Wagon,” May 18, 1971](https://www.newspapers.com/image/654806637/)
+
+`chuck-wagon-1971` · Greenville Daily Advocate, May 18, 1971, p. 19.
+
+Charles R. Keever’s sale, set for Thursday, May 20. The earliest notice we found that names the wagon.
+
+### [“Fuller Brush Dealership,” November 21, 1963](https://www.newspapers.com/image/652315489/)
+
+`fuller-brush-1963` · Greenville Daily Advocate, November 21, 1963, p. 16.
+
+B. H. “Chic” Bankson wants a dealer for Greenville, New Madison and western Darke County. “Car and phone necessary.” It ran for three days.
+
+**Saved:** [The ad](records/1963-fuller-brush-bankson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The ad](records/1963-fuller-brush-bankson.jpg)
+
+</details>
+
+### [Roy Bankson’s transfer to Boyce H. Bankson, February 5, 1952](https://www.newspapers.com/image/651411131/)
+
+`bankson-woodington-1952` · Greenville Daily Advocate, February 5, 1952, p. 6.
+
+The real estate column lists lot 2 in Woodington, from Roy Bankson and his wife to Boyce H. Bankson and his.
+
+### Mary Evelyn Bankson on the Dunhams, family recording
+
+`recording-mary-evelyn-dunham` · Audio, 5 minutes 3 seconds, undated, saved by Alex Finnarn.
+
+How the Dunhams came to America, as she knew it: Richard Dunham, about five or six and heir to a title, was sent away by his nurse and renamed Singletary. She says her line comes through Nathaniel, a son of Richard’s son Jonathan, and Barack Obama’s through Nathaniel’s brother Benjamin, which makes her his ninth cousin. We haven’t traced her line that far. Transcribed by speech recognition and not yet checked by ear.
+
+**Saved:** [Recording, 5 minutes 3 seconds](records/03-Dunham-Story_Selection.mp3)
+
+### Mary Evelyn Bankson on the speaking contest and college, family recording
+
+`recording-mary-evelyn-contest` · Audio, 2 minutes 54 seconds, undated, saved by Alex Finnarn.
+
+She won bronze, silver and gold medals on the way to the state contest, where she came third of six, behind two boys. Her speech was “Peace Begins at Home.” She wanted to be a teacher, and her parents couldn’t afford college. Transcribed by speech recognition and not yet checked by ear.
+
+**Saved:** [Recording, 2 minutes 54 seconds](records/09-college_Selection.mp3)
+
+### Mary Evelyn Bankson on their first jobs, family recording
+
+`recording-mary-evelyn-work` · Audio, 2 minutes 42 seconds, undated, saved by Alex Finnarn.
+
+She worked at the Backstay Welt Company in Union City and Chic at the body company there, which made buses. Both were laid off around one November. He answered an A&P ad and stayed 11 years, starting in produce and ending as assistant manager. She went back to waiting tables. Transcribed by speech recognition and not yet checked by ear.
+
+**Saved:** [Recording, 2 minutes 42 seconds](records/14-work_Selection.mp3)
+
+### Mary Evelyn Bankson on the E & J Drive-In and Chic’s jobs, family recording
+
+`recording-mary-evelyn-drive-in` · Audio, 2 minutes 19 seconds, undated, saved by Alex Finnarn.
+
+She waited tables at the E & J from 19 to 24, then worked about three years at a steel barrel factory. A&P moved Chic to Dayton for three years. Back in Greenville he left for Fuller Brush, and stayed 11 years. About 18 seconds with a living person’s birthday were cut from this copy. Transcribed by speech recognition and not yet checked by ear.
+
+**Saved:** [Recording, 2 minutes 19 seconds](records/17-more-work_Selection.mp3)
+
+### [“A Grand New Place to Eat,” the E & J Drive-In’s opening ad, August 12, 1946](https://www.newspapers.com/image/651340473/)
+
+`e-and-j-ad-1946` · Greenville Daily Advocate, August 12, 1946, p. 3.
+
+On highways 49 and 127, a quarter mile south of Greenville.
+
+**Saved:** [The top of the ad](records/1946-e-and-j-drive-in-ad.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The top of the ad](records/1946-e-and-j-drive-in-ad.jpg)
+
+</details>
+
+### [“Sells Interest in Drive-In Restaurant,” October 8, 1947](https://www.newspapers.com/image/651273293/)
+
+`e-and-j-sale-1947` · Greenville Daily Advocate, October 8, 1947, p. 1.
+
+Howard (Jack) Warren sold his interest in the E & J to William Haworth of Greenville. Mary Evelyn tells the same thing in her recording.
 
 ## Robbins, Copeland, Fifer and Cole
 
@@ -1073,6 +1591,33 @@ Original schedule excerpt. Mary O., age 62, headed a farm household. Alice A. Cl
 
 </details>
 
+### [“Ansonia Girl Wins District Contest,” January 14, 1946](https://www.newspapers.com/image/651197664/)
+
+`lephart-contest-1946` · Greenville Daily Advocate, January 14, 1946, p. 1.
+
+Mary Evelyn Lephart won the seven-county district round of the Ohio Council of Churches’ Prince of Peace declamation contest, held in Bluffton the day before.
+
+**Saved:** [The story, without its last lines](records/1946-lephart-declamation.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The story, without its last lines](records/1946-lephart-declamation.jpg)
+
+</details>
+
+### [“Ansonia Girl in Semi-Final Round of State Contest,” January 17, 1946](https://www.newspapers.com/image/651197903/)
+
+`lephart-semifinal-1946` · Greenville Daily Advocate, January 17, 1946, p. 5.
+
+Twelve girls and eight boys will speak in three Columbus churches on Sunday, January 20, for a place in the finals on January 30. Lephart of Ansonia is on the list.
+
+### [Jonathan Singletary Dunham, Wikipedia](https://en.wikipedia.org/wiki/Jonathan_Singletary_Dunham)
+
+`wikipedia-jonathan-dunham` · Wikipedia, read December 24, 2026.
+
+Jonathan, 1640 to 1724, was a son of Richard Singletary, born in Massachusetts. He called himself Dunham after he moved to New Jersey, and is an ancestor of Barack Obama through Obama’s mother. The article calls the story of the lost heir an “unsubstantiated family legend.”
+
 ## Clawson and Dunham
 
 ### [1850 U.S. Census, Aaron Clawson household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-N2W)
@@ -1230,3 +1775,32 @@ The division liberated Gunskirchen, a subcamp of Mauthausen, in early May 1945 a
 `almanac-71st-division` · U.S. Government Printing Office, copied at LoneSentry.com.
 
 Landed at Le Havre February 6, 1945, the date on Chic’s discharge paper. First action March 11, crossed the Rhine March 30, Regensburg April 27, entered Austria May 2.
+
+### [Constitution of the State of Ohio, 1851, article V, section 1](https://teachingamericanhistory.org/document/ohioconstitution/)
+
+`ohio-constitution-1851`
+
+Gives the vote to “every white male citizen of the United States” aged twenty-one who had lived in the state a year.
+
+### [The Queen Mary arriving in New York, June 20, 1945](https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_20Jun1945_NewYork.jpeg)
+
+`queen-mary-photo-1945` · U.S. Navy photograph 80-GK-5645, National Archives. Public domain.
+
+The ship still has its gray wartime paint, and is bringing thousands of American troops home from Europe.
+
+[National Archives catalog](https://catalog.archives.gov/id/521011)
+
+**Saved:** [The Queen Mary off Manhattan, June 20, 1945](records/1945-queen-mary-new-york.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The Queen Mary off Manhattan, June 20, 1945](records/1945-queen-mary-new-york.jpg)
+
+</details>
+
+### [The 93rd Bomb Group’s stations](https://americanarchive.iwm.org.uk/archive/unit/93rd-bomb-group)
+
+`bomb-group-93-stations` · American Air Museum in Britain.
+
+The group returned from Libya to Hardwick, in Norfolk, on August 27, 1943 and flew from there until it went home in June 1945.

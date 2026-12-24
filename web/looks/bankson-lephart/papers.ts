@@ -14,6 +14,7 @@ import clipping1945 from '../../../research/records/1945-clipping-boyce-bankson.
 import drawing1945 from '../../../research/records/1945-drawing-boyce-bankson.jpg';
 import discharge1946 from '../../../research/records/1946-discharge-boyce-bankson.jpg';
 import uniform from '../../../research/records/boyce-bankson-in-uniform.jpg';
+import contest1946 from '../../../research/records/1946-lephart-declamation.jpg';
 import census1950Boyce from '../../../research/records/1950-census-boyce-bankson.jpg';
 import census1950Lephart from '../../../research/records/1950-census-lephart.jpg';
 import census1950Roy from '../../../research/records/1950-census-roy-bankson.jpg';
@@ -142,6 +143,16 @@ export const CROPS: Record<CropName, Crop> = {
     words: 'an ink portrait of a young soldier in a jacket and tie, marked Augsburg, Germany, 14 Sept 45',
     label: 'Chic, drawn in Augsburg on September 14, 1945',
   },
+  'contest-1946': {
+    scan: contest1946,
+    source: 'lephart-contest-1946',
+    title: 'Ansonia Girl Wins District Contest',
+    words:
+      'Will compete for state declamation title. A Darke county girl, Mary Evelyn Lephart, of Ansonia, has qualified for the state finals in annual Prince of Peace declamation contests sponsored by the Ohio Council of Churches.',
+    label: 'Greenville Daily Advocate, January 14, 1946',
+    more: 'See it larger',
+    share: 0.55,
+  },
   'bankson-1950': {
     scan: census1950Boyce,
     source: 'census-1950-boyce-bankson',
@@ -187,9 +198,11 @@ export const PAPERS = {
   letter: ['clipping-head', 'clipping-letter'],
   campaigns: ['chic-campaigns', 'chic-overseas'],
   drawing: ['chic-drawing'],
+  contest: ['contest-1946'], // Above the recording.
+  dunham: 'told',
   greenville: ['bankson-1950', 'jobs-1950', 'lephart-1950', 'roy-1950'],
   rachels: 'tree',
-} as const satisfies Record<string, 'drawing' | 'court' | 'tree' | readonly CropName[]>;
+} as const satisfies Record<string, 'drawing' | 'court' | 'tree' | 'told' | readonly CropName[]>;
 export type PaperName = keyof typeof PAPERS;
 
 /** Height of an excerpt when it is one unit wide. */

@@ -1,22 +1,33 @@
 ---
 // What the right-hand side shows when a passage isn't about the map.
+import { getEntry } from 'astro:content';
 import Excerpt from '../../components/Excerpt.astro';
+import Listen from '../../components/Listen.astro';
 import Drawing from '../../components/Drawing.astro';
 import Source from '../../components/Source.astro';
-import Wanted from '../../components/Wanted.astro';
 import finnarn1950 from '../../../research/records/1950-census-finnarn.jpg';
+import { writeAbout } from '../../lib/contact';
+import fire from '../../../research/records/1966-barn-fire.jpg';
+import sale from '../../../research/records/1974-chuck-wagon-sale.jpg';
+import delegates from '../../../research/records/1980-farmers-union-delegates.jpg';
+import obituary from '../../../research/records/2003-obituary-theodore-lincoln-finnarn.jpg';
+import driveIn from '../../../research/records/1946-e-and-j-drive-in-ad.jpg';
+import cabs from '../../../research/records/1947-finnarn-radio-cab-ad.jpg';
 import cuts from './crops.json';
 import Farm from './Farm.astro';
 import Lines from './Lines.astro';
-import Recording from './Recording.astro';
 
-export const PANES = ['taxi', 'farm', 'farms', 'grocery', 'meeting', 'wagon', 'union', 'lines'] as const;
+export const PANES = ['taxi', 'cabs', 'farm', 'farms', 'grocery', 'fire', 'herd', 'union', 'meeting', 'drivein', 'wagon', 'lines', 'delegates'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
 }
 const { name } = Astro.props;
+const chapter = (await getEntry('chapters', 'family'))!;
 const page = { scan: finnarn1950, source: 'census-1950-finnarn', title: 'Greenville, April 1950' };
+const burned = { scan: fire, source: 'barn-fire-1966', title: 'The fire on Orie’s farm, July 1966', more: 'See the whole story' };
+const life = { scan: obituary, source: 'obit-theodore-lincoln-finnarn-2003', title: 'Theodore Lincoln Finnarn’s obituary', label: 'Greenville Daily Advocate, February 10, 2003', more: 'See more of it' };
+const auction = { scan: sale, source: 'chuck-wagon-1974', title: 'A farm sale with lunch by Chic’s Chuck Wagon', more: 'See the whole notice' };
 ---
 
 {name === 'taxi' && (
@@ -29,23 +40,81 @@ const page = { scan: finnarn1950, source: 'census-1950-finnarn', title: 'Greenvi
     <Excerpt {...page} name="taxi-1950" cut={cuts['taxi-1950']} share={0.7} words="Runs taxi service, taxi service" label="Theodore’s work, from the same line" />
   </div>
 )}
+{name === 'cabs' && (
+  <div class="clipping">
+    <Excerpt scan={cabs} source="radio-cab-ad-1947" title="Finnarn’s Radio Cab Service" name="cabs" cut={cuts.cabs} words="Something new for Greenville! Finnarn’s Radio Cab Service. Here is how it works. One, customer phones 61 for radio cab. Two, dispatcher at taxi office broadcasts order to radio cab. Three, radio cab receives broadcast order, picks up customer within 5 minutes or less. We’re helping to set the pace for a greater post-war Greenville." label="Greenville Daily Advocate, May 2, 1947" more="See it larger" />
+  </div>
+)}
 {name === 'farm' && <Farm near />}
 {name === 'farms' && <Farm />}
 {name === 'grocery' && (
-  <Drawing name="grocery" alt="Through a shop window, a man in an apron stocks shelves lined with tins" caption="A grocery around 1950. We don’t know which one Chic worked in.">
+  <Drawing name="grocery" alt="Through a shop window, a man in an apron stocks shelves lined with tins" caption="A grocery around 1950. Chic’s was the A&P." leave="8rem">
     <Source slot="related" id="census-1950-boyce-bankson">See the census</Source>
   </Drawing>
 )}
+{name === 'grocery' && <Listen source="recording-mary-evelyn-work" from={14} to={102.5} label="Mary Evelyn Bankson on losing their jobs, and the A&P" caption="Mary Evelyn on the layoff and the A&P. About a minute and a half." />}
+{name === 'drivein' && (
+  <div class="clipping" style="--ratio: 1.33; --leave: 3.5rem; --most: 29rem">
+    <Excerpt scan={driveIn} source="e-and-j-ad-1946" title="The E & J Drive-In, August 1946" name="drive-in" cut={cuts['drive-in']} words="A grand new place to eat. The E & J Drive-In. Serving quality foods. Located on highways 49 and 127, quarter mile south of Greenville." label="Greenville Daily Advocate, August 12, 1946" more="See it larger" />
+  </div>
+)}
+{name === 'drivein' && <Listen source="recording-mary-evelyn-drive-in" from={5} to={64} label="Mary Evelyn Bankson on the E & J Drive-In" caption="Mary Evelyn on the E & J. About a minute." />}
 {name === 'meeting' && <Drawing name="car" alt="Five teenagers ride in a sedan down a dusty road between cornfields, seen from behind" caption="Four or five to a car." leave="11rem" />}
-{name === 'meeting' && <Recording />}
-{name === 'wagon' && <Wanted chapter="family" passage="Chic’s Chuck Wagon" />}
+{name === 'meeting' && <Listen source="recording-mary-evelyn" from={2} to={82.5} quote="“So I let him down easy. I married him.”" label="Mary Evelyn Bankson tells how she and Chic met" caption="Mary Evelyn Bankson tells it herself. About a minute and a half." />}
+{name === 'fire' && (
+  <div class="clipping fire" style="--ratio: 0.67; --leave: 5rem; --most: 21rem">
+    <Excerpt {...burned} name="fire-head" cut={cuts['fire-head']} words="Darke Firemen Keep Busy With Two Area Fires" />
+    <Excerpt {...burned} name="fire-barn" cut={cuts['fire-barn']} words="Three buildings, a 60 by 15 tobacco shed, an 80 by 40 barn and a 60 by 20 cow shed, were leveled on the Ora Finnarn farm, six miles south of Greenville." />
+    <Excerpt {...burned} name="fire-house" cut={cuts['fire-house']} words="The fire spread to nearby fields and actually was fanned to within inches of the highway before being extinguished. Flames also were within 30 feet of the house when firemen arrived." label="Greenville Daily Advocate, July 9, 1966" />
+  </div>
+)}
+{name === 'herd' && (
+  <div class="clipping" style="--ratio: 1.46; --leave: 3.5rem; --most: 25rem">
+    <Excerpt {...life} name="herd" cut={cuts.herd} words="Mr. Finnarn also was engaged in farming with his father and son, and the business was known as “Finnarn Farms” and was located in Neave and Butler townships in Darke County. He maintained a herd of registered shorthorn and hereford cattle." />
+  </div>
+)}
 {name === 'union' && (
-  <Drawing name="hall" alt="Rows of people on folding chairs face a lectern while a woman stands to speak" caption="A farmers’ convention." leave="2rem"
-    wanted={{ chapter: 'family', passage: 'The Farmers Union', ask: 'Do you have a picture from one of the conventions?' }} />
+  <div class="clipping" style="--ratio: 0.57; --leave: 3.5rem; --most: 25rem">
+    <Excerpt {...life} name="union" cut={cuts.union} words="Mr. Finnarn was very active in farm policy matters and was a member of the Darke, Ohio and National Farmers Union, attending many state and national conventions and participating in several lobbying trips to Washington, D.C. to promote the rights and interests of family farmers. He was appointed by the late President John F. Kennedy to a special Feed Grains Council in the early 1960s, which helped to develop the federal feed and grain farm programs of the 1960s and 1970s which served thousands of farmers. He also served as the local ASCS committeeman and on the local Darke County Planning Commission." />
+  </div>
+)}
+{name === 'wagon' && (
+  <div class="clipping" style="--ratio: 1.57; --leave: 7rem; --most: 29rem" data-wanted="Chic’s Chuck Wagon">
+    <Excerpt {...auction} name="wagon-sale" cut={cuts['wagon-sale']} words="Public sale. As we have sold our farm, we will sell at public auction, three and a half miles northwest of Greenville. Saturday, February 2, 1974." />
+    <Excerpt {...auction} name="wagon-lunch" cut={cuts['wagon-lunch']} words="Mr. and Mrs. Glen Mote. Lunch by Chic’s Chuck Wagon. Not responsible for accidents." label="Greenville Daily Advocate, January 21, 1974" />
+    <p class="ask"><a href={writeAbout({ id: 'family', title: chapter.data.title }, 'Chic’s Chuck Wagon')}>Do you have a picture of the Chuck Wagon?</a></p>
+  </div>
+)}
+{name === 'delegates' && (
+  <div class="clipping" style="--ratio: 1.67; --leave: 3.5rem; --most: 40rem">
+    <Excerpt scan={delegates} source="farmers-union-photo-1980" title="Farmers Union delegates in Columbus, 1980" name="delegates" cut={cuts.delegates} words="Seventeen people in two rows, dressed for a meeting. The caption names Jean, Holly, Ted Sr. and Ted Finnarn Jr. among them." label="Greenville Daily Advocate, February 19, 1980" more="See it larger" />
+  </div>
 )}
 {name === 'lines' && <Lines />}
 
 <style>
+  .clipping {
+    display: grid;
+    gap: 0.6rem;
+    /* As wide as it can be and still fit the stage's height. */
+    width: min(100%, var(--most, 32rem), (var(--room, 100rem) - var(--leave, 0rem)) * var(--ratio, 0.75));
+    margin-inline: auto;
+  }
+  /* Too short to stack: the headline goes beside the story. */
+  @media (height < 36rem) {
+    .fire {
+      grid-template-columns: 1fr 1fr;
+      width: min(100%, 32rem, (var(--room, 100rem) - 4.5rem) * 2.4);
+    }
+    .fire > :global(:first-child) {
+      grid-row: span 2;
+    }
+  }
+  .ask {
+    margin: 0;
+    text-align: center;
+    text-indent: 0;
+  }
   .census {
     display: grid;
     gap: 0.8rem;

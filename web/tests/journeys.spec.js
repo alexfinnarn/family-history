@@ -5,9 +5,9 @@ const sources = require('../../research/archive/sources.json');
 // The chapters that share PaneStage.astro: a map of the journey, with pages, pictures and
 // our notes laid over it.
 const CHAPTERS = {
-  thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 13 },
-  aberdeen: { title: 'Aberdeen and the war', passages: 10 },
-  family: { title: 'One family in Darke County', passages: 11 },
+  thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 15 },
+  aberdeen: { title: 'Aberdeen and the war', passages: 12 },
+  family: { title: 'One family in Darke County', passages: 16 },
 };
 const PLAIN = { version: 8, sources: {}, layers: [] };
 
@@ -133,7 +133,7 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
     test('a record we can’t show has our notes, says they are ours, and links to the original', async ({ page }) => {
       await page.goto(PAGE);
       const notes = page.locator('#stage [data-noted]');
-      await expect(notes).toHaveCount({ thomas: 2, aberdeen: 2, family: 0 }[id]);
+      await expect(notes).toHaveCount({ thomas: 3, aberdeen: 2, family: 0 }[id]);
       for (const noted of await notes.all()) {
         const source = sources[await noted.getAttribute('data-noted')];
         expect(source.files ?? [], source.title).toEqual([]); // Once a copy is saved, it is shown instead.
@@ -146,7 +146,7 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
     test('a scene we imagined says so, and never passes for a real engraving', async ({ page }) => {
       await page.goto(PAGE);
       const drawings = page.locator('#stage [data-drawing]');
-      await expect(drawings).toHaveCount({ thomas: 5, aberdeen: 3, family: 4 }[id]);
+      await expect(drawings).toHaveCount({ thomas: 5, aberdeen: 2, family: 3 }[id]);
       const note = page.locator('.ledger #drawn');
       await expect(note).toHaveCount((await drawings.count()) ? 1 : 0);
       if (await note.count()) await expect(note).toContainText('made with AI');
@@ -181,10 +181,11 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
       await expect(facts).toContainText('Unconfirmed');
       expect(await page.locator('.scene a.source').count()).toBeGreaterThan(8);
       if (id === 'aberdeen') {
-        for (const label of ['Documented record', 'Published account', 'Family account', 'Family memory', 'Inferred from records', 'Unconfirmed']) {
+        for (const label of ['Documented record', 'Published account', 'Family account', 'Inferred from records', 'Unconfirmed']) {
           await expect(facts.getByText(label, { exact: true }).first()).toBeVisible();
         }
       }
+      if (id === 'family') await expect(facts.getByText('Family memory', { exact: true }).first()).toBeVisible();
       const details = await facts.locator('p').allTextContents();
       expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
       const notes = await facts.locator('.note').allTextContents();
@@ -192,29 +193,35 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
     });
 
     if (id === 'family') {
-      test('the meeting recording loads and pauses when scrolling away', async ({ page }) => {
+      test('every recording loads, links in the ledger, and pauses when scrolling away', async ({ page }) => {
         await open(page);
-        const audio = page.locator('#stage [data-pane="meeting"] audio');
-        await expect(audio).toHaveAttribute('preload', 'metadata');
-        const src = await audio.evaluate(a => a.getAttribute('src').split('#')[0]);
-        const reply = await page.request.get(src);
-        expect(reply.ok(), src).toBe(true);
+        for (const text of ['Met at Rosalie Childers’s birthday party', 'Both were laid off from factories here']) {
+          const item = page.locator('.ledger .facts > li', { hasText: text });
+          await expect(item.locator('.origins a').first()).toHaveAttribute('href', /\.mp3$/);
+        }
+        for (const pane of ['meeting', 'grocery', 'drivein']) {
+          const audio = page.locator(`#stage [data-pane="${pane}"] audio`);
+          await expect(audio).toHaveAttribute('preload', 'metadata');
+          const src = await audio.evaluate(a => a.getAttribute('src').split('#')[0]);
+          const reply = await page.request.get(src);
+          expect(reply.ok(), `${pane}: ${src}`).toBe(true);
 
-        const meetingIndex = await page.locator('.scene').evaluateAll(all => all.findIndex(s => s.dataset.media === 'meeting'));
-        expect(meetingIndex).toBeGreaterThanOrEqual(0);
-        await read(page, meetingIndex);
-        await arrived(page, { media: 'meeting' });
-        await audio.evaluate(a => {
-          window.__pausedCount = 0;
-          const orig = a.pause.bind(a);
-          a.pause = () => {
-            window.__pausedCount++;
-            return orig();
-          };
-        });
-        await read(page, meetingIndex + 1);
-        await arrived(page, await page.locator('.scene').nth(meetingIndex + 1).evaluate(s => ({ ...s.dataset })));
-        expect(await page.evaluate(() => window.__pausedCount)).toBeGreaterThan(0);
+          const index = await page.locator('.scene').evaluateAll((all, p) => all.findIndex(s => s.dataset.media === p), pane);
+          expect(index, pane).toBeGreaterThanOrEqual(0);
+          await read(page, index);
+          await arrived(page, { media: pane });
+          await audio.evaluate(a => {
+            window.__pausedCount = 0;
+            const orig = a.pause.bind(a);
+            a.pause = () => {
+              window.__pausedCount++;
+              return orig();
+            };
+          });
+          await read(page, index + 1);
+          await arrived(page, await page.locator('.scene').nth(index + 1).evaluate(s => ({ ...s.dataset })));
+          expect(await page.evaluate(() => window.__pausedCount), pane).toBeGreaterThan(0);
+        }
       });
     }
 

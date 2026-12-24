@@ -7,6 +7,7 @@ import Noted from '../../components/Noted.astro';
 import PageCrop from '../../components/PageCrop.astro';
 import Plate from '../../components/Plate.astro';
 import { openPage } from '../../lib/scans';
+import p196 from '../../../research/records/1890-pictorial-darke-county-p196.jpg';
 import knee1850 from '../../../research/records/1850-census-knee.jpg';
 import p346 from '../../../research/records/1914-darke-county-p346.jpg';
 import p525 from '../../../research/records/1914-darke-county-p525.jpg';
@@ -16,7 +17,7 @@ import Acres from './Acres.astro';
 import cuts from './crops.json';
 import plates from './plates.json';
 
-export const PANES = ['noch-crow', 'quay', 'water-boy', 'square', 'elizabeth', 'wedding', 'citizen', 'acres', 'teacher'] as const;
+export const PANES = ['noch-crow', 'quay', 'water-boy', 'square', 'elizabeth', 'wedding', 'citizen', 'acres', 'bowman', 'teacher', 'certificate'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
@@ -159,6 +160,19 @@ const square = openPage(howe, 'Page 531, Historical Collections of Ohio, by Henr
   )
 }
 {
+  name === 'bowman' && (
+    <Excerpt
+      name="bowman-1890"
+      cut={cuts['bowman-1890']}
+      scan={p196}
+      source="darke-1890-bowman"
+      title="Page 196, A Pictorial Outline History of Darke County, 1890"
+      words="David P. Bowman, (Deceased.) The subject of this sketch was born January 16, 1841, on a farm now owned by Thomas Finnarn, a few miles southeast of Palestine, in German township, Darke county, O. His"
+      label="A Pictorial Outline History of Darke County, 1890, page 196"
+    />
+  )
+}
+{
   name === 'teacher' && (
     <Drawing
       name="school"
@@ -176,6 +190,19 @@ const square = openPage(howe, 'Page 531, Historical Collections of Ohio, by Henr
       box={[250, 749, 1030, 220]}
       marks={[[900, 750, 334, 40]]}
       words="he for one year attended school under “Daddy” Holbrook, at Lebanon. At the age of twenty-one years he adopted the vocation of educator and began to teach country school in Neave township, and during the next six years was known as one of the most popular instructors of this section. While thus"
+      original={history}
+    />
+  )
+}
+{name === 'certificate' && <Noted source="death-thomas-finnarn-1920" title="Thomas’s death certificate, October 14, 1920" />}
+{
+  name === 'certificate' && (
+    <PageCrop
+      image={p525}
+      page={525}
+      box={[184, 332, 1030, 132]}
+      marks={[[866, 378, 344, 40], [190, 421, 466, 40]]}
+      words="was born on a farm near Noch Crow, Elphin Parish, County Roscommon, Ireland, January 1, 1839, a son of Thomas and Bridget (Gannon) Finnarn. His mother died when he was"
       original={history}
     />
   )

@@ -296,7 +296,7 @@ Holly sent these to the family for Veterans Day 2026, and Alex photographed the 
 - **Tommy in the 1914 book.** Page 526 says Mary had two children, "one who died in childhood; and W. Ora." It does not give Tommy's name.
 - **The private funeral.** The state's 1892 health law manual says scarlet fever must be reported, but has no rule about funerals. Greenville's own board of health may have had one; not checked.
 - **The middle name Ora.** Theodore Ora is probably named for his grandfather. That is a guess from the pattern, not something we have in writing.
-- **"Noch Crow."** That is how the 1914 book prints Thomas's birthplace. Knockroe is a candidate, though there is none in [Elphin civil parish](https://www.townlands.ie/roscommon/elphin2/), only elsewhere in Roscommon. The nearest name on that list is Knockavurre. Knockcroghery is another candidate, on sound alone.
+- **"Noch Crow."** That is how the 1914 book prints Thomas's birthplace. Knockroe is a candidate, though there is none in [Elphin civil parish](https://www.townlands.ie/roscommon/elphin2/), only elsewhere in Roscommon. The nearest name on that list is Knockavurre. Knockcroghery is another candidate, on sound alone. **Later:** Knockavurre is now the best candidate. See [Chapter 1’s open questions](#chapter-1s-open-questions-december-24-2026).
 - **The livery address.** Page 524 calls it "No. 20 Northeast Public Square" (the book misprints it "Spuare"). The 1910 Sanborn map shows a livery at 19–21, on the north corner by the Fire Department, so the pin moved there. The map does not name Theodore.
 - **The West Third Street livery.** The 1905 Sanborn map marks one livery on West Third between Elm and Broadway, near No. 128. It is probably the one Theodore bought from H. H. Davis, but no name is given.
 - **March 12, twice.** The sketch gives that date for both Thomas's 1856 arrival and his 1863 wedding.
@@ -436,3 +436,155 @@ Alex remembers that his parents met working on a Democratic campaign, he thinks 
 - **Not found:** who won, the slogan, any other race he ran, or how he and Holly met. A [2023 article](https://www.dailyadvocate.com/2023/01/25/finnarn-leads-fsa-state-committee/) says he “served stints as County Court Judge,” but not when, or whether he was elected.
 - **Looked for a Finnarn on the ballot in 1972, and found none, but this doesn’t rule one out.** Web searches turned up no candidate for a county or state office. The Ohio Secretary of State’s [past results](https://data.ohiosos.gov/portal/past-election-results) for the May 2, 1972 Democratic primary have no Finnarn, but they cover only presidential delegates and the state supreme court, not the legislature or county offices. The spreadsheets for the November election and the Republican primary weren’t opened. HathiTrust, which lists *Ohio Election Statistics*, stops automated visitors.
 - **Where a 1972 candidate would show up:** the *Daily Advocate* around May 2 and November 7, 1972, on Newspapers.com, searched for `Finnarn`. It has to be done by hand, because the site blocks us. The Darke County Board of Elections may have the county returns.
+
+## Chapter 1’s open questions, December 24, 2026
+
+Alex read the Thomas chapter again and asked whether its unknowns could be cleared up.
+
+### “Noch Crow”
+
+- **Read again:** [page 525](records/1914-darke-county-p525.jpg) says “on a farm **near** Noch Crow, Elphin Parish.”
+- **Read:** Townlands.ie’s lists for the civil parishes of Elphin, Creeve, Kilmacumsy and Shankill. A search summary says these four make up the Catholic parish of Elphin. The only name with Knock in it is [Knockavurre](https://www.townlands.ie/roscommon/roscommon/elphin/cloonyquin/knockavurre/), 121 acres, about five miles southwest of Elphin town. The 1851 townland database spells it Knockavurrea.
+- **Index:** the [Leitrim-Roscommon Griffith’s database](https://leitrim-roscommon.com/GRIFFITH/lrgrif.html), 1850s, has Edward and Thomas Finneran in **Camoge, which borders Knockavurre**, James in Flaskagh More, John in Corracreigh, and John and John junior in Tullyloyd, all in Elphin parish. Gannons and McManuses are in Elphin town. The database is incomplete, and the original pages weren’t read.
+- **So Knockavurre is now the best candidate.** It is a guess from the place and the surname. It replaces Knockroe, whose nearest example is in Kilcorkey parish, and Knockcroghery, about twenty miles south.
+- **Not found:** Finnerans in Elphin parish in the 1749 Elphin census database.
+- **Couldn’t check:** the Elphin baptisms at the National Library of Ireland. The site stops automated visitors.
+
+### The farm
+
+- **Read:** [page 196 of an 1890 county history](records/1890-pictorial-darke-county-p196.jpg) says David P. Bowman was born in 1841 “on a farm now owned by Thomas Finnarn, a few miles southeast of Palestine, in German township.” His parents were Abraham and Mary Bowman. This is the first record we have of where the farm was.
+- **Not found:** the land he rented in 1863. Rented land usually leaves no deed.
+- **Couldn’t check:** the Library of Congress and Historic Map Works both stopped automated visitors.
+
+### Voting for Douglas
+
+- **Read:** [article V of Ohio’s 1851 constitution](https://teachingamericanhistory.org/document/ohioconstitution/) gives the vote to “every white male citizen of the United States.” Thomas wasn’t a citizen until October 1865, so he had no right to vote in 1860. The chapter now says so.
+
+### The ship
+
+- **Not found.** One web search turned up no McManus or Finneran on a New Orleans list. FamilySearch has the lists but wasn’t signed in.
+
+### Ora and Georgia’s license, found along the way
+
+- **Read:** [page 28 of a typed extract of the *Arcanum Times*](https://archive.org/details/arcanumweeklytim00schi_11/page/n199/mode/1up), under September 7, 1917: “Wm Ora Finnarm, 22, Greenville & George M. Reed, 19 Versailles.” Ora turned 22 that July, and Georgia Monna Reed was 19 until October 12. The newspaper itself and the marriage return haven’t been seen.
+- **How it was found:** Archive.org has typed extracts of the Arcanum papers from 1899 to 1970, compiled by Edna Erb Schirack. We searched the text of 31 volumes for Finnarn, Bankson, Lephart, Clawson and Knee. The scans have reading errors, so a missed name is possible.
+- **Also there:** [Nina (Finnarn) Kerst’s obituary](https://archive.org/details/arcanumweeklytim00schi_6/page/n41/mode/1up), November 26, 1908: born in German Township on July 29, 1872, married Franklin Kerst on January 2, 1892, died November 21, 1908, buried in Greenville Cemetery. Notices for [B. H. Bankson](https://archive.org/details/arcanumweeklytim00schi_13) in 1929 and [Virgil Bankson](https://archive.org/details/arcanumweeklytim00schi_20) in 1947, and [Alice Clawson’s birthday](https://archive.org/details/arcanumweeklytim00schi_24) in February 1961, living with Mrs. Fred Lephart, agree with what we have.
+- **Not found there:** Chic and Mary Evelyn’s 1946 marriage, or anything on Theodore’s 1949 death.
+
+### FamilySearch, signed in, December 24, 2026
+
+- **Read:** [Thomas’s death certificate](https://www.familysearch.org/ark:/61903/3:1:33S7-9PK4-QCDF), 1920, image 1519 of 3,303. He died **October 14, 1920** in Greenville, aged 81, of heart disease. He was married, retired, and living at 211 S. Broadway, the address Ora gave in 1917. Buried October 16 in Greenville Cemetery. Theo Finnarn gave the information, with “Don’t know” for the father’s name. It is indexed as **Thomas Finnam**, which is why earlier searches missed it. This settles the two index dates, April 14 and October 15.
+- **Read:** two tax receipts from the Treasurer’s Office, Darke County, for the last half of 1925 ([one](https://www.familysearch.org/ark:/61903/3:1:3QHN-B3YB-KQCS), [two](https://www.familysearch.org/ark:/61903/3:1:3QHN-G3B3-VV7)), printed “Theo. Finnarn, County Treasurer.” **Transcript:** [a third](https://www.familysearch.org/ark:/61903/3:1:3QHN-13YB-KCWZ), for the first half of 1923, also has his name as treasurer. So the 2021 column’s “ran for county treasurer” is right, and he won.
+- **The ship, not found.** In the index to the New Orleans passenger lists, 1820–1945, we searched Finneran, Thomas and Catherine under F names, and McManus, for arrivals from 1844 to 1847. The broad searches return thousands of names and we read only the first hundred of each. No Catherine with a boy Thomas fits.
+- **Index, a long shot:** [Thomas](https://www.familysearch.org/ark:/61903/1:1:QKNG-1J8F), Hugh, Phillip and Sarah McManus, born about 1818 to 1824 in Ireland, landed at New Orleans in 1843. Catherine had three brothers in Cincinnati before she came. Nothing links these to her.
+- **The farm, not found.** Full-text searches in Darke County for Finnarn with “acres,” Finnarn with “section” and “range,” and Knee with McCabe gave no deed. **Transcript:** [Abraham Bowman’s estate](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-ZSFD-G), 1878 to 1879, names David P. Bowman’s children among his heirs, so he is the Abraham of the 1890 book. When he died in 1877 he owned about 35 acres in the southeast quarter of section 1, Township 10, Range 1 East, and a strip in section 2. The 35 acres were sold in 1879 to a John Veitor, as the transcript spells it. Whether any of this was the farm he had in 1841, or the one Thomas owned by 1890, isn’t shown.
+- **Abraham Bankson’s parents, not found.** **Transcript:** [William Bankson’s will](https://www.familysearch.org/ark:/61903/3:1:3QS7-89ML-N9X1-5), Clinton County, proved in July 1852, names nine children and no Abraham. A John Bankson bought a town lot in [Shelby County](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C374-6GWN) in the 1850s. Edward Bankson turns up in Ohio only in his 1829 marriage.
+
+## The livery chapter’s open questions, December 24, 2026
+
+Alex asked whether newspapers or advertisements could show what Theodore’s stable kept, and for the chapter’s other gaps to be filled.
+
+### What the stable kept
+
+- **Read:** [page 18 of the 1910 county directory](records/1910-darke-rural-directory-p18.jpg), a full-page ad for “Theo. Finnarn, Livery and Feed Stables,” with first-class driving horses and vehicles that “possess dignity and refinement.” [Page 144](https://archive.org/details/robinsonsdarkeco00robi/page/n149/mode/1up) has the same words and the same picture for Aaron Newcomer’s stable in Arcanum, so the publisher probably supplied both. The picture isn’t of Theodore’s own rig.
+- **Read:** [page 249 of the 1916 farm directory](records/1916-darke-farm-directory-p249.jpg). The ad now adds “Auto Livery.” So Theodore was hiring out cars by 1916. The machine-read text misses this page. The book’s index to advertisers, page 11, led to it.
+- **Where it was:** both directories list him at 20 Public Square ([1910, page 23](https://archive.org/details/robinsonsdarkeco00robi/page/n26/mode/1up), [1916, page 258](https://archive.org/details/farmjournalrural00unse_0/page/n522/mode/1up)). With the November 1910 map, that makes the stable at 19 to 21 almost certainly his.
+- **H. H. Davis** sold Theodore a livery in 1904, but H. H. Davis & Son are on West Third in both directories. He may have taken the old stable back when Theodore moved to the square in 1908. Nothing says so.
+
+### The *Greenville Journal*
+
+The Library of Congress has it to 1918, and its search worked this time. We searched for Finnarn, several likely misreadings of it, and the livery and garage. What is marked “read” was checked on the page image. The machine reading is poor, so more mentions are likely.
+
+- **Read:** [October 31, 1907](https://www.loc.gov/resource/sn83035565/1907-10-31/ed-1/?sp=5), the license for Theodore, 41, liveryman, and Martha L. Harthan, 34. [November 10, 1910](records/1910-greenville-journal-county-livery.jpg), the county’s bills, with 25 payments to him for livery. He is also in the bills for [1908](https://www.loc.gov/resource/sn83035565/1908-10-01/ed-1/?sp=8), [1916](https://www.loc.gov/resource/sn83035565/1916-10-05/ed-1/?sp=8) and, by transcript, [1917](https://www.loc.gov/resource/sn83035565/1917-10-04/ed-1/?sp=8). [September 3, 1914](https://www.loc.gov/resource/sn83035565/1914-09-03/ed-1/?sp=5), elected to the fair board. [February 11, 1915](records/1915-greenville-journal-livery-barn.jpg), the accident in his barn. [May 23, 1918](https://www.loc.gov/resource/sn83035565/1918-05-23/ed-1/?sp=5), a candidate for county treasurer.
+- **Read:** [September 6, 1917](records/1917-greenville-journal-license.jpg), the license for Wm. O. Finnarn, 22, liveryman, son of Theodore, and Georgia M. Reed, 19, daughter of Abraham L. Reed. This is the newspaper itself, and it settles who “George M. Reed” was in the Arcanum extract.
+- **Read:** [March 2, 1911](https://www.loc.gov/resource/sn83035565/1911-03-02/ed-1/?sp=4), Theodore made administrator of Mary A. Death’s estate, and [June 22, 1911](https://www.loc.gov/resource/sn83035565/1911-06-22/ed-1/?sp=4), guardian of W. O. Finnarn. Ora probably inherited his mother’s share of his grandmother’s estate. [December 1, 1910](https://www.loc.gov/resource/sn83035565/1910-12-01/ed-1/?sp=4), Theodore sued Wm. Ludy and others “for declaration of trust,” case 19430. What it was about isn’t said.
+- **Read in the [*Richmond Palladium*](records/1921-palladium-matinee-club.jpg), May 19, 1921:** Theodore on the speed committee of the Darke County Matinee Club, which ran horse races. [September 12, 1921](https://www.loc.gov/resource/sn86058226/1921-09-12/ed-1/?sp=3), Elizabeth’s death. It names four living sons, the oldest Henry McCabe. The 1857 guardianship names William and Sarah, so Henry may be William by another name.
+- **Transcript:** Leo Finnarn of Greenville, son of Theodore’s brother Lee, died in France in October 1918 with the 37th Division ([May 26, 1921](https://www.loc.gov/resource/sn86058226/1921-05-26/ed-1/?sp=7)).
+- **Not found:** an ad for the stable or the garage in a newspaper. The *Advocate*, *Democrat* and *Tribune* are only on paid sites.
+
+### Tommy’s grave
+
+- **Seen in photographs:** [the Finnarn stone](https://www.findagrave.com/memorial/152388827/thomas-finnarn) in Greenville Union Cemetery, Section 2, Lot 12. It has William O., Thomas, Mary E., Theodore and Martha L. Thomas died September 23, 1897, which is the Thursday we had worked out. Mary E. died March 21, 1900. A trotting horse is carved at one end and a building with a sign at the other. The photographs belong to whoever took them, so they are linked, not saved.
+- **A mistake on that site:** it lists Mary as a baby, born and died on March 21, 1900, and gives Martha as Tommy’s mother. The stone has no birth date for Mary. Martha’s death looks like April 23, 1932 on the stone, where the site has 1931.
+- **Index:** the same cemetery has a “[Child of Theodore Finnarn](https://www.familysearch.org/ark:/61903/1:1:QK1F-4WNS),” with no dates or plot. It may be Tommy listed twice.
+
+### FamilySearch
+
+- **Read:** [the 1920 census](https://www.familysearch.org/ark:/61903/3:1:33S7-9RNX-9335), January 2, 1920. Theodore, 53, “auto garage,” an employer, at 211. Ora, 24, a mechanic working for wages, at 123, with Georgia and Theodore, one. So the garage on the March 1920 fire map was almost certainly Theodore’s.
+- **Read:** [his marriage to Libbie Death](https://www.familysearch.org/ark:/61903/3:1:9392-SP3X-Y8), January 20, 1889.
+- **Read:** [the 1930 census](https://www.familysearch.org/ark:/61903/3:1:33S7-9RZK-QD3), Greenville. Theodore, 63, with Martha, her sister Deena Harthan, and his grandson Theodore, 11. His occupation looks like “none.” **Index:** [1940](https://www.familysearch.org/ark:/61903/1:1:KWX3-8TP) has Theodore, 74, widowed, with Ora, 44, and Theodore L., 21.
+
+## The Aberdeen chapter’s open questions, December 24, 2026
+
+Alex asked about Ora and Georgia’s wedding and divorce, the dance, the day Jeannie reached Greenville, and whether any blocked Kelman source would open. He is pretty sure the dance was in England, near where Theodore was stationed.
+
+### Two weddings and three crossings
+
+- **Read:** [Helen (Kelman) Post’s petition for citizenship](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9Z-7H2Y-R), Kansas City, Kansas, no. 91. Jeannie’s sister Helen, a registered nurse, married Stanley Post in Aberdeen on **May 12, 1945**, the date Jeannie’s obituary gives for her own wedding. She landed in New York on March 1, 1946 on the *Queen Mary*.
+- **Index:** [Helen’s Social Security file](https://www.familysearch.org/ark:/61903/1:1:6KW3-XJL9) names her parents as James Kelman and Isabella McDonald, which agrees with Jeannie’s obituary. The [index to her own obituary](https://www.familysearch.org/ark:/61903/1:1:QKT7-W1FS) names Jeannie Kelman Finnarn as her sister. Stanley [left the Army](https://www.familysearch.org/ark:/61903/1:1:Q2Q4-N23L) on October 9, 1945. His unit wasn’t found. It might show where the two couples met.
+- **Read:** [an Army roster](https://www.familysearch.org/ark:/61903/3:1:3QS7-894G-24ND) filed under June 20, 1945, with Pfc. Theodore L. Finnarn, 211 S. Broadway, Greenville. The volume [opens with the *Queen Mary*’s papers](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94G-2CL2). His page is stamped 337. We looked at small pictures of most of the pages between and saw no other ship’s cover sheet, so he almost certainly crossed on it. The page gives his job by number, 650, which the [Army’s 1944 list](https://archive.org/details/TM12-427) calls telephone switchboard operator. That fits the family’s memory that he knew his radio system from the war, but doesn’t prove it.
+- **Index:** [his enlistment](https://www.familysearch.org/ark:/61903/1:1:K8G9-ZCG), October 27, 1941, at Fort Thomas, Kentucky. The serial number, 15068369, is also on the roster and on Jeannie’s passenger list, so all three are the same man.
+- **Published:** the American Air Museum names the plane that turned back from Ploesti as [“Warmaid,”](https://americanarchive.iwm.org.uk/archive/aircraft/41-24259) on loan from another group. It also says the 93rd [went back to Hardwick](https://americanarchive.iwm.org.uk/archive/unit/93rd-bomb-group), in Norfolk, on August 27, 1943.
+- **Not found:** the town or year of the dance, and the day Jeannie reached Greenville.
+
+### Ora and Georgia
+
+- **Not found:** a marriage or a divorce, by record search, by full-text search for `Finnarn` with `divorce`, or on the web. The Library of Congress has no Greenville paper after 1918, and its search was too busy to finish.
+- **Read:** [Ora’s 1942 draft card](https://www.familysearch.org/ark:/61903/3:1:S3HT-DY4S-YRB). He works for himself at 211 S. Broadway and names his father, not a wife, as the person who will always know his address.
+- **Index:** Georgia [died as Georgia Finnarn](https://www.familysearch.org/ark:/61903/1:1:VKG8-8NJ) in 1989 and is [buried in Versailles](https://www.familysearch.org/ark:/61903/1:1:QVVL-P85R).
+
+### The Kelmans
+
+- **Index, a long shot:** the [Aberdeen Sheriff Court’s paternity cases](https://www.scottishindexes.com/courtlongresults.aspx?bd=0&eyd=0&ep=Aberdeen) include an Isabella McDonald of Ellon against a James Kelman, ironmoulder, of Aberdeen, in 1904–1905 and 1905–1906. Only the names match. `lead-kelman-mcdonald-1904`
+- **Still blocked:** the British Newspaper Archive and the Silver City Vault both check for robots in the app’s browser too. Alex has the links to search by hand.
+
+### Found along the way: 1972
+
+- **Read, from clippings Alex saved:** the [*Dayton Daily News*, November 10, 1972, page 61](https://www.newspapers.com/newspage/405089118/), in [the article](records/1972-ddn-finnarn-netzley.jpg). Ted Finnarn of Greenville, 23, was the Democratic candidate for the 81st Ohio House seat and lost to Robert Netzley by nearly 10,000 votes. He said small green cards titled “Finnarn: Legalize Marijuana” smeared him and didn’t say who had made them. Netzley answered that the leaflet he saw was Ted’s own letter to the Greenville *Daily Advocate*, written July 23, and “nothing on it but his own words.” This is the 1972 campaign we couldn’t find before.
+
+### Alex’s answers after reading the chapter
+
+- **Family memory:** the two sisters shared one ceremony, he is pretty sure, and there are pictures of it. We haven’t seen them.
+- **Family memory:** the dance was after the bomb group returned to England, which was August 27, 1943. Nobody has checked this against Theodore’s discharge papers.
+- **Decided:** the chapter no longer raises a divorce for Ora and Georgia. She died a Finnarn, and the court named her as his surviving spouse. What the 1930 and 1950 censuses say stays with those sources.
+
+## Clippings Alex found on Newspapers.com, December 24, 2026
+
+Newspapers.com blocks the app’s own browser, but opens in Alex’s, signed in. We found the date and page of each there. All but the ad are from the Greenville *Daily Advocate*.
+
+- **Read:** [“Greenville’s First British War Brides Will Arrive Soon”](records/1946-war-brides.jpg), [February 8, 1946, page 1](https://www.newspapers.com/image/651199432/). Jeannie and Theodore first met when he was in a hospital in Norwich, England. They married in a **double ceremony** with Helen and Stanley E. Post at the Presbyterian Church, Aberdeen, on May 12, 1945. This confirms what Alex remembered about the ceremony. It doesn’t mention the dance, and the chapter now gives both accounts. The headline’s “Both Couples Were Wed In Norwich” disagrees with the story under it.
+- **Read:** [Theodore Finnarn’s obituary](records/1949-obituary-theodore-finnarn.jpg), [December 13, 1949, page 1](https://www.newspapers.com/image/651235141/). He was a fireman from 1897 to 1904, which agrees with the 1914 history, and county treasurer for two terms after winning in 1923. His stables were “at the present site of the Finnarn taxi service,” so the taxis did run from the old livery. That was a guess in the last chapter.
+- **Read:** [“Cab Company Offers Civil Defense Aid”](records/1950-finnarn-cab-civil-defense.jpg), [December 20, 1950, page 1](https://www.newspapers.com/image/651233661/). Ten cabs, eight with radios, and Ted Finnarn as manager. It backs up the family’s memory of the radios. It doesn’t say where he learned the system.
+- **Read:** [the Robbins anniversary](records/1948-robbins-anniversary.jpg), [March 6, 1948, page 6](https://www.newspapers.com/image/651232860/). Frank L. and Gertrude Robbins of Union City are Blanche Bankson’s parents, so they are Chic’s grandparents. “Mr. and Mrs. Boyce Bankson” were guests, so Chic and Mary Evelyn were married by then. The napkins say 1891, but the marriage record says February 15, 1898.
+- **Read:** [Netzley’s 1972 ad](records/1972-netzley-ad.jpg), which reprints Ted’s letter to the editor. It dates the letter July 23, 1971, a year before the campaign. Filed only. Alex doesn’t want more on the politics for now.
+- **Left out:** a report of a robbery of Harry “Hop” Finnarn, Theodore’s brother. Alex says it doesn’t fit this story. The pictures are in `private-records/`, with the originals of the others.
+
+### Found in the *Daily Advocate* the same day
+
+- **Read:** [the radio cab ad](records/1947-finnarn-radio-cab-ad.jpg), [May 2, 1947, page 6](https://www.newspapers.com/image/651219121/). Phone 61. The radios were still being put in.
+- **Read:** [“Convenient Fire”](https://www.newspapers.com/image/651199968/), February 19, 1946, page 1. A gasoline fire at Finnarn’s Garage, two doors north of the fire station.
+- **Not found:** Jeannie’s arrival. `Finnarn` appears only twice between February 1 and March 15, 1946, in the war brides story and the fire. Nothing on the wedding or on Theodore in a hospital showed in the results from June 1944 to August 1945. We read the first of those results, not all of them.
+- **Not hers:** a [Mrs. Martha Finnarn](https://www.newspapers.com/image/651160515/) whose funeral was in June 1945 is called a widow. Theodore was living, so she isn’t his wife Martha.
+
+### The farm, the Farmers Union and Chic’s work, from the *Daily Advocate*
+
+- **Read:** [Theodore Lincoln’s obituary](records/2003-obituary-theodore-lincoln-finnarn.jpg), [February 10, 2003, page 5](https://www.newspapers.com/image/651762718/). Taxis from 1945 to 1952 in the old livery building, “Finnarn Farms” with his father and son, registered Shorthorn and Hereford cattle, the Feed Grains Council, and a health insurance co-op he founded with the Farmers Union in the late 1950s. Our copy leaves out the living relatives. We found no news story about the council.
+- **Read:** the Farmers Union in [1961](https://www.newspapers.com/image/652346584/), [1963](https://www.newspapers.com/image/652303305/), [1965](https://www.newspapers.com/image/652751893/), [February 1967](https://www.newspapers.com/image/652850942/), [March 1967](https://www.newspapers.com/image/652923683/), [1980](records/1980-farmers-union-delegates.jpg) and [1993](https://www.newspapers.com/image/651763678/). Theodore is called county president from 1963 to 1967.
+- **Read:** [James Kelman’s death](https://www.newspapers.com/image/652346584/), March 9, 1961, on the same front page as the 1961 convention. It gives a year to look for in the Scottish registers.
+- **Read:** “the Finnarn Farm” in a [1956 sale](https://www.newspapers.com/image/651464860/), the [1966 fire](records/1966-barn-fire.jpg), [1977](https://www.newspapers.com/image/653210714/) and [the bull](https://www.newspapers.com/image/653146180/). The 1956 and 1966 stories name two families who farmed it, Hopper and Baker. They don’t say which of Orie’s farms it was. Their directions fit 3153.
+- **Read:** on [December 13, 1952, page 1](https://www.newspapers.com/search/results/?keyword=%22Theodore%20Finnarn%22&publication-ids=22867&date-start=1952-12-13&date-end=1952-12-13), a car skidded off Route 127 six miles south of Greenville and took out 40 feet of Theodore’s board fence and two small trees. On [July 26, 1988, page 3](https://www.newspapers.com/image/651594350/), the county plowing contest was held “at the Ted Finnarn farm.” Neither is in the chapter.
+- **Read:** Chic’s [Fuller Brush ad](records/1963-fuller-brush-bankson.jpg), 1963, and [the Chuck Wagon at a farm sale](records/1974-chuck-wagon-sale.jpg), 1974. The wagon is in sale notices from [May 18, 1971](https://www.newspapers.com/image/654806637/) to January 29, 1974.
+- **Read:** [Mary Evelyn’s speaking contest](records/1946-lephart-declamation.jpg), January 1946. We didn’t find the result of the [state round](https://www.newspapers.com/image/651197903/).
+- **Read:** [a lot in Woodington](https://www.newspapers.com/image/651411131/) from Roy Bankson to Boyce, February 1952. In October 1960 Boyce sold a small tract in Ansonia (October 26, page 19).
+- **Not found:** the grocery Chic worked in, any story naming him at an A&P, or the wedding. `Bankson "A&P" manager` for 1950 to 1964 gives one page, about somebody else. `Bankson Lephart marriage license` for April 1946 to June 1947 gives nothing.
+
+## Alex’s answers and four more recordings, December 24, 2026
+
+- **Decided:** the chapter tells the newspaper’s story of how Jeannie and Theodore met, patient and nurse. The dance is gone. Nobody could say where or when it was.
+- **Family memory:** Chic wrote “Very Dull Day.”
+- **Recordings of Mary Evelyn**, transcribed with speech recognition on Alex’s Mac and not yet checked by ear. The [cleaned-up transcripts](transcripts/mary-evelyn-recordings.md) say which words are doubtful.
+  - [The Dunhams](records/03-Dunham-Story_Selection.mp3). The story of Richard Dunham, renamed Singletary. [Wikipedia](https://en.wikipedia.org/wiki/Jonathan_Singletary_Dunham) calls it an “unsubstantiated family legend,” but has Richard’s son Jonathan changing his name and lists Barack Obama among his descendants. Her own line isn’t traced past James Dunham of Ansonia.
+  - [The contest and college](records/09-college_Selection.mp3). Third of six at the state contest, which the newspaper search hadn’t told us.
+  - [First jobs](records/14-work_Selection.mp3) and [the E & J](records/17-more-work_Selection.mp3). These name the grocery and the restaurant we couldn’t find: the A&P and the E & J Drive-In. We cut about 18 seconds from the second, because they give a living person’s birthday. The whole recording is in `private-records/`.
+- **Read:** [the E & J’s opening ad](records/1946-e-and-j-drive-in-ad.jpg), [August 12, 1946, page 3](https://www.newspapers.com/image/651340473/), and [October 8, 1947, page 1](https://www.newspapers.com/image/651273293/), where Jack Warren sells his share to William Haworth. She remembered both names.
+- **Newspapers.com has British papers**, 1,681 of them, 89 Scottish. Its two from Aberdeen stop in 1900. In May 1945 no Scottish paper there mentions a Kelman. `"James Kelman"` in Scotland from 1915 to 1961 gives 137 pages. We looked at the first few, which are other men or can’t be told apart. The wedding and James’s death still need the British Newspaper Archive. The old *Aberdeen Journal* could help once we have his parents.
