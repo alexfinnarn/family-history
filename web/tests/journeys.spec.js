@@ -7,7 +7,7 @@ const sources = require('../../research/archive/sources.json');
 const CHAPTERS = {
   thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 13 },
   aberdeen: { title: 'Aberdeen and the war', passages: 10 },
-  family: { title: 'One family in Darke County', passages: 9 },
+  family: { title: 'One family in Darke County', passages: 11 },
 };
 const PLAIN = { version: 8, sources: {}, layers: [] };
 
@@ -85,13 +85,15 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
         expect(cut, `${width} by ${height}`).toEqual([]);
         expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
         if (id === 'aberdeen' && width < 960 && height < 480) {
-          const grouped = await page.evaluate(() => {
-            const pane = document.querySelector('#stage [data-pane="ora"]');
-            const noted = pane.querySelector('.noted').getBoundingClientRect();
-            const group = pane.querySelector('.group').getBoundingClientRect();
-            return group.left >= noted.right - 1 && Math.abs(group.top - noted.top) < group.height;
-          });
-          expect(grouped, `ora pane side-by-side at ${width} by ${height}`).toBe(true);
+          for (const [name, second] of [['ora', '.group'], ['list', '.street']]) {
+            const grouped = await page.evaluate(([paneName, sel]) => {
+              const pane = document.querySelector(`#stage [data-pane="${paneName}"]`);
+              const noted = pane.querySelector('.noted').getBoundingClientRect();
+              const other = pane.querySelector(sel).getBoundingClientRect();
+              return other.left >= noted.right - 1 && Math.abs(other.top - noted.top) < other.height;
+            }, [name, second]);
+            expect(grouped, `${name} pane side-by-side at ${width} by ${height}`).toBe(true);
+          }
         }
       }
     });

@@ -6,10 +6,11 @@ import Source from '../../components/Source.astro';
 import Wanted from '../../components/Wanted.astro';
 import finnarn1950 from '../../../research/records/1950-census-finnarn.jpg';
 import cuts from './crops.json';
+import Farm from './Farm.astro';
 import Lines from './Lines.astro';
 import Recording from './Recording.astro';
 
-export const PANES = ['taxi', 'grocery', 'meeting', 'wagon', 'union', 'lines'] as const;
+export const PANES = ['taxi', 'farm', 'farms', 'grocery', 'meeting', 'wagon', 'union', 'lines'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
@@ -28,6 +29,8 @@ const page = { scan: finnarn1950, source: 'census-1950-finnarn', title: 'Greenvi
     <Excerpt {...page} name="taxi-1950" cut={cuts['taxi-1950']} share={0.7} words="Runs taxi service, taxi service" label="Theodore’s work, from the same line" />
   </div>
 )}
+{name === 'farm' && <Farm near />}
+{name === 'farms' && <Farm />}
 {name === 'grocery' && (
   <Drawing name="grocery" alt="Through a shop window, a man in an apron stocks shelves lined with tins" caption="A grocery around 1950. We don’t know which one Chic worked in.">
     <Source slot="related" id="census-1950-boyce-bankson">See the census</Source>

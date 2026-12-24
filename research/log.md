@@ -303,7 +303,7 @@ Holly sent these to the family for Veterans Day 2026, and Alex photographed the 
 - **1855–56 is crowded.** Mississippi at sixteen plus a year in Cincinnati barely fits before March 1856.
 - **Mary Evelyn's birthplace.** Family says Woodington; her obituary says Brown Township. Woodington is on the [township border](https://en.wikipedia.org/wiki/Greenville_Township,_Darke_County,_Ohio).
 - **German Township's name.** The 1914 book puts Palestine in German Township. Modern maps put it in Liberty Township, so the township seems to have been renamed. Search under both.
-- **No source yet** for Theodore Lincoln's Neave Township farm. Jeannie's obituary describes their Farmers Union work, which supports farming but not the place.
+- **Two farms, two buyers.** Theodore bought the Neave Township land from 1925 to 1937, and Ora inherited it in 1950. Ora’s own 1933 farm is in Butler Township. See [the farm deeds](#the-farm-deeds-december-23-2026).
 
 ## Material kept outside the archive
 
@@ -382,3 +382,57 @@ Alex said to use FamilySearch freely to confirm details and take transcripts.
 
 - **Index:** Theodore Lincoln’s [Social Security application file](https://www.familysearch.org/ark:/61903/1:1:6K37-6LTC) names Georgia Reed as his mother, and the [Ohio death index](https://www.familysearch.org/ark:/61903/1:1:VKR6-ZWL) gives his parents’ surnames as Finnarn and Reed.
 - **Not found:** Tommy’s 1897 and Mary’s 1900 deaths, by index and full-text search under Finnarn; the family in the 1900 census under Finnarn or Finn*; a marriage or divorce for Ora and Georgia, by full-text search; and Thomas’s 1920 death certificate, which isn’t in the *Ohio Deaths* index. The two index dates for him are still April 14 and October 15, 1920.
+
+## The farm deeds, December 23, 2026
+
+Alex asked whether the farm deeds weren’t easy to look up. They were. The [Darke County Recorder’s search](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search) shows the old deed books free, with no sign-in.
+
+- **How to use it.** Old books aren’t indexed by name, and the names we searched go back only to 1977. But any page opens by number: type `ARCH1-000183-0120` as the document number for book 183, page 120. Each deed cites the one before it, so a farm can be followed back. The [auditor’s site](https://darkecountyrealestate.org/) gives the latest book and page for an address.
+- **Rights.** Every page is stamped “Image/copy property of Darke County, OH, not for resale.” We link to the search and haven’t saved copies.
+
+### Theodore’s land in Neave Township
+
+- **Read:** [Theodore’s estate transfer](sources.md#finnarn), June 20, 1950, book 258, pages 143–144. He died December 12, 1949, without a will. Everything went to his son, Wm. O. Finnarn. It lists his lots in Greenville and four purchases in Neave Township, about 278 acres, with the book and page of each.
+- **Read:** the deeds it cites. **1925:** 120 acres from Alfred Robeson’s estate, book 183, page 120, both sides. **1929:** 20 acres from Emma S. Whittaker, book 199, page 86. **1935:** 75 acres from Jacob Hangen’s estate, book 203, pages 311–312, with W. O. Finnarn as a witness. **1937:** 63.40 acres from A. C. Robeson’s estate, book 218, pages 530–531.
+- **Read:** the first page of the 1979 deed for the house where the grandchildren grew up, book 484, page 101. It says the five acres are part of the 100-acre tract in book 258, page 143, so the house stands on the 1925 purchase.
+- **Read:** the [1967 landowner map](https://web.archive.org/web/20020329085305/http://dcoweb.org:80/land/1967/neave6a.gif). William O. Finnarn has 138 and 132 acres in section 35. The north half (63.40 + 75 = 138.4 acres) matches 138 to within an acre, and the south half (120 acres plus about 12 acres of the 1929 corner tract in section 35) matches 132, with the remaining ~8 acres of the 1929 tract across the line in section 34. The [farm list](https://web.archive.org/web/20020329090500/http://dcoweb.org:80/land/1967/own3a.gif) in the same book has Theodore L. at 211 S. Broadway with a farm in Neave Township. It marks him “OP” and doesn’t explain the code on the pages we read.
+- **Index:** deeds from 1981 on pass the land from Ora to Theodore Lincoln and his family.
+
+### Orie’s own farm
+
+- **Read:** book 209, pages 198–199. On January 16, 1933, William Ora Finnarn bought 97½ acres in section 2 of **Butler Township** from George E. Miller. So the family is right that Orie bought a farm in the Depression. The Neave Township land was his father’s until 1950. Old books can’t be searched by name, so he may have bought others.
+
+### Orie’s death, and Georgia
+
+- **Read:** [his estate transfer](sources.md#finnarn), July 25, 1983, book 519, pages 44–45. He died **October 28, 1982**, which settles the index date. It names **Georgia Finnarn, of Piqua, as his surviving spouse**, and gives her the use of the Butler Township farm for life.
+- **This conflicts with the 1930 census**, which calls her divorced. The 1950 census calls him separated. Either they never divorced, or they married again. It also explains why no divorce has turned up.
+
+### The livery lot and 211 South Broadway
+
+- **Read:** book 152, page 19. On February 1, 1909, William and Amanda Thompson sold Theodore parts of lots 73 and 88 for six thousand dollars. The auditor describes today’s 421 Public Square as parts of lots 73, 74 and 87, and 211 South Broadway as parts of lots 73, 87 and 88. So Theodore owned at least part of the livery corner a year after he moved there, and the family’s house on Broadway probably came with the same purchase. The livery chapter doesn’t use this yet.
+- **Not checked:** when he got his parts of lots 74 and 87.
+
+## Where the Kelmans might turn up, December 23, 2026
+
+A search for free Scottish sources. Nothing new is proved about the family yet.
+
+- **Read: the Aberdeen Post Office directories**, all 31 from 1911–12 to 1941–42, by searching the text of the scans on Archive.org. They are scanned by the National Library of Scotland and may be reused with credit, non-commercially ([1923–24](https://archive.org/details/postofficeab192324aber), for example, and the others from 1912–13 on are `postofficeab` plus the years plus `aber`). The text has reading errors, so a missed name is possible.
+  - **No Kelman is listed at 17 Palmerston Road** in any of them. George T. Fraser, a carting contractor, is there from 1929–30 to 1938–39. No one is listed at number 17 in the next three. So the Kelmans most likely came after 1938, or were there and not listed. The directories leave out many households.
+  - **What the street was like.** In the 1941–42 directory it ran from Market Street at 174 to Palmerston Place (by the railway arches). It listed the Royal National Mission to Deep Sea Fishermen’s Institute (unnumbered), a grocer, a coal depot, millers, three fish merchants and a fishcurer.
+  - **Four James Kelmans, none tied to ours:** a painter at 22 Howburn Place, 1911 to 1918; a J. Kelman, butcher, at 6 Skene Street, 1913 to 1918; J. S. Kelman of the Mechanical Appliances Co., at 77 Abergeldie Road through 1941; and a carrier from Turriff, 1934 to 1939. None is listed with a wife or children, so the 1922 birth entry has to decide. Our James may be none of them.
+- **Found: Aberdeen Royal Infirmary’s nurse training registers**, in the [University of Aberdeen’s catalogue](https://calm.abdn.ac.uk/archives/rdf/catalog/GRHB%201/6). Only the catalogue was read. The volumes for 1939–1942 and 1942–1945 have name, age, home address, next of kin, previous occupation, training and photographs, and are indexed. Jeannie turned 18 in 1940, and [her obituary](https://darkejournalobituaries.blogspot.com/2010/02/jeannie-finnarn-january-30-2010.html) calls her a Registered Nurse who worked in England and Scotland. It doesn’t say where she trained. Records of the dead are closed for 75 years, or 100 for a minor, and the archive wants proof of death.
+- **Probably not hers: the James Kelman in the University of Aberdeen’s oral history**, 1914–1987, its Buildings Officer. We checked because Jeannie had a brother James. [In the interview](https://calm.abdn.ac.uk/archives/rdf/catalog/MS%203620/1/23/1) he says he was born and brought up in Turriff, with his grandmother next door, and mentions one brother. Nothing links him to her.
+- **Couldn’t check:** the British Newspaper Archive and the Silver City Vault both stop automated visitors. FamilySearch showed no Kelmans in Aberdeen from 1900 to 1950 without signing in, which proves little.
+- **Searched the web without luck** for Helen Kelman Post’s 2005 obituary, a wedding notice under Finnarn, and the family at Palmerston Road.
+- **A last resort:** the [1939 National Register](https://nrscotland.gov.uk/registration/order-a-copy-of-a-certificate/extracts-from-the-1939-national-identity-register/) costs £15 a person and gives only address, age, marital status and occupation. It needs birth and death dates, and a death certificate for anyone who died outside Scotland.
+
+## Ted and Holly, and the 1978 campaign, December 24, 2026
+
+Alex remembers that his parents met working on a Democratic campaign, he thinks in 1972, and that his father ran for office with the slogan “Lincoln had a beard.” Both are living, so only years are written here.
+
+- **Read:** a [2024 *Daily Advocate* article](https://www.dailyadvocate.com/2024/08/06/finnarn-leaves-fair-committee-after-48-years/) quotes Ted saying that he and Holly “came back to Darke County to live on our family farm” in 1976, when he had just finished law school.
+- **Read:** an online biography says they married in 1973. We haven’t seen a marriage record or a newspaper notice. The year fits their having met in 1972.
+- **Seen only in search results:** the [*Daily Advocate*, November 1, 1978](https://www.newspapers.com/newspage/653177753/), on the race for Darke County Court judge, Southwest District. Theodore O. Finnarn, 29, of Neave Township, had the local Democrats’ endorsement, and Roger Hurley had the Republicans’. Judge James J. Goubeaux wasn’t running again. Newspapers.com blocked us from opening the page.
+- **Not found:** who won, the slogan, any other race he ran, or how he and Holly met. A [2023 article](https://www.dailyadvocate.com/2023/01/25/finnarn-leads-fsa-state-committee/) says he “served stints as County Court Judge,” but not when, or whether he was elected.
+- **Looked for a Finnarn on the ballot in 1972, and found none, but this doesn’t rule one out.** Web searches turned up no candidate for a county or state office. The Ohio Secretary of State’s [past results](https://data.ohiosos.gov/portal/past-election-results) for the May 2, 1972 Democratic primary have no Finnarn, but they cover only presidential delegates and the state supreme court, not the legislature or county offices. The spreadsheets for the November election and the Republican primary weren’t opened. HathiTrust, which lists *Ohio Election Statistics*, stops automated visitors.
+- **Where a 1972 candidate would show up:** the *Daily Advocate* around May 2 and November 7, 1972, on Newspapers.com, searched for `Finnarn`. It has to be done by hand, because the site blocks us. The Darke County Board of Elections may have the county returns.

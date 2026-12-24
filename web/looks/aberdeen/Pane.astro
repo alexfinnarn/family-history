@@ -3,6 +3,7 @@
 import Drawing from '../../components/Drawing.astro';
 import Excerpt from '../../components/Excerpt.astro';
 import Noted from '../../components/Noted.astro';
+import palmerston from '../../../research/records/1941-aberdeen-directory-p575.jpg';
 import reed1930 from '../../../research/records/1930-census-reed.jpg';
 import ploesti from '../../../research/records/1943-sortie-report-ploesti.jpg';
 import cuts from './crops.json';
@@ -58,10 +59,34 @@ const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, A
   )
 }
 {name === 'list' && <Noted source="passenger-jeannie-1946" title="The Queen Mary’s passenger list, February 1946" />}
+{name === 'list' && (
+  <div class="street">
+    <Excerpt scan={palmerston} source="directory-aberdeen-1941" title="Aberdeen street directory, 1941–42" name="palmerston-1941" cut={cuts['palmerston-1941']} words="Palmerston Road, from Market Street at 174 to Palmerston Place. Left hand side: Royal National Mission to Deep Sea Fishermen, Institute; G. Thomson; 13, Alex. Bruce, grocer; 29 to 31, N. Co-op. Society, Ltd., coal department" label="Palmerston Road, 1941–42. Scan: National Library of Scotland, CC BY-NC-SA 2.5 Scotland" />
+  </div>
+)}
 
 <style>
   .group {
     display: grid;
     gap: 0.8rem;
+  }
+  /* As wide as our notes above it, or as tall as they leave room for on a short screen. */
+  .street {
+    max-width: 32rem;
+    margin-inline: auto;
+  }
+  @media (width >= 60rem) {
+    .street {
+      max-width: min(32rem, calc((100cqh - 24.5rem) * 2.2));
+    }
+  }
+  @media (width < 60rem) and (height >= 30rem) and (height < 42rem) {
+    .street {
+      margin-top: 1rem !important; /* The stage sets this for everything in a pane. */
+    }
+    .street :global(figcaption) {
+      font-size: 0.85rem;
+      line-height: 1.2;
+    }
   }
 </style>

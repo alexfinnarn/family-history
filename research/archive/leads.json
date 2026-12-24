@@ -8,7 +8,7 @@
     "apid": "1824315293:1030:23175233",
     "summary": "William Ora Finnarn — born 1895-07-10 (Darke County, OH), died 1982-10-28 (Greenville, Darke County, OH).",
     "verify_with": "1982 Ohio death certificate.",
-    "evidence": "The 1917 draft card, read in the original, gives July 10, 1895 in Greenville and says he was single. The death date has been seen only in an index."
+    "evidence": "The 1917 draft card, read in the original, gives July 10, 1895 in Greenville and says he was single. The probate court’s 1983 transfer of his land, read in the original, gives his death as October 28, 1982. It doesn’t say where he died."
   },
   {
     "id": "lead-georgia-monna-reed",
@@ -19,8 +19,8 @@
     "apid": "1475465295:1030:23175233",
     "summary": "Georgia Monna Reed — born 1897-10-12 (Auburn, Shawnee County, Kansas), died 1989-11-06 (Greenville, Darke County, OH).",
     "warning": "Duplicated in the starter GEDCOM as two separate records: 'georgia reed' (linked as mother of Theodore Lincoln) and 'Georgia Monna Reed' (with dates). Merge once verified.",
-    "verify_with": "Darke County marriages from June 5 to December 26, 1917, which FamilySearch does not show online. The divorce case, about 1918 to April 1930, in Darke or Miami County.",
-    "evidence": "The 1930 census places Georgia Finnarn with mother Eva Reed. The 1900 census lists Monna B., born October 1897, with Abraham L. and Eva B. Reed in Auburn Township. These support merging the two tree records. The Ohio death index gives October 12, 1897 and November 6, 1989. Ora was single on June 5, 1917 and the indexes give Theodore Lincoln’s birth as August 7, 1918. No marriage appears in the transcripts of the Darke County film from December 26, 1917 to September 1918. No divorce was found by search. A 1960 estate account, seen as a transcript, still calls her Georgia Finnarn."
+    "verify_with": "Darke County marriages from June 5 to December 26, 1917, which FamilySearch does not show online. Any divorce case (if there was one), about 1918 to April 1930, in Darke or Miami County.",
+    "evidence": "The 1930 census places Georgia Finnarn with mother Eva Reed. The 1900 census lists Monna B., born October 1897, with Abraham L. and Eva B. Reed in Auburn Township. These support merging the two tree records. The Ohio death index gives October 12, 1897 and November 6, 1989. Ora was single on June 5, 1917 and the indexes give Theodore Lincoln’s birth as August 7, 1918. No marriage appears in the transcripts of the Darke County film from December 26, 1917 to September 1918. No divorce was found by search. A 1960 estate account, seen as a transcript, still calls her Georgia Finnarn. Ora’s 1983 estate transfer, read in the original, names Georgia Finnarn of Piqua as his surviving spouse. So the court counted them as married when he died, whatever the 1930 census says. They may never have divorced, or may have married again."
   },
   {
     "id": "lead-roy-bankson",
@@ -115,6 +115,16 @@
     "summary": "Blanche Robbins’s parents were Frank Lewis Robbins and Gertrude Fifer.",
     "evidence": "The 1919 marriage record names F. L. Robbins and Gertrude Fifer as Blanche’s parents, and B. H. Bankson and Nina E. Harris as Roy’s. Lewis F. Robbins’s 1875 birth entry, the 1898 marriage and Joseph Fifer’s estate take both lines back.",
     "verify_with": "Nothing further is needed for the parents."
+  },
+  {
+    "id": "lead-jeannie-nurse-training",
+    "family": "kelman",
+    "kind": "record-lead",
+    "status": "open",
+    "origin": "obit-jeannie-finnarn-2010",
+    "summary": "Jeannie may have trained at Aberdeen Royal Infirmary between about 1940 and 1945.",
+    "evidence": "Her obituary calls her a Registered Nurse who worked in England and Scotland, and doesn’t name a training hospital. She turned 18 in September 1940. The Infirmary’s registers for 1939–1942 and 1942–1945 survive, but only the catalogue has been read, so nothing shows she is in them.",
+    "verify_with": "Her application to the Scottish nursing register, which should name the hospital, then registers GRHB 1/6/9 and 1/6/10 at NHS Grampian Archives."
   },
   {
     "id": "lead-jeannie-kelman-birth",

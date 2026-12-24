@@ -14,6 +14,7 @@
   "darke-county": {"name": "Darke County, Ohio", "lat": 40.1688, "lng": -84.6314, "pin": "area"},
   "german-township": {"name": "German Township (now Liberty Township), Darke County, Ohio", "lat": 40.0495, "lng": -84.7433, "pin": "area", "labelFlip": true},
   "neave-township": {"name": "Neave Township, Darke County, Ohio", "lat": 40.0335, "lng": -84.6524, "pin": "area"},
+  "butler-township": {"name": "Butler Township, Darke County, Ohio", "lat": 39.961, "lng": -84.655, "pin": "area"},
   "brown-township": {"name": "Brown Township, Darke County, Ohio", "lat": 40.2218, "lng": -84.6619, "pin": "area", "labelFlip": true},
   "woodington": {"name": "Woodington, Ohio", "lat": 40.1784, "lng": -84.6777, "pin": "town"},
   "ansonia": {"name": "Ansonia, Ohio", "lat": 40.2145, "lng": -84.6369, "pin": "town"},

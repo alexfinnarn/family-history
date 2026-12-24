@@ -99,7 +99,7 @@ Different in each: how the title is drawn, the stage, and a color or two from th
 - Leave a map or record alone where the story is pointing at it.
 - Save the whole page in `research/records/` (ask before downloading), and list the crop in `plates.json`. `web/tools/cut_papers.mjs` keeps the ink and drops the paper.
 
-**Scenes made with AI.** Where we can find no scan or engraving, Alex can have a scene generated to match the engravings. Use `web/components/Drawing.astro`. The prompts and the style are in `plans/illustrations.md`.
+**Scenes made with AI.** Where we can find no scan or engraving, Alex can have a scene generated to match the engravings. Use `web/components/Drawing.astro`. The style to ask for and the steps are in [drawings.md](drawings.md).
 
 - The component puts an asterisk after the caption, which leads to a note in “How we know.” Add `drawings: true` to the chapter so the note is there. Don't repeat “made with AI” in the caption, and never give it an engraving date or a link to a page.
 - It shows a kind of scene, never evidence, and never “this is Thomas.” Show family members from behind or far off. Leave out anyone living.

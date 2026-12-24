@@ -1,0 +1,130 @@
+---
+// Our drawing of the farms, from the acres and boundaries in the deeds and the roads on the
+// 1967 landowner map. Both are other people’s scans, so we draw the plots and link to the map.
+// A section is a mile square: 828 units here, with section 35’s northwest corner at 0,0.
+import Source from '../../components/Source.astro';
+
+interface Props {
+  /** Only the land the house stands on and what Theodore bought around it. */
+  near?: boolean;
+}
+const { near = false } = Astro.props;
+---
+
+<figure>
+  <svg
+    viewBox={near ? '-110 -50 790 920' : '-110 -50 960 1610'}
+    class:list={{ wide: !near }}
+    role="img"
+    aria-label={near
+      ? 'Drawing of Theodore Finnarn’s land in section 35 of Neave Township, with the house at 3153 on the 120 acres he bought in 1925'
+      : 'Drawing of Theodore Finnarn’s land in Neave Township, bought from 1925 to 1937, and the farm Orie bought in 1933 to the south in Butler Township'}
+  >
+    <rect class="land" x="-110" y="-50" width="960" height="1610"></rect>
+    <path class="survey" d="M0-50V1560M828-50V1560M414-50V1560M-110 0H850M-110 414H850M-110 1242H850"></path>
+    <path class="theodore first" d="M89 414 167 522 137 828H466V414z"></path>
+    <path class="theodore" d="M119 0H414V214H82z"></path>
+    <path class="theodore" d="M414 0H621V414H414z"></path>
+    <path class="theodore" d="M-85 732H146L137 828H-85z"></path>
+    {!near && <path class="ora" d="M96 1242H414V1508H70L83 1375H0V1242z"></path>}
+    <path class="town" d="M-110 828H850"></path>
+    <path class="road" d="M126-50 57 367 167 522 65 1560"></path>
+    <path class="house" d="M182 604v-34l22-20 22 20v34z"></path>
+    <text class="home" x="240" y="600">3153</text>
+    <text x="250" y="95"><tspan>1937</tspan><tspan x="250" dy="1.15em">63 acres</tspan></text>
+    <text x="518" y="195"><tspan>1935</tspan><tspan x="518" dy="1.15em">75 acres</tspan></text>
+    <text x="305" y="710"><tspan>1925</tspan><tspan x="305" dy="1.15em">120 acres</tspan></text>
+    <text x="26" y="768"><tspan>1929</tspan><tspan x="26" dy="1.15em">20 acres</tspan></text>
+    {
+      !near && (
+        <>
+          <text x="250" y="1340"><tspan>Orie, 1933</tspan><tspan x="250" dy="1.15em">97½ acres</tspan></text>
+          <text class="route" x="148" y="1060">US 127</text>
+          <text class="place" x="834" y="806">Neave Township</text>
+          <text class="place" x="834" y="876">Butler Township</text>
+        </>
+      )
+    }
+  </svg>
+  <figcaption>
+    Our drawing, from the deeds. {near ? 'Theodore’s land, by the year he bought it.' : 'Theodore’s land and Orie’s, by the year each was bought.'}{' '}
+    <Source id="plat-1967-neave">See the 1967 map</Source>
+  </figcaption>
+</figure>
+
+<style>
+  figure {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+  svg {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: min(38rem, var(--room, 78vh));
+    margin: 0 auto;
+    border: 2px solid var(--ink);
+    background: var(--sheet);
+  }
+  .land {
+    fill: color-mix(in srgb, var(--brick) 22%, var(--sheet));
+  }
+  .theodore,
+  .ora {
+    stroke: var(--ink);
+    stroke-width: 3;
+  }
+  .theodore {
+    fill: color-mix(in srgb, var(--brick) 65%, var(--sheet));
+  }
+  .first {
+    fill: var(--brick);
+  }
+  .ora {
+    fill: var(--water);
+  }
+  .survey,
+  .town,
+  .road {
+    fill: none;
+    stroke: var(--rule);
+    stroke-width: 2;
+  }
+  .town {
+    stroke: var(--ink);
+  }
+  .road {
+    stroke: var(--ink);
+    stroke-width: 9;
+  }
+  .house {
+    fill: var(--ink);
+  }
+  text {
+    fill: var(--ink);
+    font-family: var(--book);
+    font-size: 34px;
+    text-anchor: middle;
+  }
+  .wide text {
+    font-size: 40px;
+  }
+  text.home {
+    font-size: 46px;
+    font-weight: 700;
+    text-anchor: start;
+  }
+  .place {
+    font-weight: 700;
+    text-anchor: end;
+  }
+  .route {
+    font-style: italic;
+    text-anchor: start;
+  }
+  figcaption {
+    text-wrap: balance;
+  }
+</style>

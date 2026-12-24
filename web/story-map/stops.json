@@ -200,8 +200,8 @@
           "text": ["In February 1946, nine months after the wedding, Jeannie crossed the Atlantic on the Queen Mary. The ship docked in New York on February 10. She was 23. The passenger list says she was coming from 17 Palmerston Road, Aberdeen, to join Theodore in Greenville.", "The list doesn’t say how she got from Aberdeen to the ship, or from New York to Ohio, so the line on this map goes straight across."],
           "sources": ["passenger-jeannie-1946", "queen-mary-timeline", "obit-jeannie-finnarn-2010"] },
         { "id": "wheat", "icon": "wheat", "at": "neave-township", "offset": [-70, 44], "title": "Speaking up for family farms",
-          "text": ["Theodore and Jeannie were active in the Farmers Union. They went to state and national conventions, and to Washington to lobby for family farmers.", "The family remembers their farm being in Neave Township, where Theodore's grandfather had taught school."],
-          "sources": ["obit-jeannie-finnarn-2010"] }
+          "text": ["Theodore and Jeannie were active in the Farmers Union. They went to state and national conventions, and to Washington to lobby for family farmers.", "Their farm was in Neave Township, where Theodore's grandfather had taught school. His grandfather bought the land between 1925 and 1937."],
+          "sources": ["obit-jeannie-finnarn-2010", "deed-theodore-robeson-1925", "deed-theodore-whittaker-1929", "deed-theodore-hangen-1935", "deed-theodore-robeson-1937", "owners-1967-finnarn", "plat-1967-neave"] }
       ]
     },
     {
