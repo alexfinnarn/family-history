@@ -425,12 +425,16 @@
     "title": "Abraham Bankson v. John S. Hiller, administrator of Benjamin Murphy, August term 1853",
     "kind": "court",
     "group": "bankson",
-    "citation": "Darke County, Ohio, Court of Common Pleas, pages 532–535",
+    "citation": "Darke County, Ohio, Court of Common Pleas, Civil & Chancery Records, volume 8 (1852–1853), pages 532–536, FamilySearch film 8139974, images 806–808",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNM5",
     "links": [
       {
         "label": "Pages 534–535",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNSH"
+      },
+      {
+        "label": "Page 536",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YFYG"
       }
     ],
     "note": "Recites the indenture of December 25, 1833. The Greenville Township trustees bound Abraham, “a poor boy,” to Murphy for 18 years, 4 months and 5 days, until he turned 21. On November 5, 1852, a justice of the peace heard four witnesses for Abraham, Margaret Murphy among them, and awarded him $60.12. The estate appealed, and in August 1853 a jury awarded him $58.75."
@@ -454,6 +458,44 @@
         "caption": "Benjamin Murphey, Margaret and Abraham are on lines 25–27"
       }
     ]
+  },
+  "probate-murphy-1852": {
+    "title": "Estate of Benjamin Murphy, June 12, 1852",
+    "kind": "court",
+    "group": "bankson",
+    "citation": "Darke County, Ohio, Probate Court journal 1852–1856, page 36, FamilySearch film 5492066, image 264",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8996-K49B",
+    "note": "Names Margaret Murphy as Benjamin’s widow and appoints John S. Hiller administrator, at her request. The appraisers were Aaron Hiller, James M. Brady and Philip Manuel."
+  },
+  "probate-abraham-bankson-1859": {
+    "title": "Estate of Abraham Bankson, 1859–1866",
+    "kind": "court",
+    "group": "bankson",
+    "citation": "Darke County, Ohio, Probate Court journals, October 5, 1859, page 64, FamilySearch film 7712584, image 56, and December 31, 1866, page 118, film 7712585, image 400",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-Z9XN-Z",
+    "links": [
+      {
+        "label": "The 1866 settlement",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-ZZQN"
+      }
+    ],
+    "note": "On October 5, 1859 Sarah Ann Bankson asked that James M. Brady handle the estate of her late husband, Abraham. Aaron Hiller and Philip Manuel, who had appraised Benjamin Murphy’s estate with Brady, were two of the three appraisers. The 1866 settlement gave the last $15.22 to “Sarah A. Bankson, (now Sarah A. Brady), late widow of said deceased.”"
+  },
+  "marriage-brady-bankson-1860": {
+    "title": "Marriage of James M. Brady and Sarah Ann Bankson, May 21, 1860",
+    "kind": "vital",
+    "group": "bankson",
+    "citation": "Darke County, Ohio, marriage records 1852–1861, image 205 of 243, entry 1986",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:9392-S533-WV",
+    "note": "License May 19, 1860. Married by Lewis B. Lott, elder."
+  },
+  "census-1880-brady": {
+    "title": "1880 U.S. Census, Martin Brady household",
+    "kind": "census",
+    "group": "bankson",
+    "citation": "Washington Township, Darke County, Ohio, ED 73, FamilySearch image 12 of 29",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YBJ-6KQ",
+    "note": "Martin Brady, 61, farmer, with his wife Sarah, 47, sons John, 19, and William, 15, his mother Phoeba, 90, and Barzilla Bankson, 23, a farmer, written down as “nephew.” An index has the surname as Brailey."
   },
   "marriage-bankson-hendrickson-1852": {
     "title": "Marriage of Abraham Bankson and Sarah Ann Hendrickson, Nov 9, 1852",
@@ -842,6 +884,44 @@
       }
     ],
     "note": "The sketch names Henry's parents, Augustus Lephart and Katherine Estella Strukoff, his wife Sarah J. Moyer, her parents Michael and Margaret (Etter) Moyer, and the couple's son Fred N. Its story of Augustus traveling to Baltimore in 1836 aboard the Henrietta is a family account published decades later."
+  },
+  "will-henry-lephart-1913": {
+    "title": "Will and estate of Henry Lephart, 1913–1916",
+    "kind": "court",
+    "group": "lephart",
+    "citation": "Darke County, Ohio, Record of Wills 1911–1926, page 188, FamilySearch film 107994850, image 331, and probate estate case files, film 107863163, image 631",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-DQM7-SLT2",
+    "links": [
+      {
+        "label": "The 1916 application, naming his widow and children",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHN-13B3-VT4"
+      }
+    ],
+    "note": "The will, dated May 12, 1913, left the house on West High Street in Ansonia and $1,500 to Sarah Jane, and split the rest twelve ways among her and their eleven children, Frederick Napoleon among them. The application says Henry died about August 17, 1916."
+  },
+  "estate-sarah-lephart-1922": {
+    "title": "Application to probate the will of Sarah J. Lephart, February 1922",
+    "kind": "court",
+    "group": "lephart",
+    "citation": "Darke County, Ohio, probate estate case files, FamilySearch film 107874570, image 257",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QHN-B3BC-842F",
+    "note": "Signed by her son Fred N. Lephart. Says she died about February 3, 1922, and lists her eleven children."
+  },
+  "death-frederick-lephart-1948": {
+    "title": "Death certificate of Fred N. Lephart, Sept 28, 1948",
+    "kind": "vital",
+    "group": "lephart",
+    "citation": "Greenville, Darke County, Ohio, Ohio Deaths 1908–1953, state file 54315",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DCNY-FF",
+    "note": "Born September 22, 1882 in Brown Township. A farmer. Father Henry Lephart, born in Pennsylvania; mother Sarah Jane Moyer, born in Ohio. Died at Wayne Hospital, Greenville. The informant was his wife, Mary."
+  },
+  "death-william-lephart-1938": {
+    "title": "Death certificate of William Lephart, Aug 6, 1938",
+    "kind": "vital",
+    "group": "lephart",
+    "citation": "Washington Township, Darke County, Ohio, Ohio Deaths 1908–1953, file 45576",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-7D5B",
+    "note": "Born in 1855 in Washington Township. Names his parents as Agusta Lephart and Catherine Strikoff, both born in Germany. He was Henry’s younger brother if this is the same couple, as the names suggest."
   },
   "census-1850-lephart": {
     "title": "1850 U.S. Census, Augustus and Henry Lephart household",

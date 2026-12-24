@@ -15,7 +15,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 ## Who were their parents?
 
-- **Abraham Bankson**, born 1831, and why the township bound him out in 1833. Edward Bankson and Margaret Turnpaw are candidates. `lead-abraham-bankson-parents`
+- **Abraham Bankson**, born 1831, and why the township bound him out in 1833. Edward Bankson and Margaret Turnpaw are candidates. Next: Warren County probate and guardianship papers for the older Abraham Bankson who died there in 1821, and any for Edward. `lead-abraham-bankson-parents`
 - **Sarah Ann Hendrickson:** were they Barzilla and Jane? `lead-hendrickson-parents`
 - **Henry B. Harris:** were they Nathaniel and Penina? `lead-henry-harris-parents`
 - **Finley Reed, Albert Riggin and Alice Brandon:** Allen and Mary Reed and Nehemiah and Sarah Riggin fit the first two, but no record says so. Alice’s are unknown. `lead-reed-riggin`
@@ -24,8 +24,6 @@ Image credits can’t be bought until then. The free index searches can go ahead
 - **Elizabeth Robbins:** was she born Whorton? `lead-robbins-whorton`
 
 ## Other open questions
-
-- **Was Boyce’s great-grandfather the plaintiff in the Murphy case?** Look for Darke County probate or guardianship papers around 1859–1860 naming Sarah Ann and Barzilia as Abraham’s heirs. Check the 1852 marriage application and court file for a shared witness, residence or signature tying the groom to Murphy’s household. Read the original 1880 Brady household to check the indexed relationship “nephew.”
 
 - Were Rachel (Fisher) Cole and Rachel (Fisher) Clawson one woman? `lead-rachel-fisher`
 - When and where did Ora Finnarn and Georgia Reed marry, and when did they divorce? The best window left for the marriage is June 5 to December 26, 1917. `lead-georgia-monna-reed`
@@ -40,8 +38,8 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 **Finnarn and Kelman**
 
-- Tommy (born about 1892, died 1897) and Mary (Death) Finnarn (died 1900) in the Darke County births, marriages and deaths, 1817–1911. [FamilySearch catalog](https://www.familysearch.org/search/catalog/37784). Not searched yet.
-- The 1900 census, which should show Ora at home with Theodore, and the original 1910 census image for Greenville Ward 1 (`1,7884::141021555`, indexed “Finnan”). `lead-finnan-1910`
+- Tommy (born about 1892, died 1897) and Mary (Death) Finnarn (died 1900) in the Darke County births, marriages and deaths, 1817–1911. [FamilySearch catalog](https://www.familysearch.org/search/catalog/37784). The index has neither under Finnarn, so the 1888–1903 death register has to be read page by page.
+- The 1900 census, which should show Ora at home with Theodore (not indexed under Finnarn or Finn*), and the original 1910 census image for Greenville Ward 1 (`1,7884::141021555`, indexed “Finnan”). `lead-finnan-1910`
 - Thomas’s 1920 death certificate, and obituaries for Thomas and Theodore. Two indexes give Thomas different death dates.
 - Ora’s 1982 Ohio death certificate. `lead-ora-dates`
 - Thomas’s baptism in the [Elphin Catholic registers](https://registers.nli.ie/parishes/0556), 1825–1843. The [NLI catalog result for film 04609/06](https://registers.nli.ie/registers/vtls000633954) lists two series of dates. Check both around January 1839 for Thomas, son of Thomas and Bridget Gannon, allowing for spellings such as Finneran.
@@ -60,12 +58,11 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 **Lephart and Clawson**
 
-- Frederick Lephart’s death certificate, about 1948, for his parents’ names and the informant. [Ohio death records](https://www.familysearch.org/en/search/collection/1307272)
 - Alice Clawson’s 1962 death certificate, as a second source for her parents.
 - Mary O. Clawson’s 1887 birth register entry. Only the [index](https://www.familysearch.org/ark:/61903/1:1:X6NF-3Z3) has been seen.
 - The Lepharts in 1910, 1920 and 1940, where `Evelyn Lephart` is indexed.
 - Augustus and Henry Lephart in 1860, 1870 and 1880, and whether Augustus’s wife is called Katherine. The woman in the 1850 household is listed as 25.
-- The section 28 deeds and Henry Lephart’s probate. `lead-section-28`
+- The section 28 deeds, and the rest of Henry Lephart’s 1916 estate file, for who bought the farm. `lead-section-28`
 
 ## To ask the family for
 

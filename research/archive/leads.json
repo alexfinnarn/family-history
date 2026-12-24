@@ -133,7 +133,7 @@
     "status": "resolved-in-archive",
     "origin": "census-1900-bankson",
     "summary": "Barzilia Bankson’s parents were Abraham Bankson and Sarah Ann Hendrickson.",
-    "evidence": "The 1929 death certificate names both parents and the 1852 marriage entry confirms the couple. In 1860 Barzilia, three, was in Martin Brady’s household. An 1880 index entry calls him Martin’s nephew, which conflicts with stepson.",
+    "evidence": "The 1929 death certificate names both parents and the 1852 marriage entry confirms the couple. In 1860 Barzilia, three, was in Martin Brady’s household. Martin was James M. Brady, who married Barzilia’s mother in May 1860, so he was Barzilia’s stepfather. The 1880 census page itself says “nephew,” which looks like a mistake.",
     "verify_with": "1860, 1870 and 1880 U.S. Censuses, the 1883 marriage record, and the 1929 Ohio death certificate."
   },
   {
@@ -173,7 +173,7 @@
     "status": "open",
     "origin": "https://www.familysearch.org/ark:/61903/1:1:QVVB-13QK",
     "summary": "Identify Abraham Bankson’s parents. He was born in April 1831 and bound out by the Greenville Township trustees on December 25, 1833.",
-    "evidence": "The 1853 court record names no parents. Edward Bankson headed the only Bankson household indexed in Darke County in 1830, a young couple with no children, in Greenville Township. An index entry has an Edward Bankson marrying Margaret Turnpaw in Warren County on May 7, 1829. They are candidates only. A cemetery index gives Abraham May 30, 1831 to September 28, 1859.",
+    "evidence": "The 1853 court record names no parents. Edward Bankson headed the only Bankson household indexed in Darke County in 1830, a young couple with no children, in Greenville Township. An index entry has an Edward Bankson marrying Margaret Turnpaw in Warren County on May 7, 1829. They are candidates only. An older Abraham Bankson was suing Henry Clymer in Warren County in August 1821 and was dead by November 8, 1821, seen in transcripts only. He could be an earlier generation of the same family. A cemetery index gives Abraham May 30, 1831 to September 28, 1859.",
     "verify_with": "The 1833 indenture, the Greenville Township trustees’ book, and probate or guardianship papers for Edward or Margaret Bankson, 1830–1835."
   },
   {

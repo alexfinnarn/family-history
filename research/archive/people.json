@@ -207,6 +207,7 @@
     "parents": ["augustus-lephart", "katherine-strukoff"],
     "spouses": ["sarah-moyer-lephart"],
     "born": "1843",
+    "died": "1916",
     "living": false
   },
   "michael-moyer": {
@@ -229,6 +230,7 @@
     "parents": ["michael-moyer", "margaret-moyer"],
     "spouses": ["henry-lephart"],
     "born": "1843",
+    "died": "1922",
     "living": false
   },
   "frederick-lephart": {
@@ -237,6 +239,7 @@
     "parents": ["henry-lephart", "sarah-moyer-lephart"],
     "spouses": ["mary-lephart"],
     "born": "1882",
+    "died": "1948",
     "living": false
   },
   "mary-lephart": {
@@ -286,6 +289,7 @@
     "family": "bankson",
     "spouses": ["sarah-hendrickson"],
     "born": "1831",
+    "died": "1859",
     "living": false
   },
   "sarah-hendrickson": {

@@ -139,7 +139,7 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
 test('words in the story open the page they rest on', async ({ page }) => {
   await offline(page);
   await page.goto(PAGE);
-  await expect(page.locator('.scene a.source')).toHaveCount(36);
+  await expect(page.locator('.scene a.source')).toHaveCount(38);
   await expect(page.getByRole('link', { name: 'he marries Sarah Ann Hendrickson' })).toHaveAttribute('href', /familysearch\.org\/ark/);
   const link = page.getByRole('link', { name: 'marry in 1863' });
   await link.click();
