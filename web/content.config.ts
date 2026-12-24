@@ -19,7 +19,15 @@ const places = defineCollection({
 const files = z.array(z.object({ path: z.string(), caption: z.string() })).default([]);
 const sources = defineCollection({
   loader: archive('sources'),
-  schema: z.object({ title: z.string(), kind: z.string(), url: z.url().optional(), citation: z.string().optional(), note: z.string().optional(), files }),
+  schema: z.object({
+    title: z.string(),
+    kind: z.string(),
+    url: z.url().optional(),
+    citation: z.string().optional(),
+    note: z.string().optional(),
+    links: z.array(z.object({ label: z.string(), url: z.url() })).default([]),
+    files,
+  }),
 });
 const events = defineCollection({
   loader: archive('events'),

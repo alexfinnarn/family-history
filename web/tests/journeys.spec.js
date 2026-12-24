@@ -84,6 +84,15 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
         });
         expect(cut, `${width} by ${height}`).toEqual([]);
         expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+        if (id === 'aberdeen' && width < 960 && height < 480) {
+          const grouped = await page.evaluate(() => {
+            const pane = document.querySelector('#stage [data-pane="ora"]');
+            const noted = pane.querySelector('.noted').getBoundingClientRect();
+            const group = pane.querySelector('.group').getBoundingClientRect();
+            return group.left >= noted.right - 1 && Math.abs(group.top - noted.top) < group.height;
+          });
+          expect(grouped, `ora pane side-by-side at ${width} by ${height}`).toBe(true);
+        }
       }
     });
 

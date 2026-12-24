@@ -1,6 +1,6 @@
 name: Correction or record
 description: Something in the story is wrong, or you've found a record that adds to it.
-title: "How We Got Here: "
+title: "How we got to Greenville: "
 body:
   - type: markdown
     attributes:

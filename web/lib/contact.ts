@@ -14,6 +14,6 @@ const QUESTIONS = ['What I have or know:', '', '', 'Who it shows or is about, an
 
 /** An email about one passage, with a link back to it. */
 export const writeAbout = (chapter: { id: string; title: string }, passage: string) =>
-  mail(`How We Got Here: ${chapter.title} - ${passage}`, [`About: ${PUBLISHED}/chapters/${chapter.id}/#${slug(passage)}`, '', ...QUESTIONS]);
+  mail(`How we got to Greenville: ${chapter.title} - ${passage}`, [`About: ${PUBLISHED}/chapters/${chapter.id}/#${slug(passage)}`, '', ...QUESTIONS]);
 /** An email about anything else. */
-export const write = mail('How We Got Here', QUESTIONS);
+export const write = mail('How we got to Greenville', QUESTIONS);

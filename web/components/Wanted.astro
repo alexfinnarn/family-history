@@ -25,7 +25,7 @@ if (!entry || !gap) throw new Error(`“${chapter}” has no gap listed for “$
     <p>
       <strong>{title}</strong>
       <span>{gap.want}</span>
-      <a href={writeAbout({ id: chapter, title: entry.data.title }, passage)}>Do you have this?</a>
+      <a href={writeAbout({ id: chapter, title: entry.data.title }, passage)} aria-label={`Do you have this? ${title}`}>Do you have this?</a>
     </p>
   </div>
 </figure>

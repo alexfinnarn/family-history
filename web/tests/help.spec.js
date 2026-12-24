@@ -34,7 +34,7 @@ test('every gap starts an email named for its chapter and passage, and links to 
   for (const { chapter, title, mail, passage, href } of gaps) {
     const { to, subject, body } = letter(mail);
     expect(to).toBe('alex.finnarn@gmail.com');
-    expect(subject).toBe(`How We Got Here: ${title} - ${passage}`);
+    expect(subject).toBe(`How we got to Greenville: ${title} - ${passage}`);
     expect(body).toContain(`${SITE}${href}\r\n`);
     expect(href).toMatch(new RegExp(`^/chapters/${chapter}/#[a-z0-9-]+$`));
   }
@@ -86,14 +86,32 @@ test('the address follows the reader', async ({ page }) => {
   expect(await page.evaluate(() => history.length)).toBeLessThanOrEqual(2);
 });
 
+test('reloading keeps the passage in view, and non-scene hashes stay put', async ({ page }) => {
+  await page.goto('/chapters/livery/#tommy');
+  await expect(page.locator('#stage[data-ready]')).toBeVisible({ timeout: 15_000 });
+  await expect.poll(() => page.locator('#tommy').evaluate(s => Math.abs(Math.round(s.getBoundingClientRect().top)))).toBeLessThan(3);
+  await page.reload();
+  await expect(page.locator('#stage[data-ready]')).toBeVisible({ timeout: 15_000 });
+  await expect.poll(() => page.locator('#tommy').evaluate(s => Math.abs(Math.round(s.getBoundingClientRect().top)))).toBeLessThan(3);
+  await expect(page).toHaveURL('/chapters/livery/#tommy');
+
+  await page.goto('/chapters/livery/#how');
+  await expect(page.locator('#stage[data-ready]')).toBeVisible({ timeout: 15_000 });
+  await page.evaluate(() => dispatchEvent(new Event('scroll')));
+  await page.waitForTimeout(450);
+  await expect(page).toHaveURL('/chapters/livery/#how');
+});
+
 test('a missing photograph asks for itself, by email', async ({ page }) => {
   for (const [id, wanted] of [['aberdeen', 1], ['family', 2]]) {
     await page.goto(`/chapters/${id}/`);
     const frames = page.locator('#stage [data-wanted]');
     await expect(frames).toHaveCount(wanted);
     for (const frame of await frames.all()) {
-      const { subject } = letter(await frame.locator('a').getAttribute('href'));
-      expect(subject).toMatch(/^How We Got Here: /);
+      const link = frame.locator('a');
+      await expect(link).toHaveAttribute('aria-label', /^Do you have this\? .+/);
+      const { subject } = letter(await link.getAttribute('href'));
+      expect(subject).toMatch(/^How we got to Greenville: /);
       expect(subject.endsWith(` - ${await frame.getAttribute('data-wanted')}`)).toBe(true);
     }
   }

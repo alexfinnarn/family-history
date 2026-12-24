@@ -19,10 +19,21 @@ const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, A
 ---
 
 {name === 'ora' && <Noted source="draft-ora-finnarn-1917" title="Ora’s draft card, June 5, 1917" />}
-{name === 'ora' && <Excerpt {...troy} name="reed-1930" cut={cuts['reed-1930']} words="Leslie Reed, head, 31, single; Eva, mother, 60, widowed; Bernice Jarrett, sister, 35, divorced; Georgia Finnarn, sister, 33, divorced" />}
-{name === 'ora' && <Excerpt {...troy} name="reed-job" cut={cuts['reed-job']} share={0.75} words="Saleswoman, department store" label="Georgia in the 1930 census" />}
+{name === 'ora' && (
+  <div class="group">
+    <Excerpt {...troy} name="reed-1930" cut={cuts['reed-1930']} words="Leslie Reed, head, 31, single; Eva, mother, 60, widowed; Bernice Jarrett, sister, 35, divorced; Georgia Finnarn, sister, 33, divorced" />
+    <Excerpt {...troy} name="reed-job" cut={cuts['reed-job']} share={0.75} words="Saleswoman, department store" label="Georgia in the 1930 census" />
+  </div>
+)}
 {name === 'nurse' && <Wanted chapter="aberdeen" passage="A nurse in wartime" title="Jeannie in uniform" shape={0.85} />}
 {name === 'ploesti' && <Excerpt {...report} name="ploesti-crew" cut={cuts['ploesti-crew']} words="Captain 1st Lt. Freese. Crew 1st Lt. Kemp, 1st Lt. Yerman, 1st Lt. Reynolds, T/Sgt. Lunt, top turret, S/Sgt. Street, right waist gun, S/Sgt. Finnarn, left waist gun, S/Sgt. Sutter, tail gun, T/Sgt. McBryan, radio" />}
 {name === 'ploesti' && <Excerpt {...report} name="ploesti-words" cut={cuts['ploesti-words']} words="Immediately after take off, gas leak. Bombs jettisoned." label="The report on Theodore’s plane, August 1, 1943" />}
 {name === 'may' && <May1945 />}
 {name === 'list' && <Noted source="passenger-jeannie-1946" title="The Queen Mary’s passenger list, February 1946" />}
+
+<style>
+  .group {
+    display: grid;
+    gap: 0.8rem;
+  }
+</style>
