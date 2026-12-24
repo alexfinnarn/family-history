@@ -103,13 +103,21 @@ Thomas, 40, farmer, he and both parents born in Ireland. Elizabeth, 44, Theodore
 
 </details>
 
-### [Ohio death index, Thomas Finnarn, 1920](https://www.familysearch.org/ark:/61903/1:1:VK57-84B)
+### [Death certificate of Thomas Finnarn, Oct 14, 1920](https://www.familysearch.org/ark:/61903/3:1:33S7-9PK4-QCDF)
 
-`death-index-thomas-finnarn-1920`
+`death-thomas-finnarn-1920` · Greenville, Darke County, Ohio, Ohio Deaths 1908–1953, 1920, image 1519 of 3,303. Indexed as Thomas Finnam.
 
-Index only; the certificate has not been read. This index gives April 14, 1920 and the cemetery index gives October 15, 1920.
+Born January 1, 1839 in Ireland; died October 14, 1920 of heart disease, aged 81, married, retired, of 211 S. Broadway. Buried October 16 in Greenville Cemetery. Informant Theo Finnarn, who gave “Don’t know” for the father’s name. The Ohio death index has April 14 and the cemetery index October 15; the certificate overrules both.
 
-[Cemetery index](https://www.familysearch.org/ark:/61903/1:1:QK1F-49SC)
+[Ohio death index](https://www.familysearch.org/ark:/61903/1:1:VK57-84B) · [Cemetery index](https://www.familysearch.org/ark:/61903/1:1:QK1F-49SC)
+
+### [Darke County tax receipts printed with Theo. Finnarn’s name, 1926](https://www.familysearch.org/ark:/61903/3:1:3QHN-B3YB-KQCS)
+
+`tax-receipts-theodore-1926` · Darke County, Ohio, probate estate case files 1818–1940.
+
+Two receipts from the Treasurer’s Office for the last half of 1925’s taxes, printed “Theo. Finnarn, County Treasurer.” One is stamped June 23. A machine transcript of a third receipt, for the first half of 1923, also has his name as treasurer.
+
+[A second receipt](https://www.familysearch.org/ark:/61903/3:1:3QHN-G3B3-VV7)
 
 ### [Death certificate of Elizabeth Finnarn, Sept 9, 1921](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPKP-9LXG)
 
@@ -259,6 +267,39 @@ Shows William O. Finnarn with 138 and 132 acres in section 35, on both sides of 
 `owners-1967-finnarn` · Same plat book as the 1967 landowner map, D to G page.
 
 “Finnarn, Theodore L., 211 S. Broadway, Greenvlle, Neave, OP.” The page doesn’t explain its codes. OP probably means operator and OO owner and operator, since the map names his father as the owner.
+
+### [A Pictorial Outline History of Darke County, Ohio (1890), p. 196](https://archive.org/details/pictoutdarkeco/page/n207/mode/1up)
+
+`darke-1890-bowman` · George W. Wolfe, Lyon & Ickes, Newark, Ohio. Sketch of David P. Bowman.
+
+Says David P. Bowman was born January 16, 1841 “on a farm now owned by Thomas Finnarn, a few miles southeast of Palestine, in German township.” His parents were Abraham and Mary Bowman. It doesn’t say how much of Thomas’s land this was, or when he got it.
+
+**Saved:** [Page 196 of the 1890 county history](records/1890-pictorial-darke-county-p196.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 196 of the 1890 county history](records/1890-pictorial-darke-county-p196.jpg)
+
+</details>
+
+### [Marriage license of William Ora Finnarn and Georgia M. Reed, Arcanum Times, Sept 7, 1917](https://archive.org/details/arcanumweeklytim00schi_11/page/n199/mode/1up)
+
+`license-ora-georgia-1917` · Extracted in Arcanum Weekly Times, Arcanum (Darke Co.) Ohio (1914–1919), by Edna Erb Schirack, 1995, page 28.
+
+A typed extract; the newspaper itself has not been seen. It prints “Wm Ora Finnarm, 22, Greenville & George M. Reed, 19 Versailles.” The ages, the towns and the initial fit Ora and Georgia Monna Reed. It lists licenses, so it doesn’t give a wedding date.
+
+### [Finnerans in Elphin parish, Griffith’s Valuation, 1850s](https://leitrim-roscommon.com/GRIFFITH/lrgrif.html)
+
+`griffith-elphin-finneran` · Leitrim-Roscommon Griffith’s database, surname Finneran, County Roscommon.
+
+A transcription; the original pages have not been read. In Elphin parish it lists Edward and Thomas Finneran in Camoge, James in Flaskagh More, and Johns in Corracreigh and Tullyloyd. None is tied to Thomas.
+
+### [Knockavurre townland, Elphin parish, County Roscommon](https://www.townlands.ie/roscommon/roscommon/elphin/cloonyquin/knockavurre/)
+
+`townland-knockavurre` · Townlands.ie, from OpenStreetMap.
+
+121 acres, about five miles southwest of Elphin town. It borders Camoge. It is the only townland with Knock in its name in the civil parishes of Elphin, Creeve, Kilmacumsy and Shankill. Also spelled Knockavurrea.
 
 ## Death and McClellan
 
@@ -1230,3 +1271,9 @@ The division liberated Gunskirchen, a subcamp of Mauthausen, in early May 1945 a
 `almanac-71st-division` · U.S. Government Printing Office, copied at LoneSentry.com.
 
 Landed at Le Havre February 6, 1945, the date on Chic’s discharge paper. First action March 11, crossed the Rhine March 30, Regensburg April 27, entered Austria May 2.
+
+### [Constitution of the State of Ohio, 1851, article V, section 1](https://teachingamericanhistory.org/document/ohioconstitution/)
+
+`ohio-constitution-1851`
+
+Gives the vote to “every white male citizen of the United States” aged twenty-one who had lived in the state a year.

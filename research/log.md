@@ -296,7 +296,7 @@ Holly sent these to the family for Veterans Day 2026, and Alex photographed the 
 - **Tommy in the 1914 book.** Page 526 says Mary had two children, "one who died in childhood; and W. Ora." It does not give Tommy's name.
 - **The private funeral.** The state's 1892 health law manual says scarlet fever must be reported, but has no rule about funerals. Greenville's own board of health may have had one; not checked.
 - **The middle name Ora.** Theodore Ora is probably named for his grandfather. That is a guess from the pattern, not something we have in writing.
-- **"Noch Crow."** That is how the 1914 book prints Thomas's birthplace. Knockroe is a candidate, though there is none in [Elphin civil parish](https://www.townlands.ie/roscommon/elphin2/), only elsewhere in Roscommon. The nearest name on that list is Knockavurre. Knockcroghery is another candidate, on sound alone.
+- **"Noch Crow."** That is how the 1914 book prints Thomas's birthplace. Knockroe is a candidate, though there is none in [Elphin civil parish](https://www.townlands.ie/roscommon/elphin2/), only elsewhere in Roscommon. The nearest name on that list is Knockavurre. Knockcroghery is another candidate, on sound alone. **Later:** Knockavurre is now the best candidate. See [Chapter 1’s open questions](#chapter-1s-open-questions-december-24-2026).
 - **The livery address.** Page 524 calls it "No. 20 Northeast Public Square" (the book misprints it "Spuare"). The 1910 Sanborn map shows a livery at 19–21, on the north corner by the Fire Department, so the pin moved there. The map does not name Theodore.
 - **The West Third Street livery.** The 1905 Sanborn map marks one livery on West Third between Elm and Broadway, near No. 128. It is probably the one Theodore bought from H. H. Davis, but no name is given.
 - **March 12, twice.** The sketch gives that date for both Thomas's 1856 arrival and his 1863 wedding.
@@ -436,3 +436,46 @@ Alex remembers that his parents met working on a Democratic campaign, he thinks 
 - **Not found:** who won, the slogan, any other race he ran, or how he and Holly met. A [2023 article](https://www.dailyadvocate.com/2023/01/25/finnarn-leads-fsa-state-committee/) says he “served stints as County Court Judge,” but not when, or whether he was elected.
 - **Looked for a Finnarn on the ballot in 1972, and found none, but this doesn’t rule one out.** Web searches turned up no candidate for a county or state office. The Ohio Secretary of State’s [past results](https://data.ohiosos.gov/portal/past-election-results) for the May 2, 1972 Democratic primary have no Finnarn, but they cover only presidential delegates and the state supreme court, not the legislature or county offices. The spreadsheets for the November election and the Republican primary weren’t opened. HathiTrust, which lists *Ohio Election Statistics*, stops automated visitors.
 - **Where a 1972 candidate would show up:** the *Daily Advocate* around May 2 and November 7, 1972, on Newspapers.com, searched for `Finnarn`. It has to be done by hand, because the site blocks us. The Darke County Board of Elections may have the county returns.
+
+## Chapter 1’s open questions, December 24, 2026
+
+Alex read the Thomas chapter again and asked whether its unknowns could be cleared up.
+
+### “Noch Crow”
+
+- **Read again:** [page 525](records/1914-darke-county-p525.jpg) says “on a farm **near** Noch Crow, Elphin Parish.”
+- **Read:** Townlands.ie’s lists for the civil parishes of Elphin, Creeve, Kilmacumsy and Shankill. A search summary says these four make up the Catholic parish of Elphin. The only name with Knock in it is [Knockavurre](https://www.townlands.ie/roscommon/roscommon/elphin/cloonyquin/knockavurre/), 121 acres, about five miles southwest of Elphin town. The 1851 townland database spells it Knockavurrea.
+- **Index:** the [Leitrim-Roscommon Griffith’s database](https://leitrim-roscommon.com/GRIFFITH/lrgrif.html), 1850s, has Edward and Thomas Finneran in **Camoge, which borders Knockavurre**, James in Flaskagh More, John in Corracreigh, and John and John junior in Tullyloyd, all in Elphin parish. Gannons and McManuses are in Elphin town. The database is incomplete, and the original pages weren’t read.
+- **So Knockavurre is now the best candidate.** It is a guess from the place and the surname. It replaces Knockroe, whose nearest example is in Kilcorkey parish, and Knockcroghery, about twenty miles south.
+- **Not found:** Finnerans in Elphin parish in the 1749 Elphin census database.
+- **Couldn’t check:** the Elphin baptisms at the National Library of Ireland. The site stops automated visitors.
+
+### The farm
+
+- **Read:** [page 196 of an 1890 county history](records/1890-pictorial-darke-county-p196.jpg) says David P. Bowman was born in 1841 “on a farm now owned by Thomas Finnarn, a few miles southeast of Palestine, in German township.” His parents were Abraham and Mary Bowman. This is the first record we have of where the farm was.
+- **Not found:** the land he rented in 1863. Rented land usually leaves no deed.
+- **Couldn’t check:** the Library of Congress and Historic Map Works both stopped automated visitors.
+
+### Voting for Douglas
+
+- **Read:** [article V of Ohio’s 1851 constitution](https://teachingamericanhistory.org/document/ohioconstitution/) gives the vote to “every white male citizen of the United States.” Thomas wasn’t a citizen until October 1865, so he had no right to vote in 1860. The chapter now says so.
+
+### The ship
+
+- **Not found.** One web search turned up no McManus or Finneran on a New Orleans list. FamilySearch has the lists but wasn’t signed in.
+
+### Ora and Georgia’s license, found along the way
+
+- **Read:** [page 28 of a typed extract of the *Arcanum Times*](https://archive.org/details/arcanumweeklytim00schi_11/page/n199/mode/1up), under September 7, 1917: “Wm Ora Finnarm, 22, Greenville & George M. Reed, 19 Versailles.” Ora turned 22 that July, and Georgia Monna Reed was 19 until October 12. The newspaper itself and the marriage return haven’t been seen.
+- **How it was found:** Archive.org has typed extracts of the Arcanum papers from 1899 to 1970, compiled by Edna Erb Schirack. We searched the text of 31 volumes for Finnarn, Bankson, Lephart, Clawson and Knee. The scans have reading errors, so a missed name is possible.
+- **Also there:** [Nina (Finnarn) Kerst’s obituary](https://archive.org/details/arcanumweeklytim00schi_6/page/n41/mode/1up), November 26, 1908: born in German Township on July 29, 1872, married Franklin Kerst on January 2, 1892, died November 21, 1908, buried in Greenville Cemetery. Notices for [B. H. Bankson](https://archive.org/details/arcanumweeklytim00schi_13) in 1929 and [Virgil Bankson](https://archive.org/details/arcanumweeklytim00schi_20) in 1947, and [Alice Clawson’s birthday](https://archive.org/details/arcanumweeklytim00schi_24) in February 1961, living with Mrs. Fred Lephart, agree with what we have.
+- **Not found there:** Chic and Mary Evelyn’s 1946 marriage, or anything on Theodore’s 1949 death.
+
+### FamilySearch, signed in, December 24, 2026
+
+- **Read:** [Thomas’s death certificate](https://www.familysearch.org/ark:/61903/3:1:33S7-9PK4-QCDF), 1920, image 1519 of 3,303. He died **October 14, 1920** in Greenville, aged 81, of heart disease. He was married, retired, and living at 211 S. Broadway, the address Ora gave in 1917. Buried October 16 in Greenville Cemetery. Theo Finnarn gave the information, with “Don’t know” for the father’s name. It is indexed as **Thomas Finnam**, which is why earlier searches missed it. This settles the two index dates, April 14 and October 15.
+- **Read:** two tax receipts from the Treasurer’s Office, Darke County, for the last half of 1925 ([one](https://www.familysearch.org/ark:/61903/3:1:3QHN-B3YB-KQCS), [two](https://www.familysearch.org/ark:/61903/3:1:3QHN-G3B3-VV7)), printed “Theo. Finnarn, County Treasurer.” **Transcript:** [a third](https://www.familysearch.org/ark:/61903/3:1:3QHN-13YB-KCWZ), for the first half of 1923, also has his name as treasurer. So the 2021 column’s “ran for county treasurer” is right, and he won.
+- **The ship, not found.** In the index to the New Orleans passenger lists, 1820–1945, we searched Finneran, Thomas and Catherine under F names, and McManus, for arrivals from 1844 to 1847. The broad searches return thousands of names and we read only the first hundred of each. No Catherine with a boy Thomas fits.
+- **Index, a long shot:** [Thomas](https://www.familysearch.org/ark:/61903/1:1:QKNG-1J8F), Hugh, Phillip and Sarah McManus, born about 1818 to 1824 in Ireland, landed at New Orleans in 1843. Catherine had three brothers in Cincinnati before she came. Nothing links these to her.
+- **The farm, not found.** Full-text searches in Darke County for Finnarn with “acres,” Finnarn with “section” and “range,” and Knee with McCabe gave no deed. **Transcript:** [Abraham Bowman’s estate](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-ZSFD-G), 1878 to 1879, names David P. Bowman’s children among his heirs, so he is the Abraham of the 1890 book. When he died in 1877 he owned about 35 acres in the southeast quarter of section 1, Township 10, Range 1 East, and a strip in section 2. The 35 acres were sold in 1879 to a John Veitor, as the transcript spells it. Whether any of this was the farm he had in 1841, or the one Thomas owned by 1890, isn’t shown.
+- **Abraham Bankson’s parents, not found.** **Transcript:** [William Bankson’s will](https://www.familysearch.org/ark:/61903/3:1:3QS7-89ML-N9X1-5), Clinton County, proved in July 1852, names nine children and no Abraham. A John Bankson bought a town lot in [Shelby County](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C374-6GWN) in the 1850s. Edward Bankson turns up in Ohio only in his 1829 marriage.

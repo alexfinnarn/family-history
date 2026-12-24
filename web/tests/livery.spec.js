@@ -128,7 +128,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   await page.goto(PAGE);
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The livery on Public Square');
   const ledger = page.locator('.ledger');
-  await expect(ledger.locator('.facts > li')).toHaveCount(14);
+  await expect(ledger.locator('.facts > li')).toHaveCount(15);
   await expect(ledger.locator('.facts')).toContainText('Documented record');
   await expect(ledger.locator('.facts')).toContainText('Family account');
   await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
@@ -137,7 +137,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   for (const sheet of ['003', '004', '005', '006']) {
     await expect(ledger.locator(`a[href*="loc.gov/item/sanborn06719_${sheet}"]`).first()).toBeVisible();
   }
-  await expect(page.locator('.scene a.source')).toHaveCount(16);
+  await expect(page.locator('.scene a.source')).toHaveCount(17);
   const details = await ledger.locator('.facts p').allTextContents();
   expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
   const notes = await ledger.locator('.facts .note').allTextContents();

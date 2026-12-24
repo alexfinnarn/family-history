@@ -28,7 +28,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 ## Who were their parents?
 
-- **Abraham Bankson**, born 1831, and why the township bound him out in 1833. Edward Bankson and Margaret Turnpaw are candidates. Next: Warren County probate and guardianship papers for the older Abraham Bankson who died there in 1821, and any for Edward. `lead-abraham-bankson-parents`
+- **Abraham Bankson**, born 1831, and why the township bound him out in 1833. Edward Bankson and Margaret Turnpaw are candidates. Full-text search of Warren, Clinton and Shelby counties found nothing that names him. Next: the original 1833 indenture or the Greenville Township trustees’ book, if either survives, and the older Abraham Bankson’s 1821 estate in Warren County. `lead-abraham-bankson-parents`
 - **Sarah Ann Hendrickson:** were they Barzilla and Jane? `lead-hendrickson-parents`
 - **Henry B. Harris:** were they Nathaniel and Penina? `lead-henry-harris-parents`
 - **Finley Reed, Albert Riggin and Alice Brandon:** Allen and Mary Reed and Nehemiah and Sarah Riggin fit the first two, but no record says so. Alice’s are unknown. `lead-reed-riggin`
@@ -39,10 +39,10 @@ Image credits can’t be bought until then. The free index searches can go ahead
 ## Other open questions
 
 - Were Rachel (Fisher) Cole and Rachel (Fisher) Clawson one woman? `lead-rachel-fisher`
-- When and where did Ora Finnarn and Georgia Reed marry, and did they ever divorce? The 1930 census says divorced, but the court named her as his surviving spouse in 1983. The best window left for the marriage is June 5 to December 26, 1917. `lead-georgia-monna-reed`
+- When and where did Ora Finnarn and Georgia Reed marry, and did they ever divorce? The 1930 census says divorced, but the court named her as his surviving spouse in 1983. The *Arcanum Times* of September 7, 1917 lists their license, so the return to ask the Darke County Probate Court for is from about September 1917. `lead-georgia-monna-reed`
 - When did Augustus Lephart first appear in Darke County records, and can his 1836 crossing on the *Henrietta* be verified? `lead-henrietta`
 - Where was Thomas Finnarn before his 1863 marriage? He was not found in the 1850 or 1860 census.
-- When did Theodore give up the livery, and did he run the garage that replaced it by March 1920? A 2021 column calls it Finnarn Garage by 1949. City directories and newspaper ads from 1914 on could show when that started, and whether Theodore Lincoln’s taxis ran from it.
+- When did Theodore become county treasurer, and when did he leave? Receipts show him in the job in 1926, and a transcript has him there in 1923. When did he give up the livery, and did he run the garage that replaced it by March 1920? A 2021 column calls it Finnarn Garage by 1949. City directories and newspaper ads from 1914 on could show when that started, and whether Theodore Lincoln’s taxis ran from it.
 - Was John McCabe, Elizabeth Knee’s first husband, a brother of Samuel B. McCabe?
 - Where in Pennsylvania did the Knee and Harp families come from?
 - Was Mary (McClellan) Death related to Ora O. McClellan? He was born in German Township and served in the Greenville fire department alongside Theodore.
@@ -53,9 +53,11 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 - Tommy (born about 1892, died 1897) and Mary (Death) Finnarn (died 1900) in the Darke County births, marriages and deaths, 1817–1911. [FamilySearch catalog](https://www.familysearch.org/search/catalog/37784). The index has neither under Finnarn, so the 1888–1903 death register has to be read page by page.
 - The 1900 census, which should show Ora at home with Theodore (not indexed under Finnarn or Finn*), and the original 1910 census image for Greenville Ward 1 (`1,7884::141021555`, indexed “Finnan”). `lead-finnan-1910`
-- Thomas’s 1920 death certificate, and obituaries for Thomas and Theodore. Two indexes give Thomas different death dates.
+- Obituaries for Thomas, about October 14 to 21, 1920, and Theodore, December 1949. Thomas’s might say where the farm was or name the ship.
 - Ora’s 1982 Ohio death certificate. `lead-ora-dates`
-- Thomas’s baptism in the [Elphin Catholic registers](https://registers.nli.ie/parishes/0556), 1825–1843. The [NLI catalog result for film 04609/06](https://registers.nli.ie/registers/vtls000633954) lists two series of dates. Check both around January 1839 for Thomas, son of Thomas and Bridget Gannon, allowing for spellings such as Finneran.
+- Thomas’s baptism in the [Elphin Catholic registers](https://registers.nli.ie/parishes/0556), 1825–1843. The [NLI catalog result for film 04609/06](https://registers.nli.ie/registers/vtls000633954) lists two series of dates. Check both around January 1839 for Thomas, son of Thomas and Bridget Gannon, allowing for spellings such as Finneran. Note the townland if one is given: Knockavurre or Camoge would settle “Noch Crow.” The site stops automated visitors, so it has to be opened by hand.
+- **Which section Thomas’s farm was in.** Look for T. Finnarn, H. Knee and A. Bowman southeast of Palestine on a German Township landowner map: the 1875 and 1888 atlases (both on Ancestry) or the 1910 plat book on [Historic Map Works](https://www.historicmapworks.com/Map/US/180251/Brown/Darke+County+1910/Ohio/), which has the page for Brown Township. FamilySearch’s full-text search has no Finnarn deed, so the next step there is to start with sections 1 and 2, Township 10, Range 1 East, where Abraham Bowman owned land in 1877, and page through the county’s deed index films, under Finnarn, McCabe and Knee, for a book and page to open at the Recorder’s site.
+- **The ship to New Orleans.** The index has been searched without luck. What’s left is reading the New Orleans lists of ships from Liverpool page by page, from September 1844 to March 1846, for a woman Catherine with a boy Thomas of five to seven. It is a long job and the list may not survive.
 - Theodore Lincoln’s notice in the *Daily Advocate*, [February 12, 2003](https://www.newspapers.com/newspage/651762834/). A search result says it gives his address as 211 S. Broadway, the address on Ora’s 1917 draft card. The site blocked us from opening the page.
 - Theodore Lincoln’s enlistment record in the National Archives database. We’ve only seen it summed up.
 - Greenville city directories from 1893 to 1920, and fire department records for Theodore.
