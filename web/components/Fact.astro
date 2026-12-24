@@ -1,0 +1,58 @@
+---
+// One event from the archive: how sure we are, what happened, and where it was found.
+import { getEntries, getEntry, type CollectionEntry } from 'astro:content';
+import { when } from '../lib/dates';
+import Origins from './Origins.astro';
+import Wall from './Wall.astro';
+
+interface Props {
+  event: CollectionEntry<'events'>;
+  /** Say who it happened to. Single-person facts on that person's own page don't need to. */
+  who?: boolean;
+}
+const { event, who = false } = Astro.props;
+const { confidence, note, people, place, sources, event: what } = event.data;
+
+const evidence = {
+  record: 'Documented record',
+  published: 'Published account',
+  'family account': 'Family account',
+  'family memory': 'Family memory',
+  inferred: 'Inferred from records',
+};
+const wall = confidence === 'record' || confidence === 'published' ? 'brick' : confidence === 'family account' ? 'frame' : 'open';
+const names = who ? new Intl.ListFormat('en').format((await getEntries(people)).map(p => p.data.name)) : '';
+const where = (await getEntry(place)).data.name;
+// Some notes explain a pin on the original story map.
+const said = note?.replace(/(?:;\s*the pin marks|\.\s*The pin marks|,\s*and the pin marks)\b.*$/, '.').replace(/^Pin uses .*$/, '');
+const from = (await getEntries(sources)).map(s => s.data);
+---
+
+<li>
+  <Wall of={wall} />
+  <div>
+    <span class="evidence">{evidence[confidence]}</span><span class="sr-only">: </span><strong>{what}</strong>
+    <p>{[names, when(event.data), where].filter(Boolean).join('. ')}.</p>
+    {said && <p class="note">{said}</p>}
+    <Origins of={from} />
+  </div>
+</li>
+
+<style>
+  li {
+    display: grid;
+    grid-template-columns: 2.25rem 1fr;
+    gap: 0.9rem;
+  }
+  p {
+    margin: 0.15rem 0 0;
+  }
+  .evidence {
+    display: block;
+    font-size: 0.85em;
+    font-style: italic;
+  }
+  .note {
+    font-style: italic;
+  }
+</style>

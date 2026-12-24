@@ -9,6 +9,7 @@
   },
   "thomas-finnarn-sr": {
     "name": "Thomas Finnarn, the elder",
+    "called": "Thomas, the elder",
     "family": "finnarn",
     "spouses": ["bridget-gannon", "catherine-mcmanus"],
     "living": false
@@ -99,6 +100,7 @@
   },
   "ora-finnarn": {
     "name": "William Ora Finnarn",
+    "called": "Ora",
     "family": "finnarn",
     "parents": ["theodore-finnarn", "mary-death"],
     "spouses": ["georgia-reed"],
@@ -154,6 +156,7 @@
   },
   "penina-bankson": {
     "name": "Penina (Harris) Bankson, called Nina",
+    "called": "Nina",
     "family": "bankson",
     "parents": ["henry-harris", "caroline-mearick"],
     "spouses": ["barzilia-bankson"],
@@ -179,6 +182,7 @@
   },
   "boyce-bankson": {
     "name": "Boyce H. \"Chic\" Bankson",
+    "called": "Chic",
     "family": "bankson",
     "parents": ["roy-bankson", "blanche-bankson"],
     "spouses": ["mary-evelyn-lephart"],
@@ -323,6 +327,7 @@
     "name": "Rachel (Fisher) Clawson",
     "family": "lephart",
     "spouses": ["aaron-clawson"],
+    "likelySame": ["rachel-fisher-cole"],
     "living": false
   },
   "abraham-lincoln-reed": {
@@ -368,6 +373,7 @@
   },
   "mollie-copeland": {
     "name": "Mary E. “Mollie” (Copeland) Robbins",
+    "called": "Mollie",
     "family": "bankson",
     "parents": ["willis-copeland", "catherine-roush"],
     "spouses": ["william-robbins"],
@@ -441,6 +447,7 @@
     "name": "Rachel (Fisher) Cole",
     "family": "bankson",
     "spouses": ["asa-cole"],
+    "likelySame": ["rachel-fisher"],
     "living": false
   },
   "henry-dunham": {

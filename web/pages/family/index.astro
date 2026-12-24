@@ -1,0 +1,133 @@
+---
+// Everyone in the archive who isn't living, back from the four grandparents.
+import Page from '../../layouts/Page.astro';
+import Pedigree from '../../components/Pedigree.astro';
+import { everyone, grandparents, isAncestor, maxDepth, relation } from '../../lib/family';
+import { at } from '../../lib/site';
+
+const others = everyone.filter(p => !isAncestor(p));
+const description = 'Four grandparents, everyone we’ve found behind them, and where each of them comes into the story.';
+---
+
+<Page title="The family tree | How we got to Greenville" description={description}>
+  <main>
+    <p class="running-head"><a href={at('/')}>How we got to Greenville</a></p>
+    <h1>The family tree</h1>
+    <p class="lede">{description}</p>
+    <p class="how">
+      Each line starts with a grandparent and goes back to their parents, and theirs. Choose anyone to see their family, their part in the story, and what
+      we know. A solid box is someone in the chapters. A dashed one hasn’t made it into a chapter yet.
+    </p>
+    <nav class="jump" aria-label="Grandparents">
+      <ul>
+        {grandparents.map(person => <li><a href={`#${person.id}`}>{person.first}</a></li>)}
+      </ul>
+    </nav>
+    {
+      grandparents.map(person => (
+        <section id={person.id} aria-labelledby={`${person.id}-title`}>
+          <h2 id={`${person.id}-title`}>{person.first}’s side</h2>
+          <ul class="line" style={`--depth: ${maxDepth}`}>
+            <Pedigree person={person} />
+          </ul>
+        </section>
+      ))
+    }
+    <section aria-labelledby="others">
+      <h2 id="others">Off the direct line</h2>
+      <ul class="others">
+        {
+          others.map(person => (
+            <li>
+              <a href={person.href}>{person.name}</a>
+              <span>{[relation(person), person.years].filter(Boolean).join('. ')}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+    <p class="end">
+      The tree stops at the grandparents, and doesn’t list anyone living. <a href={at('/chapters/family/#where-the-lines-meet')}>Where the lines meet</a> says how
+      the two sides join. Is someone missing, or wrong? <a href={at('/help/')}>Tell us</a>.
+    </p>
+  </main>
+</Page>
+
+<style>
+  main {
+    max-width: 92rem;
+    margin-inline: auto;
+    padding: 1.25rem clamp(1.25rem, 3vw, 3rem) 5rem;
+    container-type: inline-size;
+  }
+  .running-head {
+    margin: 0;
+    font-size: 1.1rem;
+    text-align: center;
+  }
+  h1 {
+    margin: clamp(2.5rem, 6vw, 4rem) 0 0;
+    font-size: clamp(2.25rem, 1.5rem + 3vw, 3.5rem);
+    line-height: 1.1;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .lede,
+  .how,
+  .end {
+    max-width: 38rem;
+    margin-inline: auto;
+  }
+  .lede {
+    text-align: center;
+    text-wrap: balance;
+  }
+  .how {
+    margin-top: 2rem;
+  }
+  .end {
+    margin-top: 3.5rem;
+  }
+  .jump ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 1.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .jump a {
+    display: block;
+    padding-block: 0.5rem;
+    font-weight: 700;
+  }
+  h2 {
+    margin: clamp(2.5rem, 6vw, 3.5rem) 0 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--ink);
+    font-size: 1.4rem;
+    line-height: 1.3;
+  }
+  .line {
+    --wide: min(15rem, calc((100cqi - (var(--depth) - 1) * 1.6rem) / var(--depth)));
+    margin: 0;
+    padding: 0;
+    font-size: 1rem;
+  }
+  .others {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .others li {
+    padding-block: 0.6rem;
+  }
+  .others a {
+    font-weight: 700;
+  }
+  .others span {
+    display: block;
+    font-size: 1.05rem;
+  }
+</style>

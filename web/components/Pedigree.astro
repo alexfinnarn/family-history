@@ -1,0 +1,123 @@
+---
+// One person and everyone behind them. A list that steps in on a phone, and a chart
+// that reads left to right where there's room for it.
+import { parentsOf, storyOf, type Person } from '../lib/family';
+
+interface Props {
+  person: Person;
+}
+const { person } = Astro.props;
+const parents = parentsOf(person);
+---
+
+<li class="person">
+  <a class:list={{ told: storyOf(person).length }} href={person.href}>
+    <span>{person.name}</span>
+    {person.years && <small>{person.years}</small>}
+  </a>
+  {parents.length > 0 && <ul aria-label={`Parents of ${person.name}`}>{parents.map(parent => <Astro.self person={parent} />)}</ul>}
+</li>
+
+<style>
+  .person {
+    position: relative;
+    list-style: none;
+  }
+  a {
+    display: block;
+    width: fit-content;
+    padding: 0.4rem 0.6rem;
+    border: 1.5px dashed var(--rule);
+    background: var(--sheet);
+    line-height: 1.25;
+    text-decoration: none;
+  }
+  a.told {
+    border: 1.5px solid var(--ink);
+    background: var(--leaf);
+    font-weight: 700;
+  }
+  a:hover {
+    background: var(--water);
+  }
+  a:hover span {
+    text-decoration: underline;
+  }
+  small {
+    display: block;
+    font-size: 0.85em;
+    font-weight: 400;
+  }
+  ul {
+    margin: 0;
+    padding: 0 0 0 1.1rem;
+  }
+  ul > :global(.person) {
+    padding-top: 0.5rem;
+  }
+  /* The line down from the child, and across to each parent. */
+  ul > :global(.person)::before,
+  ul > :global(.person)::after {
+    content: '';
+    position: absolute;
+    left: -0.6rem;
+    border: 0 solid var(--ink);
+  }
+  ul > :global(.person)::before {
+    top: 0;
+    bottom: 0;
+    border-left-width: 1.5px;
+  }
+  ul > :global(.person:last-child)::before {
+    bottom: auto;
+    height: 1.5rem;
+  }
+  ul > :global(.person)::after {
+    top: 1.5rem;
+    width: 0.6rem;
+    border-top-width: 1.5px;
+  }
+  @media (min-width: 72rem) {
+    .person {
+      display: flex;
+      align-items: center;
+    }
+    a {
+      flex: none;
+      width: var(--wide);
+    }
+    ul {
+      padding-left: 1.6rem;
+      position: relative;
+    }
+    /* From the child to the fork. */
+    ul::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      width: 0.8rem;
+      border-top: 1.5px solid var(--ink);
+    }
+    ul > :global(.person) {
+      padding-block: 0.25rem;
+    }
+    ul > :global(.person)::before {
+      left: -0.8rem;
+    }
+    ul > :global(.person)::after {
+      left: -0.8rem;
+      top: 50%;
+      width: 0.8rem;
+    }
+    ul > :global(.person:first-child)::before {
+      top: 50%;
+    }
+    ul > :global(.person:last-child)::before {
+      height: 50%;
+    }
+    ul > :global(.person:only-child)::before {
+      display: none;
+    }
+  }
+</style>

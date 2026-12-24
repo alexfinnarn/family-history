@@ -1,0 +1,48 @@
+---
+// The breadcrumb: from the family tree, through each child, to the person on the page.
+import type { Person } from '../lib/family';
+import { at } from '../lib/site';
+
+interface Props {
+  trail: Person[];
+}
+const { trail } = Astro.props;
+---
+
+<nav aria-label="Breadcrumb">
+  <ol>
+    <li><a href={at('/family/')}>Family tree</a></li>
+    {
+      trail.map((person, i) => (
+        <li>{i < trail.length - 1 ? <a href={person.href}>{person.first}</a> : <span aria-current="page">{person.first}</span>}</li>
+      ))
+    }
+  </ol>
+</nav>
+
+<style>
+  ol {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 1.05rem;
+  }
+  li {
+    display: flex;
+    align-items: center;
+  }
+  /* After the name, so a line that wraps never starts with one. */
+  li:not(:last-child)::after {
+    content: '›' / '';
+    padding-inline: 0.55rem;
+  }
+  a,
+  span {
+    padding-block: 0.4rem;
+  }
+  span {
+    font-weight: 700;
+  }
+</style>
