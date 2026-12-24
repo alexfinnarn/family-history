@@ -4,7 +4,7 @@ A place for our family to find the records behind our history, and to follow whe
 
 ## Where to look
 
-- **The chapters** — the story told through the records themselves. Five are built, from a farm in Roscommon in 1839 to one family in Darke County. Three of them still have empty places for records and photographs. See [Reading the site](#reading-the-site).
+- **The chapters** — the story told through the records themselves. Five are built, from a farm in Roscommon in 1839 to one family in Darke County. Four of them still have empty places for records and photographs. See [Reading the site](#reading-the-site).
 - **The family tree** — a page for each person: their family, where they come into the chapters, and what we know.
 - **The story map** — follow the family across the map, year by year.
 - **[The story](research/story.md)** — who everyone was and how they got here.

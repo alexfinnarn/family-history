@@ -540,7 +540,7 @@ Alex asked about Ora and Georgia’s wedding and divorce, the dance, the day Jea
 
 ### Found along the way: 1972
 
-- **Read, from clippings Alex saved:** the [*Dayton Daily News*, November 10, 1972, page 61](https://www.newspapers.com/newspage/405089118/), in two pictures, [one](records/ted-1972-campaign-01.png) and [two](records/ted-1972-campaign-02.png). Ted Finnarn of Greenville, 23, was the Democratic candidate for the 81st Ohio House seat and lost to Robert Netzley by nearly 10,000 votes. He said small green cards titled “Finnarn: Legalize Marijuana” smeared him and didn’t say who had made them. Netzley answered that the leaflet he saw was Ted’s own letter to the Greenville *Daily Advocate*, written July 23, and “nothing on it but his own words.” This is the 1972 campaign we couldn’t find before.
+- **Read, from clippings Alex saved:** the [*Dayton Daily News*, November 10, 1972, page 61](https://www.newspapers.com/newspage/405089118/), in [the article](records/1972-ddn-finnarn-netzley.jpg). Ted Finnarn of Greenville, 23, was the Democratic candidate for the 81st Ohio House seat and lost to Robert Netzley by nearly 10,000 votes. He said small green cards titled “Finnarn: Legalize Marijuana” smeared him and didn’t say who had made them. Netzley answered that the leaflet he saw was Ted’s own letter to the Greenville *Daily Advocate*, written July 23, and “nothing on it but his own words.” This is the 1972 campaign we couldn’t find before.
 
 ### Alex’s answers after reading the chapter
 

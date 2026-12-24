@@ -1783,12 +1783,8 @@
     "url": "https://www.newspapers.com/newspage/405089118/",
     "files": [
       {
-        "path": "records/ted-1972-campaign-01.png",
-        "caption": "The first part of the article, with the date and page"
-      },
-      {
-        "path": "records/ted-1972-campaign-02.png",
-        "caption": "The rest of the article, in the left column"
+        "path": "records/1972-ddn-finnarn-netzley.jpg",
+        "caption": "The article, joined from two pictures"
       }
     ],
     "note": "Ted Finnarn of Greenville, 23, a Democrat, lost the 81st Ohio House seat to Robert Netzley by nearly 10,000 votes. He said green cards titled “Finnarn: Legalize Marijuana” had smeared him and didn’t say who made them. Netzley said the leaflet he saw was only Ted’s own letter to the Greenville Daily Advocate, written July 23. The ad that reprints it gives the year as 1971."
@@ -1844,17 +1840,16 @@
     "files": [
       {
         "path": "records/1948-robbins-anniversary.jpg",
-        "caption": "The start of the article and part of the guest list"
+        "caption": "The start of the article and the part of the guest list naming Boyce Bankson"
       }
     ],
-    "note": "Frank and Gertrude Robbins had over eighty guests at their house in Union City, Indiana. They included their one daughter, Mrs. Roy Bankson, with Roy and four of the children, Mr. and Mrs. Boyce Bankson, and Mrs. Fred Lephart. The napkins, as printed, say 1891 to 1948, but the couple married on February 15, 1898, which makes fifty years. The saved picture leaves out the middle of the guest list."
+    "note": "Frank and Gertrude Robbins had over eighty guests at their house in Union City, Indiana. They included their one daughter, Mrs. Roy Bankson, with Roy and four of the children, Mr. and Mrs. Boyce Bankson, and Mrs. Fred Lephart. The napkins, as printed, say 1891 to 1948, but the couple married on February 15, 1898, which makes fifty years. The saved picture leaves out the middle of the guest list and stops before Roy Bankson’s full line and Mrs. Fred Lephart; the full list is on the linked Newspapers.com page."
   },
   "netzley-ad-1972": {
     "title": "Robert Netzley’s campaign ad, 1972",
     "kind": "newspaper",
     "group": "finnarn",
     "citation": "Unnamed newspaper, October or November 1972. Clipped by Alex Finnarn. The clipping doesn’t show the paper’s name, date or page",
-    "url": "https://www.newspapers.com/",
     "files": [
       {
         "path": "records/1972-netzley-ad.jpg",
