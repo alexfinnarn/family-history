@@ -21,24 +21,25 @@ const { near = false } = Astro.props;
       : 'Drawing of Theodore Finnarn’s land in Neave Township, bought from 1925 to 1937, and the farm Orie bought in 1933 to the south in Butler Township'}
   >
     <rect class="land" x="-110" y="-50" width="960" height="1610"></rect>
-    <path class="survey" d="M0-50V1560M828-50V1560M414-50V1560M-110 414H850M-110 1242H850"></path>
+    <path class="survey" d="M0-50V1560M828-50V1560M414-50V1560M-110 0H850M-110 414H850M-110 1242H850"></path>
     <path class="theodore first" d="M89 414 167 522 137 828H466V414z"></path>
-    <path class="theodore" d="M119 0H414V245H75z"></path>
+    <path class="theodore" d="M119 0H414V214H82z"></path>
     <path class="theodore" d="M414 0H621V414H414z"></path>
     <path class="theodore" d="M-85 732H146L137 828H-85z"></path>
     {!near && <path class="ora" d="M96 1242H414V1508H70L83 1375H0V1242z"></path>}
-    <path class="town" d="M-110 0H850M-110 828H850"></path>
+    <path class="town" d="M-110 828H850"></path>
     <path class="road" d="M126-50 57 367 167 522 65 1560"></path>
     <path class="house" d="M182 604v-34l22-20 22 20v34z"></path>
     <text class="home" x="240" y="600">3153</text>
-    <text x="250" y="105"><tspan>1937</tspan><tspan x="250" dy="38">63 acres</tspan></text>
-    <text x="518" y="195"><tspan>1935</tspan><tspan x="518" dy="38">75 acres</tspan></text>
-    <text x="305" y="710"><tspan>1925</tspan><tspan x="305" dy="38">120 acres</tspan></text>
-    <text x="26" y="772"><tspan>1929</tspan><tspan x="26" dy="36">20 acres</tspan></text>
+    <text x="250" y="95"><tspan>1937</tspan><tspan x="250" dy="1.15em">63 acres</tspan></text>
+    <text x="518" y="195"><tspan>1935</tspan><tspan x="518" dy="1.15em">75 acres</tspan></text>
+    <text x="305" y="710"><tspan>1925</tspan><tspan x="305" dy="1.15em">120 acres</tspan></text>
+    <text x="26" y="768"><tspan>1929</tspan><tspan x="26" dy="1.15em">20 acres</tspan></text>
     {
       !near && (
         <>
-          <text x="250" y="1340"><tspan>Orie, 1933</tspan><tspan x="250" dy="38">97½ acres</tspan></text>
+          <text x="250" y="1340"><tspan>Orie, 1933</tspan><tspan x="250" dy="1.15em">97½ acres</tspan></text>
+          <text class="route" x="148" y="1060">US 127</text>
           <text class="place" x="834" y="806">Neave Township</text>
           <text class="place" x="834" y="876">Butler Township</text>
         </>
@@ -46,7 +47,7 @@ const { near = false } = Astro.props;
     }
   </svg>
   <figcaption>
-    Our drawing, from the deeds. {near ? 'His land, by the year he bought it.' : 'His father’s land and Orie’s, by the year each was bought.'}{' '}
+    Our drawing, from the deeds. {near ? 'Theodore’s land, by the year he bought it.' : 'Theodore’s land and Orie’s, by the year each was bought.'}{' '}
     <Source id="plat-1967-neave">See the 1967 map</Source>
   </figcaption>
 </figure>
@@ -62,7 +63,7 @@ const { near = false } = Astro.props;
     width: auto;
     max-width: 100%;
     height: auto;
-    max-height: min(38rem, 78cqh);
+    max-height: min(38rem, var(--room, 78vh));
     margin: 0 auto;
     border: 2px solid var(--ink);
     background: var(--sheet);
@@ -118,6 +119,10 @@ const { near = false } = Astro.props;
   .place {
     font-weight: 700;
     text-anchor: end;
+  }
+  .route {
+    font-style: italic;
+    text-anchor: start;
   }
   figcaption {
     text-wrap: balance;
