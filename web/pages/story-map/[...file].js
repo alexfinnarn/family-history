@@ -1,4 +1,4 @@
-// The original story map (web/story-map/), carried along so readers can go between it
+// The story map (web/story-map/), carried along so readers can go between it
 // and the chapters. This serves its files under /story-map/, with the book pages it
 // quotes from research/records/ beside them.
 import { readFile, readdir } from 'node:fs/promises';
@@ -34,7 +34,7 @@ export async function GET({ params: { file } }) {
     const page = body.toString();
     if (!page.includes(HEADING)) throw new Error('The story map’s heading changed, so it can’t link back to the chapters.');
     if (!page.includes(RECORDS)) throw new Error('The story map’s records path changed, so its book pages would go missing.');
-    body = page.replace(HEADING, BACK).replace(RECORDS, 'data-records="records/"');
+    body = page.replace(HEADING, BACK).replace(RECORDS, 'data-records="records/" data-chapters="../chapters/"');
   }
   return new Response(body, { headers: { 'Content-Type': TYPES[file.split('.').pop()] } });
 }

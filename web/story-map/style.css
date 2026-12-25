@@ -37,6 +37,8 @@ h2 { margin: .5rem 0 .75rem; font: 700 1.4rem/1.25 var(--display); text-wrap: ba
 .objects button:hover { background: rgb(255 255 255 / .6); }
 .objects svg { width: 3.25rem; height: 3.25rem; }
 
+.chapter { margin: 1.25rem 0 0; }
+.chapter a { color: inherit; font-weight: 600; }
 .facts { margin-top: 1.5rem; font-size: .9375rem; line-height: 1.45; }
 .facts summary { cursor: pointer; font-weight: 600; padding: .35rem 0; }
 .facts ul { list-style: none; margin: .5rem 0 0; padding: 0; }
@@ -81,6 +83,9 @@ h2 { margin: .5rem 0 .75rem; font: 700 1.4rem/1.25 var(--display); text-wrap: ba
 .ticks button { position: absolute; transform: translateX(-50%); border: 0; background: none; padding: .1rem .3rem; font-size: .875rem; line-height: 1.3; color: var(--soft); white-space: nowrap; border-radius: .25rem; }
 .ticks button:hover { color: var(--ink); text-decoration: underline; }
 .ticks button[aria-current] { color: var(--ink); font-weight: 600; }
+/* With both sides of the family there are too many years to name, so every other one is
+   left out, and the two beside the one being shown. */
+.ticks.many button:nth-child(even):not([aria-current]), .ticks.many [aria-current] + button, .ticks.many button:has(+ [aria-current]) { visibility: hidden; }
 
 dialog { width: min(43rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 2rem; border: 2px solid var(--ink); border-radius: .75rem; color: var(--ink); background: #fff; overflow-y: auto; }
 dialog::backdrop { background: rgb(37 40 74 / .55); }

@@ -52,15 +52,15 @@ const auction = { scan: sale, source: 'chuck-wagon-1974', title: 'A farm sale wi
     <Source slot="related" id="census-1950-boyce-bankson">See the census</Source>
   </Drawing>
 )}
-{name === 'grocery' && <Listen source="recording-mary-evelyn-work" from={14} to={102.5} label="Mary Evelyn Bankson on losing their jobs, and the A&P" caption="Mary Evelyn on the layoff and the A&P. About a minute and a half." />}
+{name === 'grocery' && <Listen source="recording-mary-evelyn-work" from={14.5} to={64} label="Mary Evelyn Bankson on losing their jobs, and the A&P" caption="Mary Evelyn on the layoff and the A&P. Under a minute." />}
 {name === 'drivein' && (
   <div class="clipping" style="--ratio: 1.33; --leave: 3.5rem; --most: 29rem">
     <Excerpt scan={driveIn} source="e-and-j-ad-1946" title="The E & J Drive-In, August 1946" name="drive-in" cut={cuts['drive-in']} words="A grand new place to eat. The E & J Drive-In. Serving quality foods. Located on highways 49 and 127, quarter mile south of Greenville." label="Greenville Daily Advocate, August 12, 1946" more="See it larger" />
   </div>
 )}
-{name === 'drivein' && <Listen source="recording-mary-evelyn-drive-in" from={5} to={64} label="Mary Evelyn Bankson on the E & J Drive-In" caption="Mary Evelyn on the E & J. About a minute." />}
+{name === 'drivein' && <Listen source="recording-mary-evelyn-drive-in" from={5.3} to={57.5} label="Mary Evelyn Bankson on the E & J Drive-In" caption="Mary Evelyn on the E & J. Under a minute." />}
 {name === 'meeting' && <Drawing name="car" alt="Five teenagers ride in a sedan down a dusty road between cornfields, seen from behind" caption="Four or five to a car." leave="11rem" />}
-{name === 'meeting' && <Listen source="recording-mary-evelyn" from={2} to={82.5} quote="“So I let him down easy. I married him.”" label="Mary Evelyn Bankson tells how she and Chic met" caption="Mary Evelyn Bankson tells it herself. About a minute and a half." />}
+{name === 'meeting' && <Listen source="recording-mary-evelyn" from={3} to={76.7} quote="“So I let him down easy. I married him.”" label="Mary Evelyn Bankson tells how she and Chic met" caption="Mary Evelyn Bankson tells it herself. A little over a minute." />}
 {name === 'fire' && (
   <div class="clipping fire" style="--ratio: 0.67; --leave: 5rem; --most: 21rem">
     <Excerpt {...burned} name="fire-head" cut={cuts['fire-head']} words="Darke Firemen Keep Busy With Two Area Fires" />

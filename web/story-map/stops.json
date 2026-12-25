@@ -1,17 +1,27 @@
 {
   "stops": [
     {
-      "id": "roscommon", "year": "1839", "title": "A farm in Roscommon", "family": "finnarn", "zoom": 8.5,
+      "id": "bound", "chapter": "bankson-lephart", "year": "1833", "title": "“A poor boy”", "family": "bankson", "zoom": 9.2,
+      "text": "On Christmas Day, three trustees of Greenville Township sign a two-year-old over to a farmer. Abraham Bankson will live with Benjamin Murphy and work for him until he turns 21.",
+      "events": ["abraham-bankson-bound-out"],
+      "items": [
+        { "id": "indenture", "icon": "deed", "at": "greenville", "offset": [78, -52], "title": "What the farmer promised",
+          "text": ["Murphy agreed to teach Abraham farming, reading, writing and arithmetic, and to keep him fed and clothed. When the time was up, he was to give him a new Bible and at least two suits of clothes.", "The agreement survives because a court record quotes it. It doesn’t name Abraham’s parents, and we don’t know who they were."],
+          "sources": ["court-bankson-hiller-1853"] }
+      ]
+    },
+    {
+      "id": "roscommon", "chapter": "thomas", "year": "1839", "title": "A farm in Roscommon", "family": "finnarn", "zoom": 8.5,
       "text": "Thomas Finnarn is born on New Year's Day near Elphin, in the west of Ireland. His mother, Bridget, dies when he is six weeks old. His father marries again, to Catherine McManus.",
       "events": ["thomas-born"],
       "items": [
         { "id": "cottage", "icon": "cottage", "at": "elphin", "offset": [74, -58], "title": "The place nobody can find",
-          "text": ["The 1914 county history says Thomas was born near \"Noch Crow.\" We have not found a place in Ireland spelled that way.", "Someone in Ohio probably wrote down what they heard. It could be Knockroe, a name that turns up several times in Roscommon, or Knockcroghery, which sounds close. Nobody has proved either one."],
-          "crop": { "page": 525, "from": 322, "to": 466 }, "sources": ["darke-1914-finnarn"] }
+          "text": ["The 1914 county history says Thomas was born near \"Noch Crow.\" We have not found a place in Ireland spelled that way.", "Someone in Ohio probably wrote down what they heard. Our best guess is Knockavurre, the only place in the parish whose name starts with Knock. In the 1850s two men named Finneran held land in Camoge, right beside it. No record ties Thomas to either one."],
+          "crop": { "page": 525, "from": 322, "to": 466 }, "sources": ["darke-1914-finnarn", "townland-knockavurre", "griffith-elphin-finneran"] }
       ]
     },
     {
-      "id": "crossing", "year": "About 1845", "title": "Across the Atlantic", "family": "finnarn",
+      "id": "crossing", "chapter": "thomas", "year": "About 1845", "title": "Across the Atlantic", "family": "finnarn",
       "text": "Catherine's three brothers are already in America, and they send for the family. She takes young Thomas from Dublin to Liverpool, then by ship to New Orleans. They spend the winter there while her brothers dig ditches.",
       "events": ["thomas-sr-new-york", "thomas-dublin", "thomas-liverpool", "thomas-new-orleans"],
       "legs": [["elphin", "new-york", "finnarn"], ["elphin", "dublin", "finnarn"], ["dublin", "liverpool", "finnarn"], ["liverpool", "new-orleans", "finnarn"]],
@@ -25,7 +35,7 @@
       ]
     },
     {
-      "id": "railroad", "year": "About 1846", "title": "Following the railroad", "family": "finnarn",
+      "id": "railroad", "chapter": "thomas", "year": "About 1846", "title": "Following the railroad", "family": "finnarn",
       "text": "The family moves up to Morrow, Ohio, where Thomas first goes to school. His uncles build railroads, and the household moves whenever the line does. Branch Hill and Loveland are two of the stops.",
       "events": ["thomas-morrow", "thomas-branch-hill", "thomas-loveland"],
       "legs": [["new-orleans", "morrow", "finnarn"], ["morrow", "loveland", "finnarn"], ["loveland", "branch-hill", "finnarn"]],
@@ -37,7 +47,29 @@
       ]
     },
     {
-      "id": "south", "year": "About 1855", "title": "South, then back to Cincinnati", "family": "finnarn",
+      "id": "sevens", "chapter": "bankson-lephart", "year": "1850", "title": "Two seven-year-olds", "family": "lephart",
+      "text": "Augustus Lephart lands in Baltimore in 1836, the family says, and settles in Pennsylvania. By 1850 he has brought his family to Washington Township, in Darke County. That fall the census counts his son Henry, seven, and four days earlier a girl named Sarah Moyer, also seven. In 1863 they marry.",
+      "events": ["augustus-lephart-crossing", "henry-lephart-born", "lephart-household-1850", "moyer-household-1850", "henry-sarah-married", "henry-lephart-wages"],
+      "legs": [["baltimore", "pennsylvania", "lephart"], ["pennsylvania", "darke-county", "lephart"]],
+      "items": [
+        { "id": "young-horse", "icon": "coins", "at": "darke-county", "offset": [-64, -56], "title": "Fifty dollars and a young horse",
+          "text": ["Henry’s first school was a log building, 16 feet by 20. As a young man he earned eighteen dollars a month and gave half of it to his father. At 21 he had “fifty dollars in money and a young horse.”", "He farmed all his life and made bricks for nineteen years. In 1900 a county history printed his life story."],
+          "sources": ["darke-1900-lephart", "census-1850-lephart", "census-1850-moyer"] }
+      ]
+    },
+    {
+      "id": "suits", "chapter": "bankson-lephart", "year": "1852 to 1853", "title": "Two suits of clothes", "family": "bankson", "zoom": 10,
+      "text": "Abraham turns 21 in April 1852, and says he never got the clothes he was promised. Benjamin Murphy has died, so Abraham sues his estate. He wins, and four days later he marries Sarah Ann Hendrickson.",
+      "events": ["abraham-household-1850", "abraham-bankson-trial", "abraham-sarah-married", "abraham-bankson-lawsuit"],
+      "pins": ["abraham-bankson-trial"],
+      "items": [
+        { "id": "suit", "icon": "coat", "at": "greenville", "offset": [78, -52], "title": "The widow’s word",
+          "text": ["Four people spoke for Abraham on November 5, 1852. One was Margaret Murphy, the farmer’s own widow. He won $60.12.", "The estate appealed, and said Murphy had given him the clothes. In August 1853 a jury settled it: $58.75 for Abraham."],
+          "sources": ["court-bankson-hiller-1853", "probate-murphy-1852", "marriage-bankson-hendrickson-1852"] }
+      ]
+    },
+    {
+      "id": "south", "chapter": "thomas", "year": "About 1855", "title": "South, then back to Cincinnati", "family": "finnarn",
       "text": "Still following the railroads, Thomas works for a contractor in Mississippi at sixteen. Then he spends a year in Cincinnati.",
       "events": ["thomas-mississippi", "thomas-cincinnati"],
       "legs": [["branch-hill", "mississippi", "finnarn"], ["mississippi", "cincinnati", "finnarn"]],
@@ -48,7 +80,7 @@
       ]
     },
     {
-      "id": "darke", "year": "1856", "title": "Darke County", "family": "finnarn", "zoom": 9.2,
+      "id": "darke", "chapter": "thomas", "year": "1856", "title": "Darke County", "family": "finnarn", "zoom": 9.2,
       "text": "On March 12, at seventeen, Thomas arrives in Darke County and hires on as a farmhand. The Finnarns have been here ever since.",
       "events": ["thomas-darke-county"],
       "legs": [["cincinnati", "darke-county", "finnarn"]],
@@ -59,7 +91,17 @@
       ]
     },
     {
-      "id": "knee", "year": "1863", "title": "Thomas marries Elizabeth Knee", "family": "knee",
+      "id": "brazill", "chapter": "bankson-lephart", "year": "1857 to 1860", "title": "“Brazill,” three", "family": "bankson", "zoom": 9,
+      "text": "Abraham and Sarah Ann have a son, Barzilia, in March 1857. Abraham dies in September 1859, at 28. The next May Sarah Ann marries James Brady, the neighbor who is settling Abraham’s estate.",
+      "events": ["barzilia-bankson-born", "abraham-bankson-died", "sarah-hendrickson-remarried", "barzilia-household-1860"],
+      "items": [
+        { "id": "brady-census", "icon": "book", "at": "darke-county", "offset": [76, -52], "title": "Two fathers, two two-year-olds",
+          "text": ["In 1860 the census finds a boy written down as Brazill, three, in the Brady house in Washington Township. That is almost certainly Barzilia.", "Abraham was two when the township signed him over. His son was two when he died."],
+          "sources": ["census-1860-brady", "death-barzilia-bankson-1929", "probate-abraham-bankson-1859", "marriage-brady-bankson-1860"] }
+      ]
+    },
+    {
+      "id": "knee", "chapter": "thomas", "year": "1863", "title": "Thomas marries Elizabeth Knee", "family": "knee",
       "text": "Elizabeth's family came from Pennsylvania by way of Germantown, Ohio, and settled on a farm in German Township. She has two children from an earlier marriage and land of her own. Theodore is born on the farm in 1866.",
       "events": ["knee-pennsylvania", "knee-germantown", "knee-german-township", "thomas-elizabeth-married", "theodore-born"],
       "legs": [["pennsylvania", "germantown", "knee"], ["germantown", "german-township", "knee"], ["darke-county", "german-township", "finnarn"]],
@@ -73,7 +115,7 @@
       ]
     },
     {
-      "id": "teacher", "year": "About 1887", "title": "Theodore teaches school", "family": "finnarn",
+      "id": "teacher", "chapter": "thomas", "year": "About 1887", "title": "Theodore teaches school", "family": "finnarn",
       "text": "After a year of study in Lebanon, Theodore starts teaching country school in Neave Township at twenty-one. During those years he marries Mary Death, who also grew up in German Township.",
       "events": ["theodore-lebanon", "theodore-neave", "theodore-mary-married"],
       "legs": [["german-township", "lebanon", "finnarn"], ["lebanon", "neave-township", "finnarn"]],
@@ -85,38 +127,55 @@
       ]
     },
     {
-      "id": "fever", "year": "1893 to 1897", "title": "Into town, and a hard September", "family": "finnarn", "zoom": 13.2,
+      "id": "fever", "chapter": "livery", "year": "1893 to 1900", "title": "Into town, and a hard September", "family": "finnarn", "zoom": 13.2,
       "text": "Theodore and Mary move into Greenville in 1893, where their son Ora is born. In 1897 Theodore joins the fire department. That September, scarlet fever reaches the house.",
-      "events": ["greenville-1893", "ora-born", "theodore-fireman", "tommy-died"],
+      "events": ["greenville-1893", "ora-born", "theodore-fireman", "tommy-died", "mary-death-died"],
       "legs": [["neave-township", "greenville", "finnarn"]],
       "items": [
         { "id": "newspaper", "icon": "newspaper", "at": "greenville", "offset": [-92, -46], "title": "Little Tommy",
-          "text": ["Tommy was five. The paper leaves the other sick child unnamed. The county history says Mary had only two children, so it was probably Ora.", "Tommy was named for his grandfather Thomas, the family says. Going by the paper's dates, he probably died on September 23. Holly found this notice through a library genealogy department."],
+          "text": ["Tommy was five. The paper leaves the other sick child unnamed. The county history says Mary had only two children, so it was probably Ora.", "Tommy was named for his grandfather Thomas, the family says. The family’s gravestone gives the day he died, September 23. Holly found this notice through a library genealogy department."],
           "clipping": { "heading": "Died From Scarlet Fever.", "body": "Tommy, the five-year-old son of Mr. and Mrs. Theo. Finnarn, of the Fire Department, died at 11:30 Thursday morning of scarlet fever. The funeral was held on Friday morning and was very private on account of the contagious nature of the disease. Another child of the couple is sick with the fever, but it is thought to be improving and out of danger. Mr. Finnarn and wife have the sympathy of all.", "credit": "The Democratic Advocate, Greenville, September 30, 1897" },
-          "sources": ["advocate-1897", "darke-1914-finnarn"] },
+          "sources": ["advocate-1897", "grave-finnarn-greenville", "darke-1914-finnarn"] },
         { "id": "helmet", "icon": "helmet", "at": "greenville", "offset": [66, -62], "title": "Theodore the fireman",
-          "text": ["Theodore served with the Greenville Fire Department from 1897 to 1904. He had barely started when he lost Tommy.", "Mary died in 1900, leaving him to raise Ora."],
-          "crop": { "page": 526, "from": 1058, "to": 1316 }, "sources": ["darke-1914-finnarn", "advocate-1897"] }
+          "text": ["Theodore served with the Greenville Fire Department from 1897 to 1904. He had barely started when he lost Tommy.", "Mary died on March 21, 1900, leaving him to raise Ora, who was four."],
+          "crop": { "page": 526, "from": 1058, "to": 1316 }, "sources": ["darke-1914-finnarn", "advocate-1897", "grave-finnarn-greenville"] }
       ]
     },
     {
-      "id": "livery", "year": "1904 to 1908", "title": "The livery on Public Square", "family": "finnarn", "zoom": 16.2, "center": "public-square",
-      "text": "Theodore leaves the fire department and buys a livery business, renting out horses and carriages. It starts on West Third Street, then moves to No. 20 Public Square in 1908. He has remarried by then, to Martha Harthan.",
-      "events": ["theodore-livery-third", "theodore-livery-square"],
+      "id": "livery", "chapter": "livery", "year": "1904 to 1916", "title": "The livery on Public Square", "family": "finnarn", "zoom": 16.2, "center": "public-square",
+      "text": "Theodore leaves the fire department and buys a livery business, renting out horses and carriages. It starts on West Third Street, then moves to No. 20 Public Square in 1908. He has remarried by then, to Martha Harthan. By 1916 he rents out cars as well.",
+      "events": ["theodore-livery-third", "theodore-livery-square", "theodore-lots-1909", "theodore-ad-1910", "theodore-county-livery", "theodore-auto-livery"],
       "items": [
         { "id": "buggy", "icon": "buggy", "at": "public-square", "offset": [92, -56], "title": "The most modern vehicles",
           "text": ["The county history says Theodore's stable at No. 20 Public Square was \"fully equipped with the most modern vehicles.\"", "The book doesn’t list those vehicles. By 1920 a garage stood here."],
-          "crop": { "page": 526, "from": 1318, "to": 1538 }, "sources": ["darke-1914-finnarn", "sanborn-1920"] }
+          "crop": { "page": 526, "from": 1318, "to": 1538 }, "sources": ["darke-1914-finnarn", "sanborn-1920"] },
+        { "id": "livery-ad", "icon": "newspaper", "at": "public-square", "offset": [-92, -50], "title": "“My barn is kept in a sanitary condition”",
+          "text": ["In 1910 Theodore took a full page in the county directory. He had “a stock of first-class driving horses,” and to hire a horse and buggy you called Home Phone No. 81. In the same book a stable in Arcanum has an ad with the same words.", "One customer was the county itself. That year’s list of its bills names him 25 times, mostly for the surveyor and twice for the sheriff."],
+          "sources": ["directory-1910-finnarn", "journal-county-livery-1910", "directory-1916-finnarn"] }
       ]
     },
     {
-      "id": "book", "year": "1914 to 1918", "title": "The family gets into a book", "family": "finnarn", "zoom": 14.4,
-      "text": "A new county history prints four pages about Theodore and his father. Thomas, now 75, is retired on Front Street. Ora is in high school. A later family account names Ora and Georgia Reed as parents of Theodore Lincoln, born in 1918.",
-      "events": ["thomas-front-street", "theodore-west-fourth", "ora-high-school", "theodore-lincoln-born"],
+      "id": "farms", "chapter": "bankson-lephart", "year": "1905 to 1916", "title": "Farms and farmhands", "family": "lephart", "zoom": 10,
+      "text": "Frederick Lephart, Henry’s son, marries Mary Clawson in 1905. By 1910 they rent 66 acres in Brown Township from her father, next to Henry’s 160. In 1916 Abraham’s grandson Roy Bankson is a farmhand near Greenville, boarding on someone else’s farm.",
+      "events": ["frederick-mary-married", "lephart-clawson-farm-1910", "bankson-household-1900", "bankson-1916-directory"],
+      "pins": ["lephart-clawson-farm-1910", "bankson-1916-directory"],
+      "items": [
+        { "id": "singletary", "icon": "ship", "at": "brown-township", "offset": [-86, -44], "title": "“Dunham, alias Singletary”",
+          "text": ["Mary Clawson’s mother was born Alice Dunham. In the 1600s, the story goes, a small boy named Richard Dunham was heir to a title in England. A cousin wanted it, and tried to hire the boy’s nurse to murder him. She took him to a sea captain instead, who brought him to America under the name Singletary.", "Nobody has proved it. Mary Evelyn, Alice’s granddaughter, tells it in a recording you can hear in the chapter."],
+          "sources": ["recording-mary-evelyn-dunham", "wikipedia-jonathan-dunham", "darke-1914-dunham"] },
+        { "id": "one-horse", "icon": "wheat", "at": "darke-county", "offset": [84, 62], "title": "Roy, farmhand",
+          "text": ["The 1916 farm directory gives Roy an entry of his own. “1h” probably means he had one horse.", "His father was Barzilia, Abraham’s son, who had 49 acres near Greenville and six children at home in 1910."],
+          "sources": ["darke-directory-1916-bankson", "darke-directory-1910-bankson"] }
+      ]
+    },
+    {
+      "id": "book", "chapter": "livery", "year": "1914 to 1918", "title": "The family gets into a book", "family": "finnarn", "zoom": 14.4,
+      "text": "A new county history prints four pages about Theodore and his father. Thomas, now 75, is retired on Front Street. Ora is in high school. In September 1917 he and Georgia Reed take out a marriage license, and their son, Theodore Lincoln, is born in 1918.",
+      "events": ["thomas-front-street", "theodore-west-fourth", "ora-high-school", "ora-georgia-license", "theodore-lincoln-born"],
       "items": [
         { "id": "history", "icon": "book", "at": "greenville", "offset": [-96, -40], "title": "How we know all this",
-          "text": ["Almost everything up to this point comes from one source: the 1914 History of Darke County. Thomas and Theodore were both alive, so the details most likely came from them.", "That makes it a family story written down, with the strengths and slips of any family story."],
-          "crop": { "page": 524, "from": 1286, "to": 1560 }, "sources": ["darke-1914-finnarn", "ohgenweb-2000"] },
+          "text": ["Almost everything about the Finnarns up to this point comes from one source: the 1914 History of Darke County. Thomas and Theodore were both alive, so the details most likely came from them.", "That makes it a family story written down, with the strengths and slips of any family story. The county’s marriage book and the 1880 census back up parts of it."],
+          "crop": { "page": 524, "from": 1286, "to": 1560 }, "sources": ["darke-1914-finnarn", "marriage-finnarn-mccabe-1863", "census-1880-finnarn", "license-ora-georgia-1917"] },
         { "id": "anvil", "icon": "anvil", "at": "front-street", "offset": [-60, 46], "title": "Theodore's brothers and sisters",
           "text": ["Theodore was one of six. Levi was a blacksmith in Greenville. Irvin died at twelve. Nina married Frank Kerst, Effie married Elmer Kester, and Harry was single in 1914.", "If you know a Kester cousin, this is the connection."],
           "crop": { "page": 525, "from": 1686, "to": 2056 }, "sources": ["darke-1914-finnarn"] },
@@ -126,19 +185,29 @@
       ]
     },
     {
-      "id": "juanita", "year": "1919", "title": "The sister who gave us a name", "family": "bankson", "zoom": 9,
-      "text": "In Darke County, Roy and Blanche Bankson welcome a daughter, Juanita. In 1924 comes her brother Boyce. The family calls him Chic. Decades later, it takes both siblings to tell us their mother’s name.",
-      "events": ["juanita-born"],
+      "id": "juanita", "chapter": "bankson-lephart", "year": "1919", "title": "The sister who gave us a name", "family": "bankson", "zoom": 9,
+      "text": "Roy Bankson, Abraham’s grandson, is just out of the Army. In January he marries Blanche Robbins of Woodington, and that year they have a daughter, Juanita. In 1924 comes her brother Boyce, the one the family calls Chic.",
+      "events": ["roy-blanche-married", "juanita-born"],
       "items": [
         { "id": "siblings", "icon": "nametag", "at": "darke-county", "offset": [74, -54], "title": "Finding Blanche Robbins",
-          "text": ["Chic’s obituary calls his parents Roy and Blanche Bankson. Farther down the page is the clue we need, a sister named Juanita Roberson.", "Juanita’s obituary names her brother too, spelling his nickname Chick. And beside Blanche’s name, it gives us one more word. Robbins."],
-          "sources": ["obit-boyce-bankson-2014", "obit-juanita-2016"] }
+          "text": ["Chic’s obituary calls his parents Roy and Blanche Bankson. Farther down the page is the clue we need, a sister named Juanita Roberson.", "Juanita’s obituary names her brother too, spelling his nickname Chick. And beside Blanche’s name, it gives us one more word. Robbins. The marriage record we found later agrees."],
+          "sources": ["obit-boyce-bankson-2014", "obit-juanita-2016", "marriage-bankson-robbins-1919"] }
       ]
     },
     {
-      "id": "aberdeen", "year": "1922", "title": "Meanwhile, in Aberdeen", "family": "kelman", "zoom": 9,
-      "text": "Jeannie Kelman is born in Aberdeen, on Scotland's North Sea coast, to James and Isabelle Kelman.",
-      "events": ["jeannie-born"],
+      "id": "garage", "chapter": "livery", "year": "1920 to 1923", "title": "Then the cars come", "family": "finnarn", "zoom": 16.2, "center": "public-square",
+      "text": "By 1920 the livery is gone, and a garage with room for 25 cars stands in its place. The census says Theodore has an auto garage and Ora is a mechanic. Thomas dies that October, at 81, and Elizabeth the next year. In 1923 Theodore is elected county treasurer.",
+      "events": ["theodore-garage-1920", "thomas-died", "theodore-matinee-club", "elizabeth-knee-died", "theodore-treasurer"],
+      "items": [
+        { "id": "garage-car", "icon": "car", "at": "public-square", "offset": [92, -50], "title": "Next door to the firehouse",
+          "text": ["The 1920 fire map shows a cement floor and a 530-gallon gasoline tank buried out front. The garage is almost certainly Theodore’s. Next door, the firemen have two motor trucks, and the map no longer counts any horses.", "Theodore didn’t give up on them. In 1921 the county’s horse racing club elected him to its speed committee."],
+          "sources": ["sanborn-1920", "census-1920-finnarn", "palladium-matinee-club-1921"] }
+      ]
+    },
+    {
+      "id": "aberdeen", "chapter": "aberdeen", "year": "1922", "title": "Meanwhile, in Aberdeen", "family": "kelman", "zoom": 9,
+      "text": "Jeannie Kelman is born in Aberdeen, on Scotland's North Sea coast, to James and Isabelle Kelman. Her sister Helen is two.",
+      "events": ["helen-born", "jeannie-born"],
       "items": [
         { "id": "family-photo", "icon": "frame", "at": "aberdeen", "offset": [-82, -50], "title": "One of seven",
           "text": ["Jeannie had six brothers and sisters: William, James, Nancy, Andy, Betty and Helen.", "Helen also ended up in the United States, and her 2005 obituary mentions Jeannie and her children in Greenville. Isabelle's maiden name was MacDonald."],
@@ -146,76 +215,169 @@
       ]
     },
     {
-      "id": "bankson-lephart", "year": "1924 to 1930", "title": "From Woodington to Ansonia", "family": "lephart", "zoom": 10,
-      "text": "Mary Evelyn Lephart is born in Brown Township and grows up on a farm. Her school days take her to Woodington and Ansonia. The 1930 census puts Chic in the same township.",
-      "events": ["boyce-born", "mary-evelyn-born", "boyce-1930-census", "mary-evelyn-woodington", "mary-evelyn-ansonia"],
+      "id": "bankson-lephart", "chapter": "bankson-lephart", "year": "1924 to 1928", "title": "From Woodington to Ansonia", "family": "lephart", "zoom": 10,
+      "text": "Chic Bankson is born in Woodington in May 1924, and Mary Evelyn Lephart in Brown Township four years later. She grows up on a farm. Her school days take her to Woodington and Ansonia.",
+      "events": ["boyce-born", "mary-evelyn-born", "mary-evelyn-woodington", "mary-evelyn-ansonia"],
       "pins": ["mary-evelyn-born", "mary-evelyn-woodington", "mary-evelyn-ansonia"],
       "items": [
         { "id": "pail", "icon": "pail", "at": "brown-township", "offset": [-76, -50], "title": "Two answers to one question",
-          "text": ["Where was Mary Evelyn born? The family remembers Woodington. Her obituary says Brown Township. The village sits on the township line, so both answers could fit.", "Her parents were Frederick N. and Mary O. Lephart. In the 1940 census index we may have found their daughter under her middle name."],
-          "sources": ["obit-mary-evelyn-bankson-2022", "brown-1940"] }
+          "text": ["Where was Mary Evelyn born? The family remembers Woodington. Her obituary says Brown Township. The village sits on the township line, so both answers could fit.", "Her parents were Frederick and Mary O. Lephart. When the census came in April 1930, she was two."],
+          "sources": ["obit-mary-evelyn-bankson-2022", "census-1930-lephart"] }
       ]
     },
     {
-      "id": "brown", "year": "1930 to 1940", "title": "Looking for Evelyn and Boyce", "family": "lephart", "zoom": 10,
-      "text": "The 1930 schedules put both children in Brown Township. Open the 1940 index and try to find Mary and Chic. Two entries look promising. Look instead for Evelyn Lephart and Boyce Bankon, with the S missing. Both entries are in Brown Township.",
+      "id": "farm", "chapter": "family", "year": "1925 to 1937", "title": "The land at 3153", "family": "finnarn",
+      "text": "On November 21, 1925, Theodore wins 120 acres in Neave Township at an auction at the courthouse door. The house at 3153 stands on that land. He adds three more pieces by 1937. His son Ora, called Orie, buys a farm of his own in Butler Township.",
+      "events": ["theodore-farm-1925", "theodore-farm-1929", "ora-farm-1933", "theodore-farm-1935", "theodore-farm-1937"],
+      "frame": ["greenville", "neave-township", "butler-township"],
+      "items": [
+        { "id": "auction", "icon": "barn", "at": "neave-township", "offset": [64, -66], "title": "Nobody goes higher",
+          "text": ["Theodore was 59, and had been a teacher, a fireman and a livery man. He bid $12,050. In 1979 Orie deeded five acres of that land to the family. Those five are 3153.", "He bought 20 acres in 1929, 75 in 1935 and 63 in 1937. When he died in 1949, it all went to Orie."],
+          "sources": ["deed-theodore-robeson-1925", "deed-ora-finnarn-1979", "deed-theodore-whittaker-1929", "deed-theodore-hangen-1935", "deed-theodore-robeson-1937", "transfer-theodore-finnarn-1950"] },
+        { "id": "orie-farm", "icon": "deed", "at": "butler-township", "offset": [-84, 10], "title": "Orie buys one too",
+          "text": ["The family remembers Orie buying farms in the Depression. In January 1933 he bought 97½ acres, down the same road and over the line in Butler Township."],
+          "sources": ["deed-ora-miller-1933", "transfer-ora-finnarn-1983"] }
+      ]
+    },
+    {
+      "id": "brown", "chapter": "bankson-lephart", "year": "April 1930", "title": "Household 31, household 63", "family": "lephart", "zoom": 10,
+      "text": "In April 1930 one man takes the census in Brown Township. On the 15th he calls on the Lepharts, whose youngest, Mary Evelyn, is two. On the 17th he reaches Roy and Blanche Bankson. Their son Chic is five.",
       "events": ["mary-evelyn-1930-census", "boyce-1930-census"],
       "items": [
         { "id": "census", "icon": "book", "at": "brown-township", "offset": [74, -54], "title": "How close were they?",
-          "text": ["Fred N. and Mary O. appear among the Lepharts. Under Bankon, there’s a whole run of familiar names, including Roy, Blanche, Helen, Wayne and Boyce.", "Someone put this index in alphabetical order. It brings the names together but leaves out the roads between their houses. We still don’t know when the two first met."],
-          "sources": ["brown-1940", "census-1930-bankson", "obit-boyce-bankson-2014"] }
+          "text": ["The Lepharts are household 31, and the Banksons are household 63. The numbers are the order of the visits, so they don’t tell us how far apart the children lived.", "Ten years later they are both still in the township. To find them in the 1940 index, look for Evelyn Lephart, and for Boyce Bankon with the S missing."],
+          "sources": ["census-1930-lephart", "census-1930-bankson", "brown-1940"] }
       ]
     },
     {
-      "id": "wedding", "year": "1945", "title": "A wedding in Aberdeen", "family": "kelman", "zoom": 11,
-      "text": "Ora's son, Theodore Lincoln, marries Jeannie in Aberdeen on May 12, 1945. The war in Europe has been over for four days.",
-      "events": ["theodore-lincoln-jeannie-married"],
+      "id": "missions", "chapter": "aberdeen", "year": "1941 to 1943", "title": "Staff Sergeant Finnarn", "family": "finnarn",
+      "text": "Theodore Lincoln enlists in October 1941. By the summer of 1943 he is almost certainly the Finnarn who is a gunner on a B-24, a bomber with ten men, flying from Libya. In July the crew’s reports put him over Italy five times.",
+      "events": ["theodore-lincoln-enlisted", "theodore-lincoln-missions", "theodore-lincoln-ploesti"],
+      "pins": ["theodore-lincoln-missions"], "frame": ["benghazi", "rome"],
+      "items": [
+        { "id": "bomber", "icon": "plane", "at": "messina", "offset": [-60, -20], "title": "Five missions in July",
+          "text": ["Between July 2 and July 19, 1943, the crew flew to San Pancrazio, Messina, Comiso, Villa San Giovanni and Rome.", "The reports give only a surname. A roster of the crew gives us Theodore L. Finnarn of Greenville."],
+          "sources": ["sorties-93bg-1943", "ploesti-roster", "enlistment-theodore-lincoln-1941"] },
+        { "id": "ploesti-report", "icon": "deed", "at": "benghazi", "offset": [70, -66], "title": "“Immediately after take off”",
+          "text": ["On August 1 the group set out to bomb the oil refineries at Ploesti, in Romania. The report on his plane is two short lines: “Immediately after take off - gas leak. Bombs jettisoned.”", "They turned back. The group had 37 planes on that mission, and eleven are listed as missing."],
+          "sources": ["sortie-ploesti-1943", "hardwick-ploesti"] }
+      ]
+    },
+    {
+      "id": "directions", "chapter": "bankson-lephart", "year": "Spring 1945", "title": "“Germans Give Directions”", "family": "bankson",
+      "text": "Chic goes into the Army at 18, straight from high school. By the spring of 1945 he is in Germany with the 5th Infantry Regiment, on the crew that aims its guns. In early May his division finds the concentration camp at Gunskirchen. We don’t know if he saw it.",
+      "events": ["chic-inducted", "chic-spotter", "chic-letter-home", "division-gunskirchen"],
+      "pins": ["division-gunskirchen"], "frame": ["augsburg", "gunskirchen"],
+      "items": [
+        { "id": "chic-letter", "icon": "letter", "at": "augsburg", "offset": [0, -40], "title": "Asking the way",
+          "text": ["That spring Chic wrote to his mother, Blanche, and a newspaper printed it. Six of them, in a jeep and a truck, were lost and looking for a bridge that hadn’t been blown up. So they asked some German soldiers. The directions were right.", "He put in a poem about what soldiers leave out when they write home. What they say instead is “Nothing new—Very Dull Day.”"],
+          "sources": ["clipping-boyce-bankson-1945", "discharge-boyce-bankson-1946", "ushmm-71st-division"] }
+      ]
+    },
+    {
+      "id": "wedding", "chapter": "aberdeen", "year": "1945", "title": "“Patient and nurse”", "family": "kelman",
+      "text": "Theodore Lincoln and Jeannie meet in a hospital in Norwich, England. He is a patient and she is a nurse. They marry in Aberdeen on May 12, 1945, four days after the war in Europe ends.",
+      "events": ["jeannie-theodore-hospital", "theodore-lincoln-jeannie-married", "helen-married"],
+      "legs": [["norwich", "aberdeen", "kelman"]], "frame": ["norwich", "aberdeen"],
       "items": [
         { "id": "rings", "icon": "rings", "at": "aberdeen", "offset": [82, -46], "title": "Four days after V-E Day",
-          "text": ["Germany's surrender took effect on May 8, 1945. Theodore and Jeannie were married that Saturday.", "The wedding date survived in Jeannie’s obituary. How a young man from Greenville met a nurse from Aberdeen is still a mystery."],
-          "sources": ["obit-jeannie-finnarn-2010"] },
-        { "id": "nurse", "icon": "cap", "at": "aberdeen", "offset": [-84, -40], "title": "A nurse in wartime",
-          "text": ["Jeannie served in Britain's Nursing Corps during the war and worked as a nurse in England and Scotland.", "She kept nursing in Ohio, at Good Samaritan Hospital in Dayton."],
-          "sources": ["obit-jeannie-finnarn-2010"] }
+          "text": ["The war in Europe was over on Tuesday, May 8. Theodore and Jeannie were married that Saturday, at the Presbyterian Church.", "It was a double wedding. Jeannie’s sister Helen married an American soldier too, Stanley Post of Missouri. The family says there are pictures."],
+          "sources": ["obit-jeannie-finnarn-2010", "war-brides-1946", "citizenship-helen-post"] },
+        { "id": "nurse", "icon": "cap", "at": "norwich", "offset": [82, -46], "title": "A nurse in wartime",
+          "text": ["Jeannie served in Britain's Nursing Corps during the war and worked as a nurse in England and Scotland.", "Greenville’s newspaper called it a romance between “patient and nurse.” It doesn’t say which hospital, or why he was there."],
+          "sources": ["obit-jeannie-finnarn-2010", "war-brides-1946"] }
       ]
     },
     {
-      "id": "chorus", "year": "1945 to 1946", "title": "Chic sings his way across Europe", "family": "bankson",
+      "id": "chorus", "chapter": "bankson-lephart", "year": "1945 to 1946", "title": "Chic sings his way across Europe", "family": "bankson",
       "text": "After combat, Chic takes the stage with the 5th Infantry Chorus. The soldiers sing without instruments. Between V-E Day and their last concert in Augsburg, Germany, the chorus gives 110 major performances.",
-      "events": ["chic-chorus"], "frame": ["aberdeen", "europe"],
+      "events": ["chic-chorus", "chic-drawn"], "frame": ["aberdeen", "augsburg"],
       "items": [
         { "id": "song", "icon": "song", "at": "europe", "offset": [-46, 0], "title": "Find Chic in the third row",
-          "text": ["Follow the regiment’s link below. In the chorus picture, count three names in from the right in the third row. Then find the 2002 reunion picture. This time he’s third from the left.", "Scroll down for the chorus recordings, including “Glory to God in the Highest.” We don’t know which recordings include Chic or which concerts he sang. The map shows the region where the group toured."],
-          "sources": ["fifth-chorus", "obit-boyce-bankson-2014"] }
+          "text": ["Follow the regiment’s link below. In the chorus picture, count three names in from the right in the third row. Then find the 2002 reunion picture. This time he’s third from the left.", "Scroll down for the chorus recordings, including “Glory to God in the Highest.” We don’t know which recordings include Chic or which concerts he sang."],
+          "sources": ["fifth-chorus", "obit-boyce-bankson-2014"] },
+        { "id": "portrait", "icon": "frame", "at": "augsburg", "offset": [78, 44], "title": "Augsburg, 14 Sept 45",
+          "text": ["Someone in Augsburg drew Chic in ink that September. The initials on the drawing look like W.K.P.", "The two stars on his ribbon are for the two campaigns he was in. The drawing is in his chapter."],
+          "sources": ["drawing-boyce-bankson-1945", "discharge-boyce-bankson-1946"] }
       ]
     },
     {
-      "id": "ohio", "year": "1946", "title": "Jeannie comes to Ohio", "family": "kelman",
-      "text": "A century after Thomas, another member of the family crosses the Atlantic for Darke County. Jeannie and Theodore farm, she nurses in Dayton, and they raise three children.",
-      "events": ["jeannie-ohio", "jeannie-dayton", "theodore-lincoln-neave"],
+      "id": "contest", "chapter": "bankson-lephart", "year": "January 1946", "title": "“Ansonia Girl Wins”", "family": "lephart",
+      "text": "With Chic still in Europe, Mary Evelyn is on the front page. She is 17. On January 13, in Bluffton, she wins a speaking contest over seven counties, and goes on to Columbus.",
+      "events": ["mary-evelyn-contest"],
+      "legs": [["ansonia", "bluffton", "lephart"], ["bluffton", "columbus", "lephart"]],
+      "items": [
+        { "id": "speech", "icon": "podium", "at": "bluffton", "offset": [-76, -40], "title": "“Peace Begins at Home”",
+          "text": ["That was her speech. It was called the Prince of Peace contest, and the Ohio Council of Churches ran it. In Columbus she came in third, she says, behind two boys.", "First prize was a college scholarship. She wanted to be a teacher, and her parents couldn’t afford to send her."],
+          "sources": ["lephart-contest-1946", "lephart-semifinal-1946", "recording-mary-evelyn-contest"] }
+      ]
+    },
+    {
+      "id": "ohio", "chapter": "family", "year": "1946", "title": "Jeannie comes to Ohio", "family": "kelman",
+      "text": "Theodore goes home first, with other returning troops, in June 1945. In February 1946 Jeannie follows on the Queen Mary. A century after Thomas, another member of the family crosses the Atlantic for Darke County. She nurses in Dayton, and they raise three children.",
+      "events": ["theodore-lincoln-home", "jeannie-war-bride", "queen-mary-docked", "jeannie-ohio", "jeannie-dayton"],
       "pins": ["jeannie-ohio"],
-      "legs": [["aberdeen", "greenville", "kelman"]],
+      "legs": [["aberdeen", "new-york", "kelman"], ["new-york", "greenville", "kelman"]],
       "items": [
         { "id": "trunk", "icon": "trunk", "at": [54, -38], "title": "Aboard the Queen Mary",
-          "text": ["In February 1946, nine months after the wedding, Jeannie crossed the Atlantic on the Queen Mary. The ship docked in New York on February 10. She was 23. The passenger list says she was coming from 17 Palmerston Road, Aberdeen, to join Theodore in Greenville.", "The list doesn’t say how she got from Aberdeen to the ship, or from New York to Ohio, so the line on this map goes straight across."],
+          "text": ["In February 1946, nine months after the wedding, Jeannie crossed the Atlantic on the Queen Mary. The ship docked in New York on February 10. She was 23. The passenger list says she was coming from 17 Palmerston Road, Aberdeen, to join Theodore in Greenville.", "The list doesn’t say how she got from Aberdeen to the ship, or from New York to Ohio, so the lines on this map go straight across."],
           "sources": ["passenger-jeannie-1946", "queen-mary-timeline", "obit-jeannie-finnarn-2010"] },
-        { "id": "wheat", "icon": "wheat", "at": "neave-township", "offset": [-70, 44], "title": "Speaking up for family farms",
-          "text": ["Theodore and Jeannie were active in the Farmers Union. They went to state and national conventions, and to Washington to lobby for family farmers.", "Their farm was in Neave Township, where Theodore's grandfather had taught school. His grandfather bought the land between 1925 and 1937."],
-          "sources": ["obit-jeannie-finnarn-2010", "deed-theodore-robeson-1925", "deed-theodore-whittaker-1929", "deed-theodore-hangen-1935", "deed-theodore-robeson-1937", "owners-1967-finnarn", "plat-1967-neave"] }
+        { "id": "war-brides", "icon": "newspaper", "at": "greenville", "offset": [-64, -66], "title": "Greenville’s first war brides",
+          "text": ["Two days before the ship docked, page one of the Daily Advocate told Greenville to expect two of its first British war brides. One was Mrs. Jean Finnarn, 23, a nurse from Aberdeen.", "The headlines say both couples were wed in Norwich. The story under them gets Jeannie’s wedding right, in Aberdeen. We don’t know which day she reached Greenville."],
+          "sources": ["war-brides-1946"] }
       ]
     },
     {
-      "id": "homecoming", "year": "After 1945", "title": "Chic’s Chuck Wagon", "family": "bankson",
-      "text": "Back in Ohio, Chic manages A&P stores in Greenville and Dayton. Later, he puts his nickname on a catering business. By the time he dies in 2014, he and Mary Evelyn have been married for 68 years.",
-      "events": ["chic-work"], "frame": ["greenville", "dayton", "brown-township"],
+      "id": "homecoming", "chapter": "family", "year": "1946 to 1950", "title": "Groceries and a waitress", "family": "bankson",
+      "text": "Chic comes home in April 1946, and he and Mary Evelyn marry, most likely before the summer is out. Both are laid off in Union City, so he answers an ad for the A&P. By 1950 they live in Greenville. He sells groceries and she waits tables.",
+      "events": ["chic-mary-evelyn-met", "chic-mary-evelyn-married", "bankson-layoffs", "chic-work", "mary-evelyn-drive-in", "boyce-mary-bankson-1950"],
+      "pins": ["bankson-layoffs", "boyce-mary-bankson-1950"], "frame": ["union-city", "greenville"],
       "items": [
-        { "id": "chuck-wagon", "icon": "frame", "at": "greenville", "offset": [72, -48], "title": "A name on the family table",
-          "text": ["There was Chic’s Chuck Wagon Catering, a job with Fuller Brush and a real estate business called Arrowhead Realty. Away from work, Chic loved fishing and the Cincinnati Reds.", "He and Mary Evelyn raised three daughters. One of them, Holly, would bring the Bankson and Finnarn names together."],
-          "sources": ["obit-boyce-bankson-2014"] }
+        { "id": "birthday", "icon": "letter", "at": "darke-county", "offset": [-20, -40], "title": "“You go with him”",
+          "text": ["They met at Rosalie Childers’s birthday party, Mary Evelyn says, before Chic went into the service. He took up with her sister Elaine, and wrote to her from the Army, but she lost interest.", "When he started coming to see Mary Evelyn instead, Elaine said, “You go with him and let him down easy.” They were married for 68 years."],
+          "sources": ["recording-mary-evelyn", "obit-boyce-bankson-2014"] },
+        { "id": "drive-in", "icon": "tray", "at": "greenville", "offset": [-84, 24], "title": "The E & J Drive-In",
+          "text": ["From 19 to 24 Mary Evelyn waited tables at the E & J, a quarter mile south of Greenville on Route 127. Boys carried the food out to the cars. She worked inside, in the dining room.", "She left because Chic was tired of eating every meal there, or out of a can at home. You can hear her tell it in the chapter."],
+          "sources": ["recording-mary-evelyn-drive-in", "e-and-j-ad-1946"] }
       ]
     },
     {
-      "id": "together", "year": "2003 to 2022", "title": "One family in Darke County", "family": "finnarn", "shared": true,
+      "id": "taxi", "chapter": "family", "year": "1947 to 1950", "title": "“Runs taxi service”", "family": "finnarn", "zoom": 15.5, "center": "public-square",
+      "text": "In May 1947 Theodore Lincoln advertises something new for Greenville, taxis with radios. They run from the site of his grandfather’s livery. The old man dies in December 1949, at 83. By 1950 Theodore, Jeannie and Ora share a house on South Broadway.",
+      "events": ["radio-cab-ad", "theodore-died", "taxi-public-square", "finnarn-kelman-1950", "cab-civil-defense"],
+      "pins": ["taxi-public-square"],
+      "items": [
+        { "id": "cab", "icon": "taxi", "at": "public-square", "offset": [90, -50], "title": "Phone 61",
+          "text": ["You phoned 61. A dispatcher broadcast the order, and a radio cab picked you up in five minutes or less. The family says Theodore knew the system from the war.", "By December 1950 he had ten cabs, eight of them with radios. He offered them all to the police, for “an air raid” or some other emergency."],
+          "sources": ["radio-cab-ad-1947", "finnarn-cab-civil-defense", "obit-theodore-finnarn-1949", "census-1950-finnarn"] }
+      ]
+    },
+    {
+      "id": "farmers", "chapter": "family", "year": "1961 to 1993", "title": "Speaking up for family farms", "family": "finnarn",
+      "text": "Theodore farms with his father, and later with his son, and they call it Finnarn Farms. In 1961 the county’s Farmers Union sends him to its convention in Washington. By 1963 he is the county president. In 1993, when he is 75, he and Jeannie are back in Washington to lobby Congress.",
+      "events": ["farmers-union-1961", "farmers-union-president", "feed-grains-council", "barn-fire", "theodore-lincoln-neave", "finnarn-farms-1977", "farmers-union-1980", "farmers-union-1993"],
+      "pins": ["farmers-union-1961", "theodore-lincoln-neave"],
+      "items": [
+        { "id": "wheat", "icon": "wheat", "at": "washington-dc", "offset": [-20, -70], "title": "The Farmers Union",
+          "text": ["Theodore’s obituary says President Kennedy appointed him to a Feed Grains Council, which helped plan the government’s farm programs. We haven’t found the appointment itself.", "In February 1980 the newspaper printed a photograph of the county’s delegates to the state convention in Columbus. Theodore and Jeannie are both in it. So are Ted and Holly."],
+          "sources": ["farmers-union-1961", "farmers-union-1963", "obit-theodore-lincoln-finnarn-2003", "farmers-union-photo-1980", "farmers-union-1993"] },
+        { "id": "fire", "icon": "barn", "at": "neave-township", "offset": [-70, -60], "title": "Thirty feet from the house",
+          "text": ["On July 8, 1966, a barn, a tobacco shed and a cow shed burned on Orie’s farm, six miles south of Greenville. When the firemen arrived, the fire was within 30 feet of the house. This is most likely the land at 3153.", "By 1977 Orie, Theodore and Ted farmed more than 400 acres together. That November they advertised a Hereford bull named H.F. Pawnee Lad, about 1,600 pounds, for $600."],
+          "sources": ["barn-fire-1966", "finnarn-farms-1977", "hereford-ad-1977", "owners-1967-finnarn"] }
+      ]
+    },
+    {
+      "id": "wagon-years", "chapter": "family", "year": "1963 to 1974", "title": "Chic’s Chuck Wagon", "family": "bankson", "zoom": 10,
+      "text": "After eleven years at the A&P, Chic goes to Fuller Brush for eleven more. Then he puts his nickname on a catering business. When a farm family holds an auction, the notice says who is bringing lunch, and sometimes it’s Chic’s Chuck Wagon.",
+      "events": ["chic-fuller-brush", "chic-chuck-wagon"],
+      "items": [
+        { "id": "chuck-wagon", "icon": "wagon", "at": "darke-county", "offset": [76, -50], "title": "He has to be repotted",
+          "text": ["Mary Evelyn told him he was like a plant that has to be repotted. He sold real estate too, as Arrowhead Realty. Away from work, Chic loved fishing and the Cincinnati Reds.", "He and Mary Evelyn raised three daughters. One of them, Holly, would bring the Bankson and Finnarn names together."],
+          "sources": ["chuck-wagon-1971", "chuck-wagon-1974", "fuller-brush-1963", "recording-mary-evelyn-drive-in", "obit-boyce-bankson-2014"] }
+      ]
+    },
+    {
+      "id": "together", "chapter": "family", "year": "2003 to 2022", "title": "One family in Darke County", "family": "finnarn", "shared": true,
       "text": "Holly Bankson, daughter of Chic and Mary Evelyn, married Theodore Ora Finnarn, son of Jeannie and Theodore Lincoln. That’s how a nurse from Aberdeen and a singer from Brown Township became grandparents to the same children.",
       "events": ["theodore-lincoln-died", "jeannie-died", "boyce-died", "mary-evelyn-died"],
       "pins": ["jeannie-died"], "frame": ["brown-township", "greenville", "neave-township"],

@@ -1,5 +1,5 @@
 (() => {
-  const { people, places, sources, events, stops: allStops } = window.FAMILY;
+  const { people, places, sources, events, chapters, stops: allStops } = window.FAMILY;
   let stops = allStops;
   const byId = Object.fromEntries(events.map(e => [e.id, e]));
   const $ = id => document.getElementById(id);
@@ -20,6 +20,8 @@
   }
   const names = e => new Intl.ListFormat("en").format(e.people.map(p => people[p].name));
   const sure = c => c === "record" || c === "published" ? "solid" : c === "family account" ? "ring" : "faint";
+  // Some events, such as what a whole division did, name nobody in the family.
+  const familyOf = (e, stop) => people[e.people[0]]?.family ?? stop.family;
   const rank = { faint: 0, ring: 1, solid: 2 };
 
   function sourceLinks(ids) {
@@ -75,12 +77,16 @@
       b.append(el("span", { textContent: item.title }));
       return b;
     }));
+    // Only the published site has the chapters beside the map.
+    const base = document.documentElement.dataset.chapters;
+    $("chapter").hidden = !base;
+    if (base) $("chapter").replaceChildren("Read more: ", el("a", { href: `${base}${stop.chapter}/`, textContent: chapters[stop.chapter] }));
     $("facts").replaceChildren(...stop.events.map(id => {
       const e = byId[id];
       const li = el("li", {}, el("i", { className: `dot ${sure(e.confidence)}` }),
-        el("strong", { textContent: names(e) }), `${e.event}. ${places[e.place].name}.`,
+        ...(e.people.length ? [el("strong", { textContent: names(e) })] : []), `${e.event}. ${places[e.place].name}.`,
         el("small", { textContent: when(e) + (e.note ? `. ${e.note}` : "") }));
-      li.style.setProperty("--line", `var(--${people[e.people[0]].family})`);
+      li.style.setProperty("--line", `var(--${familyOf(e, stop)})`);
       return li;
     }));
     document.querySelector(".panel").scrollTop = 0;
@@ -180,7 +186,7 @@
     (stop.pins || stop.events).forEach(id => {
       if (places[byId[id].place].unplaced) return;
       const e = byId[id], key = at(e.place).join(), level = sure(e.confidence), was = spots.get(key);
-      if (!was || rank[level] > rank[was.level]) spots.set(key, { place: e.place, level, family: people[e.people[0]].family });
+      if (!was || rank[level] > rank[was.level]) spots.set(key, { place: e.place, level, family: familyOf(e, stop) });
     });
     spots.forEach(({ place, level, family }) => {
       const pin = el("div", { className: "pin" }, el("i", { className: `dot ${level}` }));
@@ -283,6 +289,7 @@
     if (index < 0 && branch !== "all" && hash) return timeline("all", hash);
     $("branch").value = branch;
     $("slider").max = stops.length - 1;
+    $("ticks").classList.toggle("many", stops.length > 20);
     $("ticks").replaceChildren(...stops.map((s, i) => {
       const t = el("button", { type: "button", tabIndex: -1, textContent: s.year.startsWith("After") ? "Later" : s.year.match(/\d{4}/)[0], title: s.title, onclick: () => step(i - current) });
       t.style.left = `${i / (stops.length - 1) * 100}%`;

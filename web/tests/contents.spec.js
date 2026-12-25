@@ -52,6 +52,10 @@ test('the story map opens from the front page, shows its book pages, and links b
     const reply = await page.request.get(`/story-map/records/1914-darke-county-p${number}.jpg`);
     expect(reply.ok(), `page ${number}`).toBe(true);
   }
+  // Each stop leads to the chapter that tells it.
+  const chapters = await page.evaluate(() => [...new Set(window.FAMILY.stops.map(s => s.chapter))]);
+  for (const id of chapters) expect((await page.request.get(`/chapters/${id}/`)).ok(), id).toBe(true);
+  await expect(page.locator('#chapter a')).toHaveAttribute('href', /^\.\.\/chapters\/[\w-]+\/$/);
   expect(missing).toEqual([]);
   await page.getByRole('link', { name: 'How we got to Greenville' }).click();
   await expect(page).toHaveURL('/');

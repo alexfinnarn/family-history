@@ -18,7 +18,7 @@ Project workflows live in `.agents/skills/` (`.claude/skills` symlinks there):
 - `research/build/` — archive build, source list, GEDCOM reader, and repo checks.
 - `research/private-records/` — gitignored dropbox for raw `.ged` exports and private files.
 - `web/` — Astro site reading `dist/archive.json` (Node 22.23.4+), with `web/tools/` and `web/tests/`.
-- `web/story-map/` — the original map, with a generated `site-data.js`. It goes once chapters replace it.
+- `web/story-map/` — the story map, which follows the family year by year. `stops.json` is written by hand and `site-data.js` is generated. When a chapter or the archive changes, update the stop that covers it.
 - `docs/` — purpose and workflow. `plans/` — `chapters.md` and work plans; move finished ones to `plans/archive/`, and open tasks out of them first.
 
 ## Commands
