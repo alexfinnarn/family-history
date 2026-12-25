@@ -7,9 +7,9 @@ First three pictures, to find out if real drawings work in the [film](bankson-fi
 1. **Make the three main pictures first,** each in its own chat. Attach [the water boy](../web/drawings/water-boy.png) and say: “Match the line work of this picture. Don’t copy anything in it.”
 2. **Try each a few times and keep the best one.** Ask for the widest shape it has, 21:9 if it can, and the largest size. 16:9 is fine, because the film trims the top and bottom.
 3. **Stop there and look at the three together.** If the style is wrong, fix it now.
-4. **Then ask for the layers in the same chat,** so they match. The layers are what let the film move. The film doesn’t read them yet: it shows the main pictures whole.
+4. **Then ask for the layers in the same chat,** so they match. The layers are what let the film move. These three scenes already move with theirs. `film-door-room.png` is the only one the film doesn’t need, because the main picture has Murphy’s shadow in it.
 
-Save them as PNG in `web/trailer/bankson/drawings/`, with the names below. Don’t put them in `web/drawings/`, because everything there is printed for the website.
+Save them as PNG in `web/trailer/bankson/drawings/`, with the names below. Don’t put them in `web/drawings/`, because everything there is printed for the website. `npm run bankson` keeps each one as it arrived in `web/trailer/bankson/originals/`, which git ignores, and leaves a smaller gray copy in its place.
 
 **Don’t attach** a still from a film or a photograph of anyone in the family, and don’t name an actor.
 
@@ -92,7 +92,7 @@ The snow behind him can be `film-window-snow.png` again.
 
 For trying the whole film in one go. With the three above, that is 38 main pictures. The 21 follow-ups are the same picture with one thing changed, asked for in the same chat.
 
-- **Main pictures first.** With only those, the film can already run from end to end with real drawings. The follow-ups make people move, and the layers can wait.
+- **Main pictures first.** With only those, the film can already run from end to end with real drawings. The follow-ups make people move, and only the first three scenes use layers.
 - **Go in this order.** Later pictures ask you to attach earlier ones, so that the boy, the farmyard and the room stay the same.
 - **Skip what won’t come out.** The film keeps its gray shape for any picture that is missing.
 - **To see them in the film,** run `npm run bankson`. Every picture in the folder with the right name takes the place of its gray shapes.
@@ -149,9 +149,9 @@ Save as `film-table.png`. In the film at 0:42 and 2:35. Attach the finished `fil
 ```text
 Black-and-white wood engraving in the manner of an American book illustration of the 1880s. Fine parallel lines and cross-hatching carved in black for all the shading, crisp solid blacks, no gray wash and no color. The drawing fills the whole wide frame, right to every edge, with no border and no fading out. Very wide landscape, 21:9.
 
-The whole of a bare plank room in Ohio in winter, 1833, seen from one side. At the left is a four-pane window full of bright snow light, and in front of it a very small boy of two in a long linen smock stands with his back to us. At the right, three men in dark coats sit along the far side of a plain table with one sheet of paper, a quill and an inkwell. At the far right stands a man in a long poncho and a flat-crowned, wide-brimmed hat, all in shadow. There is a wide stretch of empty floor between the men and the boy.
+The whole of a bare plank room in Ohio in winter, 1833, seen from one side. At the left is a four-pane window full of bright snow light, with an empty yard outside, and in front of it a very small boy of two in a long linen smock stands with his back to us. At the right, three men in dark coats sit along the far side of a plain table with one sheet of paper, a quill and an inkwell. At the far right stands a man in a long poncho and a flat-crowned, wide-brimmed hat, all in shadow. There is a wide stretch of empty floor between the men and the boy.
 
-The boy’s face can’t be seen. The man in the poncho has no visible face. The three men are small, with no detailed faces. No writing on the paper. No text, lettering, numbers, signs, signature or watermark. No sepia, paper texture, stains or aging. Not a photograph.
+The boy’s face can’t be seen. The man in the poncho has no visible face. The three men are small, but each has a plain face with eyes, nose and mouth. No child and no wooden horse outside. No writing on the paper. No text, lettering, numbers, signs, signature or watermark. No sepia, paper texture, stains or aging. Not a photograph.
 ```
 
 **Movement:** Slow pull back from the boy until the whole room shows.
@@ -535,11 +535,18 @@ An ordinary, invented face that doesn’t look like anyone famous. No one else i
 | 5 | 3:57 | about seventy-five, with long white hair and white side whiskers |
 | 6 | 4:03 | about forty-five, bald and round-faced, clean-shaven |
 | 7 | 4:04 | about thirty-five, with brown hair, wire spectacles and a clean-shaven face |
-| 8 | 3:45 | about fifty-five, with dark hair and a dark beard without a mustache, wearing a tall black hat |
+| 8 | 3:45 | about fifty-five, heavy and double-chinned, with gray side whiskers and no beard, wearing a low, round-crowned hat |
 
 **Movement:** he looks down, and puts in the coin.
 
 - **Then, in the same chat, `film-juror-1-down.png` and so on:** The same man, exactly the same, but he looks down at the coin.
+
+## To make again
+
+Everything here was made on December 24, 2026. Two would be better for another try, with the prompts above, which have been changed since:
+
+- **`film-juror-8.png` and `film-juror-8-down.png`:** he came out looking like Abraham Lincoln.
+- **`film-table.png`:** the three trustees have no faces, and the horse is back outside the window after it has gone by.
 
 ## Before you keep one
 

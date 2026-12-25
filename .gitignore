@@ -26,3 +26,5 @@ web/trailer/*.mp4
 
 # Stand-in voices for the Bankson film, made by scratch.mjs.
 web/trailer/bankson/voices/
+# The film’s drawings as they arrived, in color. press.mjs makes the gray copies that are kept in git.
+web/trailer/bankson/originals/

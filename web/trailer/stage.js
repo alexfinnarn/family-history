@@ -33,6 +33,41 @@ export const inkOnly = (image, black, white) => {
   return canvas;
 };
 
+/**
+ * Cut a picture out of its white background, and keep its own white opaque. The background is
+ * whatever white can be reached from the seeds, given as shares of the width and the height.
+ */
+export const cutOut = (image, black, white, seeds, paper) => {
+  const { width, height } = image;
+  const canvas = new OffscreenCanvas(width, height);
+  const c = canvas.getContext('2d');
+  c.drawImage(image, 0, 0);
+  const data = c.getImageData(0, 0, width, height);
+  const d = data.data;
+  const light = i => 0.3 * d[i * 4] + 0.59 * d[i * 4 + 1] + 0.11 * d[i * 4 + 2];
+  const gone = new Uint8Array(width * height);
+  const next = seeds.map(([x, y]) => Math.round(y * (height - 1)) * width + Math.round(x * (width - 1)));
+  while (next.length) {
+    const i = next.pop();
+    if (gone[i] || light(i) < 205) continue;
+    gone[i] = 1;
+    if (i % width) next.push(i - 1);
+    if ((i + 1) % width) next.push(i + 1);
+    if (i >= width) next.push(i - width);
+    if (i < width * (height - 1)) next.push(i + width);
+  }
+  const by = i => gone[i] || gone[i - 1] || gone[i + 1] || gone[i - width] || gone[i + width];
+  for (let i = 0; i < width * height; i++) {
+    const ink = Math.min(1, Math.max(0, (white - light(i)) / (white - black)));
+    // The edge is ink with no paper behind it, so there is no pale outline.
+    const solid = !by(i);
+    for (const [k, dark] of [23, 16, 12].entries()) d[i * 4 + k] = solid ? mix(paper[k], dark, ink) : dark;
+    d[i * 4 + 3] = solid ? 255 : gone[i] ? 0 : 255 * ink;
+  }
+  c.putImageData(data, 0, 0);
+  return canvas;
+};
+
 export const ease = t => t * t * (3 - 2 * t);
 export const between = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
 export const mix = (a, b, t) => a + (b - a) * t;

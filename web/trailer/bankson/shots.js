@@ -1,10 +1,13 @@
 // The rough cut of Abraham Bankson's two suits of clothes, shot by shot, from plans/bankson-film.md.
 //
 // Gray shapes hold the place of the drawings. A drawing saved in drawings/ under the name given in
-// plans/bankson-film-prompts.md takes the place of its shapes, and the rest stay as they are. Spoken lines are in lines.json. The court record's are captioned in quotation marks. The
-// ones we made up have an asterisk, like the drawings on the site, and no quotation marks.
+// plans/bankson-film-prompts.md takes the place of its shapes, and the rest stay as they are. Three
+// scenes also have layers, which let them move.
+//
+// Spoken lines are in lines.json. The court record's are captioned in quotation marks. The ones we
+// made up have an asterisk, like the drawings on the site, and no quotation marks.
 import { project } from '../film.js';
-import { BAND, BONE, FACE, H, INK, MUSTARD, RED, TOP, W, between, card, dedication, ease, faded, ground, inkOnly, lit, mix, slam, strip, swell, type } from '../stage.js';
+import { BAND, BONE, FACE, H, INK, MUSTARD, RED, TOP, W, between, card, cutOut, dedication, ease, faded, ground, inkOnly, lit, mix, slam, strip, swell, type } from '../stage.js';
 import { loadLines, mixDown } from './sound.js';
 
 export const LENGTH = 274.5;
@@ -57,15 +60,33 @@ const DRAWINGS = [
   ...count(8, 'juror').flatMap(name => [name, `${name}-down`]),
 ];
 const drawings = {};
+/** Figures and frames cut out of their white, and where that white is. */
+const CORNERS = [[0, 0], [1, 0]];
+const PANES = [[0.437, 0.23], [0.564, 0.23], [0.437, 0.5], [0.564, 0.5]];
+const LAYERS = {
+  'window-room': PANES, 'window-boy': CORNERS, 'window-horse': CORNERS, 'door-man': CORNERS,
+  'trustee-2-man': CORNERS, 'trustee-2-down': CORNERS, 'trustee-2-speaks': CORNERS,
+  // These two fill the frame.
+  'window-snow': [], 'trustee-wall': [],
+};
+const layers = {};
+const made = (...names) => names.every(name => layers[name]);
 export const load = async () => {
   lines = await loadLines(AT);
   const response = await fetch('/web/trailer/man-with-no-name-engraved.png');
   if (!response.ok) throw new Error(`The dedication: ${response.status}`);
   man = await createImageBitmap(await response.blob());
-  await Promise.all(DRAWINGS.map(async name => {
+  // One at a time, because unpacking them all at once can bring the browser down.
+  const each = async (name, press) => {
     const drawing = await fetch(`/web/trailer/bankson/drawings/film-${name}.png`);
-    if (drawing.ok) drawings[name] = inkOnly(await createImageBitmap(await drawing.blob()), 40, 235);
-  }));
+    if (!drawing.ok) return undefined;
+    const image = await createImageBitmap(await drawing.blob());
+    const pressed = press(image);
+    image.close();
+    return pressed;
+  };
+  for (const name of DRAWINGS) drawings[name] = await each(name, image => inkOnly(image, 40, 235));
+  for (const [name, seeds] of Object.entries(LAYERS)) layers[name] = await each(name, image => cutOut(image, 40, 235, seeds, [239, 238, 232]));
   await document.fonts.load(`900 100px ${FACE}`);
 };
 
@@ -148,6 +169,21 @@ const still = (c, names, from = [0.5, 0.5, 1], to = from, p = 0) => {
   c.drawImage(image, place(x, image.width, W), TOP + place(y, image.height, BAND), image.width * scale, image.height * scale);
   c.restore();
   return true;
+};
+/** Lay a whole picture over the sheet. */
+const sheet = (c, image) => {
+  const h = image.height * (W / image.width);
+  c.imageSmoothingQuality = 'high';
+  c.drawImage(image, 0, (BAND - h) / 2, W, h);
+};
+/** Inside a rectangle of the sheet only. */
+const within = (c, [x, y, w, h], draw) => {
+  c.save();
+  c.beginPath();
+  c.rect(x, y, w, h);
+  c.clip();
+  draw();
+  c.restore();
 };
 const MIDDLE = [0.5, 0.5, 1];
 const CLOSER = [0.5, 0.45, 1.12];
@@ -358,7 +394,23 @@ const TRUSTEES = [
   { thin: 0.92, glasses: true, coat: DEEP },
   { hair: LIGHT, thin: 0.74 },
 ];
+/** The trustee in spectacles. He speaks, blinks, and looks down when he has said it. */
+const drawSpectacles = (c, t, id, time) => {
+  const { at, ends } = lines.find(l => l.id === id);
+  const blink = [0.45, 0.8].some(share => Math.abs(time - mix(at, ends, share)) < 0.07);
+  const pose = time > ends + 0.05 || blink ? 'down' : talking(id, time) > 0.5 ? 'speaks' : 'man';
+  const cam = move([960, 409, 1], [960, 372, 1.1], between(t, 0, 4));
+  ground(c, LIGHT);
+  layer(c, cam, 0.8, () => sheet(c, layers['trustee-wall']));
+  layer(c, cam, 1, () => {
+    c.translate(0, Math.sin(t * 1.9) * 1.6);
+    sheet(c, layers[`trustee-2-${pose}`]);
+  });
+  // The table, in front of him.
+  layer(c, cam, 1.05, () => within(c, [-100, 734, 2200, 200], () => sheet(c, layers['trustee-wall'])));
+};
 const drawTrustee = (c, t, who, id, look, from) => {
+  if (who === 1 && made('trustee-wall', 'trustee-2-man', 'trustee-2-down', 'trustee-2-speaks')) return drawSpectacles(c, t, id, AT.window + from + t);
   if (still(c, [`trustee-${who + 1}`], MIDDLE, CLOSER, between(t, 0, 4))) return;
   ground(c, MID);
   layer(c, move([960, 409, 1], [960, 380, 1.1], between(t, 0, 4)), 1, () => {
@@ -369,8 +421,78 @@ const drawTrustee = (c, t, who, id, look, from) => {
     shape(c, LIGHT, [820, 738], [1090, 738], [1130, 775], [790, 775]);
   });
 };
+/** Where the end of Murphy’s cigar is. */
+const EMBER = [999, 187];
+/** The boy at the window. `toy` is how far the horse has gone by, and there is none without it. */
+const drawBoy = (c, t, p, toy, [from, to] = [[960, 409, 1], [960, 368, 1.12]]) => {
+  const cam = move(from, to, p);
+  ground(c, LIGHT);
+  layer(c, cam, 0.75, () => within(c, [700, 60, 520, 480], () => {
+    c.drawImage(layers['window-snow'], 560, 70, 1050, 451);
+    if (toy !== undefined) {
+      const x = mix(215, -500, toy);
+      // A step, and a bump in the snow.
+      c.save();
+      c.translate(x, Math.abs(Math.sin(x / 13)) * -3.5);
+      sheet(c, layers['window-horse']);
+      c.restore();
+    }
+    snow(c, t, 70, 3.2, 42, [700, 60, 520, 480]);
+  }));
+  layer(c, cam, 1, () => {
+    sheet(c, layers['window-room']);
+    // His shadow, away from the light.
+    c.save();
+    c.filter = 'blur(9px)';
+    c.fillStyle = 'rgb(23 16 12 / 0.6)';
+    c.beginPath();
+    c.ellipse(868, 806, 88, 17, 0, 0, 7);
+    c.fill();
+    c.restore();
+    // His weight goes with the horse.
+    c.translate(876, 800);
+    c.rotate((toy === undefined ? 0 : mix(0.012, -0.014, toy)) + Math.sin(t * 1.3) * 0.002);
+    c.translate(-876, -800);
+    sheet(c, layers['window-boy']);
+  });
+};
+const boyMade = () => made('window-room', 'window-snow', 'window-boy', 'window-horse');
+/** Murphy in the drawing: snow behind him and blowing past him, wind in the poncho, smoke. */
+const drawMurphy = (c, t) => {
+  ground(c, LIGHT);
+  layer(c, move([960, 409, 1], [960, 327, 1.45], between(t, 0.3, 3.9)), 1, () => {
+    sheet(c, drawings.door);
+    within(c, [708, 90, 506, 618], () => snow(c, t, 90, 4, 85, [708, 90, 506, 618]));
+    // Rows of him, blown sideways the most at the hem.
+    const image = layers['door-man'];
+    const scale = W / image.width;
+    const top = (BAND - image.height * scale) / 2;
+    for (let y = 0; y < image.height; y += 3) {
+      const loose = Math.max(0, 1 - Math.abs(y - 470) / 190);
+      const wind = loose * loose * (Math.sin(t * 2.4 - y / 60) * 5 + 2);
+      c.drawImage(image, 0, y, image.width, 3, wind, top + y * scale, W, 3 * scale + 0.4);
+    }
+    // The end of the cigar, and its smoke.
+    const [x, y] = EMBER;
+    dot(c, x, y, 3.2 + Math.max(0, Math.sin(t * 2.6)) * 2, MUSTARD);
+    c.save();
+    for (let i = 0; i < 16; i++) {
+      const age = (t * 0.32 + i / 16) % 1;
+      c.globalAlpha = 0.26 * (1 - age) * between(age, 0, 0.08);
+      dot(c, x + 4 + Math.sin(t * 1.4 + age * 7) * age * 20 + age * 26, y - 4 - age * 135, 3 + age * 15, DARK);
+    }
+    c.restore();
+    // None may cross his face, where one would look like an eye.
+    c.beginPath();
+    c.rect(-200, -200, 2400, 1300);
+    c.ellipse(952, 165, 92, 78, 0, 0, 7);
+    c.clip('evenodd');
+    snow(c, t + 40, 26, 3.4, 110, [640, 90, 640, 700]);
+  });
+};
 /** Murphy, against the snow, in a poncho and a flat hat, in no hurry. We never see his face. */
 const drawDoorway = (c, t) => {
+  if (drawings.door && made('door-man')) return drawMurphy(c, t);
   if (still(c, ['door'], MIDDLE, [0.5, 0.4, 1.45], between(t, 0.3, 3.9))) return;
   ground(c, DEEP);
   layer(c, move([960, 409, 1], [960, 330, 1.45], between(t, 0.3, 3.9)), 1, () => {
@@ -405,7 +527,10 @@ const drawDoorway = (c, t) => {
   });
 };
 const drawWindow = (c, t) => {
-  if ((t < 4.5 || (t >= 14.6 && t < 16.6) || (t >= 23.2 && t < CUTS.door)) && still(c, ['window'], MIDDLE, CLOSER, t / 26)) return;
+  const boy = t < 4.5 || (t >= 14.6 && t < 16.6) || (t >= 23.2 && t < CUTS.door);
+  // The horse goes by, and is gone before anyone asks who speaks for him.
+  if (boy && boyMade()) return drawBoy(c, t, t / 26, t < 4.5 ? between(t, 0.2, 4.5) * 0.58 : t < 16.6 ? 0.6 + 0.4 * between(t, 14.6, 16.3) : undefined);
+  if (boy && still(c, ['window'], MIDDLE, CLOSER, t / 26)) return;
   if (t < 4.5) return room(c, CLOSE, t, { toy: between(t, 0.4, 4.5) * 0.55 });
   if (t < 7.8) return drawTrustee(c, t - 4.5, 0, 'left', [0, 0], 4.5);
   if (t < 10.6) return drawTrustee(c, t - 7.8, 1, 'forward', [-0.6, 0.9], 7.8);
@@ -576,7 +701,7 @@ const drawHearth = (c, t) => {
 };
 /** The man he is now, from behind, in the coat he worked in. */
 const drawMan = (c, t, from = [960, 409, 1], to = [960, 360, 1.2]) => {
-  if (still(c, ['man'], [0.5, 0.45, from[2]], [0.5, 0.4, to[2]], between(t, 0, 7))) return;
+  if (still(c, ['man'], [0.5, 0.25, from[2]], [0.5, 0.25, to[2]], between(t, 0, 7))) return;
   ground(c, PALE);
   layer(c, move(from, to, between(t, 0, 7)), 1, () => {
     box(c, -200, 600, 2400, 500, MID);
@@ -606,10 +731,11 @@ const drawPegs = (c, t) => {
       for (let y = -100; y < 1000; y += 105) box(c, -200, y, 2400, 4, DEEP);
     }
     // The light through a four-pane window. The bars throw the cross. It comes over the bed, waits, and goes on to the pegs.
-    const x = mix(mix(240, 590, ease(between(t, 0.4, 3.4))), 1390, ease(between(t, 5.4, 7.8)));
+    const [start, bed, pegs, down] = drawn ? [40, 330, 1640, 70] : [240, 590, 1390, 0];
+    const x = mix(mix(start, bed, ease(between(t, 0.4, 3.4))), pegs, ease(between(t, 5.4, 7.8)));
     const sharp = ease(between(t, 0.8, 3.4));
     const going = ease(between(t, 5.4, 7.8));
-    const panes = [0, 1].flatMap(side => [[60, 135], [225, 330]].map(([y, h]) => [x - 175 + side * 190, y, 160, h]));
+    const panes = [0, 1].flatMap(side => [[60, 135], [225, 330]].map(([y, h]) => [x - 175 + side * 190, y + going * down, 160, h]));
     if (drawn) {
       // The room is dim everywhere but in the light.
       c.filter = `blur(${mix(26, 3, sharp) + going * 5}px)`;
@@ -669,7 +795,7 @@ const JUSTICE = { drawing: 'justice', hair: DARK, beard: true, thin: 0.86, coat:
 
 /** Margaret Murphy, about seventy, in a cap. `tear` is how far one has run. */
 const drawWidow = (c, t, { mouth = 0, tear = 0, look = [0, 0], from = [960, 409, 1], to = [960, 330, 1.55], over = 6 } = {}) => {
-  if (still(c, tear > 0.4 ? ['widow-tear', 'widow-up', 'widow'] : look[1] > 0.5 ? ['widow'] : ['widow-up', 'widow'], [0.5, 0.45, from[2]], [0.5, 0.42, to[2]], between(t, 0, over))) return;
+  if (still(c, tear > 0.6 ? ['widow-tear', 'widow-up', 'widow'] : tear > 0 ? ['widow-up', 'widow'] : ['widow'], [0.5, 0.45, from[2]], [0.5, 0.42, to[2]], between(t, 0, over))) return;
   ground(c, MID);
   layer(c, move(from, to, between(t, 0, over)), 1, () => {
     c.fillStyle = LIGHT;
@@ -889,7 +1015,10 @@ const drawJury = (c, t) => {
     last: () => drawLast(c, t, true),
   })[what]();
   const cents = COINS.reduce((sum, coin) => sum + (t >= coin.at ? coin.cents : 0), 0);
-  if (cents) type(c, [`$${(cents / 100).toFixed(2)}`], { x: 1650, y: TOP + 110, size: 110, weight: 900, color: what === 'watch' && !drawings.watch ? BONE : INK });
+  if (cents) {
+    box(c, 1410, TOP + 38, 480, 144, 'rgb(23 16 12 / 0.88)');
+    type(c, [`$${(cents / 100).toFixed(2)}`], { x: 1650, y: TOP + 110, size: 110, weight: 900, color: BONE });
+  }
 };
 
 /** [start, draw(context, seconds in, how far through 0 to 1), events, name] */
@@ -929,6 +1058,7 @@ export const SHOTS = [
     else if (t < 13.7 && still(c, ['table'], MIDDLE, [0.25, 0.5, 2], between(t, 8.8, 13.2)));
     else if (t < 13.7) room(c, move(WIDE, CLOSE_ABOVE, between(t, 8.8, 13.2)), t + 30, { out: ease(between(t, 9.3, 12.6)) });
     else if (t < 18.4) drawSpeaker(c, t - 13.7, LAWYER, mouth, { paper: true });
+    else if (work < 0 && boyMade()) drawBoy(c, t + 30, between(t, 18.4, 25), undefined, [[960, 368, 1.12], [930, 420, 1.45]]);
     else if (work < 0 && still(c, ['window'], CLOSER, [0.5, 0.45, 1.25], between(t, 18.4, 25)));
     else if (work < 0) room(c, [CLOSE_ABOVE[0], CLOSE_ABOVE[1], 1.9 + (t - 18.4) * 0.03], t + 30, { out: 1 });
     else if (work < 4) yard(c, [0, 1, 3, 2][work], (t - CUTS.work[work]) / (CUTS.work[work + 1] - CUTS.work[work]), { t });
