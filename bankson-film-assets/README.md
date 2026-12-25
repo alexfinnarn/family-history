@@ -97,18 +97,25 @@ with a held last frame when a clip runs short) — an early
 single-pass assembly drifted 8 seconds by the end for exactly
 this reason, which is why the rough assemblies are excluded.
 
-## Missing pieces (not generated yet)
+## The ending shots (made 2026-12-25, after the first push)
 
 - `poncho-3` — Abraham takes the flat-brimmed hat from the railing
-  and puts it on (start frame: `build` frame is in PROGRESS.md;
-  drawing `film-poncho.png`). In the reels it is a 4-second hold on
-  the drawing.
-- `abraham-stogie` — after the hat: he strikes a match, lights a
-  stogie (in his mouth), shakes the match out, then `walk-out`.
-  The bookend to `door-match`. Also a hold in the reels.
+  and puts it on, one settling adjustment, then still. Runway
+  keeper (the built-in generator rebuilt the room twice; Runway
+  held it). On the branch as a lighter encode, same as square,
+  poncho-2 and hearing-stands.
+- `abraham-stogie` — right after the hat: match struck, stogie
+  lit in his mouth, match shaken out, smoke curling as he stands
+  still; then `walk-out`. The bookend to `door-match`. Runway
+  keeper, filed trimmed: the raw take re-played the hat action in
+  its first 5 seconds, so the clip starts at the light itself.
+  The full raw take stays in the production folder's remakes.
+
+## Still missing (optional)
+
 - `poncho-1` — a small reach-for-the-poncho beat; one attempt
   exists and was rejected (the lift does not read). The finale
-  currently goes straight to `poncho-2`. A re-shoot is optional.
+  goes straight to `poncho-2`. A re-shoot is optional.
 
 ## Still to come from the film's own renderer
 
