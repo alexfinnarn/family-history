@@ -17,12 +17,15 @@ async function offline(page, streets = true) {
 }
 const ready = page => expect(page.locator('#stage[data-ready]')).toBeVisible({ timeout: 15_000 });
 const shownYear = page => page.locator('.years [aria-pressed="true"]');
-const read = (page, title) =>
-  page.getByRole('heading', { name: title }).evaluate(h => {
+const read = async (page, title) => {
+  await page.getByRole('heading', { name: title }).evaluate(h => {
     // On a phone, stop at the passage's picture, which comes after its words.
     const phone = matchMedia('(width < 60rem)').matches;
     scrollTo(0, phone ? h.closest('.scene').getBoundingClientRect().bottom + scrollY - innerHeight : h.getBoundingClientRect().top + scrollY - innerHeight * 0.4);
   });
+  // A tap that comes before the picture can take it makes Playwright scroll to another passage.
+  await expect.poll(() => page.locator('#stage').evaluate(s => s.inert)).toBe(false);
+};
 
 test('the map follows the story, and the reader can change its year', async ({ page }) => {
   await offline(page);
@@ -56,6 +59,8 @@ test('a picture or page covers the map only while its passage is read', async ({
   for (const [title, name] of [
     ['Into town', 'broadway'],
     ['Next door to the horses', null],
+    ['At the firehouse door', 'firehouse'],
+    ['“GFD”', 'fireman'],
     ['Tommy', 'notice'],
     ['He buys a stable of his own', null],
     ['“My barn is kept in a sanitary condition”', 'ad'],
@@ -63,6 +68,7 @@ test('a picture or page covers the map only while its passage is read', async ({
     ['“The most modern vehicles”', 'vehicles'],
     ['Then the cars come', null],
     ['Speed committee', 'races'],
+    ['Barefoot on a pony', 'pony'],
     ['One stone', 'stone'],
     ['Where it stood', null],
   ]) {
@@ -153,7 +159,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   await page.goto(PAGE);
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The livery on Public Square');
   const ledger = page.locator('.ledger');
-  await expect(ledger.locator('.facts > li')).toHaveCount(28);
+  await expect(ledger.locator('.facts > li')).toHaveCount(31);
   await expect(ledger.locator('.facts')).toContainText('Documented record');
   await expect(ledger.locator('.facts')).toContainText('Family account');
   await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
@@ -162,7 +168,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   for (const sheet of ['003', '004', '005', '006']) {
     await expect(ledger.locator(`a[href*="loc.gov/item/sanborn06719_${sheet}"]`).first()).toBeVisible();
   }
-  await expect(page.locator('.scene a.source')).toHaveCount(33);
+  await expect(page.locator('.scene a.source')).toHaveCount(38);
   const details = await ledger.locator('.facts p').allTextContents();
   expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
   const notes = await ledger.locator('.facts .note').allTextContents();
@@ -189,6 +195,7 @@ test('the newspaper notice is worded as it is on file, and fits narrow screens',
 });
 
 test('has no accessibility violations axe can find', async ({ page }) => {
+  test.slow(); // It scans the page again at every passage, which takes GitHub's machine a while.
   await offline(page);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto(PAGE);
@@ -197,11 +204,14 @@ test('has no accessibility violations axe can find', async ({ page }) => {
   expect(violations.map(v => `${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
   for (const [title, name] of [
     ['Into town', 'broadway'],
+    ['At the firehouse door', 'firehouse'],
+    ['“GFD”', 'fireman'],
     ['Tommy', 'notice'],
     ['“My barn is kept in a sanitary condition”', 'ad'],
     ['“Theo. Finnarn, livery”', 'county'],
     ['“The most modern vehicles”', 'vehicles'],
     ['Speed committee', 'races'],
+    ['Barefoot on a pony', 'pony'],
     ['One stone', 'stone'],
   ]) {
     await read(page, title);

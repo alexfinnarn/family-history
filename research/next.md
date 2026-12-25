@@ -65,6 +65,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 **Bankson**
 
+- Page 536 of [Abraham’s case](transcripts/1853-bankson-v-hiller.md), with the verdict, again from a full-size scan. We read it only on FamilySearch’s screen, and four jurors’ names are doubtful.
 - Check the [funeral home notice for Mary E. Bankson](https://www.dignitymemorial.com/obituaries/greenville-oh/mary-bankson-10751122) against the full newspaper obituary for birthplace and schools.
 
 - Roy’s draft card, his 1970 death record, and Ohio’s printed roster of World War soldiers. `lead-roy-bankson`
@@ -84,6 +85,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 What any reader could send is in the `gaps` of each chapter in [web/content/chapters/](../web/content/chapters/), which the site’s “Help fill the gaps” page and its email links are made from. Add new ones there. These are the ones to ask particular people:
 
 - From Holly: did Chic ever speak of Gunskirchen? Did he run the Chuck Wagon before 1971 or after 1974, and what did it look like? When were the recordings of Mary Evelyn made, and are there more?
+- From whoever has the photographs: is anything written on the back of [Theodore in uniform](records/theodore-finnarn-fireman.jpg), [the firehouse](records/greenville-firehouse-horses.jpg), [the two men in caps](records/two-men-in-caps.jpg) or [Ted on the pony](records/theodore-lincoln-finnarn-pony.jpg)? Alex doesn’t know who the two men are, so someone older might.
 - Did Chic and Mary Evelyn elope? The [recording of how they met](records/12b-meet-chic_Selection.mp3) stops as somebody asks “Did you plan the elope?”, by speech recognition. Whoever has the whole interview has her answer. If they did, the record may be outside Darke County.
 - Chic and Mary Evelyn’s marriage record, most likely April to August 1946. The *Daily Advocate* searches didn’t find it, so the probate court’s marriage book is next, in FamilySearch’s [Ohio, County Marriages](https://www.familysearch.org/search/collection/1614804).
 - From Ted: was the 1966 barn fire at 3153 or at the Butler Township farm? Does he have anything about his father’s Feed Grains Council? Did Orie buy any farms besides the one in Butler Township? Does he have the pictures of the double wedding in Aberdeen, or Theodore Lincoln’s discharge papers? The papers should give the dates he left for Europe and came back.

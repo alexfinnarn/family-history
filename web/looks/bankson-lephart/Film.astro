@@ -1,0 +1,27 @@
+---
+// The film of Abraham's case, made by web/trailer/. It plays from Vimeo.
+import Trailer from '../../components/Trailer.astro';
+import poster from '../../trailer/film-poster.webp';
+---
+
+<figure>
+  <Trailer video="1257967335" poster={poster} label="Watch the film" title="The film of Abraham Bankson’s case" />
+  <figcaption>Just under six minutes, with sound. It plays from Vimeo.</figcaption>
+</figure>
+
+<style>
+  /* As wide as the page, or as tall as the room there is. */
+  figure {
+    width: min(100%, var(--plate-height, 100rem) * 1.6);
+    margin: 0 auto;
+    text-align: center;
+  }
+  figure :global(.trailer) {
+    max-width: none;
+    margin: 0;
+  }
+  figcaption {
+    margin-top: 0.7rem;
+    text-wrap: balance;
+  }
+</style>

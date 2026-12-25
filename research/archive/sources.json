@@ -1336,6 +1336,58 @@
     ],
     "note": "Prints part of a letter to his mother, Mrs. Roy Bankson of Ansonia, from Germany with the 71st Division, so about March to May 1945. He enclosed the poem “Very Dull Day.” The clipping doesn’t say who wrote it, but the family says Chic did."
   },
+  "photo-theodore-finnarn-fireman": {
+    "title": "Theodore Finnarn in his fire department uniform, photograph",
+    "kind": "photograph",
+    "group": "finnarn",
+    "citation": "Family photograph, sent by Alex Finnarn, December 25, 2026",
+    "files": [
+      {
+        "path": "records/theodore-finnarn-fireman.jpg",
+        "caption": "Theodore in uniform, with GFD on his cap"
+      }
+    ],
+    "note": "Undated. Alex says this is Theodore. The badge on the cap reads GFD, almost certainly for Greenville Fire Department. He served from 1897 to 1904, so it was most likely taken then."
+  },
+  "photo-greenville-firehouse": {
+    "title": "Two horses at the Greenville firehouse, photograph",
+    "kind": "photograph",
+    "group": "finnarn",
+    "citation": "Family photograph, sent by Alex Finnarn, December 25, 2026",
+    "files": [
+      {
+        "path": "records/greenville-firehouse-horses.jpg",
+        "caption": "Two horses and a man in a white cap, at the firehouse door"
+      }
+    ],
+    "note": "Undated, and the man isn’t named. The stone over the small door reads G.F.D. and a year beginning 188. The last digit can’t be read in our copy. Turned upright from the picture we were sent."
+  },
+  "photo-two-men-in-caps": {
+    "title": "Two men in caps and suspenders, photograph",
+    "kind": "photograph",
+    "group": "finnarn",
+    "citation": "Family photograph, sent by Alex Finnarn, December 25, 2026",
+    "files": [
+      {
+        "path": "records/two-men-in-caps.jpg",
+        "caption": "Two men in caps, not yet named"
+      }
+    ],
+    "note": "Undated. We don’t know who the men are or where they’re standing, and neither does Alex. It came with the photograph of the firehouse. Turned upright from the picture we were sent."
+  },
+  "photo-theodore-lincoln-pony": {
+    "title": "Ted Finnarn on a pony, photograph",
+    "kind": "photograph",
+    "group": "finnarn",
+    "citation": "Family photograph, sent by Alex Finnarn, December 25, 2026",
+    "files": [
+      {
+        "path": "records/theodore-lincoln-finnarn-pony.jpg",
+        "caption": "Ted as a boy, barefoot on a pony"
+      }
+    ],
+    "note": "Undated. His grandson Alex says this is Theodore Lincoln, called Ted, in front of 211 South Broadway. He was born in 1918 and looks about six or seven, which would make it the middle of the 1920s. The pony’s owner isn’t known."
+  },
   "photo-boyce-bankson": {
     "title": "Chic Bankson in uniform, photograph",
     "kind": "photograph",

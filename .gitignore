@@ -18,6 +18,13 @@ test-results/
 # Python cache.
 __pycache__/
 
-# The trailer’s music isn’t ours, and its videos are too big. Both are kept in Google Drive.
+# The music in the trailer and the film isn’t ours, and the videos are too big. The music and the trailer are kept in Google Drive.
 web/trailer/theme.mp3
 web/trailer/*.mp4
+
+# Stand-in voices for the Bankson film, made by scratch.mjs.
+web/trailer/bankson/voices/
+# The film’s drawings as they arrived, in color. press.mjs makes the gray copies that are kept in git.
+web/trailer/bankson/originals/
+# The clips the finished film is cut from, about 570 MB.
+web/trailer/bankson/clips/

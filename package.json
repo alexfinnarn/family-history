@@ -12,6 +12,8 @@
     "web:build": "python3 research/build/build_archive.py && astro build",
     "web:preview": "astro preview",
     "trailer": "node web/trailer/render.mjs",
+    "bankson": "node web/trailer/bankson/press.mjs && node web/trailer/bankson/scratch.mjs && node web/trailer/render.mjs bankson",
+    "bankson:final": "node web/trailer/render.mjs bankson-final",
     "web:check": "python3 research/build/build_archive.py && astro check",
     "test:e2e": "playwright test",
     "test": "npm run check && npm run test:e2e"
