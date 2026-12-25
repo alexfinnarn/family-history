@@ -96,7 +96,7 @@ For trying the whole film in one go. With the three above, that is 38 main pictu
 - **Go in this order.** Later pictures ask you to attach earlier ones, so that the boy, the farmyard and the room stay the same.
 - **Skip what won’t come out.** The film keeps its gray shape for any picture that is missing.
 - **To see them in the film,** run `npm run bankson`. Every picture in the folder with the right name takes the place of its gray shapes.
-- **If your generator makes video,** each picture has a **Movement** line to paste with it. Add: “Keep the engraving style. The camera barely moves. No talking.” Ask for four to six seconds with no sound. The film only reads pictures so far, so clips are worth a try only after the pictures look right.
+- **To make them move,** use [the handoff for the animated version](bankson-film-animated.md). It has a longer prompt for every clip, in place of the **Movement** lines here.
 
 ### The opening
 

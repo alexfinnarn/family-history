@@ -28,3 +28,5 @@ web/trailer/*.mp4
 web/trailer/bankson/voices/
 # The film’s drawings as they arrived, in color. press.mjs makes the gray copies that are kept in git.
 web/trailer/bankson/originals/
+# Clips from a video generator, for the animated version.
+web/trailer/bankson/clips/

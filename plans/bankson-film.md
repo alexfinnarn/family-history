@@ -1,6 +1,6 @@
 # Shot list: Abraham Bankson’s two suits of clothes
 
-A film of about four and a half minutes, made of drawings in layers that move at different speeds. The rough cut is built with drawings for every scene, and none of the real voices exist yet. Most of what is spoken comes from the [1853 court record](../research/transcripts/1853-bankson-v-hiller.md), source `court-bankson-hiller-1853`. This is the fifth draft, worked out with Alex on December 24, 2026.
+A film of about four and a half minutes, made of drawings in layers that move at different speeds. The rough cut is built with drawings for every scene, and the computer’s voices. Most of what is spoken comes from the [1853 court record](../research/transcripts/1853-bankson-v-hiller.md), source `court-bankson-hiller-1853`. This is the fifth draft, worked out with Alex on December 24, 2026.
 
 **The rule that keeps it honest:** a line from the record is captioned in quotation marks. A line we made up is captioned in yellow with the speaker’s name, an asterisk and no quotation marks, like the asterisk on the site’s drawings. A line of small type says so before anyone speaks, a card says so at the hearing, and the closing card says so again. A cut inside a quote is shown as “…” in the captions and heard as a pause.
 
@@ -138,7 +138,7 @@ The difference is $1.37. These are the trailer’s own colors, type and thump, s
 - **Whether he got the Bible.** He sued only for the clothes. The cross goes with the promise of a Bible, so it must not land on an empty shelf or look like something missing.
 - **How Murphy treated him.** Shot 4 shows ordinary work, nothing cruel and nothing cozy. The ages are for the eye, and no card gives them.
 - **Where the hearing was.** It was before Abraham R. Doty, a justice of the peace. Draw a plain room, not a courtroom.
-- **That anyone argued shot 7 aloud.** It was a paper filed in the clerk’s office on February 2, 1853. That is why a voice reads it and no lawyer is shown. Abraham’s speech is what he might have said to it.
+- **That anyone argued shot 7 aloud.** It was a paper filed in the clerk’s office on February 2, 1853. The lawyer who speaks it is imagined, and so is his face. Abraham’s speech is what he might have said to it.
 - **That the jury spoke these words.** They are the clerk’s account of the verdict, read in a juror’s voice.
 - **Murphy’s poncho and cigar.** They are a nod to the film the music comes from. A farmer in Ohio in 1833 wore a coat.
 - **That Abraham had a watch.** It is there to start the chimes, for the same reason. The closing card says it is imagined.
@@ -179,7 +179,7 @@ Nineteen sets, about 35 pictures. Shot 7 reuses the window and the chopping bloc
 
 ## Sound
 
-- **Seven readers,** each taking one or two parts. [The voice notes](bankson-film-voices.md) have every line, who reads it, and how to record it on a phone.
+- **Voices** made by the video generator, as [the handoff](bankson-film-animated.md#voices) describes. If we want relatives to read it later, [the voice notes](bankson-film-voices.md) share the lines among seven readers and say how to record them on a phone.
 - **Effects to record ourselves:** sleigh bells, boots in snow, a quill or dip pen, one sheet of paper, an axe in wood, coins on a table, a chair, a door.
 - **The watch chimes** are “Watch Chimes” from *For a Few Dollars More*, the trailer’s theme. It isn’t ours, so the published site doesn’t carry it. The music file is `web/trailer/theme.mp3`. Git ignores it, and a copy is kept in Google Drive with the trailer’s videos. Put it back at that path before running `npm run bankson` or `npm run trailer`. The rough cut in the repository does have the music in it, for reference, as Alex decided on December 24, 2026.
 - **Captions** for every spoken line, in the clerk’s spelling.
@@ -188,7 +188,7 @@ Nineteen sets, about 35 pictures. Shot 7 reuses the window and the chopping bloc
 
 1. **Built December 24, 2026:** a rough cut, first with gray shapes and then with drawings, the Mac’s own voices, effects made in code and the real chimes. `npm run bankson` makes [bankson-rough-cut.mp4](../web/trailer/bankson-rough-cut.mp4). It needs a Mac for the voices, Google Chrome, and the [music file](#sound). The shots are in [shots.js](../web/trailer/bankson/shots.js), the spoken lines and their times in [lines.json](../web/trailer/bankson/lines.json) and the mix in [sound.js](../web/trailer/bankson/sound.js).
 2. **The drawings:** made on December 24, 2026, from the [prompts](bankson-film-prompts.md), and in the rough cut. The first three scenes move in layers: the horse goes by, the trustee speaks and looks down, and Murphy stands in wind, snow and cigar smoke. The others move the camera and change from one picture to the next. Two are worth [making again](bankson-film-prompts.md#to-make-again).
-3. **The real voices,** next, from [the voice notes](bankson-film-voices.md). Abraham and Margaret first. Then the effects.
+3. **The animated version,** next. [The handoff](bankson-film-animated.md) has every clip, its prompt and how to put them together. The voices are made with the pictures.
 
 ## Left out on purpose
 

@@ -1,5 +1,7 @@
 # Voices for the Bankson film
 
+**Set aside for now.** The [animated version](bankson-film-animated.md) makes its voices with the pictures. This is for a version read by relatives, if we want one.
+
 Who reads what, and how to record it. The computer’s voices in the [rough cut](../web/trailer/bankson-rough-cut.mp4) hold the place of these. The film’s own copy of the words is [lines.json](../web/trailer/bankson/lines.json), so if a line changes there, change it here.
 
 ## Seven readers
