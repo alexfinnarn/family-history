@@ -11,12 +11,15 @@ import county from '../../../research/records/1910-greenville-journal-county-liv
 import p526 from '../../../research/records/1914-darke-county-p526.jpg';
 import ad1916 from '../../../research/records/1916-darke-farm-directory-p249.jpg';
 import races from '../../../research/records/1921-palladium-matinee-club.jpg';
+import fireman from '../../../research/records/theodore-finnarn-fireman.jpg';
+import firehouse from '../../../research/records/greenville-firehouse-horses.jpg';
+import pony from '../../../research/records/theodore-lincoln-finnarn-pony.jpg';
 import broadway from '../../../research/records/1886-howe-broadway-greenville.jpg';
 import Notice from './Notice.astro';
 import cuts from './crops.json';
 import plates from './plates.json';
 
-export const MEDIA = ['broadway', 'notice', 'ad', 'county', 'vehicles', 'races', 'stone'] as const;
+export const MEDIA = ['broadway', 'firehouse', 'fireman', 'notice', 'ad', 'county', 'vehicles', 'races', 'pony', 'stone'] as const;
 export type MediaName = (typeof MEDIA)[number];
 interface Props {
   name: MediaName;
@@ -41,6 +44,48 @@ const street = openPage(broadway, 'Page 531, Historical Collections of Ohio, by 
           Broadway, Greenville, engraved from a photograph taken in 1886. <a {...street}>See the whole page</a>
         </figcaption>
       </figure>
+    )
+  }
+  {
+    name === 'fireman' && (
+      <Excerpt
+        name="fireman"
+        cut={cuts.fireman}
+        scan={fireman}
+        source="photo-theodore-finnarn-fireman"
+        title="Theodore Finnarn in his fire department uniform"
+        words="a man with a wide curled mustache, in a dark double-breasted coat and a flat-topped cap with a wreath around the letters GFD"
+        label="Theodore in uniform"
+        more="See it larger"
+      />
+    )
+  }
+  {
+    name === 'firehouse' && (
+      <Excerpt
+        name="firehouse"
+        cut={cuts.firehouse}
+        scan={firehouse}
+        source="photo-greenville-firehouse"
+        title="Two horses at the Greenville firehouse"
+        words="a brick building with a wide arched doorway, two dark horses and a man in a white cap standing in it, and a stone over the small door beside it carved G.F.D."
+        label="At the firehouse door"
+        more="See it larger"
+      />
+    )
+  }
+  {
+    name === 'pony' && (
+      <Excerpt
+        name="pony"
+        cut={cuts.pony}
+        scan={pony}
+        source="photo-theodore-lincoln-pony"
+        title="Ted Finnarn on a pony"
+        words="a smiling boy in short pants, barefoot, on a brown and white pony in front of a brick house"
+        label="Ted on a pony"
+        more="See it larger"
+      />
     )
   }
   {
@@ -123,11 +168,21 @@ const street = openPage(broadway, 'Page 531, Historical Collections of Ohio, by 
     text-wrap: balance;
   }
   /* As wide as the column, or as tall as the room there is. */
+  .media[data-name='fireman'] > :global(figure),
+  .media[data-name='firehouse'] > :global(figure),
+  .media[data-name='pony'] > :global(figure),
   .media[data-name='ad'] > :global(figure),
   .media[data-name='county'] > :global(figure),
   .media[data-name='races'] > :global(figure) {
     width: min(100%, var(--plate-height, 100rem) * var(--shape));
     margin-inline: auto;
+  }
+  .media[data-name='fireman'],
+  .media[data-name='pony'] {
+    --shape: 0.75;
+  }
+  .media[data-name='firehouse'] {
+    --shape: 0.83;
   }
   .media[data-name='ad'] {
     --shape: 0.64;

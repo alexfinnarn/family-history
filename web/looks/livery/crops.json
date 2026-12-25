@@ -1,4 +1,7 @@
 {
+  "fireman": {"file": "theodore-finnarn-fireman.jpg", "box": [0, 0, 1661, 2212], "marks": []},
+  "firehouse": {"file": "greenville-firehouse-horses.jpg", "box": [0, 20, 1661, 1990], "marks": []},
+  "pony": {"file": "theodore-lincoln-finnarn-pony.jpg", "box": [0, 0, 1661, 2212], "marks": []},
   "ad-1910": {"file": "1910-darke-rural-directory-p18.jpg", "box": [318, 350, 2254, 3515], "marks": [], "ink": [1.35, -65]},
   "county-1910": {"file": "1910-greenville-journal-county-livery.jpg", "box": [178, 2837, 672, 588], "marks": [], "ink": [1.3, -40]},
   "ad-1916": {"file": "1916-darke-farm-directory-p249.jpg", "box": [280, 2325, 2300, 1735], "marks": [[1905, 3655, 600, 125]], "ink": [2, -150]},

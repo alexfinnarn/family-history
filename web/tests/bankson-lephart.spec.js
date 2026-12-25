@@ -5,6 +5,7 @@ const PAGE = '/chapters/bankson-lephart/';
 const PASSAGES = [
   ['“A poor boy”', 'bound'],
   ['Two suits of clothes', 'trial'],
+  ['For a few dollars less', 'film'],
   ['Two seven-year-olds', 'seven'],
   ['“Brazill,” three', 'brazill'],
   ['“Fifty dollars in money and a young horse”', 'history'],
@@ -141,7 +142,7 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
 test('words in the story open the page they rest on', async ({ page }) => {
   await offline(page);
   await page.goto(PAGE);
-  await expect(page.locator('.scene a.source')).toHaveCount(45);
+  await expect(page.locator('.scene a.source')).toHaveCount(46);
   await expect(page.getByRole('link', { name: 'he marries Sarah Ann Hendrickson' })).toHaveAttribute('href', /familysearch\.org\/ark/);
   const link = page.getByRole('link', { name: 'marry in 1863' });
   await link.click();
@@ -175,6 +176,30 @@ test('each recording loads, and stops when the reader moves on', async ({ page }
     await expect(shown(page)).toHaveAttribute('data-name', nextName);
     expect(await page.evaluate(() => window.__paused), title).toBe(true);
   }
+});
+
+test('the film loads Vimeo only when it is played, and pauses when the reader moves on', async ({ page }) => {
+  const asked = [];
+  page.on('request', r => r.url().includes('vimeo') && asked.push(r.url()));
+  // A stand-in for Vimeo's player that keeps what it's told.
+  await page.route(url => url.hostname !== '127.0.0.1', route =>
+    route.request().url().includes('player.vimeo.com')
+      ? route.fulfill({ contentType: 'text/html', body: '<title>player</title><script>told = []; onmessage = e => told.push(e.data)</script>' })
+      : route.abort(),
+  );
+  await page.goto(PAGE);
+  await ready(page);
+  await read(page, 'For a few dollars less');
+  const link = shown(page).getByRole('link', { name: 'Watch the film' });
+  await expect(link).toHaveAttribute('href', 'https://vimeo.com/1257967335');
+  expect(asked).toEqual([]);
+  await link.click();
+  await expect(page.locator('#stage iframe.trailer')).toHaveAttribute('src', /player\.vimeo\.com\/video\/1257967335\?.*dnt=1/);
+  await expect.poll(() => page.frames().length).toBe(2);
+  const player = page.frames()[1];
+  await player.waitForFunction(() => Array.isArray(window.told));
+  await read(page, 'Two seven-year-olds');
+  await expect.poll(() => player.evaluate(() => window.told)).toContain('{"method":"pause"}');
 });
 
 test('engravings stand over the clerk’s words, dated, and open the whole page', async ({ page }) => {

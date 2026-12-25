@@ -611,3 +611,12 @@ These came in as GitHub issues [19](https://github.com/alexfinnarn/family-histor
 
 - **The clips in the chapters are shorter.** Each now stops where its story lands, in a pause. The recordings in `records/` are whole, and the player still reaches the rest.
 - **Noticed:** [how she met Chic](records/12b-meet-chic_Selection.mp3) stops at 2:26, just as somebody asks “Did you plan the elope?” That is speech recognition, not checked by ear. If they eloped, it could explain why no wedding shows in the *Daily Advocate*, and the marriage record may not be in Darke County. Our cut of the interview doesn’t have her answer.
+
+## Four family photographs, December 25, 2026
+
+Alex sent all four and named the people in the first two. None has a date that we know of. The first three are in the livery chapter.
+
+- **[Theodore in his fire department uniform](records/theodore-finnarn-fireman.jpg).** The badge on the cap reads GFD. He served from 1897 to 1904, so it is most likely from those years. It is the first picture of him we have.
+- **[Ted on a pony](records/theodore-lincoln-finnarn-pony.jpg)**, Theodore Lincoln as a boy, “in town.” He was born in 1918 and looks about six or seven. The house is brick with stone steps. Alex says it is 211 South Broadway. In 1920 the census has Theodore owning number 211 (it doesn’t give the street in our notes), and Thomas died at 211 S. Broadway that October. Ted’s parents were renting at number 123.
+- **[The firehouse](records/greenville-firehouse-horses.jpg)**, two horses and a man in a white cap. The stone reads G.F.D. and a year beginning 188. A web search for when it was built found only other towns called Greenville.
+- **[Two men in caps](records/two-men-in-caps.jpg).** Alex doesn’t know who they are, so they aren’t in a chapter. One has a dark mustache and a white cap. The other is older, with a white beard.

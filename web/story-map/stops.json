@@ -137,8 +137,8 @@
           "clipping": { "heading": "Died From Scarlet Fever.", "body": "Tommy, the five-year-old son of Mr. and Mrs. Theo. Finnarn, of the Fire Department, died at 11:30 Thursday morning of scarlet fever. The funeral was held on Friday morning and was very private on account of the contagious nature of the disease. Another child of the couple is sick with the fever, but it is thought to be improving and out of danger. Mr. Finnarn and wife have the sympathy of all.", "credit": "The Democratic Advocate, Greenville, September 30, 1897" },
           "sources": ["advocate-1897", "grave-finnarn-greenville", "darke-1914-finnarn"] },
         { "id": "helmet", "icon": "helmet", "at": "greenville", "offset": [66, -62], "title": "Theodore the fireman",
-          "text": ["Theodore served with the Greenville Fire Department from 1897 to 1904. He had barely started when he lost Tommy.", "Mary died on March 21, 1900, leaving him to raise Ora, who was four."],
-          "crop": { "page": 526, "from": 1058, "to": 1316 }, "sources": ["darke-1914-finnarn", "advocate-1897", "grave-finnarn-greenville"] }
+          "text": ["Theodore served with the Greenville Fire Department from 1897 to 1904. A family photograph shows him in uniform, with GFD on his cap. He had barely started when he lost Tommy.", "Mary died on March 21, 1900, leaving him to raise Ora, who was four."],
+          "crop": { "page": 526, "from": 1058, "to": 1316 }, "sources": ["photo-theodore-finnarn-fireman", "darke-1914-finnarn", "advocate-1897", "grave-finnarn-greenville"] }
       ]
     },
     {

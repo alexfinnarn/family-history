@@ -56,6 +56,8 @@ test('a picture or page covers the map only while its passage is read', async ({
   for (const [title, name] of [
     ['Into town', 'broadway'],
     ['Next door to the horses', null],
+    ['At the firehouse door', 'firehouse'],
+    ['“GFD”', 'fireman'],
     ['Tommy', 'notice'],
     ['He buys a stable of his own', null],
     ['“My barn is kept in a sanitary condition”', 'ad'],
@@ -63,6 +65,7 @@ test('a picture or page covers the map only while its passage is read', async ({
     ['“The most modern vehicles”', 'vehicles'],
     ['Then the cars come', null],
     ['Speed committee', 'races'],
+    ['Barefoot on a pony', 'pony'],
     ['One stone', 'stone'],
     ['Where it stood', null],
   ]) {
@@ -153,7 +156,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   await page.goto(PAGE);
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The livery on Public Square');
   const ledger = page.locator('.ledger');
-  await expect(ledger.locator('.facts > li')).toHaveCount(28);
+  await expect(ledger.locator('.facts > li')).toHaveCount(31);
   await expect(ledger.locator('.facts')).toContainText('Documented record');
   await expect(ledger.locator('.facts')).toContainText('Family account');
   await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
@@ -162,7 +165,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   for (const sheet of ['003', '004', '005', '006']) {
     await expect(ledger.locator(`a[href*="loc.gov/item/sanborn06719_${sheet}"]`).first()).toBeVisible();
   }
-  await expect(page.locator('.scene a.source')).toHaveCount(33);
+  await expect(page.locator('.scene a.source')).toHaveCount(38);
   const details = await ledger.locator('.facts p').allTextContents();
   expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
   const notes = await ledger.locator('.facts .note').allTextContents();
@@ -197,11 +200,14 @@ test('has no accessibility violations axe can find', async ({ page }) => {
   expect(violations.map(v => `${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
   for (const [title, name] of [
     ['Into town', 'broadway'],
+    ['At the firehouse door', 'firehouse'],
+    ['“GFD”', 'fireman'],
     ['Tommy', 'notice'],
     ['“My barn is kept in a sanitary condition”', 'ad'],
     ['“Theo. Finnarn, livery”', 'county'],
     ['“The most modern vehicles”', 'vehicles'],
     ['Speed committee', 'races'],
+    ['Barefoot on a pony', 'pony'],
     ['One stone', 'stone'],
   ]) {
     await read(page, title);

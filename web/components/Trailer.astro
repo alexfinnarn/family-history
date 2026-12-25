@@ -1,31 +1,41 @@
 ---
-// The trailer made by web/trailer/. Vimeo's player loads only when someone presses play,
-// so reading the page tells Vimeo nothing.
+// A video made by web/trailer/: the trailer, unless told otherwise. Vimeo's player loads only
+// when someone presses play, so reading the page tells Vimeo nothing.
+import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
-import poster from '../trailer/poster.webp';
+import trailer from '../trailer/poster.webp';
 
-const VIDEO = '1257689880';
+interface Props {
+  /** Its number on Vimeo. */
+  video?: string;
+  poster?: ImageMetadata;
+  label?: string;
+  /** What a screen reader calls the player. */
+  title?: string;
+}
+const { video = '1257689880', poster = trailer, label = 'Watch the trailer', title = 'The trailer for How we got to Greenville' } = Astro.props;
 ---
 
-<a class="trailer" href={`https://vimeo.com/${VIDEO}`} data-video={VIDEO}>
+<a class="trailer" href={`https://vimeo.com/${video}`} data-video={video} data-title={title}>
   <Image src={poster} alt="" loading="eager" decoding="sync" />
-  <span>Watch the trailer</span>
+  <span>{label}</span>
 </a>
 
 <script>
-  document.querySelector<HTMLAnchorElement>('.trailer')?.addEventListener('click', event => {
+  const play = (event: MouseEvent) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
     const link = event.currentTarget as HTMLAnchorElement;
     const player = document.createElement('iframe');
     player.className = 'trailer';
-    player.title = 'The trailer for How we got to Greenville';
+    player.title = link.dataset.title!;
     player.allow = 'autoplay; fullscreen; picture-in-picture';
     player.referrerPolicy = 'strict-origin-when-cross-origin';
     player.src = `https://player.vimeo.com/video/${link.dataset.video}?autoplay=1&dnt=1`;
     link.replaceWith(player);
     player.focus();
-  });
+  };
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('a.trailer')) link.addEventListener('click', play);
 </script>
 
 <style is:global>

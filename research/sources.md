@@ -202,6 +202,66 @@ A ghost story with some history in it. Says the Finnarn law office stands where 
 
 Lists the 3,000-square-foot office building at 421 Public Square, completed in 2006 for Theodore O. Finnarn.
 
+### Theodore Finnarn in his fire department uniform, photograph
+
+`photo-theodore-finnarn-fireman` · Family photograph, sent by Alex Finnarn, December 25, 2026.
+
+Undated. Alex says this is Theodore. The badge on the cap reads GFD, almost certainly for Greenville Fire Department. He served from 1897 to 1904, so it was most likely taken then.
+
+**Saved:** [Theodore in uniform, with GFD on his cap](records/theodore-finnarn-fireman.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Theodore in uniform, with GFD on his cap](records/theodore-finnarn-fireman.jpg)
+
+</details>
+
+### Two horses at the Greenville firehouse, photograph
+
+`photo-greenville-firehouse` · Family photograph, sent by Alex Finnarn, December 25, 2026.
+
+Undated, and the man isn’t named. The stone over the small door reads G.F.D. and a year beginning 188. The last digit can’t be read in our copy. Turned upright from the picture we were sent.
+
+**Saved:** [Two horses and a man in a white cap, at the firehouse door](records/greenville-firehouse-horses.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Two horses and a man in a white cap, at the firehouse door](records/greenville-firehouse-horses.jpg)
+
+</details>
+
+### Two men in caps and suspenders, photograph
+
+`photo-two-men-in-caps` · Family photograph, sent by Alex Finnarn, December 25, 2026.
+
+Undated. We don’t know who the men are or where they’re standing, and neither does Alex. It came with the photograph of the firehouse. Turned upright from the picture we were sent.
+
+**Saved:** [Two men in caps, not yet named](records/two-men-in-caps.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Two men in caps, not yet named](records/two-men-in-caps.jpg)
+
+</details>
+
+### Ted Finnarn on a pony, photograph
+
+`photo-theodore-lincoln-pony` · Family photograph, sent by Alex Finnarn, December 25, 2026.
+
+Undated. His grandson Alex says this is Theodore Lincoln, called Ted, in front of 211 South Broadway. He was born in 1918 and looks about six or seven, which would make it the middle of the 1920s. The pony’s owner isn’t known.
+
+**Saved:** [Ted as a boy, barefoot on a pony](records/theodore-lincoln-finnarn-pony.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Ted as a boy, barefoot on a pony](records/theodore-lincoln-finnarn-pony.jpg)
+
+</details>
+
 ### [Deed, William and Amanda Thompson to Theodore Finnarn, February 1, 1909](https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search)
 
 `deed-theodore-lots-1909` · Darke County Recorder, deed book 152, page 19. Document ARCH1-000152-0019.

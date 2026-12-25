@@ -188,6 +188,7 @@ export const PAPERS = {
   township: 'drawing',
   bound: 'court',
   trial: 'court',
+  film: 'film',
   seven: ['lephart-1850', 'moyer-1850', 'hendrickson-1850'],
   brazill: ['murphy-1850', 'brady-1860'],
   history: ['history-horse', 'history-brick'],
@@ -202,7 +203,7 @@ export const PAPERS = {
   dunham: 'told',
   greenville: ['bankson-1950', 'jobs-1950', 'lephart-1950', 'roy-1950'],
   rachels: 'tree',
-} as const satisfies Record<string, 'drawing' | 'court' | 'tree' | 'told' | readonly CropName[]>;
+} as const satisfies Record<string, 'drawing' | 'court' | 'film' | 'tree' | 'told' | readonly CropName[]>;
 export type PaperName = keyof typeof PAPERS;
 
 /** Height of an excerpt when it is one unit wide. */

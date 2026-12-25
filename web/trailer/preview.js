@@ -1,9 +1,10 @@
-// Plays the trailer in time with the music. render.mjs uses the same page to make the video.
-import { draw, load } from './trailer.js';
+// Plays the trailer in time with the music. render.mjs uses the same page to make every film.
+const query = new URLSearchParams(location.search);
+const { draw, load } = await import(query.get('film') ?? './trailer.js');
 
 const context = document.querySelector('#screen').getContext('2d');
 const theme = document.querySelector('#theme');
-theme.src = new URLSearchParams(location.search).get('theme') ?? '';
+theme.src = query.get('theme') ?? '';
 await load();
 const step = () => {
   draw(context, theme.currentTime);
