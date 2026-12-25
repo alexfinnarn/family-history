@@ -1,5 +1,4 @@
-// Draws every frame and packs it with the theme. Runs inside Chrome, called by render.mjs.
-import { LENGTH, draw } from './trailer.js';
+// Draws every frame of a film and packs it with its sound. Runs inside Chrome, called by render.mjs.
 import { mux } from './mp4.js';
 
 const FPS = 24;
@@ -11,7 +10,7 @@ const bytes = chunk => {
   return data;
 };
 
-const video = async ({ width, height, bits }) => {
+const video = async ({ LENGTH, draw }, { width, height, bits }) => {
   const track = { samples: [], timescale: FPS * 1000, step: 1000, width, height };
   let last = -1;
   let err;
@@ -64,15 +63,19 @@ const video = async ({ width, height, bits }) => {
   return track;
 };
 
-const audio = async theme => {
+/** What a film sounds like, from beginning to end. */
+export const listen = async (film, theme) => {
   const response = await fetch(theme);
   if (!response.ok) throw new Error(`${theme}: ${response.status}`);
-  const offline = new OfflineAudioContext(2, RATE * LENGTH, RATE);
+  const offline = new OfflineAudioContext(2, RATE * film.LENGTH, RATE);
   const source = offline.createBufferSource();
-  source.buffer = await offline.decodeAudioData(await response.arrayBuffer());
+  source.buffer = await film.sound(await offline.decodeAudioData(await response.arrayBuffer()));
   source.connect(offline.destination);
   source.start();
-  const sound = await offline.startRendering();
+  return offline.startRendering();
+};
+
+const audio = async sound => {
   const track = { samples: [], timescale: RATE, step: 1024, rate: RATE, channels: 2, skip: 0 };
   let err;
   let fail;
@@ -107,8 +110,8 @@ const audio = async theme => {
   return track;
 };
 
-export const encode = async (theme, size) => {
-  const sound = await audio(theme);
-  const picture = await video(size);
+export const encode = async (film, theme, size) => {
+  const sound = await audio(await listen(film, theme));
+  const picture = await video(film, size);
   return mux([picture, sound]);
 };
