@@ -179,16 +179,16 @@ Nineteen sets, about 35 pictures. Shot 7 reuses the window and the chopping bloc
 
 ## Sound
 
-- **Twelve readers,** or fewer who double up: the clerk, the judge, the estate’s lawyer, three trustees, Murphy, the estate, the justice, Margaret, Abraham and the jury. Relatives, recorded on a phone in a quiet room, reading slowly and plainly.
+- **Seven readers,** each taking one or two parts. [The voice notes](bankson-film-voices.md) have every line, who reads it, and how to record it on a phone.
 - **Effects to record ourselves:** sleigh bells, boots in snow, a quill or dip pen, one sheet of paper, an axe in wood, coins on a table, a chair, a door.
 - **The watch chimes** are “Watch Chimes” from *For a Few Dollars More*, the trailer’s theme. It isn’t ours, so the published site doesn’t carry it. The music file is `web/trailer/theme.mp3`. Git ignores it, and a copy is kept in Google Drive with the trailer’s videos. Put it back at that path before running `npm run bankson` or `npm run trailer`. The rough cut in the repository does have the music in it, for reference, as Alex decided on December 24, 2026.
 - **Captions** for every spoken line, in the clerk’s spelling.
 
 ## Order of work
 
-1. **Built December 24, 2026:** a rough cut, first with gray shapes and then with drawings, the Mac’s own voices, effects made in code and the real chimes. `npm run bankson` makes [bankson-rough-cut.mp4](../web/trailer/bankson-rough-cut.mp4). It needs a Mac for the voices, Google Chrome, and the [music file](#sound). The shots are in [shots.js](../web/trailer/bankson/shots.js), the spoken lines and their times in [lines.json](../web/trailer/bankson/lines.json) and the mix in [sound.js](../web/trailer/bankson/sound.js). Watch it and settle the timing before any drawing is made.
+1. **Built December 24, 2026:** a rough cut, first with gray shapes and then with drawings, the Mac’s own voices, effects made in code and the real chimes. `npm run bankson` makes [bankson-rough-cut.mp4](../web/trailer/bankson-rough-cut.mp4). It needs a Mac for the voices, Google Chrome, and the [music file](#sound). The shots are in [shots.js](../web/trailer/bankson/shots.js), the spoken lines and their times in [lines.json](../web/trailer/bankson/lines.json) and the mix in [sound.js](../web/trailer/bankson/sound.js).
 2. **The drawings:** made on December 24, 2026, from the [prompts](bankson-film-prompts.md), and in the rough cut. The first three scenes move in layers: the horse goes by, the trustee speaks and looks down, and Murphy stands in wind, snow and cigar smoke. The others move the camera and change from one picture to the next. Two are worth [making again](bankson-film-prompts.md#to-make-again).
-3. The other drawings and the real voices. A real recording goes in `web/trailer/bankson/voices/` under the line’s id, as a WAV, in place of the Mac’s.
+3. **The real voices,** next, from [the voice notes](bankson-film-voices.md). Abraham and Margaret first. Then the effects.
 
 ## Left out on purpose
 
