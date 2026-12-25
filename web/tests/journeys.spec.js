@@ -226,6 +226,7 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
     }
 
     test('has no accessibility violations axe can find', async ({ page }) => {
+      test.slow(); // It scans the page again at every passage, which takes GitHub's machine a while.
       await page.emulateMedia({ reducedMotion: 'reduce' }); // No fades, so no waiting for them.
       await open(page);
       for (let i = 0; i < passages; i++) {

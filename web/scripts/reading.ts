@@ -51,11 +51,15 @@ export function onReading(passages: HTMLElement[], show: (passage: HTMLElement) 
     // The line passages cross: mid-screen, or on a phone just above the screen, once the
     // new passage's words cover the picture that is about to change.
     const line = narrow.matches ? '3% 0px -102% 0px' : '-50% 0px -49% 0px';
+    // The line can touch the end of one passage and the start of the next. The later one counts.
+    const touching = new Set<Element>();
+    let last: HTMLElement | undefined;
     watcher = new IntersectionObserver(
       entries => {
-        const reached = entries.find(e => e.isIntersecting)?.target;
-        if (!reached) return;
-        current = reached as HTMLElement;
+        for (const { isIntersecting, target } of entries) touching[isIntersecting ? 'add' : 'delete'](target);
+        const reached = passages.filter(p => touching.has(p)).at(-1);
+        if (!reached || reached === last) return;
+        current = last = reached;
         syncInert();
         show(current);
       },

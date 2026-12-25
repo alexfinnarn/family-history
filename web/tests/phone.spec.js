@@ -42,6 +42,19 @@ for (const [id, first] of Object.entries(FIRST)) {
       }
     });
 
+    test('one jump past the edge of two passages lands on the second', async ({ page }) => {
+      const scenes = page.locator('.scene');
+      const wanted = await scenes.evaluateAll(all => all.map(s => s.dataset.media ?? s.dataset.paper ?? null));
+      // Far enough that the line readers cross touches the end of one part and the start of the next.
+      for (const past of [0.021, 0.025, 0.029, 0.06]) {
+        await page.evaluate(() => scrollTo(0, 0));
+        await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))));
+        await scenes.first().evaluate((s, past) => scrollTo(0, s.getBoundingClientRect().top + scrollY + innerHeight * past), past);
+        await expect.poll(() => page.locator('#stage').evaluate(s => s.inert), `${past} past`).toBe(false);
+        expect(await shown(page), `${past} past`).toBe(wanted[0]);
+      }
+    });
+
     test('the foot of each page says what the next one shows', async ({ page }) => {
       const scenes = page.locator('.scene');
       for (let i = 0; i < (await scenes.count()); i++) {

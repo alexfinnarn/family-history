@@ -32,12 +32,15 @@ async function offline(page) {
 }
 const ready = page => expect(page.locator('#stage[data-ready]')).toBeVisible({ timeout: 15_000 });
 const shown = page => page.locator('#stage .paper[data-shown]');
-const read = (page, title) =>
-  page.getByRole('heading', { name: title }).evaluate(h => {
+const read = async (page, title) => {
+  await page.getByRole('heading', { name: title }).evaluate(h => {
     // On a phone, stop at the passage's picture, which comes after its words.
     const phone = matchMedia('(width < 60rem)').matches;
     scrollTo(0, phone ? h.closest('.scene').getBoundingClientRect().bottom + scrollY - innerHeight : h.getBoundingClientRect().top + scrollY - innerHeight * 0.4);
   });
+  // A tap that comes before the picture can take it makes Playwright scroll to another passage.
+  await expect.poll(() => page.locator('#stage').evaluate(s => s.inert)).toBe(false);
+};
 
 test('the papers follow the story', async ({ page }) => {
   await offline(page);
@@ -224,6 +227,7 @@ test('engravings stand over the clerk’s words, dated, and open the whole page'
 });
 
 test('has no accessibility violations axe can find', async ({ page }) => {
+  test.slow(); // It scans the page again at every passage, which takes GitHub's machine a while.
   await offline(page);
   await page.emulateMedia({ reducedMotion: 'reduce' }); // No fades, so no waiting for them.
   await page.goto(PAGE);

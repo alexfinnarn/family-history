@@ -17,12 +17,15 @@ async function offline(page, streets = true) {
 }
 const ready = page => expect(page.locator('#stage[data-ready]')).toBeVisible({ timeout: 15_000 });
 const shownYear = page => page.locator('.years [aria-pressed="true"]');
-const read = (page, title) =>
-  page.getByRole('heading', { name: title }).evaluate(h => {
+const read = async (page, title) => {
+  await page.getByRole('heading', { name: title }).evaluate(h => {
     // On a phone, stop at the passage's picture, which comes after its words.
     const phone = matchMedia('(width < 60rem)').matches;
     scrollTo(0, phone ? h.closest('.scene').getBoundingClientRect().bottom + scrollY - innerHeight : h.getBoundingClientRect().top + scrollY - innerHeight * 0.4);
   });
+  // A tap that comes before the picture can take it makes Playwright scroll to another passage.
+  await expect.poll(() => page.locator('#stage').evaluate(s => s.inert)).toBe(false);
+};
 
 test('the map follows the story, and the reader can change its year', async ({ page }) => {
   await offline(page);
@@ -192,6 +195,7 @@ test('the newspaper notice is worded as it is on file, and fits narrow screens',
 });
 
 test('has no accessibility violations axe can find', async ({ page }) => {
+  test.slow(); // It scans the page again at every passage, which takes GitHub's machine a while.
   await offline(page);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto(PAGE);
