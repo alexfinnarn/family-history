@@ -69,6 +69,7 @@ test('a picture or page covers the map only while its passage is read', async ({
     ['Then the cars come', null],
     ['Speed committee', 'races'],
     ['Barefoot on a pony', 'pony'],
+    ['“Booker Guy Makes Good”', 'trotters'],
     ['One stone', 'stone'],
     ['Where it stood', null],
   ]) {
@@ -159,7 +160,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   await page.goto(PAGE);
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The livery on Public Square');
   const ledger = page.locator('.ledger');
-  await expect(ledger.locator('.facts > li')).toHaveCount(31);
+  await expect(ledger.locator('.facts > li')).toHaveCount(38);
   await expect(ledger.locator('.facts')).toContainText('Documented record');
   await expect(ledger.locator('.facts')).toContainText('Family account');
   await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
@@ -168,7 +169,7 @@ test('facts, guesses and sources are all listed, and nothing overflows', async (
   for (const sheet of ['003', '004', '005', '006']) {
     await expect(ledger.locator(`a[href*="loc.gov/item/sanborn06719_${sheet}"]`).first()).toBeVisible();
   }
-  await expect(page.locator('.scene a.source')).toHaveCount(38);
+  await expect(page.locator('.scene a.source')).toHaveCount(45);
   const details = await ledger.locator('.facts p').allTextContents();
   expect(details.filter(t => t.trim().startsWith('.'))).toEqual([]);
   const notes = await ledger.locator('.facts .note').allTextContents();
@@ -212,6 +213,7 @@ test('has no accessibility violations axe can find', async ({ page }) => {
     ['“The most modern vehicles”', 'vehicles'],
     ['Speed committee', 'races'],
     ['Barefoot on a pony', 'pony'],
+    ['“Booker Guy Makes Good”', 'trotters'],
     ['One stone', 'stone'],
   ]) {
     await read(page, title);

@@ -708,6 +708,87 @@ On Friday, July 8, a tobacco shed, a barn and a cow shed were leveled on the Ora
 
 </details>
 
+### [William Ora Finnarn’s obituary, October 29, 1982](https://www.newspapers.com/image/653466620/)
+
+`obit-ora-finnarn-1982` · Greenville Daily Advocate, October 29, 1982, p. 2.
+
+Born July 10, 1895, in Greenville. He died on October 28, 1982, at the Brethren’s Home Medical Center, at 87. He ran Finnarn’s Taxi and Rent-A-Car on the Public Square from 1918 to 1945, and before that worked in his father’s livery “at the same location.” He trained and raced harness horses, belonged to several racehorse organizations, and later farmed with his son in Neave Township. It names Georgia as his wife. It doesn’t mention the Odd Fellows.
+
+**Saved:** [The obituary](records/1982-obituary-ora-finnarn.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The obituary](records/1982-obituary-ora-finnarn.jpg)
+
+</details>
+
+### [“Fine Trotters Bought by Local Men,” September 26, 1931](https://www.newspapers.com/image/651232979/)
+
+`trotters-1931` · Greenville Daily Advocate, September 26, 1931, p. 4.
+
+Theodore, Ora and Robert Plessinger each bought a yearling at a sale during the “Fall Trots” at Lexington, Kentucky. Theodore’s was a colt, Booker Guy. Ora’s was a filly, Black Venus. They were to spend the winter at the Greenville fairgrounds.
+
+**Saved:** [The story, joined from two pictures](records/1931-fine-trotters-finnarn.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The story, joined from two pictures](records/1931-fine-trotters-finnarn.jpg)
+
+</details>
+
+### [“Theo. Finnarn’s Booker Guy Takes :28 Trot With the Greatest of Ease,” August 21, 1935](https://www.newspapers.com/image/651141472/)
+
+`booker-guy-fair-1935` · Greenville Daily Advocate, August 21, 1935, p. 3.
+
+The first day of racing at the Darke County Fair, August 20. Booker Guy was second in the first heat and won the next two and the race. Tom Carlock drove him.
+
+### [“Booker Guy Makes Good,” September 19, 1935](https://www.newspapers.com/image/651142271/)
+
+`booker-guy-1935` · Greenville Daily Advocate, September 19, 1935, p. 6.
+
+He had won four of his eight starts that season, at Portland, Indiana, and at Marion, Greenville and Van Wert, Ohio, and finished out of the money once. Betty B and Polly Ann were racing with him.
+
+**Saved:** [The part about Booker Guy](records/1935-booker-guy-makes-good.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The part about Booker Guy](records/1935-booker-guy-makes-good.jpg)
+
+</details>
+
+### [“Finnarn Horse Wins North Carolina Race,” October 12, 1935](https://www.newspapers.com/image/651142968/)
+
+`booker-guy-carolina-1935` · Greenville Daily Advocate, October 12, 1935, p. 1.
+
+Booker Guy won the 2:22 trot at Winston-Salem the day before, in straight heats, with a mark of 2:08¼. Betty B was third in her race. It calls them “the Finnarn stables, Greenville.”
+
+**Saved:** [The story](records/1935-finnarn-horse-north-carolina.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The story](records/1935-finnarn-horse-north-carolina.jpg)
+
+</details>
+
+### [“Greenville Horse Breaks Track Mark at Cosmos Races,” October 8, 1937](https://www.newspapers.com/image/651115989/)
+
+`lotta-expense-1937` · Greenville Daily Advocate, October 8, 1937, p. 8.
+
+Ora’s pacing mare won a race at the Cosmos community fair, north of Union City, and set a track record of 54 seconds. Roy Reigle drove her.
+
+**Saved:** [The part about Lotta Expense](records/1937-lotta-expense-track-mark.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The part about Lotta Expense](records/1937-lotta-expense-track-mark.jpg)
+
+</details>
+
 ## Death and McClellan
 
 ### [Marriage of William Death and Mary A. McClellan, Aug 16, 1862](https://www.familysearch.org/ark:/61903/3:1:9392-S53H-XX)
@@ -1678,6 +1759,21 @@ Twelve girls and eight boys will speak in three Columbus churches on Sunday, Jan
 
 Jonathan, 1640 to 1724, was a son of Richard Singletary, born in Massachusetts. He called himself Dunham after he moved to New Jersey, and is an ancestor of Barack Obama through Obama’s mother. The article calls the story of the lost heir an “unsubstantiated family legend.”
 
+### [“Mary O. Lephart Dies; Services Set,” September 19, 1962](https://www.newspapers.com/image/652300746/)
+
+`obit-mary-lephart-1962` · Greenville Daily Advocate, September 19, 1962, p. 1.
+
+She died “last night,” September 18, 1962, at 75, at Wayne Hospital in Greenville, after a heart attack. She had lived all her life in the same neighborhood of Brown Township. Her mother, Alice Clawson, 104, survived her. The list of survivors names her daughters, so our picture leaves it out. Burial was to be in Old Teegarden Cemetery.
+
+**Saved:** [The first two paragraphs, without the list of survivors](records/1962-obituary-mary-lephart.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The first two paragraphs, without the list of survivors](records/1962-obituary-mary-lephart.jpg)
+
+</details>
+
 ## Clawson and Dunham
 
 ### [1850 U.S. Census, Aaron Clawson household](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-N2W)
@@ -1724,6 +1820,58 @@ Born January 5, 1862 in Brown Township. Names father Aaron Clawson, born in New 
 `darke-1914-dunham` · Frazer E. Wilson, Hobart Publishing Company, Milford, Ohio.
 
 Names Alice A., wife of Harry A. Clawson of Brown Township, as a child of Henry and Sarah Jane (Martin) Dunham, with grandfathers James Dunham and John Martin. Clawson had first married Alice’s sister Jennie R.
+
+### [“Greenville Woman At The Century Mark; Gets Card From Eisenhower,” February 26, 1958](https://www.newspapers.com/image/651435217/)
+
+`clawson-100-1958` · Greenville Daily Advocate, February 26, 1958, pp. 1 and 12.
+
+Alice Clawson the week she turned 100. Born February 27, 1858, near Bear’s Mill in Greenville Township. Her father, Henry Dunham, died at 33 of typhoid fever in a Civil War Army camp. Her mother told her about the night the train with Lincoln’s body came through. She says Martin Street was named for her great-grandfather, William Martin. She had been blind for 15 years. She dates the parade to 1870, when she was 12, but the county history has it on July 4, 1871.
+
+**Saved:** [Page 1, with her photograph](records/1958-alice-clawson-100.jpg), [The rest of the story, page 12](records/1958-alice-clawson-100-p12.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Page 1, with her photograph](records/1958-alice-clawson-100.jpg)
+![The rest of the story, page 12](records/1958-alice-clawson-100-p12.jpg)
+
+</details>
+
+### [“Darke Woman To Mark 103 Years,” February 25, 1961](https://www.newspapers.com/image/652342973/)
+
+`clawson-103-1961` · Greenville Daily Advocate, February 25, 1961, p. 1.
+
+She was to turn 103 on Monday, February 27, at the home of her daughter, Mary Lephart, near Ansonia. She lived 44 married years on a farm on Wenrick Pike. The story repeats her father’s death and the Lincoln train. The family has this clipping.
+
+**Saved:** [The story, joined from four pictures](records/1961-alice-clawson-103.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The story, joined from four pictures](records/1961-alice-clawson-103.jpg)
+
+</details>
+
+### [“Member Of Pioneer Darke County Family Observes 104th Birthday,” February 27, 1962](https://www.newspapers.com/image/652302285/)
+
+`clawson-104-1962` · Greenville Daily Advocate, February 27, 1962, p. 7.
+
+By Frances E. Smith. She was living with Mary Lephart on “the old home place” on Wenrick Pike, and could tell stories “dating from the Civil War to the first orbital flight in America.”
+
+### [“Darke Native, 104, Is Dead,” November 9, 1962](https://www.newspapers.com/image/652293178/)
+
+`obit-alice-clawson-1962` · Greenville Daily Advocate, November 9, 1962, p. 1.
+
+She died on November 8, 1962, at 504 Washington Avenue, after several months of illness. It calls her “one of Darke county’s oldest residents” and names her parents as Mr. and Mrs. Henry Dunham. Survivors were her daughter Mrs. H. S. (Jack) Puterbaugh, her son James B. and her sister Bertha Strahlem. The 1914 county history has a half sister Bertha. Burial was to be in Old Teegarden Cemetery.
+
+**Saved:** [The obituary, joined from three pictures](records/1962-obituary-alice-clawson.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The obituary, joined from three pictures](records/1962-obituary-alice-clawson.jpg)
+
+</details>
 
 ## The town and the times
 
@@ -1864,3 +2012,15 @@ The ship still has its gray wartime paint, and is bringing thousands of American
 `bomb-group-93-stations` · American Air Museum in Britain.
 
 The group returned from Libya to Hardwick, in Norfolk, on August 27, 1943 and flew from there until it went home in June 1945.
+
+### [The burial of Patsy and Anna Wilson, History of Darke County, Ohio, Vol. I (1914), pp. 315–318](https://archive.org/details/historyofdarkeco0001fraz)
+
+`darke-1914-wilson-burial` · Frazer E. Wilson, Hobart Publishing Company, Milford, Ohio.
+
+On July 4, 1871, the Darke County Pioneer Association reburied two sisters who had been killed near Greenville in October 1812. There was a procession from the Public Square, with speakers, a band and a dinner. The book also says part of Greenville was called “Goosepasture” in 1865. Read in the scan’s machine-read text, not page by page.
+
+### [Abraham Lincoln Funeral Train Route, roadside marker, Gettysburg, Ohio](https://www.hmdb.org/m.asp?m=251661)
+
+`lincoln-train-marker` · Darke County Parks marker, transcribed on the Historical Marker Database, read December 25, 2026.
+
+The train reached Greenville at 1:36 a.m. on April 30, 1865. About 500 people were at the station, with two large bonfires, and people from the country stood along the tracks with small bonfires and torches.

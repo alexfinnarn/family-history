@@ -10,6 +10,8 @@ import ad1910 from '../../../research/records/1910-darke-rural-directory-p18.jpg
 import county from '../../../research/records/1910-greenville-journal-county-livery.jpg';
 import p526 from '../../../research/records/1914-darke-county-p526.jpg';
 import ad1916 from '../../../research/records/1916-darke-farm-directory-p249.jpg';
+import bookerGuy from '../../../research/records/1935-booker-guy-makes-good.jpg';
+import lottaExpense from '../../../research/records/1937-lotta-expense-track-mark.jpg';
 import races from '../../../research/records/1921-palladium-matinee-club.jpg';
 import fireman from '../../../research/records/theodore-finnarn-fireman.jpg';
 import firehouse from '../../../research/records/greenville-firehouse-horses.jpg';
@@ -19,7 +21,7 @@ import Notice from './Notice.astro';
 import cuts from './crops.json';
 import plates from './plates.json';
 
-export const MEDIA = ['broadway', 'firehouse', 'fireman', 'notice', 'ad', 'county', 'vehicles', 'races', 'pony', 'stone'] as const;
+export const MEDIA = ['broadway', 'firehouse', 'fireman', 'notice', 'ad', 'county', 'vehicles', 'races', 'pony', 'trotters', 'stone'] as const;
 export type MediaName = (typeof MEDIA)[number];
 interface Props {
   name: MediaName;
@@ -152,6 +154,32 @@ const street = openPage(broadway, 'Page 531, Historical Collections of Ohio, by 
       />
     )
   }
+  {
+    name === 'trotters' && (
+      <>
+        <Excerpt
+          name="booker-guy-1935"
+          cut={cuts['booker-guy-1935']}
+          scan={bookerGuy}
+          source="booker-guy-1935"
+          title="“Booker Guy Makes Good,” Daily Advocate, September 19, 1935"
+          words="Local Harness Horse Makes Fine Record So Far This Season. Has Won Four Out of Eight Starts. Booker Guy, the bay stallion trotter owned by Theodore Finnarn of Greenville, has made a fine showing this season over half mile tracks in this vicinity."
+          label="Daily Advocate, 1935"
+          more="See it all"
+        />
+        <Excerpt
+          name="lotta-expense-1937"
+          cut={cuts['lotta-expense-1937']}
+          scan={lottaExpense}
+          source="lotta-expense-1937"
+          title="“Greenville Horse Breaks Track Mark,” Daily Advocate, October 8, 1937"
+          words="Greenville Horse Breaks Track Mark At Cosmos Races. Lotta Expense, owned by Ora Finnarn, Greenville, scored a victory in the Class B pacing event at the Cosmos Races, north of Union City. The Finnarn pacing mare also established a new track record turning the oval in 54 seconds eclipsing Ira Clark’s Peter Patch’s mark of 55 seconds."
+          label="Daily Advocate, 1937"
+          more="See it all"
+        />
+      </>
+    )
+  }
   {name === 'stone' && <Wanted chapter="livery" passage="One stone" title="The Finnarn stone" />}
 </div>
 
@@ -196,6 +224,15 @@ const street = openPage(broadway, 'Page 531, Historical Collections of Ohio, by 
   .media[data-name='vehicles'] > :global(* + *) {
     width: min(100%, var(--plate-height, 100rem) * 1.32);
     margin: 1.75rem auto 0;
+  }
+  /* Two clippings side by side, no taller than the room there is. */
+  .media[data-name='trotters'] {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    align-items: start;
+    width: min(100%, var(--plate-height, 100rem) * 1.45);
+    margin-inline: auto;
   }
   /* A phone on its side: the picture beside the page, since there's no height to stack them. */
   @media (width < 60rem) and (height < 30rem) {

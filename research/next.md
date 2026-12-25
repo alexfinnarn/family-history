@@ -54,6 +54,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 - The 1900 census, which should show Ora at home with Theodore (not indexed under Finnarn or Finn*), and the original 1910 census image for Greenville Ward 1 (`1,7884::141021555`, indexed “Finnan”). `lead-finnan-1910`
 - Obituaries for Thomas, about October 14 to 21, 1920, and Mary, March 1900. Thomas’s might say where the farm was or name the ship. The Library of Congress has the *Greenville Journal* only to 1918. The *Advocate*, the *Democrat* and the *Tribune* are on [Newspapers.com](https://www.newspapers.com/paper/greenville-daily-advocate/22859/), which is paid.
 - Ora’s 1982 Ohio death certificate. `lead-ora-dates`
+- Was Ora an Odd Fellow? Alex’s mother says so. A lodge pin, a card or a photograph would show it.
 - Thomas’s baptism in the [Elphin Catholic registers](https://registers.nli.ie/parishes/0556), 1825–1843. The [NLI catalog result for film 04609/06](https://registers.nli.ie/registers/vtls000633954) lists two series of dates. Check both around January 1839 for Thomas, son of Thomas and Bridget Gannon, allowing for spellings such as Finneran. Note the townland if one is given: Knockavurre or Camoge would settle “Noch Crow.” The site stops automated visitors, so it has to be opened by hand.
 - **Was Knockavurre once called Knocknacarrow?** Open the [Placenames Database of Ireland’s page](https://www.logainm.ie/en/43911) by hand, because the site checks for robots. Make sure it is the townland in Elphin parish and not the Knockavurrea in Kilgefin, and read the spellings from 1837. If Knocknacarrow is one of them, it belongs in the Thomas chapter, because it sounds much closer to “Noch Crow.”
 - **Which section Thomas’s farm was in.** Look for T. Finnarn, H. Knee and A. Bowman southeast of Palestine on a German Township landowner map: the 1875 and 1888 atlases (both on Ancestry) or the 1910 plat book on [Historic Map Works](https://www.historicmapworks.com/Map/US/180251/Brown/Darke+County+1910/Ohio/), which has the page for Brown Township. FamilySearch’s full-text search has no Finnarn deed, so the next step there is to start with sections 1 and 2, Township 10, Range 1 East, where Abraham Bowman owned land in 1877, and page through the county’s deed index films, under Finnarn, McCabe and Knee, for a book and page to open at the Recorder’s site.
@@ -74,7 +75,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 **Lephart and Clawson**
 
 - The Dunhams between James, who kept a tavern at Ansonia, and Jonathan Singletary Dunham of Woodbridge, New Jersey. Mary Evelyn said her line came through Jonathan’s son Nathaniel. James’s parents are the next step.
-- Alice Clawson’s 1962 death certificate, as a second source for her parents.
+- Henry Dunham’s Civil War service: his regiment, and where and when he died. Alice said he was 33 and had typhoid fever.
 - Mary O. Clawson’s 1887 birth register entry. Only the [index](https://www.familysearch.org/ark:/61903/1:1:X6NF-3Z3) has been seen.
 - The Lepharts in 1910, 1920 and 1940, where `Evelyn Lephart` is indexed.
 - Augustus and Henry Lephart in 1860, 1870 and 1880, and whether Augustus’s wife is called Katherine. The woman in the 1850 household is listed as 25.

@@ -236,7 +236,10 @@
           "sources": ["deed-theodore-robeson-1925", "deed-ora-finnarn-1979", "deed-theodore-whittaker-1929", "deed-theodore-hangen-1935", "deed-theodore-robeson-1937", "transfer-theodore-finnarn-1950"] },
         { "id": "orie-farm", "icon": "deed", "at": "butler-township", "offset": [-84, 10], "title": "Orie buys one too",
           "text": ["The family remembers Orie buying farms in the Depression. In January 1933 he bought 97½ acres, down the same road and over the line in Butler Township."],
-          "sources": ["deed-ora-miller-1933", "transfer-ora-finnarn-1983"] }
+          "sources": ["deed-ora-miller-1933", "transfer-ora-finnarn-1983"] },
+        { "id": "trotters", "icon": "newspaper", "at": "greenville", "offset": [78, 34], "title": "Booker Guy and Lotta Expense",
+          "text": ["The Finnarns race horses too. Theodore and Orie bring two young trotters home from Kentucky in 1931. Theodore’s, Booker Guy, wins at the county fair in 1935 and in North Carolina that fall.", "Orie’s pacer, Lotta Expense, sets a track record at a fair north of Union City in 1937."],
+          "sources": ["trotters-1931", "booker-guy-fair-1935", "booker-guy-carolina-1935", "lotta-expense-1937"] }
       ]
     },
     {
@@ -350,6 +353,20 @@
         { "id": "cab", "icon": "taxi", "at": "public-square", "offset": [90, -50], "title": "Phone 61",
           "text": ["You phoned 61. A dispatcher broadcast the order, and a radio cab picked you up in five minutes or less. The family says Theodore knew the system from the war.", "By December 1950 he had ten cabs, eight of them with radios. He offered them all to the police, for “an air raid” or some other emergency."],
           "sources": ["radio-cab-ad-1947", "finnarn-cab-civil-defense", "obit-theodore-finnarn-1949", "census-1950-finnarn"] }
+      ]
+    },
+    {
+      "id": "century", "chapter": "bankson-lephart", "year": "1958 to 1962", "title": "A card from Eisenhower", "family": "lephart",
+      "text": "Mary Evelyn’s grandmother, Alice Clawson, is on the front page in February 1958. She is about to turn 100, and President Eisenhower has sent his congratulations. She is back on it at 103. She dies on November 8, 1962, at 104, seven weeks after her daughter Mary.",
+      "events": ["alice-clawson-100", "mary-lephart-died", "alice-clawson-died"],
+      "pins": ["alice-clawson-100"],
+      "items": [
+        { "id": "lincoln-night", "icon": "lantern", "at": "greenville", "offset": [-76, -46], "title": "The night Lincoln came through",
+          "text": ["Alice’s mother told her about a night in April 1865, when the train with Lincoln’s body came through Greenville. A crowd stood at the depot with homemade torches. A roadside marker gives the time as 1:36 in the morning.", "Alice was born near Bear’s Mill in 1858. Her father died of typhoid in an Army camp during the Civil War."],
+          "sources": ["clawson-100-1958", "lincoln-train-marker"] },
+        { "id": "recipe", "icon": "newspaper", "at": "greenville", "offset": [84, 30], "title": "“I can’t furnish anything but the age”",
+          "text": ["That was Alice, on the open house for her 100th birthday. Her recipe for a happy old age was “Take care of yourself and get plenty of exercise.”", "She had been blind for 15 years. She peeled apples, strung beans and followed the news on the radio."],
+          "sources": ["clawson-100-1958", "clawson-103-1961", "obit-alice-clawson-1962"] }
       ]
     },
     {

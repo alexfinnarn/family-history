@@ -264,6 +264,7 @@
     "parents": ["henry-clawson", "alice-clawson"],
     "spouses": ["frederick-lephart"],
     "born": "1887",
+    "died": "1962",
     "living": false
   },
   "henry-clawson": {
@@ -281,6 +282,7 @@
     "parents": ["henry-dunham", "sarah-martin"],
     "spouses": ["henry-clawson"],
     "born": "1858",
+    "died": "1962",
     "living": false
   },
   "mary-evelyn-lephart": {
