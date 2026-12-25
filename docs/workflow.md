@@ -23,7 +23,7 @@
 **`web/`**
 
 - `pages/`, `content/`, `components/`, `layouts/`, `looks/`, `styles/`, `scripts/`, `lib/`, `public/` — the [Astro](https://astro.build) site.
-- `story-map/` — the original map, until chapters replace it.
+- `story-map/` — the story map, which follows the family year by year.
 - `tools/` — scripts that cut pictures for the site and photograph chapters.
 - `tests/` — browser tests.
 
@@ -102,7 +102,7 @@ To make a chapter, follow the [chapter skill](../.agents/skills/family-chapter/S
 
 ## The story map
 
-`web/story-map/stops.json` holds its stops, objects and words, and `web/story-map/build.py` combines them with the archive into `site-data.js`. Open `web/story-map/index.html` to see it alone. `web/pages/story-map/` serves it beside the chapters, with a link back.
+The map follows the same events as the chapters, in order of year. `web/story-map/stops.json` holds its stops, objects and words, and `web/story-map/build.py` combines them with the archive into `site-data.js`. Dates, places, people and sources come from the archive, so those stay right by themselves. The words and the choice of events are written by hand. When a chapter changes, or research adds an event worth showing, update the stop too. Each stop names its `chapter`, and the published map links to it. Open `web/story-map/index.html` to see it alone. `web/pages/story-map/` serves it beside the chapters, with a link back.
 
 ## Checks on GitHub
 

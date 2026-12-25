@@ -14,6 +14,7 @@ ARCHIVE_PATH = ROOT / "dist" / "archive.json"
 STOPS_PATH = HERE / "stops.json"
 ICONS_PATH = HERE / "icons.js"
 OUT_PATH = HERE / "site-data.js"
+CHAPTERS = ROOT / "web" / "content" / "chapters"
 
 
 def load_icon_names():
@@ -21,6 +22,15 @@ def load_icon_names():
         return set()
     text = ICONS_PATH.read_text(encoding="utf-8")
     return set(re.findall(r"^\s+([a-z0-9_-]+):\s*`", text, flags=re.MULTILINE))
+
+
+def load_chapter_titles():
+    titles = {}
+    for path in sorted(CHAPTERS.glob("*.mdx")):
+        found = re.search(r"^title: (.+)$", path.read_text(encoding="utf-8"), flags=re.MULTILINE)
+        if found:
+            titles[path.stem] = found.group(1).strip().strip('"')
+    return titles
 
 
 def main():
@@ -40,6 +50,7 @@ def main():
     events_by_id = {e["id"]: e for e in events}
 
     problems = []
+    chapters = load_chapter_titles()
     icon_names = load_icon_names()
 
     def need(kind, key, table, where):
@@ -50,6 +61,7 @@ def main():
     item_ids = set()
     for stop in stops:
         sid = stop["id"]
+        need("chapter", stop.get("chapter"), chapters, sid)
         for eid in stop.get("events", []):
             need("event", eid, events_by_id, sid)
             shown.add(eid)
@@ -84,6 +96,7 @@ def main():
         "places": places,
         "sources": sources,
         "events": events,
+        "chapters": chapters,
         "stops": stops,
     }
     out = "// Made by web/story-map/build.py. Edit research/archive/ or stops.json instead.\nwindow.FAMILY = "

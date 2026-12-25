@@ -588,3 +588,26 @@ Newspapers.com blocks the app’s own browser, but opens in Alex’s, signed in.
   - [First jobs](records/14-work_Selection.mp3) and [the E & J](records/17-more-work_Selection.mp3). These name the grocery and the restaurant we couldn’t find: the A&P and the E & J Drive-In. We cut about 18 seconds from the second, because they give a living person’s birthday. The whole recording is in `private-records/`.
 - **Read:** [the E & J’s opening ad](records/1946-e-and-j-drive-in-ad.jpg), [August 12, 1946, page 3](https://www.newspapers.com/image/651340473/), and [October 8, 1947, page 1](https://www.newspapers.com/image/651273293/), where Jack Warren sells his share to William Haworth. She remembered both names.
 - **Newspapers.com has British papers**, 1,681 of them, 89 Scottish. Its two from Aberdeen stop in 1900. In May 1945 no Scottish paper there mentions a Kelman. `"James Kelman"` in Scotland from 1915 to 1961 gives 137 pages. We looked at the first few, which are other men or can’t be told apart. The wedding and James’s death still need the British Newspaper Archive. The old *Aberdeen Journal* could help once we have his parents.
+
+## Three reports sorted, December 25, 2026
+
+These came in as GitHub issues [19](https://github.com/alexfinnarn/family-history/issues/19) and [20](https://github.com/alexfinnarn/family-history/issues/20) and pull request [21](https://github.com/alexfinnarn/family-history/pull/21). What we could check is separated here from what we couldn’t.
+
+### “Noch Crow” again
+
+- **Reported, not checked:** the [Placenames Database of Ireland](https://www.logainm.ie/en/43911) is said to give three spellings of Knockavurrea from the Ordnance Survey of 1837: Knockavrea, Knockevorre and **Knocknacarrow**. The Irish is given as Cnoc a’ Mhurrae, “Murray’s hill.” Knocknacarrow would be much closer to “Noch Crow” than Knockavurre is. We couldn’t open the page, because it checks for robots, and a web search didn’t find the spelling anywhere else. It stays out of the chapter until somebody has read the page.
+- **A second one:** there is another [Knockavurrea](https://www.townlands.ie/roscommon/ballintober-south/kilgefin/kilgefin/knockavurrea/) in Kilgefin parish, in the same county. The page has to be for the one in Elphin.
+- **Added to the chapter:** our Griffith’s index has Finnerans in Camoge and none in Knockavurre itself. The report says the one name listed there is Patrick Taaffe, and that a Finneran household was still in Camoge in 1911. We haven’t read either page.
+- **Wrong in the report:** it calls Thomas’s parents James and Ann Knee and has them leaving in 1852. The [1914 county history](records/1914-darke-county-p525.jpg) names Thomas and Bridget Gannon, and has Thomas in America by about 1846. Knee is his wife’s family. So its searches for Knees in Roscommon don’t apply to us.
+
+### Chic’s letter
+
+- **Reported, not checked:** the *Daily Advocate*, [May 17, 1945, page 5](https://www.newspapers.com/image/651159763/), under the same headline as [our clipping](records/1945-clipping-boyce-bankson.jpg). That is probably where it was printed, but the report’s account of the letter doesn’t match the clipping. Ours has six men in a jeep and a truck, lost in Germany, and names Mrs. Roy Bankson of Ansonia. The report has him lost on the way back from London, and names Mr. and Mrs. Irvin Bankson of Greenville. Irvin was his uncle.
+- **Decided:** Alex doesn’t need the newspaper found, so the help page no longer asks. The source still says the paper and the date aren’t shown.
+- **Not a conflict:** the report asks whether he was in the 71st Division or the 5th Infantry. Both. His [discharge paper](records/1946-discharge-boyce-bankson.jpg) has the 5th Infantry Regiment, which was part of the 71st Division.
+- **Reported, not checked:** items about a Doyle Bankson, killed in France on June 27, 1944, in the *Daily Advocate* of October 30 and November 2, 1944, and February 16, 1945. We don’t know how he was related.
+
+### Mary Evelyn’s recordings, timed again
+
+- **The clips in the chapters are shorter.** Each now stops where its story lands, in a pause. The recordings in `records/` are whole, and the player still reaches the rest.
+- **Noticed:** [how she met Chic](records/12b-meet-chic_Selection.mp3) stops at 2:26, just as somebody asks “Did you plan the elope?” That is speech recognition, not checked by ear. If they eloped, it could explain why no wedding shows in the *Daily Advocate*, and the marriage record may not be in Darke County. Our cut of the interview doesn’t have her answer.

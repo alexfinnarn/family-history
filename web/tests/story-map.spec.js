@@ -131,17 +131,18 @@ test('each family has a shareable timeline with a common ending', async ({ page 
   await page.goto('./');
   const branch = page.locator('#branch');
   await branch.selectOption('bankson');
-  await expect(page).toHaveURL(/side=bankson#juanita$/);
+  await expect(page).toHaveURL(/side=bankson#bound$/);
   await page.reload();
   await expect(branch).toHaveValue('bankson');
   await page.locator('#objects button').first().click();
-  await expect(page.locator('#story-body')).toContainText('Robbins');
+  await expect(page.locator('#story-body')).toContainText('two suits of clothes');
   await page.locator('#close').click();
-  for (const id of ['bankson-lephart', 'brown', 'chorus', 'homecoming', 'together']) {
+  const rest = ['sevens', 'suits', 'brazill', 'farms', 'juanita', 'bankson-lephart', 'brown', 'directions', 'chorus', 'contest', 'homecoming', 'wagon-years', 'together'];
+  for (const id of rest) {
     await page.locator('#next').click();
     await expect(page).toHaveURL(new RegExp('#' + id + '$'));
     if (id === 'chorus') {
-      await page.locator('#objects button').click();
+      await page.locator('#objects button').first().click();
       await expect(page.locator('#story-body a').first()).toHaveAttribute('href', /5th-infantry-chorus/);
       await page.locator('#close').click();
     }
@@ -152,8 +153,8 @@ test('each family has a shareable timeline with a common ending', async ({ page 
   await page.locator('#slider').press('End');
   await expect(page).toHaveURL(/#together$/);
   await page.locator('#prev').click();
-  await expect(page).toHaveURL(/#ohio$/);
+  await expect(page).toHaveURL(/#farmers$/);
   await branch.selectOption('all');
-  await expect(page).toHaveURL(/\/#roscommon$/);
+  await expect(page).toHaveURL(/\/#bound$/);
   assertNoRuntimeErrors(page);
 });
