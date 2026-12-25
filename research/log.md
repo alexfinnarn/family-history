@@ -620,3 +620,34 @@ Alex sent all four and named the people in the first two. None has a date that w
 - **[Ted on a pony](records/theodore-lincoln-finnarn-pony.jpg)**, Theodore Lincoln as a boy, “in town.” He was born in 1918 and looks about six or seven. The house is brick with stone steps. Alex says it is 211 South Broadway. In 1920 the census has Theodore owning number 211 (it doesn’t give the street in our notes), and Thomas died at 211 S. Broadway that October. Ted’s parents were renting at number 123.
 - **[The firehouse](records/greenville-firehouse-horses.jpg)**, two horses and a man in a white cap. The stone reads G.F.D. and a year beginning 188. A web search for when it was built found only other towns called Greenville.
 - **[Two men in caps](records/two-men-in-caps.jpg).** Alex doesn’t know who they are, so they aren’t in a chapter. One has a dark mustache and a white cap. The other is older, with a white beard.
+
+## Grandma Clawson in the *Daily Advocate*, December 25, 2026
+
+Alex’s mother had clippings of her great-grandmother Alice (Dunham) Clawson turning 103. We found that one and others on Newspapers.com, in Alex’s signed-in Chrome, and joined the pictures of each.
+
+- **Read:** [“Greenville Woman At The Century Mark; Gets Card From Eisenhower”](records/1958-alice-clawson-100.jpg), [February 26, 1958, page 1](https://www.newspapers.com/image/651435217/), and [the rest on page 12](https://www.newspapers.com/image/651435389/). Born February 27, 1858, near Bear’s Mill. Her father, Henry Dunham, died at 33 of typhoid fever in a Civil War Army camp. The 1914 history says only that he enlisted, caught a disease and died.
+- **Read:** [“Darke Woman To Mark 103 Years”](records/1961-alice-clawson-103.jpg), [February 25, 1961, page 1](https://www.newspapers.com/image/652342973/). This is the one Alex’s mother has. The *Arcanum Times* ran the same news.
+- **Read:** [her 104th birthday](https://www.newspapers.com/image/652302285/), February 27, 1962, page 7.
+- **Read:** [her obituary](records/1962-obituary-alice-clawson.jpg), [November 9, 1962, page 1](https://www.newspapers.com/image/652293178/). She died on November 8. It names her parents, which settles the last check on them, and a sister, Bertha, who is the half sister in the 1914 history.
+- **Read:** [Mary O. Lephart’s obituary](records/1962-obituary-mary-lephart.jpg), [September 19, 1962, page 1](https://www.newspapers.com/image/652300746/). She died the night before, at 75. The FamilySearch profile says 1968, which is wrong.
+- **Checked, what Alice remembered:** a [roadside marker](https://www.hmdb.org/m.asp?m=251661) has Lincoln’s train at Greenville at 1:36 a.m. on April 30, 1865, with bonfires and torches. The [1914 county history](https://archive.org/details/historyofdarkeco0001fraz), volume 1, has a “Goosepasture” in Greenville in 1865, as she said. It puts the burial of the Wilson girls on July 4, 1871, a year later than she did. She was 13. We read the book only as machine-read text.
+- **Seen only in search results:** more birthday stories on page 1 in 1954, 1956, 1957, 1959 and 1960, and her notes of thanks each March. Nothing comes up for “Grandma Clawson.”
+- **Not followed:** she said Martin Street was named for her great-grandfather, William Martin.
+
+### Ora
+
+- **Read:** [William Ora Finnarn’s obituary](records/1982-obituary-ora-finnarn.jpg), [October 29, 1982, page 2](https://www.newspapers.com/image/653466620/). He ran Finnarn’s Taxi and Rent-A-Car from 1918 to 1945 where his father’s livery had been, which fits his son Theodore’s obituary (1945 to 1952). He trained and raced harness horses. He died at the Brethren’s Home Medical Center.
+- **Read:** the *Daily Advocate* of September 25, 1950, page 2, has him among the Greenville people at the Little Brown Jug, the harness race at Delaware, Ohio.
+- **Family memory:** Alex’s mother says Ora was an Odd Fellow. His obituary doesn’t mention it. `"Ora Finnarn" "Odd Fellows"` gives four pages from 1926 to 1937, which we saw only in the results and didn’t open.
+
+### The Finnarn horses
+
+Searched the *Daily Advocate* for `Finnarn` with `trotter`, `harness horses` and `pacer`, then for the horses by name.
+
+- **Read:** [“Fine Trotters Bought by Local Men”](records/1931-fine-trotters-finnarn.jpg), [September 26, 1931, page 4](https://www.newspapers.com/image/651232979/). Theodore bought Booker Guy and Ora bought Black Venus.
+- **Read:** [June 22, 1933, page 6](https://www.newspapers.com/image/651238261/). Both horses in training at Greenville.
+- **Read:** [August 21, 1935, page 3](https://www.newspapers.com/image/651141472/). Booker Guy won at the county fair the day before.
+- **Read:** [“Booker Guy Makes Good”](records/1935-booker-guy-makes-good.jpg), [September 19, 1935, page 6](https://www.newspapers.com/image/651142271/), and [“Finnarn Horse Wins North Carolina Race”](records/1935-finnarn-horse-north-carolina.jpg), [October 12, 1935, page 1](https://www.newspapers.com/image/651142968/).
+- **Read:** [Lotta Expense’s track record](records/1937-lotta-expense-track-mark.jpg), [October 8, 1937, page 8](https://www.newspapers.com/image/651115989/).
+- **Seen only in search results:** Theodore training a pacing filly in [March](https://www.newspapers.com/image/651126059/) and [May 1930](https://www.newspapers.com/image/651132377/), Booker Guy winning at [Raleigh in October 1935](https://www.newspapers.com/image/651143130/) and still racing in 1936, and Lotta Expense racing until at least [August 1939](https://www.newspapers.com/image/651107300/).
+- **Not found:** Ora driving in a race himself. Tom Carlock and Roy Reigle drove in the stories we read.

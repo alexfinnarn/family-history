@@ -22,5 +22,8 @@
   "clipping-letter": {"file": "1945-clipping-boyce-bankson.jpg", "box": [72, 1648, 575, 212], "marks": []},
   "chic-campaigns": {"file": "1946-discharge-boyce-bankson.jpg", "box": [345, 1095, 800, 140], "marks": []},
   "chic-overseas": {"file": "1946-discharge-boyce-bankson.jpg", "box": [1393, 1478, 1040, 145], "marks": []},
-  "chic-drawing": {"file": "1945-drawing-boyce-bankson.jpg", "box": [0, 0, 3064, 4080], "marks": []}
+  "chic-drawing": {"file": "1945-drawing-boyce-bankson.jpg", "box": [0, 0, 3064, 4080], "marks": []},
+  "alice-head": {"file": "1958-alice-clawson-100.jpg", "box": [0, 14, 1075, 200], "marks": []},
+  "alice-photo": {"file": "1958-alice-clawson-100.jpg", "box": [36, 552, 500, 726], "marks": []},
+  "alice-train": {"file": "1958-alice-clawson-100-p12.jpg", "box": [8, 498, 528, 333], "marks": []}
 }

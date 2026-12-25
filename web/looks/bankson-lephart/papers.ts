@@ -18,6 +18,8 @@ import contest1946 from '../../../research/records/1946-lephart-declamation.jpg'
 import census1950Boyce from '../../../research/records/1950-census-boyce-bankson.jpg';
 import census1950Lephart from '../../../research/records/1950-census-lephart.jpg';
 import census1950Roy from '../../../research/records/1950-census-roy-bankson.jpg';
+import century1958 from '../../../research/records/1958-alice-clawson-100.jpg';
+import century1958p12 from '../../../research/records/1958-alice-clawson-100-p12.jpg';
 
 export type CropName = keyof typeof boxes;
 const letter = { scan: clipping1945, source: 'clipping-boyce-bankson-1945', title: 'Chic’s letter home, 1945' };
@@ -181,6 +183,28 @@ export const CROPS: Record<CropName, Crop> = {
     words: 'Roy Bankson, head, 53, married; Blanche E., wife, 51',
     label: 'His parents, Brown Township',
   },
+  'alice-head': {
+    scan: century1958,
+    source: 'clawson-100-1958',
+    title: 'Alice Clawson at 100, page 1',
+    words: 'Greenville Woman At The Century Mark; Gets Card From Eisenhower',
+  },
+  'alice-photo': {
+    scan: century1958,
+    source: 'clawson-100-1958',
+    title: 'Alice Clawson at 100, page 1',
+    words: 'Alice A. Clawson, a slim woman with dark hair, sitting in an armchair in a patterned dress',
+    share: 0.5,
+  },
+  'alice-train': {
+    scan: century1958p12,
+    source: 'clawson-100-1958',
+    title: 'Alice Clawson at 100, page 12',
+    words:
+      'She recalls hearing her mother tell of the night when the train bearing Lincoln’s body passed through Greenville in April 1865. The crowd stood around the railroad depot carrying “homemade torches” while they watched the funeral cortage.',
+    label: 'Daily Advocate, 1958',
+    more: 'See page 12',
+  },
 };
 
 /** What the stage can show. Most are excerpts; the rest are drawn or set in type. */
@@ -202,6 +226,7 @@ export const PAPERS = {
   contest: ['contest-1946'], // Above the recording.
   dunham: 'told',
   greenville: ['bankson-1950', 'jobs-1950', 'lephart-1950', 'roy-1950'],
+  century: ['alice-head', 'alice-photo', 'alice-train'],
   rachels: 'tree',
 } as const satisfies Record<string, 'drawing' | 'court' | 'film' | 'tree' | 'told' | readonly CropName[]>;
 export type PaperName = keyof typeof PAPERS;

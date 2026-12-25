@@ -137,7 +137,7 @@ test('each family has a shareable timeline with a common ending', async ({ page 
   await page.locator('#objects button').first().click();
   await expect(page.locator('#story-body')).toContainText('two suits of clothes');
   await page.locator('#close').click();
-  const rest = ['sevens', 'suits', 'brazill', 'farms', 'juanita', 'bankson-lephart', 'brown', 'directions', 'chorus', 'contest', 'homecoming', 'wagon-years', 'together'];
+  const rest = ['sevens', 'suits', 'brazill', 'farms', 'juanita', 'bankson-lephart', 'brown', 'directions', 'chorus', 'contest', 'homecoming', 'century', 'wagon-years', 'together'];
   for (const id of rest) {
     await page.locator('#next').click();
     await expect(page).toHaveURL(new RegExp('#' + id + '$'));

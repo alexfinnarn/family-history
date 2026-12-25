@@ -15,7 +15,8 @@ interface Props {
 const { name } = Astro.props;
 const paper = PAPERS[name];
 const crops: readonly CropName[] = typeof paper === 'string' ? [] : paper;
-const height = (phone: boolean) => crops.reduce((all, crop) => all + tall(crop, phone), 0);
+const BESIDE: readonly CropName[] = ['alice-train']; // Stands next to the one before it, so it adds no height.
+const height = (phone: boolean) => crops.filter(crop => !BESIDE.includes(crop)).reduce((all, crop) => all + tall(crop, phone), 0);
 // A drawing's height for its width; the chart and court record size themselves.
 const drawn = name === 'farms' ? 330 / 462 : name === 'township' ? 935 / 945 : name === 'letter' ? 0.75 : 0;
 const labels = crops.filter(crop => CROPS[crop].label).length + (drawn ? 2 : 0) + (name === 'contest' ? 3 : 0); // A drawing's caption can take two lines, and a player takes three.
@@ -48,6 +49,30 @@ const fit = `--tall: ${height(false) + drawn}; --tall-phone: ${height(true) + dr
   @media (width < 60rem) and (height < 30rem) {
     .paper[data-name='letter'] .fit {
       --room: calc(100cqh - 4rem);
+    }
+  }
+  /* A headline across the page, then a photograph with part of the story beside it. */
+  .paper[data-name='century'] .fit {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+  .paper[data-name='century'] :global(figure) {
+    width: 100%;
+  }
+  .paper[data-name='century'] :global(figure:first-child) {
+    grid-column: 1 / -1;
+  }
+  /* On a phone on its side, the photograph stands beside the headline and the story. */
+  @media (width < 60rem) and (height < 30rem) {
+    .paper.measured[data-name='century'] .fit {
+      grid-template-columns: 1fr 1.6fr;
+      width: min(100%, (100cqh - 2.5rem) / 0.6);
+    }
+    .paper[data-name='century'] :global(figure:first-child) {
+      grid-column: 2;
+    }
+    .paper[data-name='century'] :global(figure:nth-child(2)) {
+      grid-area: 1 / 1 / span 2;
     }
   }
   /* A portrait stands in the middle of the page. */

@@ -29,7 +29,7 @@ A place for our family to find the records behind our history, and to follow whe
 | Knee | Pennsylvania, then Germantown, Ohio | In German Township by 1850, with court and vital records |
 | Kelman | Aberdeen, Scotland, 1922 (obituary) | Jeannie crossed on the Queen Mary, which docked in New York on February 10, 1946. Earlier records wait on Scotland’s People. |
 | Bankson | Darke County, 1833 (Abraham bound out at two) | Blanche Robbins’s line goes back past 1850. Abraham’s parents are still open. |
-| Lephart | Pennsylvania, 1843 (reported in the 1900 census) | Two households in Darke County by 1850. The biography recounts Augustus’s 1836 crossing. Alice Dunham’s parents named. |
+| Lephart | Pennsylvania, 1843 (reported in the 1900 census) | Two households in Darke County by 1850. The biography recounts Augustus’s 1836 crossing. Alice Dunham’s parents named, and her life followed to 104 in the *Daily Advocate*. |
 
 ## How sure are we?
 
