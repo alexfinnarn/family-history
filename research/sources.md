@@ -312,6 +312,12 @@ A transcription; the original pages have not been read. In Elphin parish it list
 
 121 acres, about five miles southwest of Elphin town. It borders Camoge. It is the only townland with Knock in its name in the civil parishes of Elphin, Creeve, Kilmacumsy and Shankill. Also spelled Knockavurrea.
 
+### [Knockavurrea townland, logainm.ie record](https://www.logainm.ie/en/43911)
+
+`logainm-knockavurrea` · Logainm.ie, the Placenames Database of Ireland.
+
+The official placenames record for the townland. It gives the forms recorded in the Ordnance Survey Name Books in 1837 — Knockavrea, Knockevorre, and Knocknacarrow — and John O'Donovan's Irish form, Cnoc a' Mhurrae, "Murray's hill." Knocknacarrow is the closest recorded form to the "Noch Crow" the county history prints.
+
 ### [Robinson’s Darke County rural directory (1910), Theo. Finnarn’s advertisement](https://archive.org/details/robinsonsdarkeco00robi/page/n21/mode/1up)
 
 `directory-1910-finnarn` · Greenville business directory, p. 18; listings on pp. 23 and 51.

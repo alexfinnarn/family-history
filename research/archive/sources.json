@@ -1516,6 +1516,14 @@
     "url": "https://www.townlands.ie/roscommon/roscommon/elphin/cloonyquin/knockavurre/",
     "note": "121 acres, about five miles southwest of Elphin town. It borders Camoge. It is the only townland with Knock in its name in the civil parishes of Elphin, Creeve, Kilmacumsy and Shankill. Also spelled Knockavurrea."
   },
+  "logainm-knockavurrea": {
+    "title": "Knockavurrea townland, logainm.ie record",
+    "kind": "map",
+    "group": "finnarn",
+    "citation": "Logainm.ie, the Placenames Database of Ireland",
+    "url": "https://www.logainm.ie/en/43911",
+    "note": "The official placenames record for the townland. It gives the forms recorded in the Ordnance Survey Name Books in 1837 — Knockavrea, Knockevorre, and Knocknacarrow — and John O'Donovan's Irish form, Cnoc a' Mhurrae, 'Murray's hill.' Knocknacarrow is the closest recorded form to the 'Noch Crow' the county history prints."
+  },
   "ohio-constitution-1851": {
     "title": "Constitution of the State of Ohio, 1851, article V, section 1",
     "kind": "book",
