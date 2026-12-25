@@ -16,7 +16,7 @@ A short film, 5:41 long, of Abraham Bankson’s court case. It is [on Vimeo](htt
 
 Git leaves out two things it needs:
 
-- **The clips,** 59 files and about 570 MB, go in `clips/`.
+- **The clips,** 59 files and about 570 MB, go in `clips/`. A copy is in Alex’s private film repository, with the voice auditions and the first rough cut.
 - **The music,** `web/trailer/theme.mp3`, is “Watch Chimes” from *For a Few Dollars More*. It isn’t ours, so it stays out of the repository. A copy is in Google Drive.
 
 ## To make it again
