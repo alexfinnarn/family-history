@@ -7,7 +7,7 @@ const sources = require('../../research/archive/sources.json');
 const CHAPTERS = {
   thomas: { title: 'Thomas: Ireland, the railroads, and the farm', passages: 15 },
   aberdeen: { title: 'Aberdeen and the war', passages: 12 },
-  family: { title: 'One family in Darke County', passages: 16 },
+  family: { title: 'One family in Darke County', passages: 17 },
 };
 const PLAIN = { version: 8, sources: {}, layers: [] };
 
@@ -146,7 +146,7 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
     test('a scene we imagined says so, and never passes for a real engraving', async ({ page }) => {
       await page.goto(PAGE);
       const drawings = page.locator('#stage [data-drawing]');
-      await expect(drawings).toHaveCount({ thomas: 5, aberdeen: 2, family: 3 }[id]);
+      await expect(drawings).toHaveCount({ thomas: 5, aberdeen: 2, family: 4 }[id]);
       const note = page.locator('.ledger #drawn');
       await expect(note).toHaveCount((await drawings.count()) ? 1 : 0);
       if (await note.count()) await expect(note).toContainText('made with AI');
@@ -199,7 +199,7 @@ for (const [id, { title, passages }] of Object.entries(CHAPTERS)) {
           const item = page.locator('.ledger .facts > li', { hasText: text });
           await expect(item.locator('.origins a').first()).toHaveAttribute('href', /\.mp3$/);
         }
-        for (const pane of ['meeting', 'grocery', 'drivein']) {
+        for (const pane of ['meeting', 'eloping', 'grocery', 'drivein']) {
           const audio = page.locator(`#stage [data-pane="${pane}"] audio`);
           await expect(audio).toHaveAttribute('preload', 'metadata');
           const src = await audio.evaluate(a => a.getAttribute('src').split('#')[0]);

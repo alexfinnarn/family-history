@@ -125,7 +125,7 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
   await page.goto(PAGE);
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('The Banksons and the Lepharts');
   const ledger = page.locator('.ledger');
-  await expect(ledger.locator('.facts > li')).toHaveCount(49);
+  await expect(ledger.locator('.facts > li')).toHaveCount(48);
   await expect(ledger.locator('.facts')).toContainText('Documented record');
   await expect(ledger.locator('.facts')).toContainText('Family account');
   await expect(ledger.locator('.facts')).toContainText('Unconfirmed');
@@ -146,7 +146,7 @@ test('facts, guesses and sources are all listed', async ({ page }) => {
 test('words in the story open the page they rest on', async ({ page }) => {
   await offline(page);
   await page.goto(PAGE);
-  await expect(page.locator('.scene a.source')).toHaveCount(52);
+  await expect(page.locator('.scene a.source')).toHaveCount(53);
   await expect(page.getByRole('link', { name: 'he marries Sarah Ann Hendrickson' })).toHaveAttribute('href', /familysearch\.org\/ark/);
   const link = page.getByRole('link', { name: 'marry in 1863' });
   await link.click();

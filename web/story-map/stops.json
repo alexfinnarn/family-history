@@ -332,13 +332,17 @@
     },
     {
       "id": "homecoming", "chapter": "family", "year": "1946 to 1950", "title": "Groceries and a waitress", "family": "bankson",
-      "text": "Chic comes home in April 1946, and he and Mary Evelyn marry, most likely before the summer is out. Both are laid off in Union City, so he answers an ad for the A&P. By 1950 they live in Greenville. He sells groceries and she waits tables.",
+      "text": "Chic comes home in April 1946, and on August 31 he and Mary Evelyn run off to Kentucky to marry. Both are laid off in Union City, so he answers an ad for the A&P. By 1950 they live in Greenville. He sells groceries and she waits tables.",
       "events": ["chic-mary-evelyn-met", "chic-mary-evelyn-married", "bankson-layoffs", "chic-work", "mary-evelyn-drive-in", "boyce-mary-bankson-1950"],
-      "pins": ["bankson-layoffs", "boyce-mary-bankson-1950"], "frame": ["union-city", "greenville"],
+      "pins": ["chic-mary-evelyn-married", "bankson-layoffs", "boyce-mary-bankson-1950"], "frame": ["union-city", "greenville", "newport"],
+      "legs": [["brown-township", "newport", "lephart"]],
       "items": [
         { "id": "birthday", "icon": "letter", "at": "darke-county", "offset": [-20, -40], "title": "“You go with him”",
-          "text": ["They met at Rosalie Childers’s birthday party, Mary Evelyn says, before Chic went into the service. He took up with her sister Elaine, and wrote to her from the Army, but she lost interest.", "When he started coming to see Mary Evelyn instead, Elaine said, “You go with him and let him down easy.” They were married for 68 years."],
+          "text": ["They met at Rosalie Childers’s birthday party, Mary Evelyn says, before Chic went into the service. He took up with her sister Elaine, and wrote to her from the Army, but she lost interest.", "When he started coming to see Mary Evelyn instead, Elaine said, “You go with him and let him down easy.” They were married for almost 68 years."],
           "sources": ["recording-mary-evelyn", "obit-boyce-bankson-2014"] },
+        { "id": "running-board", "icon": "car", "at": "newport", "offset": [84, -40], "title": "“Some place to get married?”",
+          "text": ["They left after a dance, about one in the morning. In Ohio you had to be 21, Mary Evelyn says, but in Kentucky 18 would do. When you came across the bridge, a man jumped on your running board and asked if you were looking for some place to get married.", "They married in Newport on August 31, 1946. Both signed an oath that they were 21. He was 22, and she was 18. Her mother wouldn’t talk to Chic for a long time, but thought the world of him before she died. You can hear Mary Evelyn tell it in the chapter."],
+          "sources": ["recording-mary-evelyn-eloping", "marriage-bankson-lephart-1946", "marriage-touts-2021"] },
         { "id": "drive-in", "icon": "tray", "at": "greenville", "offset": [-84, 24], "title": "The E & J Drive-In",
           "text": ["From 19 to 24 Mary Evelyn waited tables at the E & J, a quarter mile south of Greenville on Route 127. Boys carried the food out to the cars. She worked inside, in the dining room.", "She left because Chic was tired of eating every meal there, or out of a can at home. You can hear her tell it in the chapter."],
           "sources": ["recording-mary-evelyn-drive-in", "e-and-j-ad-1946"] }

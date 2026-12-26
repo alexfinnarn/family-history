@@ -17,7 +17,7 @@ import cuts from './crops.json';
 import Farm from './Farm.astro';
 import Lines from './Lines.astro';
 
-export const PANES = ['taxi', 'cabs', 'farm', 'farms', 'grocery', 'fire', 'herd', 'union', 'meeting', 'drivein', 'wagon', 'lines', 'delegates'] as const;
+export const PANES = ['taxi', 'cabs', 'farm', 'farms', 'grocery', 'fire', 'herd', 'union', 'meeting', 'eloping', 'drivein', 'wagon', 'lines', 'delegates'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
@@ -60,7 +60,9 @@ const auction = { scan: sale, source: 'chuck-wagon-1974', title: 'A farm sale wi
 )}
 {name === 'drivein' && <Listen source="recording-mary-evelyn-drive-in" from={5.3} to={57.5} label="Mary Evelyn Bankson on the E & J Drive-In" caption="Mary Evelyn on the E & J. Under a minute." />}
 {name === 'meeting' && <Drawing name="car" alt="Five teenagers ride in a sedan down a dusty road between cornfields, seen from behind" caption="Four or five to a car." leave="11rem" />}
-{name === 'meeting' && <Listen source="recording-mary-evelyn" from={3} to={76.7} quote="“So I let him down easy. I married him.”" label="Mary Evelyn Bankson tells how she and Chic met" caption="Mary Evelyn Bankson tells it herself. A little over a minute." />}
+{name === 'meeting' && <Listen source="recording-mary-evelyn" from={3} to={76.7} quote="“So I let him down easy. I married him.”" label="Mary Evelyn Bankson tells how she and Chic met" caption="Mary Evelyn Bankson tells it to her grandson Alex in 2015. A little over a minute." />}
+{name === 'eloping' && <Drawing name="running-board" alt="A man in a hat stands on the running board of a dark sedan and leans in at the front window, where a young couple look up at him. Another young woman sits in the back. Behind them a suspension bridge crosses a moonlit river to a city." caption="Coming off the bridge into Kentucky." leave="8rem" />}
+{name === 'eloping' && <Listen source="recording-mary-evelyn-eloping" from={55.3} to={89.2} label="Mary Evelyn Bankson on crossing the bridge to get married" caption="Mary Evelyn on the bridge to Kentucky. Half a minute." />}
 {name === 'fire' && (
   <div class="clipping fire" style="--ratio: 0.67; --leave: 5rem; --most: 21rem">
     <Excerpt {...burned} name="fire-head" cut={cuts['fire-head']} words="Darke Firemen Keep Busy With Two Area Fires" />

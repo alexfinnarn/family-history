@@ -52,8 +52,8 @@ test('the most wanted come first, and each is also in the full list', async ({ p
   await expect(page.locator('h2').first()).toHaveText('Most wanted');
   const mails = selector => page.locator(`${selector} a[href^="mailto:"]`).evaluateAll(all => all.map(a => a.getAttribute('href')));
   const most = await mails('.most li');
-  expect(most).toHaveLength(5);
-  expect(new Set(most).size).toBe(5);
+  expect(most).toHaveLength(3);
+  expect(new Set(most).size).toBe(3);
   expect(await mails('.gaps li')).toEqual(expect.arrayContaining(most));
 });
 

@@ -72,7 +72,7 @@ Choose the stage by asking what the document is good for:
 - **A single short document:** show it on the stage while its passage is read, like Tommy's notice, then go back to the map. See `Media.astro` in `web/looks/livery/`.
 - **A record we've read but can't show:** use `web/components/Noted.astro`. It prints the source's `note` from the archive, says the words are ours, links to the original, and shows our scan by itself once one is saved. Look for the same page on Archive.org first.
 - **A photograph only a relative could have:** add it to the chapter's `gaps` and keep its place with `web/components/Wanted.astro`, an empty frame with a “Do you have this?” link that starts an email. Use a few, not a chapter of them.
-- **Anything else a relative could tell us:** add it to `gaps` too, with the title of its passage. The “Help fill the gaps” page lists them all.
+- **Anything else a relative could tell us:** add it to `gaps` too, with the title of its passage. The “Help fill the gaps” page lists them all. Ask only about the grandparents and the people before them (`docs/purpose.md`), and never for something Alex can answer.
 - **No document yet:** no stage and no special look. Leave the chapter out of `LOOKS` and it becomes a plain page of the book.
 
 Match the mood too. Tommy's notice stands alone, with no picture.

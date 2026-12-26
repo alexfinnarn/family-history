@@ -1302,11 +1302,33 @@ Names Boyce Bankson in row three and in the 2002 reunion caption. Concert histor
 
 ### Mary Evelyn Bankson tells how she met Chic, family recording
 
-`recording-mary-evelyn` · Audio, 2 minutes 26 seconds, undated, saved by Alex Finnarn.
+`recording-mary-evelyn` · Audio, 2 minutes 26 seconds, recorded in 2015 by her grandson Alex Finnarn.
 
-She met Chic at Rosalie Childers’s birthday party. He came with his sister Helen and went out with Mary Evelyn’s sister Elaine for a couple of years, until he went into the service. She talks of 68 years of marriage in the past tense, so it was probably made after he died in 2014. Transcribed by speech recognition and not yet checked by ear. The names are spelled as they sound.
+She met Chic at Rosalie Childers’s birthday party. He came with his sister Helen and went out with Mary Evelyn’s sister Elaine for a couple of years, until he went into the service. Transcribed by speech recognition and not yet checked by ear. The names are spelled as they sound.
 
 **Saved:** [Recording, 2 minutes 26 seconds](records/12b-meet-chic_Selection.mp3)
+
+### Mary Evelyn Bankson tells how she and Chic eloped, family recording
+
+`recording-mary-evelyn-eloping` · Audio, 3 minutes 58 seconds, recorded in 2015 by her grandson Alex Finnarn.
+
+After a dance, about half past twelve or one in the morning, she collected her things, called up the stairs to her mother, and went to Covington, Kentucky, with Chic, who was out of the Army. Her friend Rita went too. She says Ohio wanted couples to be 21 and Kentucky 18, and that men jumped on the running boards of cars coming off the bridge to ask if they were looking for some place to get married. Her father helped with money. Her mother was angry for a long time and came round. She doesn’t give the date. The marriage record has them in Newport, the next town over. Transcribed by speech recognition and not yet checked by ear.
+
+**Saved:** [Recording, 3 minutes 58 seconds](records/11-eloping_Selection.mp3)
+
+### [Marriage of Boyce H. Bankson and Mary E. Lephart, August 31, 1946](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-YQYD-N)
+
+`marriage-bankson-lephart-1946` · Campbell County, Kentucky, marriage records July–September 1946, book 189, page 182.
+
+The county clerk’s certificate. They married at Newport, both living in Ansonia. He was 22, born in Woodington, a factory worker. It gives her age as 21 and her birthplace as Ansonia, and both signed under the printed words “Both being duly sworn state they are Twenty-one years of age.” She was 18, by the March 26, 1928 birth date in her obituary. Their parents are Roy and Blanche Bankson and Fred and Mary Lephart. The page names no minister. Alex found it.
+
+[FamilySearch index entry](https://www.familysearch.org/ark:/61903/1:1:Q2DZ-GJQ9)
+
+### [“Marriage Touts Ensnared Couples Eloping to Northern Kentucky,” Cincinnati Magazine, November 16, 2021](https://www.cincinnatimagazine.com/article/marriage-touts-ensnared-cincinnati-couples-eloping-to-northern-kentucky/)
+
+`marriage-touts-2021` · By Greg Hand, quoting the Cincinnati Post and Enquirer.
+
+For about 50 years, men in Covington and Newport took tips for leading eloping couples to the license office and a preacher. It quotes the Enquirer of March 7, 1938, on touts at Newport who climbed on running boards until traffic backed up on the Central Bridge. A three-day wait for a license, from January 1, 1950, all but ended the trade. We haven’t seen the 1938 page itself.
 
 ### Boyce H. Bankson’s discharge paper, April 14, 1946
 
@@ -1427,7 +1449,7 @@ The real estate column lists lot 2 in Woodington, from Roy Bankson and his wife 
 
 ### Mary Evelyn Bankson on the Dunhams, family recording
 
-`recording-mary-evelyn-dunham` · Audio, 5 minutes 3 seconds, undated, saved by Alex Finnarn.
+`recording-mary-evelyn-dunham` · Audio, 5 minutes 3 seconds, recorded in 2015 by her grandson Alex Finnarn.
 
 How the Dunhams came to America, as she knew it: Richard Dunham, about five or six and heir to a title, was sent away by his nurse and renamed Singletary. She says her line comes through Nathaniel, a son of Richard’s son Jonathan, and Barack Obama’s through Nathaniel’s brother Benjamin, which makes her his ninth cousin. We haven’t traced her line that far. Transcribed by speech recognition and not yet checked by ear.
 
@@ -1435,7 +1457,7 @@ How the Dunhams came to America, as she knew it: Richard Dunham, about five or s
 
 ### Mary Evelyn Bankson on the speaking contest and college, family recording
 
-`recording-mary-evelyn-contest` · Audio, 2 minutes 54 seconds, undated, saved by Alex Finnarn.
+`recording-mary-evelyn-contest` · Audio, 2 minutes 54 seconds, recorded in 2015 by her grandson Alex Finnarn.
 
 She won bronze, silver and gold medals on the way to the state contest, where she came third of six, behind two boys. Her speech was “Peace Begins at Home.” She wanted to be a teacher, and her parents couldn’t afford college. Transcribed by speech recognition and not yet checked by ear.
 
@@ -1443,7 +1465,7 @@ She won bronze, silver and gold medals on the way to the state contest, where sh
 
 ### Mary Evelyn Bankson on their first jobs, family recording
 
-`recording-mary-evelyn-work` · Audio, 2 minutes 42 seconds, undated, saved by Alex Finnarn.
+`recording-mary-evelyn-work` · Audio, 2 minutes 42 seconds, recorded in 2015 by her grandson Alex Finnarn.
 
 She worked at the Backstay Welt Company in Union City and Chic at the body company there, which made buses. Both were laid off around one November. He answered an A&P ad and stayed 11 years, starting in produce and ending as assistant manager. She went back to waiting tables. Transcribed by speech recognition and not yet checked by ear.
 
@@ -1451,7 +1473,7 @@ She worked at the Backstay Welt Company in Union City and Chic at the body compa
 
 ### Mary Evelyn Bankson on the E & J Drive-In and Chic’s jobs, family recording
 
-`recording-mary-evelyn-drive-in` · Audio, 2 minutes 19 seconds, undated, saved by Alex Finnarn.
+`recording-mary-evelyn-drive-in` · Audio, 2 minutes 19 seconds, recorded in 2015 by her grandson Alex Finnarn.
 
 She waited tables at the E & J from 19 to 24, then worked about three years at a steel barrel factory. A&P moved Chic to Dayton for three years. Back in Greenville he left for Fuller Brush, and stayed 11 years. About 18 seconds with a living person’s birthday were cut from this copy. Transcribed by speech recognition and not yet checked by ear.
 
