@@ -2,7 +2,6 @@
 // The contents page. A new chapter lists itself here, in the order it is told.
 import { getCollection } from 'astro:content';
 import Page from '../layouts/Page.astro';
-import Trailer from '../components/Trailer.astro';
 import { at } from '../lib/site';
 
 const chapters = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
@@ -15,7 +14,6 @@ const description =
     <header>
       <h1>How we got to Greenville</h1>
       <p class="lede">{description}</p>
-      <Trailer />
     </header>
     <nav aria-labelledby="contents">
       <h2 id="contents">Contents</h2>
@@ -34,8 +32,15 @@ const description =
           ))
         }
       </ol>
-      <h2>The whole journey</h2>
+      <h2>Other ways in</h2>
       <div class="entry">
+        <p class="years">On film</p>
+        <div>
+          <h3><a href={at('/videos/')}>The videos</a></h3>
+          <p><cite>Two Suits of Clothes</cite>, a short film about a bound boy who grew up and went to court for the clothes he was promised. The trailer is there too.</p>
+        </div>
+      </div>
+      <div class="entry second">
         <p class="years">On a map</p>
         <div>
           <h3><a href={at('/story-map/index.html')}>The story map</a></h3>
@@ -49,8 +54,15 @@ const description =
           <p>Who everyone is, back from four grandparents, and where each of them comes into the story.</p>
         </div>
       </div>
-      <h2>What’s missing</h2>
+      <h2>The search</h2>
       <div class="entry">
+        <p class="years">So far</p>
+        <div>
+          <h3><a href={at('/how-we-found-it/')}>How we found it</a></h3>
+          <p>Where the records were, what the search taught us, and how to start on a family of your own.</p>
+        </div>
+      </div>
+      <div class="entry second">
         <p class="years">Your turn</p>
         <div>
           <h3><a href={at('/help/')}>Help fill the gaps</a></h3>

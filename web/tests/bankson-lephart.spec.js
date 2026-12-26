@@ -198,7 +198,7 @@ test('the film loads Vimeo only when it is played, and pauses when the reader mo
   await expect(link).toHaveAttribute('href', 'https://vimeo.com/1257967335');
   expect(asked).toEqual([]);
   await link.click();
-  await expect(page.locator('#stage iframe.trailer')).toHaveAttribute('src', /player\.vimeo\.com\/video\/1257967335\?.*dnt=1/);
+  await expect(page.locator('#stage iframe.video')).toHaveAttribute('src', /player\.vimeo\.com\/video\/1257967335\?.*dnt=1/);
   await expect.poll(() => page.frames().length).toBe(2);
   const player = page.frames()[1];
   await player.waitForFunction(() => Array.isArray(window.told));

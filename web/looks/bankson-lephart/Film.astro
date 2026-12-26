@@ -1,12 +1,12 @@
 ---
 // The film of Abraham's case, made by web/trailer/. It plays from Vimeo.
-import Trailer from '../../components/Trailer.astro';
-import poster from '../../trailer/film-poster.webp';
+import Video from '../../components/Video.astro';
+import { FILM } from '../../lib/videos';
 ---
 
 <figure>
-  <Trailer video="1257967335" poster={poster} label="Watch the film" title="The film of Abraham Bankson’s case" />
-  <figcaption>Just under six minutes, with sound. It plays from Vimeo.</figcaption>
+  <Video video={FILM} />
+  <figcaption>{FILM.length} It plays from Vimeo.</figcaption>
 </figure>
 
 <style>
@@ -16,7 +16,7 @@ import poster from '../../trailer/film-poster.webp';
     margin: 0 auto;
     text-align: center;
   }
-  figure :global(.trailer) {
+  figure :global(.video) {
     max-width: none;
     margin: 0;
   }
