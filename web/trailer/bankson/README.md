@@ -1,6 +1,6 @@
 # The Bankson film
 
-A short film, 5:41 long, of Abraham Bankson’s court case. It is [on Vimeo](https://vimeo.com/1257967335) and plays in [the Banksons and the Lepharts](../../content/chapters/bankson-lephart.mdx). The story comes from the [1853 court record](../../../research/transcripts/1853-bankson-v-hiller.md). What we imagined, and what we mustn’t suggest, is in the [shot list](../../../plans/archive/bankson-film.md).
+A short film, 5:44 long, of Abraham Bankson’s court case. It is [on Vimeo](https://vimeo.com/1257967335) and plays in [the Banksons and the Lepharts](../../content/chapters/bankson-lephart.mdx). The story comes from the [1853 court record](../../../research/transcripts/1853-bankson-v-hiller.md). What we imagined, and what we mustn’t suggest, is in the [shot list](../../../plans/archive/bankson-film.md).
 
 ## What is here
 
@@ -16,7 +16,7 @@ A short film, 5:41 long, of Abraham Bankson’s court case. It is [on Vimeo](htt
 
 Git leaves out two things it needs:
 
-- **The clips,** 59 files and about 570 MB, go in `clips/`. A copy is in Alex’s private film repository, with the voice auditions and the first rough cut.
+- **The clips,** 60 files and about 580 MB, go in `clips/`. A copy is in Alex’s private film repository, with the voice auditions and the first rough cut. `justice-close-01` came later, so add it there. It takes the place of `justice`, who was a younger man than the one at the hearing.
 - **The music,** `web/trailer/theme.mp3`, is “Watch Chimes” from *For a Few Dollars More*. It isn’t ours, so it stays out of the repository. A copy is in Google Drive.
 
 ## To make it again
