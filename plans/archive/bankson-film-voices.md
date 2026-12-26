@@ -14,7 +14,7 @@ Every part is below, shared so that nobody ever answers themself. More readers a
 - **Leave readers’ names out of the repository** while they are living, unless they say otherwise.
 - **Send each person** their part, the rough cut, and the section below on recording.
 
-“Fits in” is how many seconds the film has for the line before something else happens. Most readers will be slower than the computer, which is good. If the best take runs over, keep it, and the film can wait for it. That means changing the times in `lines.json` and the cuts in [shots.js](../../web/trailer/bankson/shots.js).
+“Fits in” is how many seconds the film has for the line before something else happens. Most readers will be slower than the computer, which is good. If the best take runs over, keep it, and the film can wait for it. That means changing the times in `lines.json` and the cuts in [shots.js](https://github.com/alexfinnarn/family-history/blob/41d61dd/web/trailer/bankson/shots.js).
 
 Lines from the court record are marked “record.” Read those exactly, odd grammar and all. The others are ours, so a reader can bend one to sound more natural, if it still says the same thing. Tell us, so the caption matches.
 

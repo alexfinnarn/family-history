@@ -36,6 +36,22 @@ export const ADDED = [{ id: 'enough', who: 'trustee', says: 'That’s enough. Ta
 /** Clips that came with black bars of their own, and how much closer to go to lose them. */
 export const BARS = { watch: 1.12, 'trustee-1-left': 1.15 };
 
+/** Where the chimes start in the theme, and the places in it that the trailer cuts on. */
+export const THEME = { from: 0, swell: 20.63, lands: 23, second: 25.33, last: 28.35 };
+/**
+ * What the jurors turn up, in cents, and when it lands. Like a slow clap: one, then another, then
+ * everybody. The last three have to dig.
+ */
+export const COINS = [
+  [8.4, 100], [10.8, 100], [13, 100], [14.3, 50], [15.1, 100],
+  ...[16, 16.6, 17.15, 17.6, 18, 18.35, 18.65, 18.95, 19.2, 19.45, 19.65, 19.85, 20.05, 20.2, 20.35, 20.5].map(at => [at, 250]),
+  ...[20.75, 20.95, 21.15, 21.35, 21.6].map(at => [at, 250]),
+  [21.9, 100], [22.2, 50], [22.65, 25],
+].map(([at, cents]) => ({ at, cents }));
+
+/** What the captions call them. */
+export const SPEAKERS = { trustee: 'A trustee', second: 'Another trustee', third: 'A third trustee', murphy: 'Murphy', judge: 'The judge', lawyer: 'The estate’s lawyer', estate: 'The estate', justice: 'The justice', margaret: 'Margaret', abraham: 'Abraham' };
+
 const BACK = [0.5, 0.25, 1.5];
 /** As far up as the picture goes, to keep the top of his hat. */
 const TALL = [0.5, 0, 1];
