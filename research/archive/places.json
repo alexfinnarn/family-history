@@ -10,6 +10,7 @@
   "loveland": {"name": "Loveland, Ohio", "lat": 39.2689, "lng": -84.2638, "pin": "town"},
   "mississippi": {"name": "Mississippi", "lat": 32.9715, "lng": -89.7348, "pin": "state"},
   "cincinnati": {"name": "Cincinnati, Ohio", "lat": 39.1013, "lng": -84.5127, "pin": "town"},
+  "newport": {"name": "Newport, Kentucky", "lat": 39.0914, "lng": -84.4958, "pin": "town"},
   "ohio": {"name": "Ohio", "lat": 40.4173, "lng": -82.9071, "pin": "state"},
   "darke-county": {"name": "Darke County, Ohio", "lat": 40.1688, "lng": -84.6314, "pin": "area"},
   "german-township": {"name": "German Township (now Liberty Township), Darke County, Ohio", "lat": 40.0495, "lng": -84.7433, "pin": "area", "labelFlip": true},

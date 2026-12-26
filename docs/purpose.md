@@ -15,6 +15,8 @@ It does two jobs, and the folders follow them:
 
 **A guess never looks like a fact.** Each event says how sure we are, and the site draws the difference. When we work something out, the reason is written beside it.
 
+**Stop at the grandparents.** The story is how we got to Greenville, and it ends with Theodore Lincoln, Jeannie, Chic and Mary Evelyn. Their children and grandchildren get a mention where the story needs one, never a passage of their own, and we don't ask readers for more about them. Growing up in Greenville is a different project.
+
 **Say what we don't know.** Searches that found nothing are logged, conflicts between records are left in view, and a chapter ends with what is still open and what a relative could add.
 
 **Tell the truth plainly.** Divorces, a child bound out by the township and other hard facts about people who have died are part of the story. They get a source like anything else.

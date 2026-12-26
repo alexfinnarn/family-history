@@ -651,3 +651,20 @@ Searched the *Daily Advocate* for `Finnarn` with `trotter`, `harness horses` and
 - **Read:** [Lotta Expense’s track record](records/1937-lotta-expense-track-mark.jpg), [October 8, 1937, page 8](https://www.newspapers.com/image/651115989/).
 - **Seen only in search results:** Theodore training a pacing filly in [March](https://www.newspapers.com/image/651126059/) and [May 1930](https://www.newspapers.com/image/651132377/), Booker Guy winning at [Raleigh in October 1935](https://www.newspapers.com/image/651143130/) and still racing in 1936, and Lotta Expense racing until at least [August 1939](https://www.newspapers.com/image/651107300/).
 - **Not found:** Ora driving in a race himself. Tom Carlock and Roy Reigle drove in the stories we read.
+
+## Alex’s answers, and where the story stops, December 26, 2026
+
+- **From Alex:** he made the recordings of Mary Evelyn, his grandmother, in 2015, and he is the one asking the questions.
+- **Family memory:** his parents met working on the McGovern campaign in 1972.
+- **Decided:** the story stops with the four grandparents. The help page no longer asks for pictures or stories of growing up at 3153, how Ted and Holly met, or anything from Ted’s campaigns, and the open tasks about those are gone from [next.md](next.md).
+- **Follows from the first answer:** the cut of how she met Chic ends as Alex asks about eloping, so he may have her answer in the whole recording.
+- **Decided:** the two 1972 campaign clippings stay in `records/` as filed. No chapter uses them.
+
+### They eloped
+
+- **Recording, from Alex:** [Mary Evelyn on eloping](records/11-eloping_Selection.mp3), 3 minutes 58 seconds, from the same 2015 interview. [Transcribed](transcripts/mary-evelyn-recordings.md#eloping) with speech recognition on Alex’s Mac and not yet checked by ear. Nothing in it had to be cut. It answers the question the other clip stopped on: they went to Covington, Kentucky, on the spur of the moment, after a dance. That probably explains why the *Daily Advocate* searches found no wedding. She gives no date.
+- **Read:** [Cincinnati Magazine on the marriage touts](https://www.cincinnatimagazine.com/article/marriage-touts-ensnared-cincinnati-couples-eloping-to-northern-kentucky/). It quotes the *Enquirer* of March 7, 1938, on touts climbing on running boards at Newport, which backs up what she remembered about Covington. We haven’t seen the 1938 page.
+- **Not settled:** her ages, 21 in Ohio and 18 in Kentucky. Web summaries of the old laws agree on Ohio and not on Kentucky, so the chapter gives them as hers.
+- **Read:** [their marriage certificate](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-YQYD-N), Campbell County, Kentucky, book 189, page 182, image 698 of 1,021. Alex found it on FamilySearch, and we read the page in his Chrome. They married at Newport on Saturday, August 31, 1946. Our guess had been April to August. It gives his age as 22, written over another figure, and hers as 21, and both signed the clerk’s oath that they were 21. She was 18. FamilySearch’s index has him as Boyce A., as the clerk wrote it, but he signed Boyce H.
+- **Two disagreements:** she remembered Covington, and the record says Newport, which is next to it. She said 18 was old enough in Kentucky, but she swore to 21. The magazine says touts told young brides to do that, needed or not. We don’t know whether anybody told her.
+- **Also:** Chic died on August 28, 2014, three days before their 68th anniversary.

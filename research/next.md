@@ -85,13 +85,9 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 What any reader could send is in the `gaps` of each chapter in [web/content/chapters/](../web/content/chapters/), which the site’s “Help fill the gaps” page and its email links are made from. Add new ones there. These are the ones to ask particular people:
 
-- From Holly: did Chic ever speak of Gunskirchen? Did he run the Chuck Wagon before 1971 or after 1974, and what did it look like? When were the recordings of Mary Evelyn made, and are there more?
+- From Holly: did Chic ever speak of Gunskirchen? Did he run the Chuck Wagon before 1971 or after 1974, and what did it look like?
 - From whoever has the photographs: is anything written on the back of [Theodore in uniform](records/theodore-finnarn-fireman.jpg), [the firehouse](records/greenville-firehouse-horses.jpg), [the two men in caps](records/two-men-in-caps.jpg) or [Ted on the pony](records/theodore-lincoln-finnarn-pony.jpg)? Alex doesn’t know who the two men are, so someone older might.
-- Did Chic and Mary Evelyn elope? The [recording of how they met](records/12b-meet-chic_Selection.mp3) stops as somebody asks “Did you plan the elope?”, by speech recognition. Whoever has the whole interview has her answer. If they did, the record may be outside Darke County.
-- Chic and Mary Evelyn’s marriage record, most likely April to August 1946. The *Daily Advocate* searches didn’t find it, so the probate court’s marriage book is next, in FamilySearch’s [Ohio, County Marriages](https://www.familysearch.org/search/collection/1614804).
 - From Ted: was the 1966 barn fire at 3153 or at the Butler Township farm? Does he have anything about his father’s Feed Grains Council? Did Orie buy any farms besides the one in Butler Township? Does he have the pictures of the double wedding in Aberdeen, or Theodore Lincoln’s discharge papers? The papers should give the dates he left for Europe and came back.
-- From Ted and Holly: which campaign did they meet on, and was it 1972? (He ran for the Ohio House that November; see the log.) Which race had the slogan “Lincoln had a beard,” was it 1978, and did he win? Does anyone have a poster, a button, an ad or a photograph? And was the slogan only about the president, or also a nod to his father’s middle name?
-- After asking them: search the *Daily Advocate* on [Newspapers.com](https://www.newspapers.com/) by hand for `Finnarn`, first in November 1978 for the result of the judge’s race and any ads, then in October and November 1972. Alex doesn’t want more on the politics for now.
 
 ## Copies to save
 
