@@ -1,0 +1,74 @@
+---
+// The videos made by web/trailer/: the short film first, then the trailer.
+import Page from '../layouts/Page.astro';
+import Video from '../components/Video.astro';
+import { at } from '../lib/site';
+import { FILM, TRAILER } from '../lib/videos';
+
+const description = 'A short film from the family’s story, and the trailer for all of it.';
+---
+
+<Page title="The videos | How we got to Greenville" description={description}>
+  <main>
+    <p class="running-head"><a href={at('/')}>How we got to Greenville</a></p>
+    <h1>The videos</h1>
+    <p class="lede">{description}</p>
+
+    <section aria-labelledby="film">
+      <h2 id="film">Two Suits of Clothes</h2>
+      <Video video={FILM} />
+      <p class="length">{FILM.length} It plays from Vimeo.</p>
+      <p>
+        On Christmas Day 1833, the township bound out Abraham Bankson, two years old, to a farmer named Benjamin Murphy. He was to work until he turned 21, and leave with a
+        new Bible and two suits of clothes. He said the clothes never came, and he went to court for them.
+      </p>
+      <p>
+        The names, the dates and the money come from the court’s own books. Lines with an asterisk are imagined, and the pictures and the voices are made with AI. <a
+          href={at('/chapters/bankson-lephart/#a-poor-boy')}>Read his story, with the records</a>.
+      </p>
+    </section>
+
+    <section aria-labelledby="trailer">
+      <h2 id="trailer">The trailer</h2>
+      <Video video={TRAILER} loading="lazy" />
+      <p class="length">{TRAILER.length} It plays from Vimeo.</p>
+      <p>Made to announce this site at Christmas 2026. <a href={at('/')}>Start with the chapters</a>.</p>
+    </section>
+  </main>
+</Page>
+
+<style>
+  main {
+    max-width: 55rem;
+    margin-inline: auto;
+    padding: 1.25rem clamp(1.25rem, 4vw, 3.5rem) 5rem;
+  }
+  .running-head {
+    margin: 0;
+    font-size: 1.1rem;
+    text-align: center;
+  }
+  h1 {
+    margin: clamp(2.5rem, 6vw, 4rem) 0 0;
+    font-size: clamp(2.25rem, 1.5rem + 3vw, 3.5rem);
+    line-height: 1.1;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .lede {
+    text-align: center;
+    text-wrap: balance;
+  }
+  h2 {
+    margin: clamp(2.5rem, 6vw, 3.5rem) 0 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--ink);
+    font-size: 1.4rem;
+    line-height: 1.3;
+  }
+  .length {
+    margin-top: 0.7rem;
+    font-size: 1.05rem;
+    font-style: italic;
+  }
+</style>

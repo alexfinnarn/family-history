@@ -2,7 +2,9 @@
 // "Died From Scarlet Fever," The Democratic Advocate, September 30, 1897, page 3, line
 // for line. We show the words and link to the image; see README.md. The size leaves room
 // for the whole column and its caption, however short the pane is.
-const SOURCE = 'https://www.newspapers.com/image/654003507';
+import { getEntry } from 'astro:content';
+
+const SOURCE = (await getEntry('sources', 'advocate-1897'))!.data.url!;
 const HEADING = 'Died From Scarlet Fever.';
 const LINES = [
   'Tommy, the five-year-old son of',

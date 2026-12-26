@@ -6,7 +6,8 @@ import { slug } from './site';
 export const CONTACT = 'alex.finnarn@gmail.com';
 
 const PUBLISHED = 'https://alexfinnarn.github.io/family-history';
-export const ISSUES = 'https://github.com/alexfinnarn/family-history/issues/new/choose';
+export const REPO = 'https://github.com/alexfinnarn/family-history';
+export const ISSUES = `${REPO}/issues/new/choose`;
 
 const mail = (subject: string, body: string[]) =>
   `mailto:${CONTACT}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.join('\r\n'))}`;

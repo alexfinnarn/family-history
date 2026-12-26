@@ -1,0 +1,230 @@
+---
+// Where the records came from and what the search taught us, for anyone who wants to help or start
+// their own. The full list stays in research/sources.md, so the story isn't buried under it.
+import Page from '../layouts/Page.astro';
+import Excerpt from '../components/Excerpt.astro';
+import Source from '../components/Source.astro';
+import Viewer from '../components/Viewer.astro';
+import { REPO } from '../lib/contact';
+import { at } from '../lib/site';
+import ad1916 from '../../research/records/1916-darke-farm-directory-p249.jpg';
+import banksonCuts from '../looks/bankson-lephart/crops.json';
+import { CROPS } from '../looks/bankson-lephart/papers';
+import liveryCuts from '../looks/livery/crops.json';
+
+const description = 'Where the records were, what the search taught us, and how to start on a family of your own.';
+---
+
+<Page title="How we found it | How we got to Greenville" description={description}>
+  <main>
+    <p class="running-head"><a href={at('/')}>How we got to Greenville</a></p>
+    <h1>How we found it</h1>
+    <p class="lede">{description}</p>
+
+    <h2>It starts with the family</h2>
+    <p>The best leads were already ours: clippings, photographs, and an interview with Mary Evelyn from 2015.</p>
+    <p>
+      We searched the newspapers for her wedding to Chic and found nothing. Then we listened to her <a href={at('/chapters/family/#some-place-to-get-married')}
+        >tell how they eloped</a
+      > to Covington, Kentucky. The <Source id="marriage-bankson-lephart-1946">marriage certificate</Source> turned up in Newport, the next town over.
+    </p>
+
+    <h2>Where we looked</h2>
+    <ul class="list">
+      <li>
+        <h3><a href="https://www.familysearch.org/">FamilySearch</a></h3>
+        <p class="cost">Free, with an account</p>
+        <p>
+          More of this story came from here than from anywhere else: marriages, deaths, census pages, court books. It has <Source id="court-bankson-hiller-1853"
+            >Abraham Bankson’s lawsuit</Source
+          > and the <Source id="passenger-jeannie-1946">passenger list with Jeannie on it</Source>. Its terms don’t let us show its pages here, so we link to them.
+        </p>
+      </li>
+      <li>
+        <h3><a href="https://www.newspapers.com/">Newspapers.com</a></h3>
+        <p class="cost">Paid</p>
+        <p>
+          The Greenville <cite>Daily Advocate</cite> has the things no courthouse kept, like <Source id="clawson-100-1958">a card from Eisenhower</Source> and <Source
+            id="booker-guy-1935">a horse having a good year</Source
+          >. Search for the farm, the business and the horse, not only the person. “Finnarn farm” found <Source id="barn-fire-1966">a barn fire</Source> that people’s names had missed.
+        </p>
+      </li>
+      <li>
+        <h3><a href="https://archive.org/">The Internet Archive</a></h3>
+        <p class="cost">Free</p>
+        <p>
+          County histories, directories and old census films, including <Source id="darke-1914-finnarn">the 1914 book</Source> with the Finnarns’ own account of themselves. A text search
+          of the 1916 directory misses this ad. The list of advertisers at the front led us to it.
+        </p>
+        <Excerpt
+          name="ad-1916"
+          cut={liveryCuts['ad-1916']}
+          scan={ad1916}
+          source="directory-1916-finnarn"
+          title="Page 249, Farm Journal directory of Darke County, 1916"
+          words="Theo. Finnarn, Livery and Feed Stables. Phone 81. Auto Livery. Northeast corner, Public Square, Greenville, Ohio"
+          label="Farm Journal directory, 1916, page 249"
+        />
+      </li>
+      <li>
+        <h3><a href="https://www.loc.gov/">The Library of Congress</a></h3>
+        <p class="cost">Free</p>
+        <p>
+          <Source id="sanborn-1898">Fire insurance maps</Source> that draw every building around Public Square, and the <cite>Greenville Journal</cite> up to 1918. The paper printed <Source
+            id="journal-county-livery-1910">the county’s bills</Source
+          >, so we can see what it paid Theodore’s livery.
+        </p>
+      </li>
+      <li>
+        <h3><a href="https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search">The Darke County Recorder</a></h3>
+        <p class="cost">Free</p>
+        <p>
+          The old deed books. They aren’t indexed by name, but each deed cites the one before it, so you can follow <a href={at('/chapters/family/#the-land-at-3153')}>a farm</a> back from owner to owner.
+        </p>
+      </li>
+      <li>
+        <h3><a href="https://1950census.archives.gov/">The National Archives</a></h3>
+        <p class="cost">Free</p>
+        <p>The 1950 census, the newest one open to the public. <Source id="census-1950-boyce-bankson">Chic is selling groceries and Mary Evelyn is waiting tables</Source>.</p>
+      </li>
+    </ul>
+
+    <h2>What we learned</h2>
+    <ol class="list lessons">
+      <li>
+        <h3>Read the page, not just the search result.</h3>
+        <p>Two indexes gave two days for Thomas Finnarn’s death, April 14 and October 15. <Source id="death-thomas-finnarn-1920">His certificate</Source> says October 14.</p>
+      </li>
+      <li>
+        <h3>Spell it wrong on purpose.</h3>
+        <p>That certificate is indexed under “Finnam.” And here is Abraham Bankson at 18, as the census taker wrote him.</p>
+        <Excerpt
+          name="murphy-1850"
+          cut={banksonCuts['murphy-1850']}
+          {...CROPS['murphy-1850']}
+          label="“Abraham Banxston,” 1850"
+        />
+      </li>
+      <li>
+        <h3>Notice the neighbors.</h3>
+        <p>
+          The same three men helped settle <Source id="probate-murphy-1852">Benjamin Murphy’s estate</Source> and then <Source id="probate-abraham-bankson-1859">Abraham’s</Source>. That’s much of why
+          we think the Abraham who sued and the Abraham in our family are one man.
+        </p>
+      </li>
+      <li>
+        <h3>When two accounts disagree, keep both.</h3>
+        <p>Mary Evelyn remembered Covington, and the certificate says Newport. The story gives both, and says where each comes from.</p>
+      </li>
+      <li>
+        <h3>Write down what you didn’t find.</h3>
+        <p>It saves looking twice, and it keeps a guess from turning into a fact.</p>
+      </li>
+    </ol>
+    <p class="after">
+      Much of the searching, reading and note-keeping was done with an AI assistant, Claude. It’s quick, and it makes mistakes. That’s one more reason every claim links to its record: you can check us.
+    </p>
+
+    <h2>Starting your own</h2>
+    <ol class="steps">
+      <li>Ask the oldest people you know, and record them.</li>
+      <li>Find one marriage or death certificate. It often names the parents, and that takes you back a generation.</li>
+      <li>Follow the family through the census, ten years at a time. Then try the newspaper.</li>
+      <li>Write down where each fact came from, on the day you find it.</li>
+      <li>Leave out private details about anyone living.</li>
+    </ol>
+    <p>
+      Ours is all public: <a href={`${REPO}/blob/main/research/sources.md`}>every record we used</a>, and <a href={`${REPO}/blob/main/research/log.md`}>a log of what we checked and what it showed</a>.
+    </p>
+    <p>If you have something that belongs in this story, <a href={at('/help/')}>help fill the gaps</a>.</p>
+  </main>
+  <Viewer />
+</Page>
+
+<style>
+  main {
+    max-width: 44rem;
+    margin-inline: auto;
+    padding: 1.25rem clamp(1.25rem, 4vw, 3.5rem) 5rem;
+  }
+  .running-head {
+    margin: 0;
+    font-size: 1.1rem;
+    text-align: center;
+  }
+  h1 {
+    margin: clamp(2.5rem, 6vw, 4rem) 0 0;
+    font-size: clamp(2.25rem, 1.5rem + 3vw, 3.5rem);
+    line-height: 1.1;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .lede {
+    text-align: center;
+    text-wrap: balance;
+  }
+  h2 {
+    margin: clamp(2.5rem, 6vw, 3.5rem) 0 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--ink);
+    font-size: 1.4rem;
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    line-height: 1.3;
+  }
+  .list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .list > li {
+    padding-block: 1.25rem;
+  }
+  .list > li:first-child {
+    padding-top: 0;
+  }
+  .list > li + li {
+    border-top: 1.5px solid var(--rule);
+  }
+  .list p {
+    margin: 0.35rem 0 0;
+  }
+  .cost {
+    font-size: 1.05rem;
+    font-style: italic;
+  }
+  .list :global(figure) {
+    max-width: 30rem;
+    margin-top: 1rem;
+  }
+  .lessons {
+    counter-reset: lesson;
+  }
+  .lessons > li {
+    position: relative;
+    padding-left: 2.25rem;
+    counter-increment: lesson;
+  }
+  .lessons > li::before {
+    content: counter(lesson) '.';
+    position: absolute;
+    left: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .after {
+    margin-top: 1.25rem;
+  }
+  .steps {
+    margin: 0 0 1.1em;
+    padding-left: 1.6em;
+  }
+  .steps li + li {
+    margin-top: 0.5rem;
+  }
+</style>

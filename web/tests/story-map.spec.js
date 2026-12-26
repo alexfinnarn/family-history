@@ -1,6 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { test, expect } = require('@playwright/test');
+const { default: AxeBuilder } = require('@axe-core/playwright');
 
 const SCREENSHOT_DIR = path.join(process.cwd(), 'test-results', 'screenshots');
 
@@ -156,5 +157,17 @@ test('each family has a shareable timeline with a common ending', async ({ page 
   await expect(page).toHaveURL(/#farmers$/);
   await branch.selectOption('all');
   await expect(page).toHaveURL(/\/#bound$/);
+  assertNoRuntimeErrors(page);
+});
+
+test('has no accessibility violations axe can find', async ({ page }) => {
+  await page.goto('./');
+  await expect(page.locator('#title')).not.toBeEmpty();
+  const initial = await new AxeBuilder({ page }).analyze();
+  expect(initial.violations.map(v => `${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
+  await page.locator('#objects button').first().click();
+  await expect(page.locator('dialog#story')).toBeVisible();
+  const open = await new AxeBuilder({ page }).analyze();
+  expect(open.violations.map(v => `${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
   assertNoRuntimeErrors(page);
 });

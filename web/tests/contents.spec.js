@@ -55,6 +55,12 @@ test('the story map opens from the front page, shows its book pages, and links b
   // Each stop leads to the chapter that tells it.
   const chapters = await page.evaluate(() => [...new Set(window.FAMILY.stops.map(s => s.chapter))]);
   for (const id of chapters) expect((await page.request.get(`/chapters/${id}/`)).ok(), id).toBe(true);
+  // MapLibre is served from the site itself rather than unpkg.com.
+  const mapHtml = await (await page.request.get('/story-map/index.html')).text();
+  expect(mapHtml).not.toContain('unpkg.com');
+  for (const asset of ['/story-map/maplibre-gl.js', '/story-map/maplibre-gl.css']) {
+    expect((await page.request.get(asset)).ok(), asset).toBe(true);
+  }
   await expect(page.locator('#chapter a')).toHaveAttribute('href', /^\.\.\/chapters\/[\w-]+\/$/);
   expect(missing).toEqual([]);
   await page.getByRole('link', { name: 'How we got to Greenville' }).click();
@@ -70,13 +76,76 @@ test('the front page fits small screens and passes the accessibility check', asy
   }
 });
 
-test('the trailer loads Vimeo only when it is played', async ({ page }) => {
+test('the front page leads to the videos, with the film first and no player of its own', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('.video, iframe')).toHaveCount(0);
+  await page.getByRole('link', { name: 'The videos' }).click();
+  await expect(page).toHaveURL('/videos/');
+  await expect(page.locator('h2')).toHaveText(['Two Suits of Clothes', 'The trailer']);
+  await page.getByRole('link', { name: 'Read his story, with the records' }).click();
+  await expect(page).toHaveURL('/chapters/bankson-lephart/#a-poor-boy');
+  await expect(page.locator('#a-poor-boy')).toHaveCount(1);
+  await page.goBack();
+  await page.getByRole('link', { name: 'How we got to Greenville' }).click();
+  await expect(page).toHaveURL('/');
+});
+
+test('a video loads Vimeo only when it is played', async ({ page }) => {
   const asked = [];
   page.on('request', r => r.url().includes('vimeo') && asked.push(r.url()));
-  await page.goto('/');
-  const link = page.getByRole('link', { name: 'Watch the trailer' });
-  await expect(link).toHaveAttribute('href', 'https://vimeo.com/1257689880');
+  await page.route(url => url.hostname !== '127.0.0.1', route =>
+    route.request().url().includes('player.vimeo.com')
+      ? route.fulfill({ contentType: 'text/html', body: '<title>player</title><script>told = []; onmessage = e => told.push(e.data)</script>' })
+      : route.abort(),
+  );
+  await page.goto('/videos/');
+  const videos = [['Watch the film', '1257967335'], ['Watch the trailer', '1257689880']];
+  for (const [name, id] of videos) await expect(page.getByRole('link', { name })).toHaveAttribute('href', `https://vimeo.com/${id}`);
   expect(asked).toEqual([]);
-  await link.click();
-  await expect(page.locator('iframe.trailer')).toHaveAttribute('src', /player\.vimeo\.com\/video\/1257689880\?.*dnt=1/);
+  await page.getByRole('link', { name: 'Watch the film' }).click();
+  const firstFrame = page.locator('iframe.video[src*="1257967335"]');
+  await expect(firstFrame).toHaveAttribute('src', /player\.vimeo\.com\/video\/1257967335\?.*dnt=1/);
+  await expect(firstFrame).toHaveAttribute('tabindex', '-1');
+  await expect(firstFrame).toBeFocused();
+  await expect.poll(() => page.frames().length).toBe(2);
+  const player = page.frames()[1];
+  await player.waitForFunction(() => Array.isArray(window.told));
+  await page.getByRole('link', { name: 'Watch the trailer' }).click();
+  await expect(page.locator('iframe.video[src*="1257689880"]')).toHaveAttribute('src', /player\.vimeo\.com\/video\/1257689880\?.*dnt=1/);
+  await expect.poll(() => player.evaluate(() => window.told)).toContain('{"method":"pause"}');
+});
+
+for (const path of ['/videos/', '/how-we-found-it/']) {
+  test(`${path} fits small screens and passes the accessibility check`, async ({ page }) => {
+    await page.goto(path);
+    for (const width of [1280, 390, 320]) {
+      await page.setViewportSize({ width, height: 640 });
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${width} wide`).toBe(true);
+      expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+    }
+  });
+}
+
+test('how we found it is linked from the front and from help, and its records open', async ({ page }) => {
+  await page.goto('/help/');
+  await page.getByRole('link', { name: 'How we found it' }).click();
+  await expect(page).toHaveURL('/how-we-found-it/');
+  await page.goto('/');
+  await page.getByRole('link', { name: 'How we found it' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('How we found it');
+  await page.getByRole('link', { name: 'See the whole page: Greenville Township, Darke County, August 1850' }).click();
+  await expect(page.locator('#viewer')).toBeVisible();
+  await expect(page.locator('#viewer-original')).toHaveAttribute('href', /archive\.org/);
+  await page.getByRole('button', { name: 'Close' }).click();
+  // Our own copies, the excerpts and the way to help all have to be there.
+  const own = await page.locator('main a[href^="/"]').evaluateAll(all => all.map(a => a.getAttribute('href')));
+  const pictures = await page.locator('main img').evaluateAll(all => all.map(i => i.getAttribute('src')));
+  expect(pictures.length).toBe(2);
+  for (const url of new Set([...own.map(u => u.split('#')[0]), ...pictures])) expect((await page.request.get(url)).ok(), url).toBe(true);
+  // Hash targets into chapters must exist on the target page.
+  for (const href of own.filter(u => u.includes('#'))) {
+    const [path, hash] = href.split('#');
+    await page.goto(path);
+    await expect(page.locator(`[id="${hash}"]`), href).toHaveCount(1);
+  }
 });

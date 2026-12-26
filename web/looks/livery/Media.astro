@@ -28,7 +28,7 @@ interface Props {
 }
 const { name } = Astro.props;
 const history = await getEntry('sources', 'darke-1914-finnarn');
-const street = openPage(broadway, 'Page 531, Historical Collections of Ohio, by Henry Howe', 'https://archive.org/details/historicalcollec01inhowe/page/531/mode/1up');
+const street = openPage(broadway, 'Page 531, Historical Collections of Ohio, by Henry Howe', (await getEntry('sources', 'howe-broadway-1886'))!.data.url);
 ---
 
 <div class="media" data-name={name}>

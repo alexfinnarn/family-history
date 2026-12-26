@@ -83,6 +83,19 @@ test('every link into the story opens a real passage, and every chapter links ba
   }
 });
 
+test('saved clippings open in the viewer on a person page instead of leaving for Newspapers.com', async ({ page }) => {
+  await page.goto('/family/alice-clawson/');
+  const link = page.locator('.facts .origins a[data-zoom]').filter({ hasText: 'Century Mark' }).first();
+  await expect(link).toHaveAttribute('data-original', /newspapers\.com/);
+  await link.click();
+  const viewer = page.locator('#viewer');
+  await expect(viewer).toBeVisible();
+  await expect(page.locator('#viewer-original')).toHaveAttribute('href', /newspapers\.com/);
+  await expect(viewer.locator('canvas').first()).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(viewer).toBeHidden();
+});
+
 test('the pages fit small screens and pass the accessibility check', async ({ page }) => {
   for (const path of ['/family/', '/family/thomas-finnarn/', '/family/clarissa-knowles/', '/family/clara-knowles/', '/family/barzilia-bankson/', '/family/rachel-fisher/']) {
     await page.goto(path);

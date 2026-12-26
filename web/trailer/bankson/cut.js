@@ -4,8 +4,11 @@
 // move as [across, down, how close] at each end; `loud`, for the clip's own sound; `lid`, when a
 // watch opens or shuts; `melt`, seconds to dissolve in from the shot before;
 // `hold`, to stop on the shot's last picture while the next one dissolves in; `card`, a card the
-// film draws in place of a clip; `flash`, a card over part of a shot, as [card, from, to]. `voices` are readings from off screen, in seconds from the start
-// of their scene. Lines said on camera are in HEARD, in seconds from the start of their clip.
+// film draws in place of a clip; `plain`, without the light or the push its scene has;
+// `negative`, black for white, as the seconds it starts to turn, has turned, starts back and is
+// back; `flash`, a card over part of a shot, as [card, from, to]. `voices` are readings from off
+// screen, in seconds from the start of their scene. Lines said on camera are in HEARD, in seconds
+// from the start of their clip.
 
 /** When each line starts and ends in the clip that speaks it. */
 export const HEARD = {
@@ -20,7 +23,7 @@ export const HEARD = {
   'hearing-stands': [['leave', 3.2, 8.6]],
   'hearing-ever': [['ever', 0.2, 4.4]],
   widow: [['never', 6.5, 9.4]],
-  justice: [['asks', 0.7, 4.4], ['pays', 5, 7.1]],
+  'justice-close-01': [['asks', 0.6, 4.5], ['pays', 5.6, 7.3]],
   'lawyer-appeal': [['appeal', 0.4, 3.5]],
   'lawyer-promise': [['promise', 0.7, 5]],
   'judge-ruling': [['ruling', 0.5, 2.7], ['heard', 3.2, 5.6]],
@@ -36,8 +39,15 @@ export const BARS = { watch: 1.12, 'trustee-1-left': 1.15 };
 const BACK = [0.5, 0.25, 1.5];
 /** As far up as the picture goes, to keep the top of his hat. */
 const TALL = [0.5, 0, 1];
+/** Murphy's door at the end, close enough to keep the floor out: when Abraham walks away, his shadow
+ * comes loose there and lies about like a bowl. */
+const DOORWAY = [0.5, 0, 1.3];
 /** Slow moves in, from one closeness to another, on a face or whatever else is at that place. */
 const into = (from, to, across = 0.5, down = 0.35) => ({ view: [[across, down, from], [across, down, to]] });
+
+/** Closer on each of them in `table`, where they are all in one room. ALONG goes from the trustees across to Murphy. */
+const BOY = into(1.7, 1.82, 0.17, 0.6);
+const ALONG = { view: [[0.65, 0.42, 2.1], [0.97, 0.4, 2.5]] };
 
 export const CUT = [
   {
@@ -50,12 +60,19 @@ export const CUT = [
       // From the window outside to the same window from within.
       ['window', 4, { loud: 2, melt: 1.3, ...into(1, 1.1, 0.46, 0.55) }], ['trustee-1-left', 4.5, into(1, 1.06, 0.5, 0.5)], ['trustee-2-forward', 3.4, into(1, 1.06)], ['trustee-3-two', 4.8, into(1, 1.12)],
       ['window', 2.5, { loud: 2, from: 4, ...into(1.1, 1.17, 0.46, 0.55) }], ['trustee-2-feeding', 4.4, into(1.06, 1.12)], ['trustee-1-speaks', 4, into(1.06, 1.18)],
-      ['door-match', 5, { loud: 3, ...into(1, 1.12) }], ['door', 4.5, into(1.25, 1.6, 0.5, 0.3)], ['door-watch', 4, { lid: 2.4, ...into(1.3, 1.6, 0.5, 0.35) }],
+      // His cigar is lit in one clip, not yet smoking at the start of the next, and out in the
+      // third, so we look away between them, and `door` starts where the smoke does.
+      ['door-match', 5, { loud: 3, ...into(1, 1.12) }], ['trustee-1-speaks', 1.4, into(1.3, 1.36)], ['window-alone', 1.8, { from: 2, loud: 2, ...into(1.5, 1.6, 0.46, 0.75) }],
+      ['door', 3.1, { from: 1.4, ...into(1.35, 1.6, 0.5, 0.3) }], ['trustee-2-forward', 1.2, { from: 2.75, ...into(1.2, 1.26) }], ['door-watch', 4, { lid: 2.4, ...into(1.3, 1.6, 0.5, 0.35) }],
       ['deliberate', 5, into(1, 1.12, 0.65, 0.45)], ['window-alone', 5.5, into(1.1, 1.35, 0.46, 0.6)], ['thats-enough', 3.8, into(1.1, 1.2)],
     ],
   },
   {
-    id: 'table', events: ['abraham-bankson-bound-out'], shots: [['table', 13, { melt: 0.8 }], ['watch-close', 4, { lid: 2.1, ...into(1.3, 1.5, 0.5, 0.35) }]],
+    id: 'table', events: ['abraham-bankson-bound-out'], shots: [
+      // One picture, looked at as the paper names them: the boy, the trustees, then Murphy.
+      ['table', 1.9, { melt: 0.8 }], ['table', 2.5, { from: 1.9, ...BOY }], ['table', 3.6, { from: 4.4, ...ALONG }],
+      ['table', 5, { from: 8, ...into(1, 1.12, 0.66, 0.5) }], ['watch-close', 4, { lid: 2.1, ...into(1.3, 1.5, 0.5, 0.35) }],
+    ],
     voices: [['bound', 0.6]],
   },
   // The lid snaps shut, the music stops, and there is the title.
@@ -75,7 +92,9 @@ export const CUT = [
     // As he sits up the clip shows the outline of his face, and we never see that, so he is lying
     // down and then he is up. The clip's last picture holds for the rest, under the light.
     id: 'pegs', events: ['abraham-bankson-lawsuit'], fades: [0.9, 0.5],
-    shots: [['bed', 2.5, { hold: true }], ['bed', 14.5, { from: 5.5, melt: 1 }]],
+    shots: [['bed', 2.5, { hold: true }], ['bed', 3.8, { from: 5.5, melt: 1 }],
+      // What he had, as the paper says what he was owed.
+      ['apparel', 2.3, { from: 1.2, plain: true }], ['bed', 8.4, { from: 9.3 }]],
     // In on the pegs, with the light on them and nothing hanging there.
     push: [8.5, 17, [0.86, 0.3, 1.5]],
     voices: [['bible', 1.5], ['suits', 5.5]],
@@ -84,8 +103,10 @@ export const CUT = [
   {
     id: 'hearing', events: ['abraham-bankson-trial'], fades: [0.8, 0.6],
     shots: [
-      ['hearing', 12.3, into(1, 1.1, 0.55, 0.5)], ['hearing-clothed', 11.5, into(1.1, 1.25, 0.65, 0.4)], ['hearing-stands', 9.2, into(1.1, 1.45, 0.36, 0.35)], ['hearing-ever', 4.7, into(1.3, 1.45, 0.66, 0.4)],
-      ['widow', 9.9, into(1, 1.4)], ['justice', 7.7, { flash: ['claim', 2.3, 4.7], ...into(1, 1.12) }],
+      // The bench while the men are named, then Margaret from behind as she is.
+      ['hearing', 2], ['hearing', 2.6, { from: 2, ...into(1.6, 1.7, 0.12, 0.5) }], ['hearing', 4.2, { from: 4.6, ...into(1.5, 1.65, 0.56, 0.35) }], ['hearing', 3.5, { from: 8.8, ...into(1, 1.1, 0.65, 0.4) }],
+      ['hearing-clothed', 11.5, into(1.1, 1.25, 0.65, 0.4)], ['hearing-stands', 9.2, into(1.1, 1.45, 0.36, 0.35)], ['hearing-ever', 4.7, into(1.3, 1.45, 0.66, 0.4)],
+      ['widow', 9.9, into(1, 1.4)], ['justice-close-01', 7.7, { flash: ['claim', 2.3, 4.7], ...into(1.15, 1.35, 0.45, 0.3) }],
     ],
     voices: [['sworn', 1]],
     cards: [[6.2, 8.8, 'Margaret is Murphy’s widow.'], [8.9, 11.8, 'The record doesn’t give their words. We imagine them.']],
@@ -93,7 +114,7 @@ export const CUT = [
   {
     id: 'argue', events: ['abraham-bankson-trial'], fades: [0.5, 0.4],
     shots: [
-      ['lawyer-appeal', 4, into(1, 1.06)], ['table', 10, { melt: 0.8, view: [[0.5, 0.5, 1], [0.12, 0.6, 1.7]] }], ['lawyer-promise', 5.5, into(1.05, 1.15)],
+      ['lawyer-appeal', 4, into(1, 1.06)], ['table', 4.8, { from: 7.5, melt: 0.8, ...ALONG }], ['table', 5.2, { from: 6, view: [[0.5, 0.5, 1], [0.12, 0.6, 1.7]] }], ['lawyer-promise', 5.5, into(1.05, 1.15)],
       // His answer, with a picture for each thing he says: the boy, the wood, the ground, the harvests, the Bible.
       ['window-alone', 5.9, { from: 1, melt: 0.9, ...into(1, 1.3, 0.46, 0.55) }],
       ['chop-05', 2, { from: 0.5, melt: 0.6 }], ['chop-09', 1.8, { from: 0.5, melt: 0.4 }], ['chop-17', 2.4, { from: 0.8, melt: 0.4 }], ['chop-13', 2.1, { from: 0.7, melt: 0.4 }],
@@ -122,12 +143,18 @@ export const CUT = [
     voices: [['oaths', 6.2], ['assess', 10.6], ['fifty', 16.4]],
   },
   // From here to the end of the film is what is left of the theme. Its last chime dies at 71.
-  // The poncho, the hat and the cigar are the same view of him, so each dissolves into the next.
+  // Each thing he puts on answers something that was done to him: the boy at the window, the wood,
+  // and Murphy lighting up. The cuts are on the chimes, and the axe lands on one. It has to last 21
+  // seconds, to keep the dedication on its bell.
   {
-    id: 'leaving', fades: [0.6, 0], iris: [2.2, [0.533, 0.5]],
+    id: 'leaving', fades: [0.6, 0], iris: [1.9, [0.54, 0.6]],
     shots: [
-      ['poncho-2', 6, { from: 1.3 }], ['poncho-3', 5.5, { from: 1.7, melt: 0.8, view: [TALL] }], ['abraham-stogie', 3.8, { from: 1.2, melt: 0.7, loud: 2, view: [TALL] }],
-      ['walk-out', 5.7, { from: 0.9, melt: 1 }],
+      ['poncho-2', 4.12, { from: 1.9 }], ['window-alone', 2.48, { from: 3, melt: 0.5, ...into(1.35, 1.5, 0.46, 0.75) }],
+      ['poncho-3', 3.4, { from: 3.7, melt: 0.4, view: [TALL] }], ['chop-21', 2, { from: 0.6 }],
+      ['abraham-stogie', 1.3, { from: 2, loud: 2, view: [TALL] }],
+      // It is the same door in the same place, so the picture turns to a negative, and when it turns
+      // back, on a chime, Abraham is standing where Murphy was.
+      ['door-match', 2.3, { from: 1.6, loud: 3, view: [DOORWAY] }], ['walk-out', 5.4, { from: 0.1, melt: 1, negative: [0, 0.15, 0.7, 0.95], view: [DOORWAY] }],
     ],
   },
   { id: 'closing', shots: [[undefined, 8, { card: 'closing' }]] },

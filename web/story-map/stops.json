@@ -64,7 +64,7 @@
       "pins": ["abraham-bankson-trial"],
       "items": [
         { "id": "suit", "icon": "coat", "at": "greenville", "offset": [78, -52], "title": "The widow’s word",
-          "text": ["Four people spoke for Abraham on November 5, 1852. One was Margaret Murphy, the farmer’s own widow. He won $60.12.", "The estate appealed, and said Murphy had given him the clothes. In August 1853 a jury settled it: $58.75 for Abraham."],
+          "text": ["Four people spoke for Abraham on November 5, 1852. One was Margaret Murphy, the farmer’s own widow. He won $60.12.", "The estate appealed, and said Murphy had given him the clothes. In August 1853 a jury settled it: $58.75 for Abraham. His chapter also has a short film of the case, Two Suits of Clothes."],
           "sources": ["court-bankson-hiller-1853", "probate-murphy-1852", "marriage-bankson-hendrickson-1852"] }
       ]
     },

@@ -126,10 +126,24 @@ def check_js_syntax():
         print("  (node not installed; skipping)")
         return
     files = [f"web/story-map/{name}.js" for name in ("app", "icons", "site-data")]
-    res = subprocess.run([node, "--check", *files], cwd=ROOT)
+    mjs_files = sorted(
+        p.relative_to(ROOT).as_posix()
+        for folder in ("web/trailer", "web/tools")
+        for p in (ROOT / folder).rglob("*.mjs")
+    )
+    res = subprocess.run([node, "--check", *files, *mjs_files], cwd=ROOT)
     if res.returncode != 0:
         sys.exit("FAILED: JavaScript syntax check")
-    print(f"  checked {', '.join(files)}: ok")
+    esm_files = sorted(
+        p.relative_to(ROOT).as_posix()
+        for p in (ROOT / "web/trailer").rglob("*.js")
+    )
+    for rel in esm_files:
+        src = (ROOT / rel).read_bytes()
+        res = subprocess.run([node, "--input-type=module", "--check"], input=src, cwd=ROOT)
+        if res.returncode != 0:
+            sys.exit(f"FAILED: JavaScript syntax check ({rel})")
+    print(f"  checked {len(files)} story-map, {len(mjs_files)} mjs, and {len(esm_files)} trailer esm files: ok")
 
 
 def check_freshness():

@@ -11,6 +11,9 @@ const TYPES = {
   css: 'text/css; charset=utf-8',
   jpg: 'image/jpeg',
 };
+const MAPLIBRE = 'node_modules/maplibre-gl/dist/';
+const MAPLIBRE_CSS_CDN = 'https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css';
+const MAPLIBRE_JS_CDN = 'https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js';
 const HEADING = '<h1>How we got to Greenville</h1>';
 // Opened from the repo, the page reads the scans where they are kept.
 const RECORDS = 'data-records="../../research/records/"';
@@ -23,18 +26,31 @@ export async function getStaticPaths() {
   );
   return [
     'index.html',
+    'maplibre-gl.js',
+    'maplibre-gl.css',
     ...(await readdir(MAP)).filter(name => /\.(js|css)$/.test(name)),
     ...[...pages].map(page => `records/1914-darke-county-p${page}.jpg`),
   ].map(file => ({ params: { file } }));
 }
 
 export async function GET({ params: { file } }) {
-  let body = await readFile(file.startsWith('records/') ? `research/${file}` : MAP + file);
+  const path = file.startsWith('records/')
+    ? `research/${file}`
+    : file.startsWith('maplibre-gl.')
+      ? MAPLIBRE + file
+      : MAP + file;
+  let body = await readFile(path);
   if (file === 'index.html') {
     const page = body.toString();
     if (!page.includes(HEADING)) throw new Error('The story map’s heading changed, so it can’t link back to the chapters.');
     if (!page.includes(RECORDS)) throw new Error('The story map’s records path changed, so its book pages would go missing.');
-    body = page.replace(HEADING, BACK).replace(RECORDS, 'data-records="records/" data-chapters="../chapters/"');
+    if (!page.includes(MAPLIBRE_CSS_CDN)) throw new Error('The story map’s MapLibre CSS URL changed, so it can’t be served locally.');
+    if (!page.includes(MAPLIBRE_JS_CDN)) throw new Error('The story map’s MapLibre JS URL changed, so it can’t be served locally.');
+    body = page
+      .replace(HEADING, BACK)
+      .replace(RECORDS, 'data-records="records/" data-chapters="../chapters/"')
+      .replace(MAPLIBRE_CSS_CDN, 'maplibre-gl.css')
+      .replace(MAPLIBRE_JS_CDN, 'maplibre-gl.js');
   }
   return new Response(body, { headers: { 'Content-Type': TYPES[file.split('.').pop()] } });
 }

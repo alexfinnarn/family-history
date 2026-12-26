@@ -121,6 +121,8 @@ const ink = (image, width, height) => {
 
 /** A clip's edges can have a dark line, so every shot is a hair closer than it was made. */
 const CLOSE = 1.02;
+/** What the clips are printed on. */
+const PAPER = '#efeee8';
 const drawShot = (c, shot, time) => {
   const image = ready.get(shot).frame;
   const [width, height] = [image.displayWidth, image.displayHeight];
@@ -129,7 +131,7 @@ const drawShot = (c, shot, time) => {
   const scale = Math.max(W / width, BAND / height) * close * CLOSE * (BARS[shot.clip] ?? 1);
   const place = (at, size, room) => Math.min(0, Math.max(room - size * scale, room / 2 - at * size * scale));
   c.save();
-  ground(c, '#efeee8');
+  ground(c, PAPER);
   c.beginPath();
   c.rect(0, TOP, W, BAND);
   c.clip();
@@ -208,6 +210,7 @@ const captions = (c, time) => {
 };
 
 const sheet = new OffscreenCanvas(W, H);
+const melting = new OffscreenCanvas(W, H);
 export const draw = (target, time) => {
   const c = sheet.getContext('2d');
   c.fillStyle = '#000';
@@ -221,7 +224,7 @@ export const draw = (target, time) => {
     if (shot.card) CARDS[shot.card](c, time - shot.at, (time - shot.at) / shot.lasts);
     else {
       // The whole picture, light and all, can move in on one place.
-      const [start, stop, [x, y, close]] = scene.push ?? [0, 1, [0.5, 0.5, 1]];
+      const [start, stop, [x, y, close]] = (!shot.plain && scene.push) || [0, 1, [0.5, 0.5, 1]];
       const s = mix(1, close, ease(between(t, start, stop)));
       c.save();
       c.beginPath();
@@ -229,8 +232,23 @@ export const draw = (target, time) => {
       c.clip();
       c.translate(Math.min(0, Math.max(W - W * s, W / 2 - x * W * s)), Math.min(0, Math.max(BAND - BAND * s, BAND / 2 - y * BAND * s)) + TOP - TOP * s);
       c.scale(s, s);
-      for (const [each, solid] of onScreen(time)) faded(c, solid, () => drawShot(c, each, time));
-      OVER[scene.id]?.(c, t);
+      for (const [each, solid] of onScreen(time)) {
+        if (solid === 1) drawShot(c, each, time);
+        else {
+          // Whole first, then faded. Fading the paper and the ink one at a time turns the dark pale.
+          drawShot(melting.getContext('2d'), each, time);
+          faded(c, solid, () => c.drawImage(melting, 0, 0));
+        }
+      }
+      if (shot.negative) {
+        const [turns, turned, back, done] = shot.negative;
+        const much = ease(between(time - shot.at, turns, turned)) * (1 - ease(between(time - shot.at, back, done)));
+        faded(c, much, () => {
+          c.globalCompositeOperation = 'difference';
+          ground(c, PAPER);
+        });
+      }
+      if (!shot.plain) OVER[scene.id]?.(c, t);
       c.restore();
       const [name, from, to] = shot.flash ?? [];
       if (name && time >= shot.at + from && time < shot.at + to) CARDS[name](c, time - shot.at - from);
