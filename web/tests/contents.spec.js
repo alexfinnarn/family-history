@@ -55,6 +55,12 @@ test('the story map opens from the front page, shows its book pages, and links b
   // Each stop leads to the chapter that tells it.
   const chapters = await page.evaluate(() => [...new Set(window.FAMILY.stops.map(s => s.chapter))]);
   for (const id of chapters) expect((await page.request.get(`/chapters/${id}/`)).ok(), id).toBe(true);
+  // MapLibre is served from the site itself rather than unpkg.com.
+  const mapHtml = await (await page.request.get('/story-map/index.html')).text();
+  expect(mapHtml).not.toContain('unpkg.com');
+  for (const asset of ['/story-map/maplibre-gl.js', '/story-map/maplibre-gl.css']) {
+    expect((await page.request.get(asset)).ok(), asset).toBe(true);
+  }
   await expect(page.locator('#chapter a')).toHaveAttribute('href', /^\.\.\/chapters\/[\w-]+\/$/);
   expect(missing).toEqual([]);
   await page.getByRole('link', { name: 'How we got to Greenville' }).click();
@@ -87,14 +93,26 @@ test('the front page leads to the videos, with the film first and no player of i
 test('a video loads Vimeo only when it is played', async ({ page }) => {
   const asked = [];
   page.on('request', r => r.url().includes('vimeo') && asked.push(r.url()));
+  await page.route(url => url.hostname !== '127.0.0.1', route =>
+    route.request().url().includes('player.vimeo.com')
+      ? route.fulfill({ contentType: 'text/html', body: '<title>player</title><script>told = []; onmessage = e => told.push(e.data)</script>' })
+      : route.abort(),
+  );
   await page.goto('/videos/');
   const videos = [['Watch the film', '1257967335'], ['Watch the trailer', '1257689880']];
   for (const [name, id] of videos) await expect(page.getByRole('link', { name })).toHaveAttribute('href', `https://vimeo.com/${id}`);
   expect(asked).toEqual([]);
-  for (const [name, id] of videos) {
-    await page.getByRole('link', { name }).click();
-    await expect(page.locator(`iframe.video[src*="${id}"]`)).toHaveAttribute('src', new RegExp(`player\\.vimeo\\.com/video/${id}\\?.*dnt=1`));
-  }
+  await page.getByRole('link', { name: 'Watch the film' }).click();
+  const firstFrame = page.locator('iframe.video[src*="1257967335"]');
+  await expect(firstFrame).toHaveAttribute('src', /player\.vimeo\.com\/video\/1257967335\?.*dnt=1/);
+  await expect(firstFrame).toHaveAttribute('tabindex', '-1');
+  await expect(firstFrame).toBeFocused();
+  await expect.poll(() => page.frames().length).toBe(2);
+  const player = page.frames()[1];
+  await player.waitForFunction(() => Array.isArray(window.told));
+  await page.getByRole('link', { name: 'Watch the trailer' }).click();
+  await expect(page.locator('iframe.video[src*="1257689880"]')).toHaveAttribute('src', /player\.vimeo\.com\/video\/1257689880\?.*dnt=1/);
+  await expect.poll(() => player.evaluate(() => window.told)).toContain('{"method":"pause"}');
 });
 
 for (const path of ['/videos/', '/how-we-found-it/']) {
@@ -123,5 +141,11 @@ test('how we found it is linked from the front and from help, and its records op
   const own = await page.locator('main a[href^="/"]').evaluateAll(all => all.map(a => a.getAttribute('href')));
   const pictures = await page.locator('main img').evaluateAll(all => all.map(i => i.getAttribute('src')));
   expect(pictures.length).toBe(2);
-  for (const url of new Set([...own, ...pictures])) expect((await page.request.get(url)).ok(), url).toBe(true);
+  for (const url of new Set([...own.map(u => u.split('#')[0]), ...pictures])) expect((await page.request.get(url)).ok(), url).toBe(true);
+  // Hash targets into chapters must exist on the target page.
+  for (const href of own.filter(u => u.includes('#'))) {
+    const [path, hash] = href.split('#');
+    await page.goto(path);
+    await expect(page.locator(`[id="${hash}"]`), href).toHaveCount(1);
+  }
 });

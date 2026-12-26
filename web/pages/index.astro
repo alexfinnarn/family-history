@@ -32,43 +32,51 @@ const description =
           ))
         }
       </ol>
-      <h2>Other ways in</h2>
-      <div class="entry">
-        <p class="years">On film</p>
-        <div>
-          <h3><a href={at('/videos/')}>The videos</a></h3>
-          <p><cite>Two Suits of Clothes</cite>, a short film about a bound boy who grew up and went to court for the clothes he was promised. The trailer is there too.</p>
-        </div>
-      </div>
-      <div class="entry second">
-        <p class="years">On a map</p>
-        <div>
-          <h3><a href={at('/story-map/index.html')}>The story map</a></h3>
-          <p>Both sides of the family, place by place, until everyone is in Darke County.</p>
-        </div>
-      </div>
-      <div class="entry second">
-        <p class="years">As a tree</p>
-        <div>
-          <h3><a href={at('/family/')}>The family tree</a></h3>
-          <p>Who everyone is, back from four grandparents, and where each of them comes into the story.</p>
-        </div>
-      </div>
-      <h2>The search</h2>
-      <div class="entry">
-        <p class="years">So far</p>
-        <div>
-          <h3><a href={at('/how-we-found-it/')}>How we found it</a></h3>
-          <p>Where the records were, what the search taught us, and how to start on a family of your own.</p>
-        </div>
-      </div>
-      <div class="entry second">
-        <p class="years">Your turn</p>
-        <div>
-          <h3><a href={at('/help/')}>Help fill the gaps</a></h3>
-          <p>The photographs, papers and stories we’re still looking for, and how to send them.</p>
-        </div>
-      </div>
+    </nav>
+    <nav aria-labelledby="other-ways">
+      <h2 id="other-ways">Other ways in</h2>
+      <ul>
+        <li>
+          <p class="years">On film</p>
+          <div>
+            <h3><a href={at('/videos/')}>The videos</a></h3>
+            <p><cite>Two Suits of Clothes</cite>, a short film about a bound boy who grew up and went to court for the clothes he was promised. The trailer is there too.</p>
+          </div>
+        </li>
+        <li>
+          <p class="years">On a map</p>
+          <div>
+            <h3><a href={at('/story-map/index.html')}>The story map</a></h3>
+            <p>Both sides of the family, place by place, until everyone is in Darke County.</p>
+          </div>
+        </li>
+        <li>
+          <p class="years">As a tree</p>
+          <div>
+            <h3><a href={at('/family/')}>The family tree</a></h3>
+            <p>Who everyone is, back from four grandparents, and where each of them comes into the story.</p>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="the-search">
+      <h2 id="the-search">The search</h2>
+      <ul>
+        <li>
+          <p class="years">So far</p>
+          <div>
+            <h3><a href={at('/how-we-found-it/')}>How we found it</a></h3>
+            <p>Where the records were, what the search taught us, and how to start on a family of your own.</p>
+          </div>
+        </li>
+        <li>
+          <p class="years">Your turn</p>
+          <div>
+            <h3><a href={at('/help/')}>Help fill the gaps</a></h3>
+            <p>The photographs, papers and stories we’re still looking for, and how to send them.</p>
+          </div>
+        </li>
+      </ul>
     </nav>
   </main>
 </Page>
@@ -96,20 +104,19 @@ const description =
     font-size: 1.2rem;
     line-height: 1.3;
   }
-  ol {
+  ol,
+  ul {
     margin: 0;
     padding: 0;
     list-style: none;
   }
-  li,
-  .entry {
+  li {
     display: grid;
     grid-template-columns: 10rem 1fr;
     gap: 0 2rem;
     padding-block: 1.75rem;
   }
-  li + li,
-  .second {
+  li + li {
     border-top: 1.5px solid var(--rule);
   }
   .years {
@@ -128,8 +135,7 @@ const description =
     margin: 0;
   }
   @media (width < 40rem) {
-    li,
-    .entry {
+    li {
       grid-template-columns: 1fr;
     }
     .years {

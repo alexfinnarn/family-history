@@ -1282,7 +1282,7 @@ Names his parents, sister Juanita Roberson, wife Mary E. Lephart, their 68 years
 
 Names Roy and Blanche (Robbins) Bankson and brother Chick. Header and text disagree on the October birth day. Use year only.
 
-### Mary Evelyn Bankson's obituary, 2022
+### [Mary Evelyn Bankson's obituary, 2022](https://www.dignitymemorial.com/obituaries/greenville-oh/mary-bankson-10751122)
 
 `obit-mary-evelyn-bankson-2022` · Legacy.com / The Daily Advocate, May 16–21, 2022, Zechar Bailey Funeral Home.
 

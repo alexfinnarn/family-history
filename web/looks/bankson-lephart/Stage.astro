@@ -51,6 +51,9 @@ import { PAPERS, type PaperName } from './papers';
   .stage :global(.paper[data-name='trial']) {
     --under: 18rem;
   }
+  .stage :global(.paper[data-name='film']) {
+    --under: 6.5rem;
+  }
   @media (width < 60rem) {
     .stage :global(.paper) {
       --pad: 1.25rem;
@@ -72,6 +75,9 @@ import { PAPERS, type PaperName } from './papers';
     }
     .stage :global(.paper:is([data-name='bound'], [data-name='trial'])) {
       --under: 0rem;
+    }
+    .stage :global(.paper[data-name='film']) {
+      --under: 6rem;
     }
   }
   @media (prefers-reduced-motion: reduce) {

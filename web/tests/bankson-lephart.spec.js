@@ -77,7 +77,7 @@ test('every paper fits on the stage, on short and narrow screens too', async ({ 
       );
     });
     expect(cut, `${width} by ${height}`).toEqual([]);
-    const pictures = await page.locator('#stage :is(.plate, .excerpt)').evaluateAll(all => all.map(p => p.offsetWidth));
+    const pictures = await page.locator('#stage :is(.plate, .excerpt, .video)').evaluateAll(all => all.map(p => p.offsetWidth));
     expect(Math.min(...pictures), `${width} by ${height}`).toBeGreaterThan(110);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   }

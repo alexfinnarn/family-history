@@ -7,9 +7,9 @@ import Source from '../components/Source.astro';
 import Viewer from '../components/Viewer.astro';
 import { REPO } from '../lib/contact';
 import { at } from '../lib/site';
-import census1850 from '../../research/records/1850-census-murphy.jpg';
 import ad1916 from '../../research/records/1916-darke-farm-directory-p249.jpg';
 import banksonCuts from '../looks/bankson-lephart/crops.json';
+import { CROPS } from '../looks/bankson-lephart/papers';
 import liveryCuts from '../looks/livery/crops.json';
 
 const description = 'Where the records were, what the search taught us, and how to start on a family of your own.';
@@ -24,8 +24,8 @@ const description = 'Where the records were, what the search taught us, and how 
     <h2>It starts with the family</h2>
     <p>The best leads were already ours: clippings, photographs, and an interview with Mary Evelyn from 2015.</p>
     <p>
-      We searched the newspapers for her wedding to Chic and found nothing. Then we listened to her <Source id="recording-mary-evelyn-eloping"
-        >tell how they eloped</Source
+      We searched the newspapers for her wedding to Chic and found nothing. Then we listened to her <a href={at('/chapters/family/#some-place-to-get-married')}
+        >tell how they eloped</a
       > to Covington, Kentucky. The <Source id="marriage-bankson-lephart-1946">marriage certificate</Source> turned up in Newport, the next town over.
     </p>
 
@@ -79,7 +79,7 @@ const description = 'Where the records were, what the search taught us, and how 
         <h3><a href="https://rep2laredo.fidlar.com/OHDarke/AvaWeb/#/search">The Darke County Recorder</a></h3>
         <p class="cost">Free</p>
         <p>
-          The old deed books. They aren’t indexed by name, but each deed cites the one before it, so you can follow <Source id="deed-theodore-robeson-1925">a farm</Source> back from owner to owner.
+          The old deed books. They aren’t indexed by name, but each deed cites the one before it, so you can follow <a href={at('/chapters/family/#the-land-at-3153')}>a farm</a> back from owner to owner.
         </p>
       </li>
       <li>
@@ -101,10 +101,7 @@ const description = 'Where the records were, what the search taught us, and how 
         <Excerpt
           name="murphy-1850"
           cut={banksonCuts['murphy-1850']}
-          scan={census1850}
-          source="census-1850-murphy"
-          title="Greenville Township, Darke County, August 1850"
-          words="Benjamin Murphey, 69; Margaret Murphey, 70; Abraham Banxston, 18"
+          {...CROPS['murphy-1850']}
           label="“Abraham Banxston,” 1850"
         />
       </li>

@@ -65,6 +65,28 @@ jobs:
             args+=(--grep "$PW_GREP")
           fi
           npx playwright test "${args[@]}"
+      - name: Build with GitHub Pages base path and check for unprefixed root URLs
+        env:
+          SITE_BASE: /family-history
+        run: |
+          npm run web:build
+          python3 - <<'EOF'
+          import pathlib, re, sys
+          base = "/family-history/"
+          pattern = re.compile(r"""(?:href|src)=["'](/[^"'/][^"']*)["']|url\(["']?(/[^"')/][^"')]+)["']?\)""")
+          bad = []
+          for html in sorted(pathlib.Path("dist/web").rglob("*.html")):
+              if "story-map" in html.parts:
+                  continue
+              text = html.read_text(encoding="utf-8", errors="ignore")
+              for m in pattern.finditer(text):
+                  url = m.group(1) or m.group(2)
+                  if not url.startswith(base) and url != "/family-history":
+                      bad.append(f"{html}: {url}")
+          if bad:
+              sys.exit("Unprefixed root paths found:\n" + "\n".join(bad[:40]))
+          print("All built URLs respect SITE_BASE=/family-history.")
+          EOF
       - name: Upload Playwright report on failure
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

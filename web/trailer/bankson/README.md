@@ -1,6 +1,6 @@
 # The Bankson film
 
-A short film, 5:44 long, of Abraham Bankson’s court case. It is [on Vimeo](https://vimeo.com/1257967335) and plays in [the Banksons and the Lepharts](../../content/chapters/bankson-lephart.mdx). The story comes from the [1853 court record](../../../research/transcripts/1853-bankson-v-hiller.md). What we imagined, and what we mustn’t suggest, is in the [shot list](../../../plans/archive/bankson-film.md).
+A short film, 5:44 long, of Abraham Bankson’s court case. It is [on Vimeo](https://vimeo.com/1257967335) and plays on [the videos page](../../pages/videos.astro) and in [the Banksons and the Lepharts](../../content/chapters/bankson-lephart.mdx). The story comes from the [1853 court record](../../../research/transcripts/1853-bankson-v-hiller.md). What we imagined, and what we mustn’t suggest, is in the [shot list](../../../plans/archive/bankson-film.md).
 
 ## What is here
 
