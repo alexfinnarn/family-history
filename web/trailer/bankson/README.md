@@ -11,8 +11,6 @@ A short film, 5:44 long, of Abraham Bankson’s court case. It is [on Vimeo](htt
 | Its sound | [final-sound.js](final-sound.js) |
 | Every line, who says it and its page in the record | [lines.json](lines.json) |
 | The narrator’s, lawyers’, foreman’s and Abraham’s readings, made with AI | `readings/` |
-| The drawings the clips were made from | `drawings/` |
-| The first rough cut, made from the drawings with the Mac’s voices | [shots.js](shots.js), [sound.js](sound.js) |
 
 Git leaves out two things it needs:
 
@@ -23,7 +21,7 @@ Git leaves out two things it needs:
 
 `npm run bankson:final` takes about two and a half minutes and needs Google Chrome. It writes three sizes to `web/trailer/`: `bankson-final.mp4` at 1080p, `bankson-final-small.mp4` at 720p, and `bankson-final-phone.mp4`, which is under 30 MB. To look at single moments, use `node web/trailer/render.mjs bankson-final --stills <folder> [seconds ...]`.
 
-`npm run bankson` still makes the rough cut.
+The first rough cut, and gray copies of the drawings the clips were made from, were taken out once the film was finished. They are in git [as of December 26, 2026](https://github.com/alexfinnarn/family-history/tree/41d61dd/web/trailer/bankson). The color originals are only in `originals/` on Alex’s Mac, which git ignores.
 
 ## Rules that don’t bend
 

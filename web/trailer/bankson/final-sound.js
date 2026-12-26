@@ -1,5 +1,5 @@
 // The finished film's sound: each clip's own, the readings over it, the coins, and the watch chimes.
-import { THEME } from './shots.js';
+import { THEME } from './cut.js';
 
 const RATE = 44100;
 /** How loud speech should be. Clips and readings were made apart, and don't match on their own. */

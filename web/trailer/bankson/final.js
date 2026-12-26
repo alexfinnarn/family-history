@@ -5,9 +5,8 @@
 // clip, so a longer or shorter shot moves what comes after it and nothing slides out of place.
 import { project } from '../film.js';
 import { openClip } from '../clips.js';
-import { BAND, BONE, FACE, H, INK, MUSTARD, RED, TOP, W, between, card, dedication, ease, faded, ground, lit, mix, slam, type } from '../stage.js';
-import { COINS, SPEAKERS, THEME, cards, crossOfLight, money } from './shots.js';
-import { ADDED, BARS, CUT, HEARD } from './cut.js';
+import { BAND, BONE, FACE, H, INK, MUSTARD, RED, TOP, W, between, card, dedication, ease, faded, ground, lit, mix, slam, strip, type } from '../stage.js';
+import { ADDED, BARS, COINS, CUT, HEARD, SPEAKERS, THEME } from './cut.js';
 import { mixFinal } from './final-sound.js';
 
 const HERE = '/web/trailer/bankson';
@@ -47,6 +46,8 @@ const clips = {};
 let man;
 export const load = async () => {
   for (const line of spoken) if (!line.id) throw new Error('A line in the cut isn’t in lines.json');
+  // A line is either the record's, with its page, or one we made up, and marked so.
+  for (const line of LINES.values()) if (!line.page === !line.imagined) throw new Error(`“${line.id}” needs a page or imagined, and not both.`);
   for (const name of new Set(SHOTLIST.map(shot => shot.clip).filter(Boolean))) {
     // Only the one on screen is ever unpacked. All of them at once is over a gigabyte.
     const url = `${HERE}/clips/${name}.mp4`;
@@ -147,6 +148,44 @@ const drawCount = (c, t) => {
   c.fillStyle = 'rgb(23 16 12 / 0.88)';
   c.fillRect(1410, TOP + 38, 480, 144);
   type(c, [`$${(cents / 100).toFixed(2)}`], { x: 1650, y: TOP + 110, size: 110, weight: 900, color: BONE });
+};
+
+/** Where the light through the window falls: over the bed, and then on to the pegs. */
+const panesAt = t => {
+  const going = ease(between(t, 5.4, 7.8));
+  const x = mix(mix(40, 330, ease(between(t, 0.4, 3.4))), 1640, going);
+  return [0, 1].flatMap(side => [[60, 135], [225, 330]].map(([y, h]) => [x - 175 + side * 190, y + going * 70, 160, h]));
+};
+/** The room dims everywhere but in the light, and the bars of the window throw a cross. */
+const crossOfLight = (c, t) => {
+  c.save();
+  c.beginPath();
+  c.rect(0, TOP, W, BAND);
+  c.clip();
+  c.translate(0, TOP);
+  c.filter = `blur(${mix(26, 3, ease(between(t, 0.8, 3.4))) + ease(between(t, 5.4, 7.8)) * 5}px)`;
+  c.fillStyle = 'rgb(23 16 12 / 0.6)';
+  c.beginPath();
+  c.rect(-300, -300, 2600, 1500);
+  for (const pane of panesAt(t)) c.rect(...pane);
+  c.fill('evenodd');
+  c.restore();
+};
+
+/** Cards over a picture, on a strip that comes and goes with them: [from, to, words or lines of them]. */
+const cards = (c, t, ...list) => {
+  const first = list[0][0];
+  const last = list.at(-1)[1];
+  faded(c, ease(between(t, first - 0.5, first)) * (1 - ease(between(t, last, last + 0.4))), () => strip(c, []));
+  for (const [from, to, words] of list) {
+    faded(c, ease(between(t, from, from + 0.5)) * (1 - ease(between(t, to - 0.35, to))), () => type(c, [words].flat(), { y: TOP + BAND - 105, size: Array.isArray(words) ? 60 : 72 }));
+  }
+};
+/** A sum of money that fills the screen, and who gave it. */
+const money = (c, t, sum, color, ink, who) => {
+  ground(c, color);
+  slam(c, t, () => type(c, [[sum, 380, ink]], { y: TOP + BAND / 2 - (who ? 40 : 0), weight: 900 }));
+  if (who) type(c, [[who, 62, ink]], { y: TOP + BAND - 120 });
 };
 
 /** What the film lays over a scene, or shows in place of it. */

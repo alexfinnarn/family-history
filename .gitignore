@@ -22,9 +22,7 @@ __pycache__/
 web/trailer/theme.mp3
 web/trailer/*.mp4
 
-# Stand-in voices for the Bankson film, made by scratch.mjs.
-web/trailer/bankson/voices/
-# The film’s drawings as they arrived, in color. press.mjs makes the gray copies that are kept in git.
+# The drawings the film’s clips were made from, in color.
 web/trailer/bankson/originals/
 # The clips the finished film is cut from, about 570 MB.
 web/trailer/bankson/clips/

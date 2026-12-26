@@ -1,9 +1,8 @@
 // Make the trailer or the Bankson film, or stills from either to check by eye.
 //
 //   npm run trailer
-//   npm run bankson
 //   npm run bankson:final
-//   node web/trailer/render.mjs [bankson|bankson-final] --stills <folder> [seconds ...]
+//   node web/trailer/render.mjs [bankson-final] --stills <folder> [seconds ...]
 //
 // Needs Google Chrome, which can write the H.264 and AAC that phones play.
 import { createServer } from 'node:http';
@@ -21,12 +20,7 @@ const FILMS = {
       { out: 'web/trailer/how-we-got-to-greenville-small.mp4', width: 1280, height: 720, bits: 2_300_000 },
     ],
   },
-  // A rough cut, so only one, small enough to send to a phone.
-  bankson: {
-    module: './bankson/shots.js',
-    versions: [{ out: 'web/trailer/bankson-rough-cut.mp4', width: 1280, height: 720, bits: 700_000 }],
-  },
-  // The finished one, cut from the clips. Both stay out of git, because the music isn’t ours.
+  // Cut from the clips. The videos stay out of git, because the music isn’t ours.
   'bankson-final': {
     module: './bankson/final.js',
     parts: 5,

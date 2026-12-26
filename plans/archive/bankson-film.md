@@ -188,7 +188,7 @@ Nineteen sets, about 35 pictures. Shot 7 reuses the window and the chopping bloc
 
 ## Order of work
 
-1. **Built December 24, 2026:** a rough cut, first with gray shapes and then with drawings, the Mac’s own voices, effects made in code and the real chimes. `npm run bankson` makes bankson-rough-cut.mp4. It needs a Mac for the voices, Google Chrome, and the [music file](#sound). The shots are in [shots.js](../../web/trailer/bankson/shots.js), the spoken lines and their times in [lines.json](../../web/trailer/bankson/lines.json) and the mix in [sound.js](../../web/trailer/bankson/sound.js).
+1. **Built December 24, 2026:** a rough cut, first with gray shapes and then with drawings, the Mac’s own voices, effects made in code and the real chimes. `npm run bankson` makes bankson-rough-cut.mp4. It needs a Mac for the voices, Google Chrome, and the [music file](#sound). The shots are in [shots.js](https://github.com/alexfinnarn/family-history/blob/41d61dd/web/trailer/bankson/shots.js), the spoken lines and their times in [lines.json](../../web/trailer/bankson/lines.json) and the mix in [sound.js](https://github.com/alexfinnarn/family-history/blob/41d61dd/web/trailer/bankson/sound.js).
 2. **The drawings:** made on December 24, 2026, from the [prompts](bankson-film-prompts.md), and in the rough cut. The first three scenes move in layers: the horse goes by, the trustee speaks and looks down, and Murphy stands in wind, snow and cigar smoke. The others move the camera and change from one picture to the next. Two are worth [making again](bankson-film-prompts.md#to-make-again).
 3. **The animated version,** next. [The handoff](bankson-film-animated.md) has every clip, its prompt and how to put them together. The voices are made with the pictures.
 

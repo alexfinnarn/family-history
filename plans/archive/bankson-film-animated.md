@@ -26,7 +26,7 @@ The same film, 4:34 long, where every picture is alive: the snow, the axe, the f
 | Every spoken line, who says it and when | [lines.json](../../web/trailer/bankson/lines.json) |
 | The drawings, all named `film-….png` | `web/trailer/bankson/drawings/` |
 | How the drawings were made, to match one or make one again | [bankson-film-prompts.md](bankson-film-prompts.md) |
-| The film’s code: pictures, sound, and the maker | [shots.js](../../web/trailer/bankson/shots.js), [sound.js](../../web/trailer/bankson/sound.js), [render.mjs](../../web/trailer/render.mjs) |
+| The film’s code: pictures, sound, and the maker | [shots.js](https://github.com/alexfinnarn/family-history/blob/41d61dd/web/trailer/bankson/shots.js), [sound.js](https://github.com/alexfinnarn/family-history/blob/41d61dd/web/trailer/bankson/sound.js), [render.mjs](../../web/trailer/render.mjs) |
 | The music, which Git ignores | `web/trailer/theme.mp3`, with a copy in Google Drive |
 
 ## Rules that don’t bend
