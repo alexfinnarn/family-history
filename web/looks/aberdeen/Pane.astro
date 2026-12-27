@@ -7,11 +7,14 @@ import palmerston from '../../../research/records/1941-aberdeen-directory-p575.j
 import reed1930 from '../../../research/records/1930-census-reed.jpg';
 import ploesti from '../../../research/records/1943-sortie-report-ploesti.jpg';
 import queenMary from '../../../research/records/1945-queen-mary-new-york.jpg';
+import taxiSold from '../../../research/records/1952-finnarn-taxi-sold.jpg';
+import trip1963 from '../../../research/records/1963-finnarn-scotland-trip.jpg';
+import anniversary from '../../../research/records/1995-finnarn-anniversary.jpg';
 import warBrides from '../../../research/records/1946-war-brides.jpg';
 import cuts from './crops.json';
 import May1945 from './May1945.astro';
 
-export const PANES = ['ora', 'nurse', 'ploesti', 'patient', 'may', 'arrival', 'brides', 'rail', 'list'] as const;
+export const PANES = ['ora', 'nurse', 'ploesti', 'patient', 'may', 'arrival', 'brides', 'rail', 'list', 'trips'] as const;
 export type PaneName = (typeof PANES)[number];
 interface Props {
   name: PaneName;
@@ -53,7 +56,12 @@ const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, A
     <Excerpt {...brides} name="brides-words" cut={cuts['brides-words']} words="Two of Greenville’s first war brides will arrive in this country from overseas either Saturday or Sunday aboard the huge British liner Queen Mary, and will soon take up their residence in Greenville." label="Greenville Daily Advocate, February 8, 1946" />
   </div>
 )}
-{name === 'may' && <May1945 />}
+{name === 'may' && (
+  <div class="wedding">
+    <Excerpt scan={anniversary} source="finnarn-anniversary-1995" title="The Early Bird, May 7, 1995" name="couple-1945" cut={cuts['couple-1945']} words="Theodore in his Army uniform and Jeannie in a dark coat, smiling, arm in arm in front of a stone fountain" label="Theodore and Jeannie, printed in 1995" more="See the notice" />
+    <May1945 />
+  </div>
+)}
 {name === 'arrival' && (
   <div class="arrival">
     <Excerpt name="queen-mary-1945" cut={cuts['queen-mary-1945']} scan={queenMary} source="queen-mary-photo-1945" title="The Queen Mary arriving in New York, June 20, 1945" words="A gray ocean liner with three funnels, its decks crowded with soldiers, steams past the Empire State Building with two tugboats alongside" label="U.S. Navy photograph, June 20, 1945" more="See the whole photograph" />
@@ -74,6 +82,12 @@ const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, A
     <Excerpt scan={palmerston} source="directory-aberdeen-1941" title="Aberdeen street directory, 1941–42" name="palmerston-1941" cut={cuts['palmerston-1941']} words="Palmerston Road, from Market Street at 174 to Palmerston Place. Left hand side: Royal National Mission to Deep Sea Fishermen, Institute; G. Thomson; 13, Alex. Bruce, grocer; 29 to 31, N. Co-op. Society, Ltd., coal department" label="Palmerston Road, 1941–42. Scan: National Library of Scotland, CC BY-NC-SA 2.5 Scotland" />
   </div>
 )}
+{name === 'trips' && (
+  <div class="clipping trips">
+    <Excerpt scan={taxiSold} source="taxi-sold-1952" title="Greenville Daily Advocate, April 10, 1952" name="trip-1952" cut={cuts['trip-1952']} words="Finnarn has no immediate future business plans but he and his family expects to leave here May 2 for a three-months stay in Scotland where they will visit with his wife’s parents." label="Daily Advocate, April 10, 1952" more="See the whole story" />
+    <Excerpt scan={trip1963} source="scotland-trip-1963" title="Greenville Daily Advocate, August 23, 1963" name="trip-1963" cut={cuts['trip-1963']} words="Mrs. Ted Finnarn and daughter, Nancy, have returned from a six-week vacation in Scotland and England. Mrs. Finnarn visited with her mother, Mrs. Isabella Kelman in Aberdeen, Scotland, and other relatives. Their trip was made to Scotland by luxury liner, and back by jet." label="Daily Advocate, August 23, 1963" more="See it by itself" />
+  </div>
+)}
 
 <style>
   .clipping {
@@ -84,6 +98,37 @@ const troy = { scan: reed1930, source: 'census-1930-reed', title: 'Troy, Ohio, A
     display: grid;
     gap: 0.8rem;
     width: min(100%, 32rem, var(--room, 100rem) * 0.9);
+  }
+  .trips {
+    display: grid;
+    gap: 1rem;
+    width: min(100%, 32rem, var(--room, 100rem) * 0.9);
+  }
+  @media (width < 60rem) and (height < 30rem) {
+    .trips {
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      width: 100%;
+      max-width: none;
+    }
+  }
+  /* The photograph stands beside the calendar, or over it on a phone. */
+  .wedding {
+    display: grid;
+    grid-template-columns: min(45%, (100cqh - 8rem) * 0.7) minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: center;
+    text-align: center;
+  }
+  @media (width < 60rem) and (height >= 30rem) {
+    .wedding {
+      grid-template-columns: none;
+      justify-items: center;
+      gap: 0.8rem;
+    }
+    .wedding > :global(figure:first-child) {
+      width: min(100%, (100cqh - 24rem) * 0.7);
+    }
   }
   /* As wide as the column, or as tall as the room there is. */
   .arrival {

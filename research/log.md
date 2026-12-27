@@ -668,3 +668,61 @@ Searched the *Daily Advocate* for `Finnarn` with `trotter`, `harness horses` and
 - **Read:** [their marriage certificate](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-YQYD-N), Campbell County, Kentucky, book 189, page 182, image 698 of 1,021. Alex found it on FamilySearch, and we read the page in his Chrome. They married at Newport on Saturday, August 31, 1946. Our guess had been April to August. It gives his age as 22, written over another figure, and hers as 21, and both signed the clerk’s oath that they were 21. She was 18. FamilySearch’s index has him as Boyce A., as the clerk wrote it, but he signed Boyce H.
 - **Two disagreements:** she remembered Covington, and the record says Newport, which is next to it. She said 18 was old enough in Kentucky, but she swore to 21. The magazine says touts told young brides to do that, needed or not. We don’t know whether anybody told her.
 - **Also:** Chic died on August 28, 2014, three days before their 68th anniversary.
+
+## Abraham Bankson again, December 26, 2026
+
+Alex was signed in to Newspapers.com and FamilySearch, so we searched both in his Chrome, under Bankson, Bankston, Bankton, Banxton, Banxston and wildcards.
+
+**In the newspapers**
+
+- **Read:** [letters waiting at Greenville](records/1851-greenville-journal-letters.jpg), *Greenville Journal*, [August 14, 1851, page 3](https://www.newspapers.com/image/652921302/). “Bankson Abram” is on the list. He was 20 and still bound to Murphy. Seen only in search results: the same list again on [August 21](https://www.newspapers.com/image/652921355/).
+- **Read:** [another list](records/1855-greenville-journal-letters.jpg), *Greenville Journal*, [July 4, 1855, page 3](https://www.newspapers.com/image/652926392/). It has “Bankson Abram,” “Murphey Margaret” and “Nolder James.” Neither list says who wrote.
+- **Read:** [James M. Brady’s notice](records/1860-bankson-administrator.jpg) as administrator for “Abraham W. Bankson,” *Darke County Democrat*, [January 4, 1860, page 2](https://www.newspapers.com/image/653142193/). Seen only in search results: it ran again on January [11](https://www.newspapers.com/image/653142217/), [18](https://www.newspapers.com/image/653142234/) and [25](https://www.newspapers.com/image/653142254/).
+- **Read:** a [probate notice](https://www.newspapers.com/image/653360546/) listing Abraham’s estate among accounts to be settled, *Greenville Democrat*, page 2. Newspapers.com dates it December 19, 1867, but the page itself says Wednesday, December 19, 1866, which fits the settlement on December 31, 1866.
+- **Read:** [Sarah Ann’s obituary](records/1893-brady-obituary.jpg), *Greenville Democrat*, [October 25, 1893, page 3](https://www.newspapers.com/image/654391900/). She died October 19, 1893, and had three children with Abraham. Its age of 69 should be 59. The *Democratic Advocate* of [October 26, page 4](https://www.newspapers.com/image/653969312/), read except for the end, has nearly the same words, with Abraham’s initial W. and the wedding misprinted as 1859.
+- **Read:** [Barzilia’s obituary](records/1929-bankson-obituary.jpg), *Daily Advocate*, [November 11, 1929, page 6](https://www.newspapers.com/image/651124552/). He was one of three children. It says he was 18 months old when his father died, but the dates make it two and a half years.
+- **Not read:** Sarah Ann in the *Greenville Journal* of [October 26, 1893, page 8](https://www.newspapers.com/image/653382808/), the Grange’s resolutions for her on [November 8](https://www.newspapers.com/image/654391935/), Barzilia on the [front page of November 5, 1929](https://www.newspapers.com/image/651123645/), and “Bankson will” on [November 12, 1929](https://www.newspapers.com/image/651124625/).
+- **Not found:** anything about the lawsuit or his death, or anything under Bankston, Banxton or Bankton in Darke County, 1830 to 1870.
+
+**The court case**
+
+- **Read:** the [minute book’s entry](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-F99B-S), page 423. It puts the verdict on Friday, September 2, 1853, the fourth day of the August term. The fuller record says August 30, the day the term opened. It has no testimony. [Our transcript](transcripts/1853-bankson-v-hiller.md#the-same-verdict-in-the-minute-book) has the jurors.
+- **Transcript:** the [November 1852 docket](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSL2-C9SN), with the case filed November 17, the [minutes](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-F9S7-X) continuing it that term, an [entry of April 1, 1853](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-F9S9-7) that seems to be about the demurrer, and the [probate journal of December 17, 1866](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-ZDD7), when Brady filed his account.
+- **Not found:** his estate papers in Darke County’s probate case files. The Bankston there is from 1916.
+
+**The gravestones, in photographs on Find a Grave**
+
+- **Read:** [Abraham W. Bankson](https://www.findagrave.com/memorial/30314122/abraham-w-bankson), Sharpeye Cemetery. He died in September 1859, aged 28 years, 4 months and twenty-some days. The day looks more like 26 than 28. The May 30, 1831 birth date in the index is wrong: the stone fits April 27 to May 6, and the court’s count gives April 30.
+- **Read:** [Margaret J.](https://www.findagrave.com/memorial/30314194/margaret-j-bankson), “Dau. of A.W. & S.A. Bankson,” died February 16, 1864 or 1868. She settles who Margret J., five, was in the Brady house in 1860.
+- **Read:** the county’s [record of deaths, number 140](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRYW-SNHL): “Mary Jane Bankston,” 12, of Coletown, died in March 1868 of pneumonia. She may be Margaret, if the stone says 1868.
+- **Seen, but not proof:** [Jannett Bankson](https://www.findagrave.com/memorial/30462790/jannett-bankson), who lived two days and died on a November 13. The stone is too worn to show the year or her parents. The website gives Abraham and Sarah Ann, and she would make three children.
+
+**Mary Ann Bankson, who may be his sister**
+
+- **Read:** the [1850 census](records/1850-census-mccon.jpg) has Mary Ann “Bankton,” 17, with Jane McCon, 67, in Greenville Township. FamilySearch indexes her as Banklon. Benjamin Wills, 16, was four houses on.
+- **Read:** [Benjamin Wills and Mary Ann Bankson](https://www.familysearch.org/ark:/61903/3:1:9392-S53Q-W3) married on December 21, 1851.
+- **Index:** they had two sons, Lewis and Irvin T. In [1860](https://www.familysearch.org/ark:/61903/1:1:MCGX-6QQ) Benjamin and the boys were with his parents and she wasn’t there, so she had probably died. Irvin’s [1940 death certificate](https://www.familysearch.org/ark:/61903/3:1:33SQ-GPJR-ZD6), seen only at a small size, names his parents as Benjamin Wills and Mary Bankson, both born in Darke County. Barzilia named a son Irvin too.
+- **Read:** in [1840](https://www.familysearch.org/ark:/61903/3:1:33S7-9YBW-9ZSW) Jane McCon’s household was herself and one girl marked under five. Mary Ann would have been about seven, so this may not be her.
+- **Transcript:** in [1837](https://www.familysearch.org/en/tree/person/memories/P9GS-7MH) Jane McConn and John Curtis of Darke County sold family land in Warren County, where Edward Bankson had married in 1829.
+- **Our reasoning:** two Banksons a year or two apart, each living with older people, in a township where the only Bankson household indexed in 1830 was Edward’s, were probably brother and sister. No record says so, and none names their parents.
+- **Not found:** Edward Bankson after 1830, a second marriage for Margaret Turnpaw Bankson, or parents for either child. FamilySearch’s tree has none.
+
+**Along the way: Roy and Doyle Bankson**
+
+- **Index:** Roy’s [World War enrollment card](https://www.familysearch.org/ark:/61903/1:1:7ZWF-CZPZ), [VA index](https://www.familysearch.org/ark:/61903/1:1:QP8H-SD8B), [1917–1918](https://www.familysearch.org/ark:/61903/1:1:K6FV-W8G) and [1942](https://www.familysearch.org/ark:/61903/1:1:X54L-HTP) draft cards, and [Ohio death index](https://www.familysearch.org/ark:/61903/1:1:VKVH-FQM).
+- **Index:** the [1940 census](https://www.familysearch.org/ark:/61903/1:1:KWX9-NTD) has Doyle with Roy and Blanche in Brown Township.
+- **Read:** our own copy of the [1930 census](records/1930-census-bankson.jpg) has him too, line 33: Doyle, son, eight, just above Boyce. So Chic had an older brother named Doyle. The Doyle Bankson killed in France in June 1944 was very likely him, and FamilySearch’s tree says so, but we haven’t read the newspaper stories.
+
+## Jeannie’s family, December 26, 2026
+
+Alex thinks the Kelman line is thin and asked whether her brothers and sisters could help. We searched Newspapers.com and FamilySearch in his Chrome.
+
+- **Read:** [“Finnarn’s celebrate”](records/1995-finnarn-anniversary.jpg), *The Early Bird*, [May 7, 1995, page 10](https://www.newspapers.com/image/853928266/). The Rev. John Symington married both sisters at the North Presbyterian Church, Church of Scotland. It has a wartime photograph of Jeannie and Theodore, him in uniform, which the Aberdeen chapter has been asking the family for. The rest of the notice names their children, so the clipping stops before that.
+- **Read:** [Helen’s obituary](https://www.newspapers.com/image/688510297/), *Kansas City Star*, December 2, 2005, page 65. Our earlier web searches had missed it. She nursed in London from 1940 to 1944 and met Stanley there. It says she was of the “McDonald Clan.” It names no brothers or sisters. We didn’t save the picture, since it names living relatives and an address. A second notice on December 10 only moves the service, and the [*Potomac News*](https://www.newspapers.com/image/985905425/) has a shorter one.
+- **Read:** [the taxi company’s sale](records/1952-finnarn-taxi-sold.jpg), *Daily Advocate*, [April 10, 1952, page 1](https://www.newspapers.com/image/651415979/). The family planned three months in Scotland with “his wife’s parents,” so both were living. This explains the 1952 crossing on the *United States*.
+- **Read:** [Jeannie’s trip to see her mother](records/1963-finnarn-scotland-trip.jpg), [August 23, 1963, page 2](https://www.newspapers.com/image/652424537/). Isabella outlived James and was still in Aberdeen.
+- **Read:** [Jeannie’s citizenship index card](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9C7-Z983-R), petition 19123, July 23, 1951.
+- **Ruled out:** [Isabella Kelman, died March 27, 1971](https://billiongraves.com/grave/Isabella-Kelman/21559190), in Springbank Cemetery, Aberdeen. She shares the stone with Cheynes. The two James Kelmans FamilySearch lists as dying in 1961, on May 14 at New Pitsligo and November 8 at Peterhead, have the wrong dates.
+- **Index, not tied to her:** an Andrew Kelman, born September 7, 1928, who died in Kirkcaldy on April 21, 2008. He is the right age to be her brother Andy, and nothing more.
+- **Seen only in search results:** the North Church on King Street is now the [Aberdeen Arts Centre](https://canmore.org.uk/site/20082). It’s probably the church in the notice, but we haven’t found Symington’s name with it.
+- **Not found:** a birth, marriage or death for William, James, Nancy, Andy or Betty that we can tie to this family, the parents’ marriage, a wedding notice from 1945, a story in Missouri papers about Stanley Post and a Scottish bride, or any Scottish record of the family between 1920 and 1963. FamilySearch’s Scottish civil records stop at 1891, so the entries we need are only at Scotland’s People.

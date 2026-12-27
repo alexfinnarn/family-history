@@ -6,6 +6,9 @@
   "brides-head": {"file": "1946-war-brides.jpg", "box": [6, 12, 562, 362], "marks": []},
   "brides-words": {"file": "1946-war-brides.jpg", "box": [6, 1046, 562, 216], "marks": []},
   "patient": {"file": "1946-war-brides.jpg", "box": [4, 1484, 562, 326], "marks": []},
+  "couple-1945": {"file": "1995-finnarn-anniversary.jpg", "box": [24, 70, 576, 818], "marks": []},
+  "trip-1952": {"file": "1952-finnarn-taxi-sold.jpg", "box": [6, 612, 548, 226], "marks": [[392, 760, 160, 36], [10, 798, 124, 36]]},
+  "trip-1963": {"file": "1963-finnarn-scotland-trip.jpg", "box": [0, 8, 508, 324], "marks": [[4, 294, 256, 34]]},
   "reed-1930": {"file": "1930-census-reed.jpg", "box": [345, 576, 560, 136], "marks": [[488, 674, 354, 26]]},
   "reed-job": {"file": "1930-census-reed.jpg", "box": [2270, 689, 335, 42], "marks": []}
 }

@@ -334,3 +334,9 @@ behalf Expended,
 ```
 
 The clerk never filled in the costs.
+
+## The same verdict in the minute book
+
+The court’s day-by-day [minutes, page 423](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-F99B-S), film 8139972, image 251, have the verdict under “August term A.D. 1853, Friday, 4th day, Sept 2d.” That was a Friday, so the term opened on Tuesday, August 30, and the date above is probably the first day of the term, not the day of the verdict. Read on December 26, 2026.
+
+It gives the parties, the jurors, the $58.75 and the judgment, and has no testimony. The jurors, as we read them there: Isaac Hershour or Hushour [?], John Tomlinson [?], Asa Jones [?], James Auld, Joshua Townsend, Asa Rush, Wm F. Roper or Rosser [?], James McCabe, Charles Jaqua, James Nolder [?], Joel Ashby [?] and Samuel Robison. A James Nolder is also on the [1855 list of letters](../records/1855-greenville-journal-letters.jpg) at the Greenville post office, which supports that reading.

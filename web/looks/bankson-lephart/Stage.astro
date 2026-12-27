@@ -49,7 +49,12 @@ import { PAPERS, type PaperName } from './papers';
     --plate-height: calc(100cqh - 2 * var(--pad) - var(--under));
   }
   .stage :global(.paper[data-name='trial']) {
-    --under: 18rem;
+    --under: 22.5rem;
+  }
+  @media (width >= 60rem) and (height < 40rem) {
+    .stage :global(.paper[data-name='trial']) {
+      --under: 20rem;
+    }
   }
   .stage :global(.paper[data-name='film']) {
     --under: 6.5rem;
@@ -58,6 +63,9 @@ import { PAPERS, type PaperName } from './papers';
     .stage :global(.paper) {
       --pad: 1.25rem;
       --label: 2.4rem;
+    }
+    .stage :global(.paper[data-name='trial']) {
+      --under: 25rem;
     }
     .stage :global(.measured .fit) {
       width: min(100%, (100cqh - 2 * var(--pad) - var(--labels) * var(--label) - var(--gaps) * 0.8rem) / var(--tall-phone));
@@ -73,8 +81,15 @@ import { PAPERS, type PaperName } from './papers';
       align-items: center;
       width: min(100%, 175cqh);
     }
-    .stage :global(.paper:is([data-name='bound'], [data-name='trial'])) {
+    .stage :global(.paper[data-name='bound']) {
       --under: 0rem;
+    }
+    .stage :global(.paper[data-name='trial']) {
+      --under: 7.5rem;
+    }
+    /* Three excerpts: the tall one stands beside the other two. */
+    .stage :global(.paper[data-name='brazill'] figure:nth-child(2)) {
+      grid-area: 1 / 2 / span 2;
     }
     .stage :global(.paper[data-name='film']) {
       --under: 6rem;
