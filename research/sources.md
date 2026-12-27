@@ -2238,6 +2238,22 @@ Surnames came into use in Europe from the 12th century and took several centurie
 
 [Bengtsson](https://surnames.behindthename.com/name/bengtsson) · [Bengt](https://www.behindthename.com/name/bengt) · [Robin](https://www.behindthename.com/name/robin) · [Robert](https://www.behindthename.com/name/robert)
 
+### [Irish Names and Surnames, 1923](https://www.libraryireland.com/names/of/o-finnthighearn.php)
+
+`woulfe-irish-surnames` · Patrick Woulfe, Irish Names and Surnames (Dublin, 1923), entry for Ó Finnthighearn and “Classes of Irish Surnames,” on Library Ireland.
+
+Gives O Finaran and Finneran as English spellings of Ó Finnthighearn, “descendant of Finnthighearna (fair lord).” Says the family were first chiefs of Uí Mealla in Leinster and are now most numerous in County Galway. It does not mention Elphin or the spelling Finnarn. Says genuine surnames in Ó are formed from an ancestor’s name, or from his trade, rank or profession.
+
+[Classes of Irish surnames](https://www.libraryireland.com/names/classes-irish-surnames.php)
+
+### [What the place name Elphin means](https://www.libraryireland.com/IrishPlaceNames/Elphin.php)
+
+`elphin-place-name` · P. W. Joyce, Irish Local Names Explained (1923), “Elphin,” on Library Ireland; and the Placenames Database of Ireland.
+
+Joyce gives John Colgan’s reading, the rock of the clear spring, from a large stone over a spring where St. Patrick founded a church; finn is “white” or “clear.” The database has the Irish name as Ail Finn, and an 1830s Ordnance Survey note reading “stone of the bright well.” Neither mentions a surname. Thom Finnarn sent us the Wikipedia article, which gives the same meaning and doesn’t mention a surname either.
+
+[Placenames Database of Ireland](https://www.logainm.ie/en/44008/) · [Elphin on Wikipedia](https://en.wikipedia.org/wiki/Elphin,_County_Roscommon)
+
 ### [The Cabrach, Scotland](https://en.wikipedia.org/wiki/Cabrach)
 
 `cabrach` · Wikipedia, “Cabrach,” with its coordinates.

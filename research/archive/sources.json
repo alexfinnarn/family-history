@@ -2647,6 +2647,38 @@
     ],
     "note": "Surnames came into use in Europe from the 12th century and took several centuries to reach most people. Most come from a given name, a job, a place or a nickname. Bengtsson means “son of Bengt,” and Bengt is the Swedish Benedict. Robin is a medieval short form of Robert, which means “bright fame.”"
   },
+  "woulfe-irish-surnames": {
+    "title": "Irish Names and Surnames, 1923",
+    "kind": "book",
+    "group": "names",
+    "citation": "Patrick Woulfe, Irish Names and Surnames (Dublin, 1923), entry for Ó Finnthighearn and “Classes of Irish Surnames,” on Library Ireland",
+    "url": "https://www.libraryireland.com/names/of/o-finnthighearn.php",
+    "links": [
+      {
+        "label": "Classes of Irish surnames",
+        "url": "https://www.libraryireland.com/names/classes-irish-surnames.php"
+      }
+    ],
+    "note": "Gives O Finaran and Finneran as English spellings of Ó Finnthighearn, “descendant of Finnthighearna (fair lord).” Says the family were first chiefs of Uí Mealla in Leinster and are now most numerous in County Galway. It does not mention Elphin or the spelling Finnarn. Says genuine surnames in Ó are formed from an ancestor’s name, or from his trade, rank or profession."
+  },
+  "elphin-place-name": {
+    "title": "What the place name Elphin means",
+    "kind": "website",
+    "group": "names",
+    "citation": "P. W. Joyce, Irish Local Names Explained (1923), “Elphin,” on Library Ireland; and the Placenames Database of Ireland",
+    "url": "https://www.libraryireland.com/IrishPlaceNames/Elphin.php",
+    "links": [
+      {
+        "label": "Placenames Database of Ireland",
+        "url": "https://www.logainm.ie/en/44008/"
+      },
+      {
+        "label": "Elphin on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elphin,_County_Roscommon"
+      }
+    ],
+    "note": "Joyce gives John Colgan’s reading, the rock of the clear spring, from a large stone over a spring where St. Patrick founded a church; finn is “white” or “clear.” The database has the Irish name as Ail Finn, and an 1830s Ordnance Survey note reading “stone of the bright well.” Neither mentions a surname. Thom Finnarn sent us the Wikipedia article, which gives the same meaning and doesn’t mention a surname either."
+  },
   "cabrach": {
     "title": "The Cabrach, Scotland",
     "kind": "website",

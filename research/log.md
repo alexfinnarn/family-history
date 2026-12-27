@@ -740,3 +740,16 @@ Alex asked what the family names mean. We looked up the eight surnames of the fo
 - **Read:** [Peter Craig’s account](https://colonialswedes.net/wp-content/uploads/2012/08/Forefather-Family-Profile-Binder.pdf) of Anders Bengtsson, known as Andrew Bankson, who came to the Delaware in 1656, and the Swedish Colonial Society’s [2013 article](https://colonialswedes.net/wp-content/uploads/2012/07/SCS-News-Jubilee-Issue-2013.pdf) on testing his descendants’ DNA. Nothing connects him to Abraham.
 - **Not found:** Kelman in Black’s *The Surnames of Scotland*. The [Internet Archive’s copy](https://archive.org/details/surnamesofscotla00geor) can’t be searched without borrowing it. It is said to be on page 398.
 - **Not opened:** the Ordnance Survey’s name book for Banffshire, 1867–1869, volume 8, image 41, which lists Kelman Hill. ScotlandsPeople refused the page.
+
+## Is Finnarn from Elphin? December 27, 2026
+
+Alex’s brother Thom sent us the [Wikipedia article on Elphin](https://en.wikipedia.org/wiki/Elphin,_County_Roscommon). He understands that the surname comes from the Roscommon town of Elphin, *Ail Finn* in Irish, meaning something like “pure water,” and that the double “n” comes from there. The family did come from Elphin parish, but we found nothing that derives the surname from the town.
+
+- **The town’s name:** *Ail* is “rock” and *finn* is “white, bright or clear.” [Joyce](https://www.libraryireland.com/IrishPlaceNames/Elphin.php) gives John Colgan’s reading, the rock of the clear spring, from a large stone over a spring where St. Patrick founded a church. The [Placenames Database of Ireland](https://www.logainm.ie/en/44008/) has an 1830s Ordnance Survey note reading “stone of the bright well.” So the clear water is in the story, and the word for it is *finn*.
+- **The surname:** Woulfe’s *Irish Names and Surnames* (1923) has [Ó Finnthighearn](https://www.libraryireland.com/names/of/o-finnthighearn.php), with the English spellings O Finaran and Finneran, “descendant of Finnthighearna (fair lord).” He says the family were first chiefs of Uí Mealla in Leinster and are now most numerous in County Galway. He doesn’t mention Elphin.
+- **How such names work:** [Woulfe’s classes of surnames](https://www.libraryireland.com/names/classes-irish-surnames.php) say every genuine Ó surname is built on an ancestor’s name or his occupation. Irish surnames from places exist, in other forms.
+- **What is shared:** the *finn* in *Ail Finn* and in *Ó Finnthighearn* is the same Irish word. That accounts for the double “n” in both, without one coming from the other.
+- **Finnarn as a spelling of Finneran:** still not proved, but Woulfe’s “O Finaran” is close to it. No source we found has the spelling Finnarn.
+- **Couldn’t read:** a [Finnerin/Finneran thread](https://irelandxo.com/ireland/roscommon/roscommon/message-board/finnerinfinneran) on IrelandXO’s Roscommon message board, which came back empty, and two threads on the Leitrim-Roscommon board, which are gone.
+- **Added to the site:** a paragraph on [the names page](../web/pages/names.astro), with the sources `elphin-place-name` and `woulfe-irish-surnames`.
+- **What would help:** Thomas’s baptism in the Elphin registers, already in [next.md](next.md), would show how a priest there wrote the name.
