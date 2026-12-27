@@ -2,6 +2,7 @@
 // Where the records came from and what the search taught us, for anyone who wants to help or start
 // their own. The full list stays in research/sources.md, so the story isn't buried under it.
 import Page from '../layouts/Page.astro';
+import RunningHead from '../components/RunningHead.astro';
 import Excerpt from '../components/Excerpt.astro';
 import Source from '../components/Source.astro';
 import Viewer from '../components/Viewer.astro';
@@ -16,8 +17,8 @@ const description = 'Where the records were, what the search taught us, and how 
 ---
 
 <Page title="How we found it | How we got to Greenville" description={description}>
-  <main>
-    <p class="running-head"><a href={at('/')}>How we got to Greenville</a></p>
+  <main data-pagefind-body>
+    <RunningHead />
     <h1>How we found it</h1>
     <p class="lede">{description}</p>
 
@@ -146,11 +147,6 @@ const description = 'Where the records were, what the search taught us, and how 
     max-width: 44rem;
     margin-inline: auto;
     padding: 1.25rem clamp(1.25rem, 4vw, 3.5rem) 5rem;
-  }
-  .running-head {
-    margin: 0;
-    font-size: 1.1rem;
-    text-align: center;
   }
   h1 {
     margin: clamp(2.5rem, 6vw, 4rem) 0 0;

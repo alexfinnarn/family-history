@@ -1,6 +1,8 @@
 ---
 // What every page of the site shares.
 import '../styles/base.css';
+import '../menu/menu.css';
+import { menuButton, menuDialog } from '../menu/html';
 
 interface Props {
   title: string;
@@ -19,6 +21,11 @@ const { title, description } = Astro.props;
     <title>{title}</title>
   </head>
   <body>
+    <header class="menu-bar" set:html={menuButton} />
     <slot />
+    <Fragment set:html={await menuDialog()} />
+    <script>
+      import '../menu/menu.js';
+    </script>
   </body>
 </html>

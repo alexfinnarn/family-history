@@ -14,6 +14,7 @@ const description =
     <header>
       <h1>How we got to Greenville</h1>
       <p class="lede">{description}</p>
+      <button type="button" class="search" data-menu="search" aria-haspopup="dialog" hidden>Search names, places and words</button>
     </header>
     <nav aria-labelledby="contents">
       <h2 id="contents">Contents</h2>
@@ -85,7 +86,8 @@ const description =
   main {
     max-width: 58rem;
     margin-inline: auto;
-    padding: clamp(2rem, 7vw, 5rem) clamp(1.25rem, 4vw, 3.5rem) 5rem;
+    /* Room for the menu button above the title. */
+    padding: max(4.75rem, 7vw) clamp(1.25rem, 4vw, 3.5rem) 5rem;
   }
   h1 {
     margin: 0;
@@ -96,6 +98,20 @@ const description =
   .lede {
     max-width: 36rem;
     margin-top: 1.5rem;
+  }
+  .search {
+    min-height: 2.75rem;
+    margin-top: 1.5rem;
+    padding: 0.4rem 0.9rem;
+    border: 1.5px solid var(--ink);
+    background: #fff;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .search:hover {
+    background: var(--water);
   }
   h2 {
     margin: clamp(2.5rem, 6vw, 4rem) 0 0;

@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import Page from './Page.astro';
+import RunningHead from '../components/RunningHead.astro';
 import Ledger from '../components/Ledger.astro';
 import Nearby from '../components/Nearby.astro';
 import Viewer from '../components/Viewer.astro';
@@ -16,9 +17,9 @@ const people = peopleIn(chapter);
 ---
 
 <Page title={`${title} | How we got to Greenville`} description={description}>
-  <main class="spread">
+  <main class="spread" data-pagefind-meta={`title:${title}`}>
     <div class="opening">
-      <p class="running-head"><span>{years}</span> <a href={at('/')}>How we got to Greenville</a></p>
+      <RunningHead years={years} />
       <slot name="title">
         <header class="plain">
           <h1>{title}</h1>
@@ -27,11 +28,11 @@ const people = peopleIn(chapter);
       </slot>
     </div>
     <slot name="stage" />
-    <article class="story">
+    <article class="story" data-pagefind-body data-pagefind-meta="kind:Chapter">
       <slot />
       <Nearby chapter={chapter.id} label="Go on reading" />
       <Ledger chapter={chapter} />
-      <nav class="people" aria-labelledby="people">
+      <nav class="people" aria-labelledby="people" data-pagefind-ignore>
         <h2 id="people">People in this chapter</h2>
         <ul>
           {people.map(({ href, name }) => <li><a href={href}>{name}</a></li>)}
@@ -61,24 +62,8 @@ const people = peopleIn(chapter);
     font-size: clamp(1.1rem, 3.7cqi, 1.5rem);
     line-height: 1.42;
   }
-  /* The top of a page in the 1914 history: number at the edge, title centered. */
-  .running-head {
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    gap: 1rem;
-    margin: 0;
-    padding-block: 1.25rem 0;
-    font-size: 1.1rem;
-  }
-  .running-head span {
-    font-weight: 700;
-    white-space: nowrap;
-  }
-  @media (max-width: 34rem) {
-    .running-head {
-      grid-template-columns: 1fr auto;
-      font-size: 1rem;
-    }
+  .opening {
+    padding-top: 1.25rem;
   }
   .plain {
     padding-block: 3rem;
@@ -171,6 +156,10 @@ const people = peopleIn(chapter);
     }
   }
   @media (min-width: 60rem) {
+    /* The menu button stays on the story's side, so it is never over the pictures. */
+    :global(.has-stage) {
+      --menu-right: calc(56% + clamp(1.25rem, 4vw, 3.5rem) + max(0px, 22% - 22rem));
+    }
     :global(.has-stage) .spread {
       /* The page falls away into the fold beside the stage. */
       background: linear-gradient(90deg, transparent, rgb(var(--shade) / 0.16)) calc(44% - 2.24rem) 0 / 4rem 100% no-repeat;

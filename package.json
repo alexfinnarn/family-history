@@ -9,7 +9,7 @@
     "check": "python3 research/build/check_repo.py",
     "serve": "python3 -m http.server 8000",
     "web:dev": "python3 research/build/build_archive.py && astro dev",
-    "web:build": "python3 research/build/build_archive.py && astro build",
+    "web:build": "python3 research/build/build_archive.py && astro build && pagefind --site dist/web",
     "web:preview": "astro preview",
     "trailer": "node web/trailer/render.mjs",
     "bankson:final": "node web/trailer/render.mjs bankson-final",
@@ -27,6 +27,7 @@
     "astro": "^7.5.3",
     "maplibre-gl": "^5.24.2",
     "openseadragon": "^6.1.1",
+    "pagefind": "^1.6.0",
     "sharp": "^0.35.6",
     "typescript": "^6.0.3"
   }

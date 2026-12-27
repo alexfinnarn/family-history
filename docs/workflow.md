@@ -22,7 +22,7 @@
 
 **`web/`**
 
-- `pages/`, `content/`, `components/`, `layouts/`, `looks/`, `styles/`, `scripts/`, `lib/`, `public/` — the [Astro](https://astro.build) site.
+- `pages/`, `content/`, `components/`, `layouts/`, `looks/`, `menu/`, `styles/`, `scripts/`, `lib/`, `public/` — the [Astro](https://astro.build) site.
 - `story-map/` — the story map, which follows the family year by year.
 - `tools/` — scripts that cut pictures for the site and photograph chapters.
 - `tests/` — browser tests.
@@ -93,6 +93,7 @@ The [research skill](../.agents/skills/family-research/SKILL.md) covers where to
 - `web/pages/how-we-found-it.astro` — where we searched and what we learned, written by hand from `research/log.md`. Its links name sources like a chapter’s do, so an unknown one fails the build. It leaves the full list to `research/sources.md`.
 - `web/pages/help.astro` — “Help fill the gaps”, made from the `gaps` in each chapter's frontmatter. The few with a `most` go in “Most wanted” at the top, by `place`. The email address and the wording of the emails are in `web/lib/contact.ts`.
 - `web/pages/family/` — the family tree, and a page for each person at `/family/<id>/` with a breadcrumb back to a grandparent. Both are made from `people.json`, `events.json` and the `people` in each chapter's frontmatter, by `web/lib/family.ts`. Nobody marked living gets a page.
+- `web/menu/` — the menu every page opens, the story map included, and the search in it. `html.ts` lists the pages it links to, so add a new page there. The chapters and the passages of the one being read list themselves. `npm run web:build` indexes the finished pages with [Pagefind](https://pagefind.app), so there is no search in `npm run web:dev`: use `npm run web:build` and then `npm run web:preview`. Only what is inside `data-pagefind-body` can be found, less anything marked `data-pagefind-ignore`.
 - `web/looks/<id>/` — what makes one chapter look like its source: its title, and the stage beside the story.
 - `web/looks/livery/sheets.ts` — lines the old fire maps up with today's streets, and names the views a chapter's scenes can move to.
 - `web/tools/cut_papers.mjs` — cuts excerpts and engravings out of the scans, and prints the AI pictures saved in `web/drawings/`.
@@ -104,7 +105,7 @@ To make a chapter, follow the [chapter skill](../.agents/skills/family-chapter/S
 
 ## The story map
 
-The map follows the same events as the chapters, in order of year. `web/story-map/stops.json` holds its stops, objects and words, and `web/story-map/build.py` combines them with the archive into `site-data.js`. Dates, places, people and sources come from the archive, so those stay right by themselves. The words and the choice of events are written by hand. When a chapter changes, or research adds an event worth showing, update the stop too. Each stop names its `chapter`, and the published map links to it. Open `web/story-map/index.html` to see it alone. `web/pages/story-map/` serves it beside the chapters, with a link back.
+The map follows the same events as the chapters, in order of year. `web/story-map/stops.json` holds its stops, objects and words, and `web/story-map/build.py` combines them with the archive into `site-data.js`. Dates, places, people and sources come from the archive, so those stay right by themselves. The words and the choice of events are written by hand. When a chapter changes, or research adds an event worth showing, update the stop too. Each stop names its `chapter`, and the published map links to it. Open `web/story-map/index.html` to see it alone. `web/pages/story-map/` serves it beside the chapters, with a link back and the site’s menu.
 
 ## Checks on GitHub
 

@@ -1,10 +1,12 @@
 ---
 // One person: their family, where they come into the story, and what the archive has on them.
+// Search skips the lists of links, or everyone would turn up under the names of their relatives.
 import { getCollection } from 'astro:content';
 import Fact from '../../components/Fact.astro';
 import Trail from '../../components/Trail.astro';
 import Viewer from '../../components/Viewer.astro';
 import Page from '../../layouts/Page.astro';
+import RunningHead from '../../components/RunningHead.astro';
 import { childrenOf, everyone, likelySameAs, parentsOf, relation, spousesOf, storyOf, trailTo, type Person } from '../../lib/family';
 import { at } from '../../lib/site';
 
@@ -32,8 +34,8 @@ const family = [
 ---
 
 <Page title={`${person.name} | How we got to Greenville`} description={`${person.name}: family, part in the story, and what the records say.`}>
-  <main>
-    <p class="running-head"><a href={at('/')}>How we got to Greenville</a></p>
+  <main data-pagefind-body data-pagefind-meta="kind:Family tree">
+    <RunningHead />
     <Trail trail={trailTo(person)} />
     <h1>{person.name}</h1>
     <p class="lede">{[person.years, relation(person)].filter(Boolean).join('. ')}</p>
@@ -45,10 +47,10 @@ const family = [
       ))
     }
 
-    <h2>Parents</h2>
+    <h2 data-pagefind-ignore>Parents</h2>
     {
       parents.length ? (
-        <ul class="cards parents">
+        <ul class="cards parents" data-pagefind-ignore>
           {parents.map(parent => (
             <li>
               <a class="card" href={parent.href}>
@@ -70,8 +72,8 @@ const family = [
     {
       family.map(({ title, people }) => (
         <>
-          <h2>{title}</h2>
-          <ul class="cards">
+          <h2 data-pagefind-ignore>{title}</h2>
+          <ul class="cards" data-pagefind-ignore>
             {people.map(p => (
               <li>
                 <a class="card" href={p.href}>
@@ -85,10 +87,10 @@ const family = [
       ))
     }
 
-    <h2>In the story</h2>
+    <h2 data-pagefind-ignore>In the story</h2>
     {
       story.length ? (
-        <ul class="story">
+        <ul class="story" data-pagefind-ignore>
           {story.map(({ title, years, href, passages }) => (
             <li>
               <h3><a href={href}>{title}</a></h3>
@@ -105,7 +107,7 @@ const family = [
     {
       facts.length > 0 && (
         <>
-          <h2>What we know</h2>
+          <h2 data-pagefind-ignore>What we know</h2>
           <ul class="facts">{facts.map(event => <Fact event={event} who={event.data.people.length > 1} />)}</ul>
         </>
       )
@@ -119,11 +121,6 @@ const family = [
     max-width: 44rem;
     margin-inline: auto;
     padding: 1.25rem clamp(1.25rem, 4vw, 3.5rem) 5rem;
-  }
-  .running-head {
-    margin: 0 0 1rem;
-    font-size: 1.1rem;
-    text-align: center;
   }
   h1 {
     margin: clamp(1.5rem, 4vw, 2.5rem) 0 0;
