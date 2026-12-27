@@ -1,0 +1,220 @@
+---
+// What the surnames of the grandparents' parents mean, and how our records spell them. The
+// meanings are general, so each says where our own trail stops.
+import Page from '../layouts/Page.astro';
+import RunningHead from '../components/RunningHead.astro';
+import Excerpt from '../components/Excerpt.astro';
+import Source from '../components/Source.astro';
+import Viewer from '../components/Viewer.astro';
+import { at } from '../lib/site';
+import history258 from '../../research/records/1900-darke-county-p258.jpg';
+import census1900 from '../../research/records/1900-census-clawson.jpg';
+import banksonCuts from '../looks/bankson-lephart/crops.json';
+import { CROPS } from '../looks/bankson-lephart/papers';
+import cuts from '../looks/names/crops.json';
+
+const description = 'Where eight family surnames probably come from, and how our records spell them.';
+const DICTIONARY = 'dictionary-american-names';
+---
+
+<Page title="What our names mean | How we got to Greenville" description={description}>
+  <main data-pagefind-body>
+    <RunningHead />
+    <h1>What our names mean</h1>
+    <p class="lede">{description}</p>
+    <p>
+      These are the eight surnames the four grandparents’ parents were born with. The meanings come mostly from <Source id={DICTIONARY}>a dictionary of American family names</Source>. They tell us
+      about the word, not about our own people. Only records can do that, so each name also says how far ours go.
+    </p>
+
+    <h2 id="how-surnames-began">How surnames began</h2>
+    <p>
+      In the 1100s, most people in Europe had only a first name. With so many Williams and Johns about, neighbors added something to tell them apart, and over several centuries the extra part became
+      a name that children inherited. Most surnames began in one of four ways:
+    </p>
+    <dl>
+      <dt>A first name, often the father’s</dt>
+      <dd><a href="#finnarn">Finnarn</a>, <a href="#macdonald">MacDonald</a>, <a href="#bankson">Bankson</a>, <a href="#robbins">Robbins</a> and <a href="#lephart">Lephart</a></dd>
+      <dt>A place</dt>
+      <dd><a href="#kelman">Kelman</a></dd>
+      <dt>A nickname</dt>
+      <dd><a href="#reed">Reed</a>, probably</dd>
+      <dt>A job, like Smith or Cook</dt>
+      <dd>None of ours</dd>
+    </dl>
+    <p><a href="#clawson">Clawson</a> could be a first name or a place. For more on how it all happened, read <Source id="behind-the-name">Behind the Name’s short history of surnames</Source>.</p>
+
+    <h2 id="theodores-side">Theodore’s side</h2>
+    <p class="who"><a href={at('/family/ora-finnarn/')}>Ora Finnarn</a> and <a href={at('/family/georgia-reed/')}>Georgia Reed</a></p>
+
+    <h3 id="finnarn">Finnarn</h3>
+    <p class="means">Irish. Probably “descendant of the fair lord.”</p>
+    <p>
+      We think it’s a spelling of <Source id={DICTIONARY} link="Finneran">Finneran</Source>, from the Irish <span lang="ga">Ó Finnthighearn</span>. The <span lang="ga">Ó</span> means “descendant of,”
+      and the rest is an old first name made from the words for “fair” and “lord.” In the 1850s, <Source id="griffith-elphin-finneran">men named Finneran held land</Source> in the Roscommon parish where
+      the county history says Thomas was born. None is tied to him.
+    </p>
+    <p>
+      The name has kept changing in Ohio. <Source id="death-thomas-finnarn-1920">Thomas’s death certificate</Source> is indexed under “Finnam,” and <Source id="census-1910-finnarn"
+        >the family’s 1910 census</Source
+      > under “Finnan.”
+    </p>
+
+    <h3 id="reed">Reed</h3>
+    <p class="means">English or Scottish. Probably “red.”</p>
+    <p>
+      Most likely it began as <Source id={DICTIONARY} link="Reed">a nickname</Source> for someone with red hair or a ruddy face. It can also come from an old word for a clearing, or from a village
+      called Read, Reed or Rede. It’s too common for the name alone to say which is ours. Our trail goes back to Georgia’s grandfather Finley, born in 1828. <Source id="census-1880-reed"
+        >The 1880 census</Source
+      > says his parents were born in Pennsylvania and Kentucky.
+    </p>
+
+    <h2 id="jeannies-side">Jeannie’s side</h2>
+    <p class="who"><a href={at('/family/james-kelman/')}>James Kelman</a> and <a href={at('/family/isabelle-macdonald/')}>Isabelle MacDonald</a></p>
+
+    <h3 id="kelman">Kelman</h3>
+    <p class="means">Scottish. From the name of a hill.</p>
+    <p>
+      <Source id={DICTIONARY} link="Kelman">Kelman Hill</Source> is in <Source id="cabrach">the Cabrach</Source>, a lonely stretch of upland less than forty miles from Aberdeen. The hill’s own name may
+      be Gaelic for “narrow hill.” Some German and Jewish families are called Kelman too, for other reasons. Jeannie’s family lived in Aberdeen, so the hill is the best bet. We can’t yet follow them
+      back past her father, James.
+    </p>
+
+    <h3 id="macdonald">MacDonald</h3>
+    <p class="means">Scottish. “Son of Donald.”</p>
+    <p>
+      <Source id={DICTIONARY} link="McDonald">Mac is Gaelic for “son,”</Source> and Donald is made from old Celtic words for “world” and “rule.” <Source id="obit-jeannie-finnarn-2010"
+        >Jeannie’s obituary</Source
+      > spells her mother’s name MacDonald, and <Source id="ssn-helen-post">her sister Helen’s Social Security file</Source> has McDonald. They’re the same name. <Source id="obit-helen-post-2005"
+        >Helen’s own obituary</Source
+      > says she was of the “McDonald Clan.”
+    </p>
+
+    <h2 id="chics-side">Chic’s side</h2>
+    <p class="who"><a href={at('/family/roy-bankson/')}>Roy Bankson</a> and <a href={at('/family/blanche-bankson/')}>Blanche Robbins</a></p>
+
+    <h3 id="bankson">Bankson</h3>
+    <p class="means">Swedish. “Son of Bengt.”</p>
+    <p>
+      Bankson is what <Source id={DICTIONARY} link="Bankson">the Swedish name Bengtsson</Source> became in America, and <Source id="behind-the-name" link="Bengt">Bengt</Source> is the Swedish form of
+      Benedict. The best-known early one here is <Source id="bengtsson-profile">Anders Bengtsson</Source>, who came to the old Swedish colony on the Delaware River in 1656, when he was 16. The English
+      called him Andrew Bankson.
+    </p>
+    <p>
+      He may be our ancestor, but we can’t show it. Our line stops at Abraham, who was <Source id="court-bankson-hiller-1853">bound out at two</Source>, and no record names his parents. The Swedish
+      Colonial Society has <Source id="bankson-dna-2013">compared the DNA of Bankson men</Source>, which might settle it one day. This is how the census taker wrote Abraham’s name when he was 18:
+    </p>
+    <Excerpt name="murphy-1850" cut={banksonCuts['murphy-1850']} {...CROPS['murphy-1850']} label="“Abraham Banxston,” 1850" />
+
+    <h3 id="robbins">Robbins</h3>
+    <p class="means">English. From Robin.</p>
+    <p>
+      <Source id="behind-the-name" link="Robin">Robin</Source> was a short form of Robert in the Middle Ages, as in Robin Hood, and <Source id="behind-the-name" link="Robert">Robert</Source> means “bright
+      fame.” The first Robbins we know of is Levi, <Source id="census-1850-robbins">born in Ohio about 1800</Source>. On <Source id="death-william-robbins-1922">his son William’s death certificate</Source>,
+      his name is written “Roblin.”
+    </p>
+
+    <h2 id="mary-evelyns-side">Mary Evelyn’s side</h2>
+    <p class="who"><a href={at('/family/frederick-lephart/')}>Fred Lephart</a> and <a href={at('/family/mary-lephart/')}>Mary Clawson</a></p>
+
+    <h3 id="lephart">Lephart</h3>
+    <p class="means">German. Probably from an old first name.</p>
+    <p>
+      The family gave its own answer in 1900, when Mary Evelyn’s great-grandfather Augustus was still alive. He was born in <Source id="darke-1900-lephart" page="1900-darke-county-p258"
+        >Hesse-Cassel</Source
+      >, in Germany, and sailed for Baltimore in 1836.
+    </p>
+    <Excerpt
+      name="lephart-name-1900"
+      cut={cuts['lephart-name-1900']}
+      scan={history258}
+      source="darke-1900-lephart"
+      title="Page 258, A Biographical History of Darke County, 1900"
+      words="The name Lephart is of German origin, and was spelled Lepphardt or Liephardt."
+      label="Biographical History of Darke County, 1900"
+    />
+    <p>
+      That fits <Source id={DICTIONARY} link="Lephart">the dictionary</Source>, which traces Lephart to the German Liebhart. We’ve seen <Source id={DICTIONARY} link="Liebhart">that entry</Source> only
+      in quotations. They say it was a first name, from words for “beloved” and “brave.”
+    </p>
+
+    <h3 id="clawson">Clawson</h3>
+    <p class="means">Either “son of Claus” or a place in England.</p>
+    <p>
+      In America it’s often <Source id={DICTIONARY} link="Clawson">a new spelling of names like Claassen or Clausen</Source>, where Claas or Claus is short for Nicholas. Those families were Dutch, North
+      German, Danish or Norwegian. In England it’s a form of Claxton, which is the name of several villages.
+    </p>
+    <p>
+      Mary’s grandfather Aaron was <Source id="census-1850-clawson">born in New Jersey</Source> about 1813. <Source id="bergen-new-netherland">The Dutch settled there early</Source>, so we lean toward
+      Nicholas, but that’s a guess. The census taker in 1900 seems to have written “Clauson”:
+    </p>
+    <Excerpt
+      name="clawson-1900"
+      cut={cuts['clawson-1900']}
+      scan={census1900}
+      source="census-1900-clawson"
+      title="Brown Township, Darke County, June 11, 1900"
+      words="Clauson, Henry, head; Alice A., wife; Mary O., daughter"
+      label="Mary with her parents, 1900"
+    />
+
+    <p class="end">Have you seen one of these names spelled another way, on an old letter or in a family Bible? <a href={at('/help/')}>Tell us</a>.</p>
+  </main>
+  <Viewer />
+</Page>
+
+<style>
+  main {
+    max-width: 44rem;
+    margin-inline: auto;
+    padding: 1.25rem clamp(1.25rem, 4vw, 3.5rem) 5rem;
+  }
+  h1 {
+    margin: clamp(2.5rem, 6vw, 4rem) 0 0;
+    font-size: clamp(2.25rem, 1.5rem + 3vw, 3.5rem);
+    line-height: 1.1;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .lede {
+    margin-bottom: 1.75rem;
+    text-align: center;
+    text-wrap: balance;
+  }
+  h2 {
+    margin: clamp(2.5rem, 6vw, 3.5rem) 0 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--ink);
+    font-size: 1.4rem;
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  h3 {
+    margin: 2.25rem 0 0;
+    font-size: 1.6rem;
+    line-height: 1.3;
+  }
+  .means {
+    margin: 0.1rem 0 0.6rem;
+    font-size: 1.05rem;
+    font-style: italic;
+  }
+  dl {
+    margin: 0 0 1.1em;
+  }
+  dt {
+    font-weight: 700;
+  }
+  dd {
+    margin: 0 0 0.75rem;
+  }
+  main :global(figure) {
+    max-width: 34rem;
+    margin: 1.25rem 0 1.5rem;
+  }
+  .end {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1.5px solid var(--rule);
+  }
+</style>

@@ -3,7 +3,7 @@ const { default: AxeBuilder } = require('@axe-core/playwright');
 
 const PLAIN = { version: 8, sources: {}, layers: [] };
 const MAP = '/story-map/index.html';
-const PAGES = ['/', MAP, '/family/', '/videos/', '/how-we-found-it/', '/help/'];
+const PAGES = ['/', MAP, '/family/', '/names/', '/videos/', '/how-we-found-it/', '/help/'];
 const CHAPTERS = ['thomas', 'livery', 'aberdeen', 'bankson-lephart', 'family'].map(id => `/chapters/${id}/`);
 
 test.beforeEach(({ page }) =>

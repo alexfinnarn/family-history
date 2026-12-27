@@ -22,6 +22,7 @@ GROUPS = {
     "lephart": "Lephart and Moyer",
     "clawson": "Clawson and Dunham",
     "period": "The town and the times",
+    "names": "Where the names come from",
 }
 
 INTRO = """<!-- Made by research/build/build_sources.py. Edit archive/sources.json instead. -->

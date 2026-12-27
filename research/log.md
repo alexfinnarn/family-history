@@ -726,3 +726,16 @@ Alex thinks the Kelman line is thin and asked whether her brothers and sisters c
 - **Index, not tied to her:** an Andrew Kelman, born September 7, 1928, who died in Kirkcaldy on April 21, 2008. He is the right age to be her brother Andy, and nothing more.
 - **Seen only in search results:** the North Church on King Street is now the [Aberdeen Arts Centre](https://canmore.org.uk/site/20082). It’s probably the church in the notice, but we haven’t found Symington’s name with it.
 - **Not found:** a birth, marriage or death for William, James, Nancy, Andy or Betty that we can tie to this family, the parents’ marriage, a wedding notice from 1945, a story in Missouri papers about Stanley Post and a Scottish bride, or any Scottish record of the family between 1920 and 1963. FamilySearch’s Scottish civil records stop at 1891, so the entries we need are only at Scotland’s People.
+
+## Where the surnames come from, December 27, 2026
+
+Alex asked what the family names mean. We looked up the eight surnames of the four grandparents’ parents. These are the origins of words, not evidence about our own people, except where a record of ours is named.
+
+- **Read:** the *Dictionary of American Family Names*, second edition, as [Geneanet](https://en.geneanet.org/surnames/) prints it, for Finneran, Reed, Kelman, McDonald, Bankson, Robbins, Lephart and Clawson. What each says is in `dictionary-american-names`.
+- **Not read:** its entry for [Liebhart](https://en.geneanet.org/surnames/LIEBHART), which Lephart leads to. Geneanet asked us to sign in after about nine pages. Two web searches quoted it as “beloved” and “brave.”
+- **Found in our own copy:** [page 258 of the 1900 county history](records/1900-darke-county-p258.jpg) says “The name Lephart is of German origin, and was spelled Lepphardt or Liephardt.” We had read the page and not noted this. It is worth trying both spellings in German and Baltimore records.
+- **Kelman** is from Kelman Hill in the Cabrach. Popular name websites offer the Irish name Colman and others, and give no evidence.
+- **Finnarn** itself isn’t on [Behind the Name](https://surnames.behindthename.com/), and we didn’t get to look for it on Geneanet. That it is a spelling of Finneran is still our guess.
+- **Read:** [Peter Craig’s account](https://colonialswedes.net/wp-content/uploads/2012/08/Forefather-Family-Profile-Binder.pdf) of Anders Bengtsson, known as Andrew Bankson, who came to the Delaware in 1656, and the Swedish Colonial Society’s [2013 article](https://colonialswedes.net/wp-content/uploads/2012/07/SCS-News-Jubilee-Issue-2013.pdf) on testing his descendants’ DNA. Nothing connects him to Abraham.
+- **Not found:** Kelman in Black’s *The Surnames of Scotland*. The [Internet Archive’s copy](https://archive.org/details/surnamesofscotla00geor) can’t be searched without borrowing it. It is said to be on page 398.
+- **Not opened:** the Ordnance Survey’s name book for Banffshire, 1867–1869, volume 8, image 41, which lists Kelman Hill. ScotlandsPeople refused the page.

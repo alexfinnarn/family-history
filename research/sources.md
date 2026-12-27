@@ -1778,7 +1778,7 @@ Rachel Cole, 39, with Sarah J., 15, and Martha A., 6. No husband is listed.
 
 `darke-1900-lephart` · Lewis Publishing Company, pp. 258–261.
 
-The sketch names Henry's parents, Augustus Lephart and Katherine Estella Strukoff, his wife Sarah J. Moyer, her parents Michael and Margaret (Etter) Moyer, and the couple's son Fred N. Its story of Augustus traveling to Baltimore in 1836 aboard the Henrietta is a family account published decades later.
+The sketch names Henry's parents, Augustus Lephart and Katherine Estella Strukoff, his wife Sarah J. Moyer, her parents Michael and Margaret (Etter) Moyer, and the couple's son Fred N. Its story of Augustus traveling to Baltimore in 1836 aboard the Henrietta is a family account published decades later. Page 258 says the name is of German origin “and was spelled Lepphardt or Liephardt.”
 
 **Saved:** [Page 258 of the 1900 county history](records/1900-darke-county-p258.jpg), [Page 259 of the 1900 county history](records/1900-darke-county-p259.jpg), [Page 260 of the 1900 county history](records/1900-darke-county-p260.jpg), [Page 261 of the 1900 county history](records/1900-darke-county-p261.jpg)
 
@@ -2213,3 +2213,45 @@ On July 4, 1871, the Darke County Pioneer Association reburied two sisters who h
 `lincoln-train-marker` · Darke County Parks marker, transcribed on the Historical Marker Database, read December 25, 2026.
 
 The train reached Greenville at 1:36 a.m. on April 30, 1865. About 500 people were at the station, with two large bonfires, and people from the country stood along the tracks with small bonfires and torches.
+
+## Where the names come from
+
+### [Dictionary of American Family Names, on Geneanet](https://en.geneanet.org/surnames/)
+
+`dictionary-american-names` · Patrick Hanks, Dictionary of American Family Names, 2nd edition (Oxford University Press, 2022), entries printed on Geneanet’s surname pages.
+
+Finneran is a shortened English form of Ó Finnthighearn, from the Irish for “fair lord.” Reed is a nickname for red hair or a ruddy face, or comes from a word for a clearing, or from a village. Kelman is from Kelman Hill in the Cabrach, perhaps “narrow hill,” and can also be German or Jewish. McDonald is “son of Donald,” from words for “world” and “rule.” Bankson is an American form of Bengtsson. Robbins is from Robin. Lephart is a variant of Leaphart, of German origin, and points to Liebhart. Clawson is an English variant of Claxton, or an American form of Clausen, Claassen and the like, from Nicholas. We read all of these. Liebhart, from words for “beloved” and “brave,” we have only seen quoted in search results, because the site then asked us to sign in.
+
+[Finneran](https://en.geneanet.org/surnames/FINNERAN) · [Reed](https://en.geneanet.org/surnames/REED) · [Kelman](https://en.geneanet.org/surnames/KELMAN) · [McDonald](https://en.geneanet.org/surnames/MCDONALD) · [Bankson](https://en.geneanet.org/surnames/BANKSON) · [Robbins](https://en.geneanet.org/surnames/ROBBINS) · [Lephart](https://en.geneanet.org/surnames/LEPHART) · [Clawson](https://en.geneanet.org/surnames/CLAWSON) · [Liebhart](https://en.geneanet.org/surnames/LIEBHART)
+
+### [Behind the Name, on family names](https://www.behindthename.com/glossary/view/surname)
+
+`behind-the-name` · Behind the Name, glossary, “Family Name,” and the entries linked here.
+
+Surnames came into use in Europe from the 12th century and took several centuries to reach most people. Most come from a given name, a job, a place or a nickname. Bengtsson means “son of Bengt,” and Bengt is the Swedish Benedict. Robin is a medieval short form of Robert, which means “bright fame.”
+
+[Bengtsson](https://surnames.behindthename.com/name/bengtsson) · [Bengt](https://www.behindthename.com/name/bengt) · [Robin](https://www.behindthename.com/name/robin) · [Robert](https://www.behindthename.com/name/robert)
+
+### [The Cabrach, Scotland](https://en.wikipedia.org/wiki/Cabrach)
+
+`cabrach` · Wikipedia, “Cabrach,” with its coordinates.
+
+A thinly peopled upland in Moray, once partly in Aberdeenshire and partly in Banffshire. By its coordinates it is about 37 miles from Aberdeen in a straight line, a little north of west. Kelman Hill is there.
+
+### [Bergen, New Netherland](https://en.wikipedia.org/wiki/Bergen,_New_Netherland)
+
+`bergen-new-netherland` · Wikipedia, “Bergen, New Netherland”
+
+The Dutch settled in northeastern New Jersey from 1630. Used only as a reason to think Clawson may be a Dutch name. Nothing ties Aaron Clawson to the place.
+
+### [Anders Bengtsson and his Bankson and Bankston descendants](https://colonialswedes.net/wp-content/uploads/2012/08/Forefather-Family-Profile-Binder.pdf)
+
+`bengtsson-profile` · Peter Stebbins Craig, Swedish Colonial News, volume 1, number 20 (Fall 1999), reprinted in the Swedish Colonial Society’s Forefather Family Profiles.
+
+Born in 1640 near Gothenburg, he reached the former New Sweden on the Mercurius in 1656, at 16. The English called him Andrew Bankson. His nine children were generally Bengtson in church records and Bankson in English ones, and descendants in the South became Bankston. Nothing we have found connects him to Abraham Bankson.
+
+### [Anders Bengtsson’s DNA Discovered, 2013](https://colonialswedes.net/wp-content/uploads/2012/07/SCS-News-Jubilee-Issue-2013.pdf)
+
+`bankson-dna-2013` · Ronald S. Beatty and Cynthia Forde-Beatty, Swedish Colonial News, Jubilee Issue, 2013.
+
+A project compares the Y-DNA of Bankson and Bankston men, passed from father to son, to show who descends from Anders Bengtsson.
