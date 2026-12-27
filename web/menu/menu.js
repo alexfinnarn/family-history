@@ -4,7 +4,7 @@ const input = menu.querySelector('#menu-search');
 const status = menu.querySelector('.menu-status');
 const found = menu.querySelector('.menu-results');
 const lists = menu.querySelector('.menu-lists');
-const { base } = menu.dataset;
+const { base, broken } = menu.dataset;
 
 /** @param {string} tag @param {object} props @param {...(string | Node)} inside */
 const make = (tag, props, ...inside) => {
@@ -57,7 +57,7 @@ if (bar) {
   }, { passive: true });
 }
 
-// Pagefind writes its index after the site is built, so `npm run web:dev` has no search.
+// Pagefind writes its index after the site is built. `npm run web:dev` borrows the last one (astro.config.mjs).
 let engine;
 const load = () =>
   (engine ??= import(/* @vite-ignore */ `${base}/pagefind/pagefind.js`).then(
@@ -117,7 +117,7 @@ async function search() {
   } catch {
     found.hidden = true;
     lists.hidden = false;
-    status.textContent = 'Search isn’t working just now. The lists below still are.';
+    status.textContent = broken;
   }
 }
 input.addEventListener('input', search);

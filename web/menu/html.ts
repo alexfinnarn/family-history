@@ -17,13 +17,18 @@ const safe = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 const link = (path: string, title: string, years = '') =>
   `<li><a href="${at(path)}">${safe(title)}</a>${years && ` <span>${safe(years)}</span>`}</li>`;
 
+/** What the search says when it can't load. Only we see the first, in `npm run web:dev`. */
+const BROKEN = import.meta.env.DEV
+  ? 'There’s no search index yet. Run “npm run web:build” once, then reload.'
+  : 'Search isn’t working just now. The lists below still are.';
+
 /** The button. It stays hidden until menu.js is there to answer it. */
 export const menuButton = '<button type="button" class="menu-open" data-menu aria-haspopup="dialog" hidden>Menu</button>';
 
 export async function menuDialog() {
   const chapters = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
   return `
-<dialog id="menu" class="menu" aria-label="Menu" data-base="${at('')}">
+<dialog id="menu" class="menu" aria-label="Menu" data-base="${at('')}" data-broken="${BROKEN}">
   <div class="menu-top">
     <form role="search">
       <label for="menu-search">Search names, places and words</label>

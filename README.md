@@ -54,7 +54,7 @@ npm install
 npm run web:dev -- --port 4330
 ```
 
-Then open http://localhost:4330. The front page lists every chapter and links to the videos, the story map, the family tree, how we found it all, and what’s still missing, and the top of each page leads back to it. The Menu button on every page goes anywhere else, including straight to a passage of the chapter you’re reading, and searches the whole site. Search only works on the finished site, not in this preview.
+Then open http://localhost:4330. The front page lists every chapter and links to the videos, the story map, the family tree, how we found it all, and what’s still missing, and the top of each page leads back to it. The Menu button on every page goes anywhere else, including straight to a passage of the chapter you’re reading, and searches the whole site. For search to work in this preview, run `npm run web:build` once first.
 
 In the story map, choose both sides or follow one family at a time. Move through the years with the slider, the arrows, or Play, and the map flies to wherever the family was. Click an object, on the map or in the side panel, to open the story behind it. To see only the map, open `web/story-map/index.html`. The map and lettering need an internet connection.
 
