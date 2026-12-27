@@ -1,6 +1,7 @@
 ---
 // Everyone in the archive who isn't living, back from the four grandparents.
 import Page from '../../layouts/Page.astro';
+import RunningHead from '../../components/RunningHead.astro';
 import Pedigree from '../../components/Pedigree.astro';
 import { everyone, grandparents, isAncestor, maxDepth, relation } from '../../lib/family';
 import { at } from '../../lib/site';
@@ -11,7 +12,7 @@ const description = 'Four grandparents, everyone we’ve found behind them, and 
 
 <Page title="The family tree | How we got to Greenville" description={description}>
   <main>
-    <p class="running-head"><a href={at('/')}>How we got to Greenville</a></p>
+    <RunningHead />
     <h1>The family tree</h1>
     <p class="lede">{description}</p>
     <p class="how">
@@ -59,11 +60,6 @@ const description = 'Four grandparents, everyone we’ve found behind them, and 
     margin-inline: auto;
     padding: 1.25rem clamp(1.25rem, 3vw, 3rem) 5rem;
     container-type: inline-size;
-  }
-  .running-head {
-    margin: 0;
-    font-size: 1.1rem;
-    text-align: center;
   }
   h1 {
     margin: clamp(2.5rem, 6vw, 4rem) 0 0;

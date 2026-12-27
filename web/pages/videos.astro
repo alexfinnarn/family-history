@@ -1,6 +1,7 @@
 ---
 // The videos made by web/trailer/: the short film first, then the trailer.
 import Page from '../layouts/Page.astro';
+import RunningHead from '../components/RunningHead.astro';
 import Video from '../components/Video.astro';
 import { at } from '../lib/site';
 import { FILM, TRAILER } from '../lib/videos';
@@ -9,8 +10,8 @@ const description = 'A short film from the family’s story, and the trailer for
 ---
 
 <Page title="The videos | How we got to Greenville" description={description}>
-  <main>
-    <p class="running-head"><a href={at('/')}>How we got to Greenville</a></p>
+  <main data-pagefind-body>
+    <RunningHead />
     <h1>The videos</h1>
     <p class="lede">{description}</p>
 
@@ -42,11 +43,6 @@ const description = 'A short film from the family’s story, and the trailer for
     max-width: 55rem;
     margin-inline: auto;
     padding: 1.25rem clamp(1.25rem, 4vw, 3.5rem) 5rem;
-  }
-  .running-head {
-    margin: 0;
-    font-size: 1.1rem;
-    text-align: center;
   }
   h1 {
     margin: clamp(2.5rem, 6vw, 4rem) 0 0;

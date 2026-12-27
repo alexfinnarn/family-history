@@ -27,6 +27,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* The panel takes the tint of the family it is about, like a plat in an atlas. */
 .panel { padding: 1.5rem 1.75rem 2rem; overflow-y: auto; background: var(--tint); transition: background-color .6s; border-right: 2px solid var(--ink); }
 h1 { margin: 0 0 .5rem; font: 500 1rem/1.3 var(--display); }
+/* The site puts its menu button beside the title. */
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .75rem; }
+.heading h1 { margin: 0; }
 #branch { max-width: 100%; font: 600 1rem var(--body); color: var(--ink); border: 1px solid var(--line); border-radius: .45rem; padding: .45rem; background: #ffffff96; margin-bottom: 1rem; }
 .year { margin: 0; font: 800 clamp(2rem, 3.3vw, 2.9rem)/1.05 var(--display); letter-spacing: -.015em; color: var(--line); }
 h2 { margin: .5rem 0 .75rem; font: 700 1.4rem/1.25 var(--display); text-wrap: balance; }

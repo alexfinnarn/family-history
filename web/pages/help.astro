@@ -2,6 +2,7 @@
 // Everything the chapters are missing, and how to send it. Each chapter lists its own gaps.
 import { getCollection } from 'astro:content';
 import Page from '../layouts/Page.astro';
+import RunningHead from '../components/RunningHead.astro';
 import { CONTACT, ISSUES, write, writeAbout } from '../lib/contact';
 import { at, slug } from '../lib/site';
 
@@ -19,8 +20,8 @@ const description = 'Photographs, papers and stories that would fill what’s mi
 ---
 
 <Page title="Help fill the gaps | How we got to Greenville" description={description}>
-  <main>
-    <p class="running-head"><a href={at('/')}>How we got to Greenville</a></p>
+  <main data-pagefind-body>
+    <RunningHead />
     <h1>Help fill the gaps</h1>
     <p class="lede">Most of what’s missing isn’t in an archive. It’s in somebody’s closet, or somebody’s memory.</p>
     <p class="scope">This is the story of how the family got to Greenville, so it stops with the four grandparents. Growing up here is a story for another time.</p>
@@ -91,11 +92,6 @@ const description = 'Photographs, papers and stories that would fill what’s mi
     max-width: 44rem;
     margin-inline: auto;
     padding: 1.25rem clamp(1.25rem, 4vw, 3.5rem) 5rem;
-  }
-  .running-head {
-    margin: 0;
-    font-size: 1.1rem;
-    text-align: center;
   }
   h1 {
     margin: clamp(2.5rem, 6vw, 4rem) 0 0;

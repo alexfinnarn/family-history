@@ -1,0 +1,59 @@
+---
+// The top of a page in the 1914 history: number at the edge, title centered. The menu button
+// (web/menu/) goes at the other edge, so where the page is narrow the years drop below.
+import { at } from '../lib/site';
+
+interface Props {
+  years?: string;
+}
+const { years } = Astro.props;
+---
+
+<div class="running-head" data-pagefind-ignore>
+  <p>
+    {years && <span>{years}</span>}
+    <a href={at('/')}>How we got to Greenville</a>
+  </p>
+</div>
+
+<style>
+  .running-head {
+    container-type: inline-size;
+    font-size: 1.1rem;
+  }
+  p {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 0 1rem;
+    min-height: 2.75rem;
+    margin: 0;
+  }
+  a {
+    grid-area: 1 / 2;
+  }
+  span {
+    grid-area: 1 / 1;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  @container (width < 28.5rem) {
+    p {
+      grid-template: 2.75rem / 1fr;
+      font-size: 1rem;
+    }
+    a {
+      grid-area: 1 / 1;
+      justify-self: start;
+    }
+    span {
+      grid-area: 2 / 1;
+    }
+  }
+  /* The smallest phones, where the title would run up against the button. */
+  @container (width < 20rem) {
+    p {
+      font-size: 0.9rem;
+    }
+  }
+</style>

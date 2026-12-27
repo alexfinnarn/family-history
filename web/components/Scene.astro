@@ -2,7 +2,8 @@
 import type { HTMLAttributes } from 'astro/types';
 import { slug } from '../lib/site';
 
-// One passage of a chapter. Any data-* attributes are read by that chapter's stage.
+// One passage of a chapter. Its heading has an id so search can find the passage (web/menu/menu.js).
+// Any data-* attributes are read by that chapter's stage.
 interface Props extends HTMLAttributes<'section'> {
   title: string;
   /** What the picture after this passage is, printed at the foot of the page on a phone. */
@@ -12,11 +13,11 @@ const { title, turn, ...cues } = Astro.props;
 ---
 
 <section class="scene" id={slug(title)} {...cues}>
-  <h2>{title}</h2>
+  <h2 id={`${slug(title)}-title`}>{title}</h2>
   <slot />
   {
     turn && (
-      <p class="turn" aria-hidden="true">
+      <p class="turn" aria-hidden="true" data-pagefind-ignore>
         {turn}
         <svg viewBox="0 0 12 18"><path d="M6 0v16M1 11l5 5.5 5-5.5" /></svg>
       </p>

@@ -19,7 +19,7 @@ const nearby = [
 ].filter(({ to }) => to);
 ---
 
-<nav class="nearby" aria-label={label}>
+<nav class="nearby" aria-label={label} data-pagefind-ignore>
   {
     nearby.map(({ label, to }) => (
       <p>

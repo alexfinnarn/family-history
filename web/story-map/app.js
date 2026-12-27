@@ -277,7 +277,7 @@
   $("next").onclick = () => step(1);
   $("slider").oninput = e => { stopPlaying(); show(+e.target.value); };
   addEventListener("keydown", e => {
-    if ($("story").open || e.target.closest("input, select, #map, summary")) return;
+    if (document.querySelector("dialog[open]") || e.target.closest("input, select, #map, summary")) return;
     if (e.key === "ArrowRight") step(1);
     if (e.key === "ArrowLeft") step(-1);
   });
