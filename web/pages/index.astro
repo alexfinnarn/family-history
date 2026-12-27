@@ -6,14 +6,18 @@ import { at } from '../lib/site';
 
 const chapters = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
 const description =
-  'The Finnarn, Knee, Kelman, Bankson and Lephart families, and the records that show how they came to Darke County, Ohio.';
+  'The Finnarn, Kelman, Bankson and Lephart families, and the records that show how they came to Darke County, Ohio.';
 ---
 
 <Page title="How we got to Greenville" description={description}>
   <main>
     <header>
       <h1>How we got to Greenville</h1>
-      <p class="lede">{description}</p>
+      <p class="lede">
+        The <a href={at('/names/#finnarn')}>Finnarn</a>, <a href={at('/names/#kelman')}>Kelman</a>, <a href={at('/names/#bankson')}>Bankson</a> and <a
+          href={at('/names/#lephart')}>Lephart</a
+        > families, and the records that show how they came to Darke County, Ohio.
+      </p>
       <button type="button" class="search" data-menu="search" aria-haspopup="dialog" hidden>Search names, places and words</button>
     </header>
     <nav aria-labelledby="contents">

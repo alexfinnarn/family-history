@@ -27,7 +27,7 @@
       "legs": [["elphin", "new-york", "finnarn"], ["elphin", "dublin", "finnarn"], ["dublin", "liverpool", "finnarn"], ["liverpool", "new-orleans", "finnarn"]],
       "items": [
         { "id": "ship", "icon": "ship", "at": [42.5, -26], "title": "Seven and a half weeks at sea",
-          "text": ["The voyage from Liverpool to New Orleans took seven and a half weeks and ran into a heavy storm. Thomas was about six.", "Decades later, the storm still made it into the county history. The ship's name did not. New Orleans passenger lists from the 1840s might have it."],
+          "text": ["The voyage from Liverpool to New Orleans took seven and a half weeks and ran into a heavy storm. Thomas was about six.", "Decades later, the storm still made it into the county history. The ship's name did not. We searched the index of people landing at New Orleans, and didn’t find him or Catherine."],
           "crop": { "page": 525, "from": 724, "to": 900 }, "sources": ["darke-1914-finnarn"] },
         { "id": "letter", "icon": "letter", "at": "new-york", "offset": [-10, -70], "title": "The father who went ahead",
           "text": ["Thomas's father, also named Thomas, sailed first. He meant to send for his wife and son once he was there.", "He died a few days after reaching New York. Catherine, a stepmother with no blood tie to the boy, brought him to America anyway."],

@@ -7,6 +7,7 @@ A place for our family to find the records behind our history, and to follow whe
 - **The chapters** — the story told through the records themselves. Five are built, from a farm in Roscommon in 1839 to one family in Darke County. Four of them still have empty places for records and photographs. See [Reading the site](#reading-the-site).
 - **The family tree** — a page for each person: their family, where they come into the chapters, and what we know.
 - **The story map** — follow the family across the map, year by year.
+- **What our names mean** — where eight family surnames probably come from, and how our records spell them.
 - **The videos** — *Two Suits of Clothes*, a short film of Abraham Bankson’s court case, and the trailer.
 - **[The story](research/story.md)** — who everyone was and how they got here.
 - **How we found it** — where the records came from, what the search taught us, and how to start your own.
@@ -54,7 +55,7 @@ npm install
 npm run web:dev -- --port 4330
 ```
 
-Then open http://localhost:4330. The front page lists every chapter and links to the videos, the story map, the family tree, how we found it all, and what’s still missing, and the top of each page leads back to it. The Menu button on every page goes anywhere else, including straight to a passage of the chapter you’re reading, and searches the whole site. For search to work in this preview, run `npm run web:build` once first.
+Then open http://localhost:4330. The front page lists every chapter and links to the videos, the story map, the family tree, what our names mean, how we found it all, and what’s still missing, and the top of each page leads back to it. The Menu button on every page goes anywhere else, including straight to a passage of the chapter you’re reading, and searches the whole site. For search to work in this preview, run `npm run web:build` once first.
 
 In the story map, choose both sides or follow one family at a time. Move through the years with the slider, the arrows, or Play, and the map flies to wherever the family was. Click an object, on the map or in the side panel, to open the story behind it. To see only the map, open `web/story-map/index.html`. The map and lettering need an internet connection.
 
