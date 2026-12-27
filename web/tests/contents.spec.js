@@ -167,6 +167,6 @@ test('the names page has all eight, sorts them by kind, and its records open', a
   await page.getByRole('button', { name: 'Close' }).click();
   const own = await page.locator('main a[href^="/"]').evaluateAll(all => all.map(a => a.getAttribute('href')));
   const pictures = await page.locator('main img').evaluateAll(all => all.map(i => i.getAttribute('src')));
-  expect(pictures.length).toBe(3);
+  expect(pictures.length).toBe(2);
   for (const url of new Set([...own, ...pictures])) expect((await page.request.get(url)).ok(), url).toBe(true);
 });

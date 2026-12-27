@@ -1987,14 +1987,14 @@ License issued May 11. The entry names no parents.
 
 `census-1900-clawson` · Brown Township, Darke County, Ohio, T623 roll 1261, ED 50, sheet 9B, family 46, lines 72–76.
 
-The surname reads Clauson. Henry and Alice A. are listed as head and wife, and Mary O. as daughter. The sheet gives Henry January 1863, Alice February 1858, and Mary June 1888 and age 12. Mary's exact date still needs a birth register. Henry's father is listed as born in New Jersey and his mother in Ohio. Both of Alice's parents are listed as born in Ohio.
+Henry and Alice A. Clawson are listed as head and wife, and Mary O. as daughter (the enumerator’s w looks like a u at a glance, so it was earlier read as Clauson, but it matches his w in Brown, Township and New Jersey on the same sheet). The sheet gives Henry January 1863, Alice February 1858, and Mary June 1888 and age 12. Mary's exact date still needs a birth register. Henry's father is listed as born in New Jersey and his mother in Ohio. Both of Alice's parents are listed as born in Ohio.
 
-**Saved:** [Sheet 9B, listing Henry, Alice A. and Mary O. Clauson](records/1900-census-clawson.jpg)
+**Saved:** [Sheet 9B, listing Henry, Alice A. and Mary O. Clawson](records/1900-census-clawson.jpg)
 
 <details>
 <summary>See it here</summary>
 
-![Sheet 9B, listing Henry, Alice A. and Mary O. Clauson](records/1900-census-clawson.jpg)
+![Sheet 9B, listing Henry, Alice A. and Mary O. Clawson](records/1900-census-clawson.jpg)
 
 </details>
 
@@ -2220,9 +2220,15 @@ The train reached Greenville at 1:36 a.m. on April 30, 1865. About 500 people we
 
 `dictionary-american-names` · Patrick Hanks, Dictionary of American Family Names, 2nd edition (Oxford University Press, 2022), entries printed on Geneanet’s surname pages.
 
-Finneran is a shortened English form of Ó Finnthighearn, from the Irish for “fair lord.” Reed is a nickname for red hair or a ruddy face, or comes from a word for a clearing, or from a village. Kelman is from Kelman Hill in the Cabrach, perhaps “narrow hill,” and can also be German or Jewish. McDonald is “son of Donald,” from words for “world” and “rule.” Bankson is an American form of Bengtsson. Robbins is from Robin. Lephart is a variant of Leaphart, of German origin, and points to Liebhart. Clawson is an English variant of Claxton, or an American form of Clausen, Claassen and the like, from Nicholas. We read all of these. Liebhart, from words for “beloved” and “brave,” we have only seen quoted in search results, because the site then asked us to sign in.
+Finneran is a shortened English form of Ó Finnthighearn, from the Irish for “fair lord.” Reed is a nickname for red hair or a ruddy face, or comes from a word for a clearing, or from a village; in America it was also sometimes adopted for German Ried or Rieth. Kelman is from Kelman Hill in the Cabrach, perhaps “narrow hill,” and is also an Americanized German Kellmann or an Ashkenazic Jewish surname from the given name Kelman (a variant of Kalman). McDonald is “son of Donald,” from words for “world” and “rule.” Bankson is an American form of Bengtsson. Robbins is English, from Robin with the patronymic “-s” (“son of Robin”). Lephart is a variant of Leaphart, of German origin, and points to Liebhart, from old Germanic words for “beloved” and “brave” (or “strong”). Clawson is an English variant of Claxton (including Long Clawson in Leicestershire), or an American form of Clausen, Claassen and the like, from Nicholas.
 
 [Finneran](https://en.geneanet.org/surnames/FINNERAN) · [Reed](https://en.geneanet.org/surnames/REED) · [Kelman](https://en.geneanet.org/surnames/KELMAN) · [McDonald](https://en.geneanet.org/surnames/MCDONALD) · [Bankson](https://en.geneanet.org/surnames/BANKSON) · [Robbins](https://en.geneanet.org/surnames/ROBBINS) · [Lephart](https://en.geneanet.org/surnames/LEPHART) · [Clawson](https://en.geneanet.org/surnames/CLAWSON) · [Liebhart](https://en.geneanet.org/surnames/LIEBHART)
+
+### [Digitales Familiennamenwörterbuch Deutschlands (DFD)](https://www.namenforschung.net/dfd/)
+
+`dfd-german-names` · Rita Heuser, entries for Liebhart, Liebhardt and Lipphardt, Digitales Familiennamenwörterbuch Deutschlands (Academy of Sciences and Literature Mainz and TU Darmstadt).
+
+Traces Liebhart and Liebhardt to the old Germanic personal name Liubhart, from Old High German liob (“dear, beloved”) and harti (“hard, strong, brave”). Traces Lipphardt to the same roots, while noting that some lines may instead start with Old High German liut (“people”).
 
 ### [Behind the Name, on family names](https://www.behindthename.com/glossary/view/surname)
 

@@ -1277,10 +1277,10 @@
     "files": [
       {
         "path": "records/1900-census-clawson.jpg",
-        "caption": "Sheet 9B, listing Henry, Alice A. and Mary O. Clauson"
+        "caption": "Sheet 9B, listing Henry, Alice A. and Mary O. Clawson"
       }
     ],
-    "note": "The surname reads Clauson. Henry and Alice A. are listed as head and wife, and Mary O. as daughter. The sheet gives Henry January 1863, Alice February 1858, and Mary June 1888 and age 12. Mary's exact date still needs a birth register. Henry's father is listed as born in New Jersey and his mother in Ohio. Both of Alice's parents are listed as born in Ohio."
+    "note": "Henry and Alice A. Clawson are listed as head and wife, and Mary O. as daughter (the enumerator’s w looks like a u at a glance, so it was earlier read as Clauson, but it matches his w in Brown, Township and New Jersey on the same sheet). The sheet gives Henry January 1863, Alice February 1858, and Mary June 1888 and age 12. Mary's exact date still needs a birth register. Henry's father is listed as born in New Jersey and his mother in Ohio. Both of Alice's parents are listed as born in Ohio."
   },
   "death-henry-clawson-1930": {
     "title": "Death certificate of Harry A. Clawson, May 16, 1930",
@@ -2611,7 +2611,15 @@
         "url": "https://en.geneanet.org/surnames/LIEBHART"
       }
     ],
-    "note": "Finneran is a shortened English form of Ó Finnthighearn, from the Irish for “fair lord.” Reed is a nickname for red hair or a ruddy face, or comes from a word for a clearing, or from a village. Kelman is from Kelman Hill in the Cabrach, perhaps “narrow hill,” and can also be German or Jewish. McDonald is “son of Donald,” from words for “world” and “rule.” Bankson is an American form of Bengtsson. Robbins is from Robin. Lephart is a variant of Leaphart, of German origin, and points to Liebhart. Clawson is an English variant of Claxton, or an American form of Clausen, Claassen and the like, from Nicholas. We read all of these. Liebhart, from words for “beloved” and “brave,” we have only seen quoted in search results, because the site then asked us to sign in."
+    "note": "Finneran is a shortened English form of Ó Finnthighearn, from the Irish for “fair lord.” Reed is a nickname for red hair or a ruddy face, or comes from a word for a clearing, or from a village; in America it was also sometimes adopted for German Ried or Rieth. Kelman is from Kelman Hill in the Cabrach, perhaps “narrow hill,” and is also an Americanized German Kellmann or an Ashkenazic Jewish surname from the given name Kelman (a variant of Kalman). McDonald is “son of Donald,” from words for “world” and “rule.” Bankson is an American form of Bengtsson. Robbins is English, from Robin with the patronymic “-s” (“son of Robin”). Lephart is a variant of Leaphart, of German origin, and points to Liebhart, from old Germanic words for “beloved” and “brave” (or “strong”). Clawson is an English variant of Claxton (including Long Clawson in Leicestershire), or an American form of Clausen, Claassen and the like, from Nicholas."
+  },
+  "dfd-german-names": {
+    "title": "Digitales Familiennamenwörterbuch Deutschlands (DFD)",
+    "kind": "website",
+    "group": "names",
+    "citation": "Rita Heuser, entries for Liebhart, Liebhardt and Lipphardt, Digitales Familiennamenwörterbuch Deutschlands (Academy of Sciences and Literature Mainz and TU Darmstadt)",
+    "url": "https://www.namenforschung.net/dfd/",
+    "note": "Traces Liebhart and Liebhardt to the old Germanic personal name Liubhart, from Old High German liob (“dear, beloved”) and harti (“hard, strong, brave”). Traces Lipphardt to the same roots, while noting that some lines may instead start with Old High German liut (“people”)."
   },
   "behind-the-name": {
     "title": "Behind the Name, on family names",

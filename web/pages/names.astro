@@ -8,7 +8,6 @@ import Source from '../components/Source.astro';
 import Viewer from '../components/Viewer.astro';
 import { at } from '../lib/site';
 import history258 from '../../research/records/1900-darke-county-p258.jpg';
-import census1900 from '../../research/records/1900-census-clawson.jpg';
 import banksonCuts from '../looks/bankson-lephart/crops.json';
 import { CROPS } from '../looks/bankson-lephart/papers';
 import cuts from '../looks/names/crops.json';
@@ -29,8 +28,7 @@ const DICTIONARY = 'dictionary-american-names';
 
     <h2 id="how-surnames-began">How surnames began</h2>
     <p>
-      In the 1100s, most people in Europe had only a first name. With so many Williams and Johns about, neighbors added something to tell them apart, and over several centuries the extra part became
-      a name that children inherited. Most surnames began in one of four ways:
+      In the 1100s, most people in Europe had only a first name (Ireland started earlier, in the 900s and 1000s, while ordinary families in Sweden kept changing father-to-son names into the 1800s). With so many Williams and Johns about, neighbors added something to tell them apart, and over several centuries the extra part became a name that children inherited. Most surnames began in one of four ways:
     </p>
     <dl>
       <dt>A first name, often the father’s</dt>
@@ -64,7 +62,7 @@ const DICTIONARY = 'dictionary-american-names';
     <p class="means">English or Scottish. Probably “red.”</p>
     <p>
       Most likely it began as <Source id={DICTIONARY} link="Reed">a nickname</Source> for someone with red hair or a ruddy face. It can also come from an old word for a clearing, or from a village
-      called Read, Reed or Rede. It’s too common for the name alone to say which is ours. Our trail goes back to Georgia’s grandfather Finley, born in 1828. <Source id="census-1880-reed"
+      called Read, Reed or Rede. In America—especially in Pennsylvania—some German families named Ried or Rieth also anglicized their name to Reed. It’s too common for the name alone to say which is ours. Our trail goes back to Georgia’s grandfather Finley, born in 1828. <Source id="census-1880-reed"
         >The 1880 census</Source
       > says his parents were born in Pennsylvania and Kentucky.
     </p>
@@ -76,12 +74,12 @@ const DICTIONARY = 'dictionary-american-names';
     <p class="means">Scottish. From the name of a hill.</p>
     <p>
       <Source id={DICTIONARY} link="Kelman">Kelman Hill</Source> is in <Source id="cabrach">the Cabrach</Source>, a lonely stretch of upland less than forty miles from Aberdeen. The hill’s own name may
-      be Gaelic for “narrow hill.” Some German and Jewish families are called Kelman too, for other reasons. Jeannie’s family lived in Aberdeen, so the hill is the best bet. We can’t yet follow them
+      be Gaelic for “narrow hill.” The same spelling turns up for completely unrelated reasons elsewhere: as an Americanized form of the German Kellmann, and as an Ashkenazic Jewish surname from the given name Kelman (a form of Kalman). Because Jeannie’s family lived in Aberdeen, the hill nearby is the best bet. We can’t yet follow them
       back past her father, James.
     </p>
 
     <h3 id="macdonald">MacDonald</h3>
-    <p class="means">Scottish. “Son of Donald.”</p>
+    <p class="means">Scottish or Irish. “Son of Donald.”</p>
     <p>
       <Source id={DICTIONARY} link="McDonald">Mac is Gaelic for “son,”</Source> and Donald is made from old Celtic words for “world” and “rule.” <Source id="obit-jeannie-finnarn-2010"
         >Jeannie’s obituary</Source
@@ -96,9 +94,7 @@ const DICTIONARY = 'dictionary-american-names';
     <h3 id="bankson">Bankson</h3>
     <p class="means">Swedish. “Son of Bengt.”</p>
     <p>
-      Bankson is what <Source id={DICTIONARY} link="Bankson">the Swedish name Bengtsson</Source> became in America, and <Source id="behind-the-name" link="Bengt">Bengt</Source> is the Swedish form of
-      Benedict. The best-known early one here is <Source id="bengtsson-profile">Anders Bengtsson</Source>, who came to the old Swedish colony on the Delaware River in 1656, when he was 16. The English
-      called him Andrew Bankson.
+      <Source id={DICTIONARY} link="Bankson">Bankson</Source> is what the Swedish patronymic <Source id="behind-the-name" link="Bengtsson">Bengtsson</Source> became in America, and <Source id="behind-the-name" link="Bengt">Bengt</Source> is the Swedish form of Benedict. In Sweden, a name like Bengtsson originally changed each generation to match the father’s first name; settling in an English colony froze it into a fixed family name. The best-known early one here is <Source id="bengtsson-profile">Anders Bengtsson</Source>, who came to the old Swedish colony on the Delaware River in 1656, when he was 16. The English called him Andrew Bankson.
     </p>
     <p>
       He may be our ancestor, but we can’t show it. Our line stops at Abraham, who was <Source id="court-bankson-hiller-1853">bound out at two</Source>, and no record names his parents. The Swedish
@@ -107,11 +103,9 @@ const DICTIONARY = 'dictionary-american-names';
     <Excerpt name="murphy-1850" cut={banksonCuts['murphy-1850']} {...CROPS['murphy-1850']} label="“Abraham Banxston,” 1850" />
 
     <h3 id="robbins">Robbins</h3>
-    <p class="means">English. From Robin.</p>
+    <p class="means">English. “Son of Robin.”</p>
     <p>
-      <Source id="behind-the-name" link="Robin">Robin</Source> was a short form of Robert in the Middle Ages, as in Robin Hood, and <Source id="behind-the-name" link="Robert">Robert</Source> means “bright
-      fame.” The first Robbins we know of is Levi, <Source id="census-1850-robbins">born in Ohio about 1800</Source>. On <Source id="death-william-robbins-1922">his son William’s death certificate</Source>,
-      his name is written “Roblin.”
+      <Source id={DICTIONARY} link="Robbins">The final “s” is a short way of saying “Robin’s”</Source>—meaning “son of Robin,” just like Williams or Roberts. <Source id="behind-the-name" link="Robin">Robin</Source> was a short form of Robert in the Middle Ages, as in Robin Hood, and <Source id="behind-the-name" link="Robert">Robert</Source> means “bright fame.” The first Robbins we know of is Levi, <Source id="census-1850-robbins">born in Ohio about 1800</Source>. On <Source id="death-william-robbins-1922">his son William’s death certificate</Source>, his name is written “Roblin.”
     </p>
 
     <h2 id="mary-evelyns-side">Mary Evelyn’s side</h2>
@@ -134,29 +128,18 @@ const DICTIONARY = 'dictionary-american-names';
       label="Biographical History of Darke County, 1900"
     />
     <p>
-      That fits <Source id={DICTIONARY} link="Lephart">the dictionary</Source>, which traces Lephart to the German Liebhart. We’ve seen <Source id={DICTIONARY} link="Liebhart">that entry</Source> only
-      in quotations. They say it was a first name, from words for “beloved” and “brave.”
+      That fits <Source id={DICTIONARY} link="Lephart">the dictionary</Source>, which traces Lephart to the German <Source id={DICTIONARY} link="Liebhart">Liebhart</Source>, an old first name made from words for “beloved” and “brave” (or “strong”). <Source id="dfd-german-names">Germany’s surname dictionary</Source> gives the same roots for the related spelling Lipphardt, while noting that some Lipphardt lines may instead start with the old word for “people.”
     </p>
 
     <h3 id="clawson">Clawson</h3>
     <p class="means">Either “son of Claus” or a place in England.</p>
     <p>
       In America it’s often <Source id={DICTIONARY} link="Clawson">a new spelling of names like Claassen or Clausen</Source>, where Claas or Claus is short for Nicholas. Those families were Dutch, North
-      German, Danish or Norwegian. In England it’s a form of Claxton, which is the name of several villages.
+      German, Danish or Norwegian. In England it’s a form of Claxton, the name of several villages—including Long Clawson in Leicestershire, which took the same spelling.
     </p>
     <p>
-      Mary’s grandfather Aaron was <Source id="census-1850-clawson">born in New Jersey</Source> about 1813. <Source id="bergen-new-netherland">The Dutch settled there early</Source>, so we lean toward
-      Nicholas, but that’s a guess. The census taker in 1900 seems to have written “Clauson”:
+      Mary’s grandfather Aaron was <Source id="census-1850-clawson">born in New Jersey</Source> about 1813. <Source id="bergen-new-netherland">The Dutch settled there early</Source> alongside English colonists, so Nicholas is a real possibility, though that’s still a guess.
     </p>
-    <Excerpt
-      name="clawson-1900"
-      cut={cuts['clawson-1900']}
-      scan={census1900}
-      source="census-1900-clawson"
-      title="Brown Township, Darke County, June 11, 1900"
-      words="Clauson, Henry, head; Alice A., wife; Mary O., daughter"
-      label="Mary with her parents, 1900"
-    />
 
     <p class="end">Have you seen one of these names spelled another way, on an old letter or in a family Bible? <a href={at('/help/')}>Tell us</a>.</p>
   </main>
@@ -188,6 +171,11 @@ const DICTIONARY = 'dictionary-american-names';
     font-size: 1.4rem;
     line-height: 1.3;
     text-wrap: balance;
+  }
+  .who {
+    margin: -0.65rem 0 1.25rem;
+    font-size: 1.05rem;
+    font-style: italic;
   }
   h3 {
     margin: 2.25rem 0 0;
