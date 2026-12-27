@@ -152,8 +152,11 @@ test('how we found it is linked from the front and from help, and its records op
 
 test('the names page has all eight, sorts them by kind, and its records open', async ({ page }) => {
   await page.goto('/');
+  const ledeLinks = await page.locator('header .lede a').evaluateAll(all => all.map(a => a.getAttribute('href')));
+  expect(ledeLinks).toEqual(['/names/#finnarn', '/names/#kelman', '/names/#bankson', '/names/#lephart']);
   await page.getByRole('link', { name: 'What our names mean' }).click();
   await expect(page).toHaveURL('/names/');
+  for (const href of ledeLinks) await expect(page.locator(`#${href.split('#')[1]}`)).toHaveCount(1);
   const names = ['Finnarn', 'Reed', 'Kelman', 'MacDonald', 'Bankson', 'Robbins', 'Lephart', 'Clawson'];
   await expect(page.locator('h3')).toHaveText(names);
   await expect(page.locator('.means')).toHaveCount(names.length);

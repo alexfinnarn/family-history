@@ -28,7 +28,7 @@ A place for our family to find the records behind our history, and to follow whe
 
 | Family | Where the trail starts | How far along |
 |---|---|---|
-| Finnarn | County Roscommon, Ireland, 1839 | Well covered to 1914, thinner after. The Reed, Riggin and McClellan lines reach 1850 or earlier. |
+| Finnarn | County Roscommon, Ireland, 1839 | Followed from Roscommon through the livery, the war, the farms and the Farmers Union. The Reed, Riggin and McClellan lines reach 1850 or earlier. |
 | Knee | Pennsylvania, then Germantown, Ohio | In German Township by 1850, with court and vital records |
 | Kelman | Aberdeen, Scotland, 1922 (obituary) | Jeannie crossed on the Queen Mary, which docked in New York on February 10, 1946. Earlier records wait on Scotland’s People. |
 | Bankson | Darke County, 1833 (Abraham bound out at two) | Blanche Robbins’s line goes back past 1850. Abraham’s parents are still open. |
@@ -59,4 +59,4 @@ Then open http://localhost:4330. The front page lists every chapter and links to
 
 In the story map, choose both sides or follow one family at a time. Move through the years with the slider, the arrows, or Play, and the map flies to wherever the family was. Click an object, on the map or in the side panel, to open the story behind it. To see only the map, open `web/story-map/index.html`. The map and lettering need an internet connection.
 
-Ideas for later: links from each person to their places on a map, and photos in the stories.
+Ideas for later: links from each person to their places on a map.
