@@ -71,6 +71,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 - Page 536 of [Abraham’s case](transcripts/1853-bankson-v-hiller.md), with the verdict, again from a full-size scan. We read it and the minute book’s copy only on FamilySearch’s screen. Five jurors’ names are still doubtful.
 - At Sharpeye Cemetery, read two worn stones: the day Abraham died, the 26th or the 28th, and the last figure of the year on [Margaret J.’s](https://www.findagrave.com/memorial/30314194/margaret-j-bankson), a 4 or an 8. If it’s 1868, she is probably the “Mary Jane Bankston,” 12, in the county’s [record of deaths](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRYW-SNHL) for that March.
+- **Are we Anders Bengtsson’s Banksons?** A [DNA project](https://colonialswedes.net/wp-content/uploads/2012/07/SCS-News-Jubilee-Issue-2013.pdf) compares Bankson and Bankston men with descendants of the Swede who came to the Delaware in 1656. A man descended from Abraham through sons alone could test. It could also stand in for the parents no record names. Check first that the project is still running.
 - Check the [funeral home notice for Mary E. Bankson](https://www.dignitymemorial.com/obituaries/greenville-oh/mary-bankson-10751122) against the full newspaper obituary for birthplace and schools.
 
 - Roy’s draft card and enrollment card (both now found in the index and linked in the log), his 1970 death record, and Ohio’s printed roster of World War soldiers. `lead-roy-bankson`
@@ -80,6 +81,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 **Lephart and Clawson**
 
 - The Dunhams between James, who kept a tavern at Ansonia, and Jonathan Singletary Dunham of Woodbridge, New Jersey. Mary Evelyn said her line came through Jonathan’s son Nathaniel. James’s parents are the next step.
+- Augustus Lephart under the older spellings, `Lepphardt` and `Liephardt`, which the [1900 book](records/1900-darke-county-p258.jpg) gives: Baltimore arrivals in 1836, then Hesse-Cassel.
 - Henry Dunham’s Civil War service: his regiment, and where and when he died. Alice said he was 33 and had typhoid fever.
 - Mary O. Clawson’s 1887 birth register entry. Only the [index](https://www.familysearch.org/ark:/61903/1:1:X6NF-3Z3) has been seen.
 - The Lepharts in 1910, 1920 and 1940, where `Evelyn Lephart` is indexed.

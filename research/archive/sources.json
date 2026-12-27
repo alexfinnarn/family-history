@@ -1100,7 +1100,7 @@
         "caption": "Page 261 of the 1900 county history"
       }
     ],
-    "note": "The sketch names Henry's parents, Augustus Lephart and Katherine Estella Strukoff, his wife Sarah J. Moyer, her parents Michael and Margaret (Etter) Moyer, and the couple's son Fred N. Its story of Augustus traveling to Baltimore in 1836 aboard the Henrietta is a family account published decades later."
+    "note": "The sketch names Henry's parents, Augustus Lephart and Katherine Estella Strukoff, his wife Sarah J. Moyer, her parents Michael and Margaret (Etter) Moyer, and the couple's son Fred N. Its story of Augustus traveling to Baltimore in 1836 aboard the Henrietta is a family account published decades later. Page 258 says the name is of German origin “and was spelled Lepphardt or Liephardt.”"
   },
   "will-henry-lephart-1913": {
     "title": "Will and estate of Henry Lephart, 1913–1916",
@@ -1277,10 +1277,10 @@
     "files": [
       {
         "path": "records/1900-census-clawson.jpg",
-        "caption": "Sheet 9B, listing Henry, Alice A. and Mary O. Clauson"
+        "caption": "Sheet 9B, listing Henry, Alice A. and Mary O. Clawson"
       }
     ],
-    "note": "The surname reads Clauson. Henry and Alice A. are listed as head and wife, and Mary O. as daughter. The sheet gives Henry January 1863, Alice February 1858, and Mary June 1888 and age 12. Mary's exact date still needs a birth register. Henry's father is listed as born in New Jersey and his mother in Ohio. Both of Alice's parents are listed as born in Ohio."
+    "note": "Henry and Alice A. Clawson are listed as head and wife, and Mary O. as daughter (the enumerator’s w looks like a u at a glance, so it was earlier read as Clauson, but it matches his w in Brown, Township and New Jersey on the same sheet). The sheet gives Henry January 1863, Alice February 1858, and Mary June 1888 and age 12. Mary's exact date still needs a birth register. Henry's father is listed as born in New Jersey and his mother in Ohio. Both of Alice's parents are listed as born in Ohio."
   },
   "death-henry-clawson-1930": {
     "title": "Death certificate of Harry A. Clawson, May 16, 1930",
@@ -2566,5 +2566,117 @@
       }
     ],
     "note": "Ora’s pacing mare won a race at the Cosmos community fair, north of Union City, and set a track record of 54 seconds. Roy Reigle drove her."
+  },
+  "dictionary-american-names": {
+    "title": "Dictionary of American Family Names, on Geneanet",
+    "kind": "website",
+    "group": "names",
+    "citation": "Patrick Hanks, Dictionary of American Family Names, 2nd edition (Oxford University Press, 2022), entries printed on Geneanet’s surname pages",
+    "url": "https://en.geneanet.org/surnames/",
+    "links": [
+      {
+        "label": "Finneran",
+        "url": "https://en.geneanet.org/surnames/FINNERAN"
+      },
+      {
+        "label": "Reed",
+        "url": "https://en.geneanet.org/surnames/REED"
+      },
+      {
+        "label": "Kelman",
+        "url": "https://en.geneanet.org/surnames/KELMAN"
+      },
+      {
+        "label": "McDonald",
+        "url": "https://en.geneanet.org/surnames/MCDONALD"
+      },
+      {
+        "label": "Bankson",
+        "url": "https://en.geneanet.org/surnames/BANKSON"
+      },
+      {
+        "label": "Robbins",
+        "url": "https://en.geneanet.org/surnames/ROBBINS"
+      },
+      {
+        "label": "Lephart",
+        "url": "https://en.geneanet.org/surnames/LEPHART"
+      },
+      {
+        "label": "Clawson",
+        "url": "https://en.geneanet.org/surnames/CLAWSON"
+      },
+      {
+        "label": "Liebhart",
+        "url": "https://en.geneanet.org/surnames/LIEBHART"
+      }
+    ],
+    "note": "Finneran is a shortened English form of Ó Finnthighearn, from the Irish for “fair lord.” Reed is a nickname for red hair or a ruddy face, or comes from a word for a clearing, or from a village; in America it was also sometimes adopted for German Ried or Rieth. Kelman is from Kelman Hill in the Cabrach, perhaps “narrow hill,” and is also an Americanized German Kellmann or an Ashkenazic Jewish surname from the given name Kelman (a variant of Kalman). McDonald is “son of Donald,” from words for “world” and “rule.” Bankson is an American form of Bengtsson. Robbins is English, from Robin with the patronymic “-s” (“son of Robin”). Lephart is a variant of Leaphart, of German origin, and points to Liebhart, from old Germanic words for “beloved” and “brave” (or “strong”). Clawson is an English variant of Claxton (including Long Clawson in Leicestershire), or an American form of Clausen, Claassen and the like, from Nicholas."
+  },
+  "dfd-german-names": {
+    "title": "Digitales Familiennamenwörterbuch Deutschlands (DFD)",
+    "kind": "website",
+    "group": "names",
+    "citation": "Rita Heuser, entries for Liebhart, Liebhardt and Lipphardt, Digitales Familiennamenwörterbuch Deutschlands (Academy of Sciences and Literature Mainz and TU Darmstadt)",
+    "url": "https://www.namenforschung.net/dfd/",
+    "note": "Traces Liebhart and Liebhardt to the old Germanic personal name Liubhart, from Old High German liob (“dear, beloved”) and harti (“hard, strong, brave”). Traces Lipphardt to the same roots, while noting that some lines may instead start with Old High German liut (“people”)."
+  },
+  "behind-the-name": {
+    "title": "Behind the Name, on family names",
+    "kind": "website",
+    "group": "names",
+    "citation": "Behind the Name, glossary, “Family Name,” and the entries linked here",
+    "url": "https://www.behindthename.com/glossary/view/surname",
+    "links": [
+      {
+        "label": "Bengtsson",
+        "url": "https://surnames.behindthename.com/name/bengtsson"
+      },
+      {
+        "label": "Bengt",
+        "url": "https://www.behindthename.com/name/bengt"
+      },
+      {
+        "label": "Robin",
+        "url": "https://www.behindthename.com/name/robin"
+      },
+      {
+        "label": "Robert",
+        "url": "https://www.behindthename.com/name/robert"
+      }
+    ],
+    "note": "Surnames came into use in Europe from the 12th century and took several centuries to reach most people. Most come from a given name, a job, a place or a nickname. Bengtsson means “son of Bengt,” and Bengt is the Swedish Benedict. Robin is a medieval short form of Robert, which means “bright fame.”"
+  },
+  "cabrach": {
+    "title": "The Cabrach, Scotland",
+    "kind": "website",
+    "group": "names",
+    "citation": "Wikipedia, “Cabrach,” with its coordinates",
+    "url": "https://en.wikipedia.org/wiki/Cabrach",
+    "note": "A thinly peopled upland in Moray, once partly in Aberdeenshire and partly in Banffshire. By its coordinates it is about 37 miles from Aberdeen in a straight line, a little north of west. Kelman Hill is there."
+  },
+  "bergen-new-netherland": {
+    "title": "Bergen, New Netherland",
+    "kind": "website",
+    "group": "names",
+    "citation": "Wikipedia, “Bergen, New Netherland”",
+    "url": "https://en.wikipedia.org/wiki/Bergen,_New_Netherland",
+    "note": "The Dutch settled in northeastern New Jersey from 1630. Used only as a reason to think Clawson may be a Dutch name. Nothing ties Aaron Clawson to the place."
+  },
+  "bengtsson-profile": {
+    "title": "Anders Bengtsson and his Bankson and Bankston descendants",
+    "kind": "website",
+    "group": "names",
+    "citation": "Peter Stebbins Craig, Swedish Colonial News, volume 1, number 20 (Fall 1999), reprinted in the Swedish Colonial Society’s Forefather Family Profiles",
+    "url": "https://colonialswedes.net/wp-content/uploads/2012/08/Forefather-Family-Profile-Binder.pdf",
+    "note": "Born in 1640 near Gothenburg, he reached the former New Sweden on the Mercurius in 1656, at 16. The English called him Andrew Bankson. His nine children were generally Bengtson in church records and Bankson in English ones, and descendants in the South became Bankston. Nothing we have found connects him to Abraham Bankson."
+  },
+  "bankson-dna-2013": {
+    "title": "Anders Bengtsson’s DNA Discovered, 2013",
+    "kind": "website",
+    "group": "names",
+    "citation": "Ronald S. Beatty and Cynthia Forde-Beatty, Swedish Colonial News, Jubilee Issue, 2013",
+    "url": "https://colonialswedes.net/wp-content/uploads/2012/07/SCS-News-Jubilee-Issue-2013.pdf",
+    "note": "A project compares the Y-DNA of Bankson and Bankston men, passed from father to son, to show who descends from Anders Bengtsson."
   }
 }

@@ -8,6 +8,7 @@ const PAGES = [
   ['/', 'Front page'],
   ['/story-map/index.html', 'The story map'],
   ['/family/', 'The family tree'],
+  ['/names/', 'What our names mean'],
   ['/videos/', 'The videos'],
   ['/how-we-found-it/', 'How we found it'],
   ['/help/', 'Help fill the gaps'],

@@ -115,7 +115,7 @@ test('a video loads Vimeo only when it is played', async ({ page }) => {
   await expect.poll(() => player.evaluate(() => window.told)).toContain('{"method":"pause"}');
 });
 
-for (const path of ['/videos/', '/how-we-found-it/']) {
+for (const path of ['/videos/', '/how-we-found-it/', '/names/']) {
   test(`${path} fits small screens and passes the accessibility check`, async ({ page }) => {
     await page.goto(path);
     for (const width of [1280, 390, 320]) {
@@ -148,4 +148,25 @@ test('how we found it is linked from the front and from help, and its records op
     await page.goto(path);
     await expect(page.locator(`[id="${hash}"]`), href).toHaveCount(1);
   }
+});
+
+test('the names page has all eight, sorts them by kind, and its records open', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('link', { name: 'What our names mean' }).click();
+  await expect(page).toHaveURL('/names/');
+  const names = ['Finnarn', 'Reed', 'Kelman', 'MacDonald', 'Bankson', 'Robbins', 'Lephart', 'Clawson'];
+  await expect(page.locator('h3')).toHaveText(names);
+  await expect(page.locator('.means')).toHaveCount(names.length);
+  // The list at the top, and the line after it, lead to every name once.
+  const jumps = await page.locator('main a[href^="#"]').evaluateAll(all => all.map(a => a.getAttribute('href')));
+  expect(jumps.sort()).toEqual(names.map(name => `#${name.toLowerCase()}`).sort());
+  for (const jump of jumps) await expect(page.locator(jump)).toHaveCount(1);
+  await expect(page.getByRole('link', { name: 'short history of surnames' })).toHaveAttribute('href', /behindthename\.com/);
+  await page.getByRole('link', { name: 'See the whole page: Page 258, A Biographical History of Darke County, 1900' }).click();
+  await expect(page.locator('#viewer')).toBeVisible();
+  await page.getByRole('button', { name: 'Close' }).click();
+  const own = await page.locator('main a[href^="/"]').evaluateAll(all => all.map(a => a.getAttribute('href')));
+  const pictures = await page.locator('main img').evaluateAll(all => all.map(i => i.getAttribute('src')));
+  expect(pictures.length).toBe(2);
+  for (const url of new Set([...own, ...pictures])) expect((await page.request.get(url)).ok(), url).toBe(true);
 });
