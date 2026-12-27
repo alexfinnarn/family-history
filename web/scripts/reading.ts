@@ -14,7 +14,11 @@ export function showStage() {
     } catch {
       // Leave malformed hashes as-is.
     }
-    document.getElementById(target)?.scrollIntoView();
+    const targetEl = document.getElementById(target);
+    if (targetEl) {
+      targetEl.scrollIntoView();
+      dispatchEvent(new Event('stage:jumped'));
+    }
   }
   // Keep the address on the passage being read, so copying it gives a link to that passage.
   let settled = 0;

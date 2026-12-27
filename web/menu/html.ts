@@ -28,10 +28,10 @@ export const menuButton = '<button type="button" class="menu-open" data-menu ari
 export async function menuDialog() {
   const chapters = (await getCollection('chapters')).sort((a, b) => a.data.order - b.data.order);
   return `
-<dialog id="menu" class="menu" aria-label="Menu" data-base="${at('')}" data-broken="${BROKEN}">
+<dialog id="menu" class="menu" aria-label="Menu" data-base="${at('')}" data-broken="${safe(BROKEN)}">
   <div class="menu-top">
+    <label for="menu-search">Search names, places and words</label>
     <form role="search">
-      <label for="menu-search">Search names, places and words</label>
       <input type="search" id="menu-search" autocomplete="off" spellcheck="false" enterkeyhint="search">
     </form>
     <button type="button" class="menu-close">Close</button>

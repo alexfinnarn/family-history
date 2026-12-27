@@ -48,19 +48,17 @@ dialog.menu::backdrop {
   background: rgb(31 25 27 / 0.5);
 }
 .menu-top {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: end;
-  gap: 1rem;
-}
-.menu-top form {
-  flex: 1;
-  min-width: 0;
+  gap: 0.35rem 1rem;
 }
 .menu-top label {
-  display: block;
-  white-space: nowrap;
-  margin-bottom: 0.35rem;
+  grid-column: 1 / -1;
   font-size: 1.05rem;
+}
+.menu-top form {
+  min-width: 0;
 }
 .menu-top input {
   box-sizing: border-box;

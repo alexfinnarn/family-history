@@ -44,7 +44,6 @@ test('in a chapter it lists the passages, marks the one being read, and goes to 
   await expect(page.locator('#stage[data-ready]')).toBeVisible({ timeout: 15_000 });
   const top = id => page.locator(id).evaluate(s => Math.abs(Math.round(s.getBoundingClientRect().top)));
   await expect.poll(() => top('#tommy')).toBeLessThan(3);
-  await page.evaluate(() => scrollBy(0, -20));
   await expect(page.locator('.menu-bar')).not.toHaveClass(/away/);
   await openMenu(page);
   const passages = menu(page).locator('.menu-passages a');
@@ -63,6 +62,15 @@ test('the button leaves on the way down, and comes back on the way up', async ({
   await page.evaluate(() => scrollTo(0, 3000));
   await expect(button).not.toBeInViewport();
   await page.evaluate(() => scrollTo(0, 2900));
+  await expect(button).toBeInViewport();
+  // Slow scrolling (2px per frame) should still cross the threshold.
+  await page.evaluate(() => {
+    for (let i = 0; i < 10; i++) scrollBy(0, 2);
+  });
+  await expect(button).not.toBeInViewport();
+  await page.evaluate(() => {
+    for (let i = 0; i < 10; i++) scrollBy(0, -2);
+  });
   await expect(button).toBeInViewport();
 });
 
@@ -89,6 +97,14 @@ test('search finds a passage and a person, and goes to them', async ({ page }) =
   await search(page, 'Holbrook');
   await expect(menu(page).locator('.menu-lists')).toBeHidden();
   const first = menu(page).locator('.menu-results a').first();
+  await expect(first).toHaveText('“Daddy” Holbrook');
+  // Closing the menu clears search, even when reopening with the Search button.
+  await menu(page).getByRole('button', { name: 'Close' }).click();
+  await expect(menu(page)).toBeHidden();
+  await page.getByRole('button', { name: 'Search names, places and words' }).click();
+  await expect(menu(page).getByRole('searchbox')).toHaveValue('');
+  await expect(menu(page).locator('.menu-lists')).toBeVisible();
+  await search(page, 'Holbrook');
   await expect(first).toHaveText('“Daddy” Holbrook');
   await first.click();
   await expect(page).toHaveURL('/chapters/thomas/#daddy-holbrook');
@@ -126,6 +142,20 @@ test('search says when it finds nothing, and when it can’t run', async ({ page
   await expect(menu(page).getByRole('status')).toContainText('Nothing here for “zzzz”');
   await menu(page).getByRole('searchbox').fill('');
   await expect(menu(page).locator('.menu-lists')).toBeVisible();
+
+  await search(page, 'Not in a chapter yet');
+  await expect(menu(page).locator('.menu-results a[href^="/family/"]')).toHaveCount(0);
+  await search(page, '"Not in a chapter yet"');
+  await expect(menu(page).getByRole('status')).toContainText('Nothing here for “"Not in a chapter yet"”');
+
+  // Closing the menu clears the query and shows the lists again.
+  await menu(page).getByRole('button', { name: 'Close' }).click();
+  await expect(menu(page)).toBeHidden();
+  await openMenu(page);
+  await expect(menu(page).getByRole('searchbox')).toHaveValue('');
+  await expect(menu(page).locator('.menu-lists')).toBeVisible();
+  await expect(menu(page).locator('.menu-results')).toBeHidden();
+  await expect(menu(page).getByRole('status')).toBeEmpty();
 
   await page.route('**/pagefind/**', route => route.abort());
   await page.reload();

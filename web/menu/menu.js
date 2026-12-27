@@ -14,8 +14,9 @@ const make = (tag, props, ...inside) => {
 };
 
 // Where we are. The passages come from the page itself, so they are always the ones it has.
+const path = p => p.replace(/\/index\.html$/, '/');
 for (const a of lists.querySelectorAll('a')) {
-  if (new URL(a.href).pathname === location.pathname) a.setAttribute('aria-current', 'page');
+  if (path(new URL(a.href).pathname) === path(location.pathname)) a.setAttribute('aria-current', 'page');
 }
 const scenes = [...document.querySelectorAll('.scene[id]')];
 const passages = scenes.map(scene => make('a', { href: `#${scene.id}` }, scene.querySelector('h2').textContent));
@@ -38,6 +39,14 @@ for (const button of document.querySelectorAll('[data-menu]')) {
     (button.dataset.menu === 'search' ? input : menu.querySelector('.menu-close')).focus();
   });
 }
+menu.addEventListener('close', () => {
+  if (!input.value && found.hidden && !status.textContent) return;
+  input.value = '';
+  found.replaceChildren();
+  found.hidden = true;
+  lists.hidden = false;
+  status.textContent = '';
+});
 menu.querySelector('.menu-close').addEventListener('click', () => menu.close());
 menu.addEventListener('click', event => {
   // A click on the dialog itself is on the backdrop, because everything in it is inside something else.
@@ -50,11 +59,20 @@ menu.addEventListener('click', event => {
 const bar = document.querySelector('.menu-bar');
 if (bar) {
   let last = scrollY;
-  addEventListener('scroll', () => {
-    if (scrollY < 40 || scrollY < last - 4) bar.classList.remove('away');
-    else if (scrollY > last + 4) bar.classList.add('away');
+  const keep = () => {
+    bar.classList.remove('away');
     last = scrollY;
+  };
+  addEventListener('scroll', () => {
+    if (scrollY < 40 || scrollY < last - 4) keep();
+    else if (scrollY > last + 4) {
+      bar.classList.add('away');
+      last = scrollY;
+    }
   }, { passive: true });
+  addEventListener('hashchange', keep);
+  addEventListener('stage:jumped', keep);
+  if (location.hash) addEventListener('load', keep, { once: true });
 }
 
 // Pagefind writes its index after the site is built. `npm run web:dev` borrows the last one (astro.config.mjs).
@@ -115,6 +133,7 @@ async function search() {
       ? `${results.length} ${results.length === 1 ? 'place' : 'places'} to look`
       : `Nothing here for “${words}”. Try a surname, a town or one plain word.`;
   } catch {
+    if (words !== input.value.trim()) return;
     found.hidden = true;
     lists.hidden = false;
     status.textContent = broken;
