@@ -315,6 +315,13 @@
     "family": "bankson",
     "spouses": ["abraham-bankson"],
     "born": "1833",
+    "died": "1893",
+    "living": false
+  },
+  "margaret-bankson": {
+    "name": "Margaret J. Bankson",
+    "family": "bankson",
+    "parents": ["abraham-bankson", "sarah-hendrickson"],
     "living": false
   },
   "henry-harris": {

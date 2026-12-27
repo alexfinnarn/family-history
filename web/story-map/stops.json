@@ -58,14 +58,17 @@
       ]
     },
     {
-      "id": "suits", "chapter": "bankson-lephart", "year": "1852 to 1853", "title": "Two suits of clothes", "family": "bankson", "zoom": 10,
-      "text": "Abraham turns 21 in April 1852, and says he never got the clothes he was promised. Benjamin Murphy has died, so Abraham sues his estate. He wins, and four days later he marries Sarah Ann Hendrickson.",
-      "events": ["abraham-household-1850", "abraham-bankson-trial", "abraham-sarah-married", "abraham-bankson-lawsuit"],
+      "id": "suits", "chapter": "bankson-lephart", "year": "1851 to 1853", "title": "Two suits of clothes", "family": "bankson", "zoom": 10,
+      "text": "In August 1851 a letter is waiting for Abraham at the Greenville post office, and we don’t know who wrote it. He turns 21 in April 1852, and says he never got the clothes he was promised. Benjamin Murphy has died, so Abraham sues his estate. He wins, and four days later he marries Sarah Ann Hendrickson.",
+      "events": ["abraham-household-1850", "abraham-letter-1851", "abraham-bankson-trial", "abraham-sarah-married", "abraham-bankson-lawsuit"],
       "pins": ["abraham-bankson-trial"],
       "items": [
         { "id": "suit", "icon": "coat", "at": "greenville", "offset": [78, -52], "title": "The widow’s word",
-          "text": ["Four people spoke for Abraham on November 5, 1852. One was Margaret Murphy, the farmer’s own widow. He won $60.12.", "The estate appealed, and said Murphy had given him the clothes. In August 1853 a jury settled it: $58.75 for Abraham. His chapter also has a short film of the case, Two Suits of Clothes."],
-          "sources": ["court-bankson-hiller-1853", "probate-murphy-1852", "marriage-bankson-hendrickson-1852"] }
+          "text": ["Four people spoke for Abraham on November 5, 1852. One was Margaret Murphy, the farmer’s own widow. He won $60.12.", "The estate appealed, and said Murphy had given him the clothes. At the court’s August term in 1853, a jury settled it: $58.75 for Abraham. His chapter also has a short film of the case, Two Suits of Clothes."],
+          "sources": ["court-bankson-hiller-1853", "probate-murphy-1852", "marriage-bankson-hendrickson-1852"] },
+        { "id": "mary-ann", "icon": "book", "at": "darke-county", "offset": [-86, 62], "title": "Perhaps a sister",
+          "text": ["In 1850 a Mary Ann Bankton, 17, was living with a 67-year-old woman in the same township as Abraham. She married a neighbor, Benjamin Wills, the next year.", "She may be Abraham’s sister. The name and the ages fit, but no record says so."],
+          "sources": ["census-1850-mccon", "marriage-wills-bankson-1851"] }
       ]
     },
     {
@@ -93,11 +96,11 @@
     {
       "id": "brazill", "chapter": "bankson-lephart", "year": "1857 to 1860", "title": "“Brazill,” three", "family": "bankson", "zoom": 9,
       "text": "Abraham and Sarah Ann have a son, Barzilia, in March 1857. Abraham dies in September 1859, at 28. The next May Sarah Ann marries James Brady, the neighbor who is settling Abraham’s estate.",
-      "events": ["barzilia-bankson-born", "abraham-bankson-died", "sarah-hendrickson-remarried", "barzilia-household-1860"],
+      "events": ["barzilia-bankson-born", "abraham-bankson-died", "sarah-hendrickson-remarried", "barzilia-household-1860", "margaret-bankson-stone"],
       "items": [
         { "id": "brady-census", "icon": "book", "at": "darke-county", "offset": [76, -52], "title": "Two fathers, two two-year-olds",
-          "text": ["In 1860 the census finds a boy written down as Brazill, three, in the Brady house in Washington Township. That is almost certainly Barzilia.", "Abraham was two when the township signed him over. His son was two when he died."],
-          "sources": ["census-1860-brady", "death-barzilia-bankson-1929", "probate-abraham-bankson-1859", "marriage-brady-bankson-1860"] }
+          "text": ["In 1860 the census finds a boy written down as Brazill, three, in the Brady house in Washington Township. That is almost certainly Barzilia.", "Barzilia was one of three children, and he outlived the other two. His sister Margaret, five, was in the house too, and died in the 1860s. Sarah Ann lived until 1893.", "Abraham was two when the township signed him over. His son was two when he died."],
+          "sources": ["census-1860-brady", "death-barzilia-bankson-1929", "obit-barzilia-bankson-1929", "grave-margaret-bankson", "obit-sarah-brady-1893", "probate-abraham-bankson-1859", "marriage-brady-bankson-1860"] }
       ]
     },
     {
@@ -284,8 +287,8 @@
       "legs": [["norwich", "aberdeen", "kelman"]], "frame": ["norwich", "aberdeen"],
       "items": [
         { "id": "rings", "icon": "rings", "at": "aberdeen", "offset": [82, -46], "title": "Four days after V-E Day",
-          "text": ["The war in Europe was over on Tuesday, May 8. Theodore and Jeannie were married that Saturday, at the Presbyterian Church.", "It was a double wedding. Jeannie’s sister Helen married an American soldier too, Stanley Post of Missouri. The family says there are pictures."],
-          "sources": ["obit-jeannie-finnarn-2010", "war-brides-1946", "citizenship-helen-post"] },
+          "text": ["The war in Europe was over on Tuesday, May 8. Theodore and Jeannie were married that Saturday, at the North Presbyterian Church, by the Rev. John Symington.", "It was a double wedding. Jeannie’s sister Helen married an American soldier too, Stanley Post of Missouri. Fifty years later a newspaper printed a photograph of Theodore and Jeannie."],
+          "sources": ["obit-jeannie-finnarn-2010", "war-brides-1946", "citizenship-helen-post", "finnarn-anniversary-1995"] },
         { "id": "nurse", "icon": "cap", "at": "norwich", "offset": [82, -46], "title": "A nurse in wartime",
           "text": ["Jeannie served in Britain's Nursing Corps during the war and worked as a nurse in England and Scotland.", "Greenville’s newspaper called it a romance between “patient and nurse.” It doesn’t say which hospital, or why he was there."],
           "sources": ["obit-jeannie-finnarn-2010", "war-brides-1946"] }
@@ -357,6 +360,17 @@
         { "id": "cab", "icon": "taxi", "at": "public-square", "offset": [90, -50], "title": "Phone 61",
           "text": ["You phoned 61. A dispatcher broadcast the order, and a radio cab picked you up in five minutes or less. The family says Theodore knew the system from the war.", "By December 1950 he had ten cabs, eight of them with radios. He offered them all to the police, for “an air raid” or some other emergency."],
           "sources": ["radio-cab-ad-1947", "finnarn-cab-civil-defense", "obit-theodore-finnarn-1949", "census-1950-finnarn"] }
+      ]
+    },
+    {
+      "id": "visits", "chapter": "aberdeen", "year": "1951 to 1963", "title": "“And back by jet”", "family": "kelman",
+      "text": "Jeannie petitions for American citizenship in July 1951. The next April Theodore sells the taxi company, and the paper says the family will spend three months in Scotland with her parents. In 1963 she goes back to see her mother.",
+      "events": ["jeannie-citizenship-1951", "taxi-sold", "james-kelman-died", "jeannie-trip-1963"],
+      "pins": ["jeannie-trip-1963"],
+      "items": [
+        { "id": "trip", "icon": "ship", "at": "aberdeen", "offset": [-82, -50], "title": "Six weeks away",
+          "text": ["Jeannie’s father, James, died in Aberdeen in March 1961. In the summer of 1963 she and her daughter Nancy went to see her mother, Isabella.", "They crossed by ship, as Jeannie had in 1946, and came home by jet."],
+          "sources": ["james-kelman-death-1961", "scotland-trip-1963"] }
       ]
     },
     {

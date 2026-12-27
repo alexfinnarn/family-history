@@ -4,6 +4,8 @@ import census1850Lephart from '../../../research/records/1850-census-lephart.jpg
 import census1850Murphy from '../../../research/records/1850-census-murphy.jpg';
 import census1860Brady from '../../../research/records/1860-census-brady.jpg';
 import census1850Moyer from '../../../research/records/1850-census-moyer.jpg';
+import letters1851 from '../../../research/records/1851-greenville-journal-letters.jpg';
+import obituary1893 from '../../../research/records/1893-brady-obituary.jpg';
 import history259 from '../../../research/records/1900-darke-county-p259.jpg';
 import directory289 from '../../../research/records/1910-darke-rural-directory-p289.jpg';
 import directory333 from '../../../research/records/1910-darke-rural-directory-p333.jpg';
@@ -59,6 +61,22 @@ export const CROPS: Record<CropName, Crop> = {
     title: 'Washington Township, Darke County, 1860',
     words: 'Brazill Hendrickson, 55; Jane, 55; Mary J., 14. In the next house, Martin Brady, 40; Sarah J., 27; Margret J., 5; Brazill, 3',
     label: 'Brazill at three, in Brady’s house, 1860',
+  },
+  'letters-1851': {
+    scan: letters1851,
+    source: 'letters-greenville-1851',
+    title: 'Greenville Journal, August 14, 1851',
+    words: 'Part of a list of names, among them Bankson Abram',
+    label: 'Letters waiting at Greenville, 1851',
+    more: 'See the list',
+  },
+  'obituary-1893': {
+    scan: obituary1893,
+    source: 'obit-sarah-brady-1893',
+    title: 'Greenville Democrat, October 25, 1893',
+    words: 'She was married to Abraham Bankson, Nov. 9th, 1852. To them were born three children, two of whom, together with father, passed on before.',
+    label: 'Sarah Ann’s obituary, 1893',
+    more: 'See the whole notice',
   },
   'history-horse': {
     scan: history259,
@@ -211,10 +229,10 @@ export const CROPS: Record<CropName, Crop> = {
 export const PAPERS = {
   township: 'drawing',
   bound: 'court',
-  trial: 'court',
+  trial: 'court', // Under the list of letters.
   film: 'film',
   seven: ['lephart-1850', 'moyer-1850', 'hendrickson-1850'],
-  brazill: ['murphy-1850', 'brady-1860'],
+  brazill: ['murphy-1850', 'brady-1860', 'obituary-1893'],
   history: ['history-horse', 'history-brick'],
   farms: ['directory-lephart'], // Above a drawing of the land.
   roy: ['directory-bankson', 'directory-roy'],

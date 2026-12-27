@@ -12,12 +12,15 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 1. **Jeannie’s 1922 birth entry**, `1922/168-3/799`, under the spelling `JEANIE` (`lead-jeannie-kelman-birth`). If it isn’t hers, use Helen’s birth, January 16, 1920, which has the same parents. Compare the reported September 29 birth date and the parents’ names. Copy out the birth address, James’s occupation, Isabelle’s full name and maiden surname, and the date and place of the parents’ marriage. [Birth search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-births)
 2. **James Kelman and Isabelle MacDonald’s marriage**, using that date and place. It should name both sets of parents, with maiden names and occupations. Try Isabel and Isabella, and McDonald. [Marriage search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-marriages)
-3. **Jeannie and Theodore Lincoln’s marriage**, Aberdeen, 1945. Check the reported May 12 date. Helen Kelman married Stanley Post in Aberdeen the same day, so look at both entries, for the church, the witnesses and where each man was serving. That could say where the couples met. This one doesn’t depend on the others.
+3. **Jeannie and Theodore Lincoln’s marriage**, Aberdeen, 1945. Check the reported May 12 date. Helen Kelman married Stanley Post in Aberdeen the same day, so look at both entries, for the witnesses and where each man was serving. The minister should be John Symington, of the North Church. That could say where the couples met. This one doesn’t depend on the others.
 4. **The Kelmans in the 1921 census**, using the birth address and James’s occupation. The *Queen Mary* list gives 17 Palmerston Road in 1946. Then work back through 1911, 1901 and 1891.
-5. **James and Isabelle’s deaths.** James Kelman died in Aberdeen on March 9, 1961 (per the Greenville *Daily Advocate*, March 10, 1961). Scottish death entries name both parents, so each could add a generation. Images stop 50 years back. The index is free, and from 1974 it gives the mother’s maiden name when the informant knew it. [Death search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths)
+5. **James and Isabelle’s deaths.** James Kelman died in Aberdeen on March 9, 1961 (per the Greenville *Daily Advocate*, March 10, 1961). Scottish death entries name both parents, so each could add a generation. Images stop 50 years back. The index is free, and from 1974 it gives the mother’s maiden name when the informant knew it. Isabella was alive in August 1963, so start there. The Isabella Kelman who died on March 27, 1971 is someone else, buried with a Cheyne family. [Death search](https://www.scotlandspeople.gov.uk/search-records/statutory-records/stat-deaths)
 6. **The Kelmans in the valuation rolls** for 1920, 1925, 1930, 1935 and 1940, 2 credits each. They name the tenant of each house, and often his trade. The search can’t take a house number, so look for James Kelman in Aberdeen once we know his trade or street. [Valuation roll search](https://www.scotlandspeople.gov.uk/search-records/tax-records/vr)
 
 ## Jeannie’s nursing, and the Kelmans in Aberdeen
+
+- **Her petition for citizenship**, number 19123, volume 84, July 23, 1951, in the federal court for southern Ohio. Helen’s gave her birthplace, wedding and ship, so Jeannie’s may too. The [National Archives at Chicago](https://www.archives.gov/chicago) keeps that court’s records. FamilySearch’s text search doesn’t find it.
+- **Her brothers and sisters:** William, James, Nancy, Andy and Betty, who all died before 2010. The free birth index at Scotland’s People can list Kelman births in Aberdeen from about 1905 to 1935. Any one of their birth entries should name the parents and give the date and place of their marriage. We still need the sisters’ married names. Helen’s son and Jeannie’s family may know them.
 
 - **Her nurse training file** (`lead-jeannie-nurse-training`). If she trained at Aberdeen Royal Infirmary, the register has her home address, next of kin, previous occupation and possibly her photograph. The volumes to ask for are [GRHB 1/6/9](https://calm.abdn.ac.uk/archives/rdf/catalog/GRHB%201/6/9), 1939–1942, and [GRHB 1/6/10](https://calm.abdn.ac.uk/archives/rdf/catalog/GRHB%201/6/10), 1942–1945. If she isn’t there, try the probationers at Woodend Hospital (GRHB 4) and the City Hospital (GRHB 3/2). [NHS Grampian Archives](https://www.abdn.ac.uk/collections/our-collections/browse/archive-collections/nhs-grampian-archives/services-and-access/) wants a form and proof of her death.
 - **Her application to join the Scottish nursing register**, in Ancestry’s “Scotland, Nursing Applications, 1921–1945”. It should say where she trained, which settles which hospital to ask. Look under Kelman and Finnarn, then in the “UK & Ireland, Nursing Registers, 1898–1968”.
@@ -28,7 +31,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 ## Who were their parents?
 
-- **Abraham Bankson**, born 1831, and why the township bound him out in 1833. Edward Bankson and Margaret Turnpaw are candidates. Full-text search of Warren, Clinton and Shelby counties found nothing that names him. Next: the original 1833 indenture or the Greenville Township trustees’ book, if either survives, and the older Abraham Bankson’s 1821 estate in Warren County. `lead-abraham-bankson-parents`
+- **Abraham Bankson**, born 1831, and why the township bound him out in 1833. Edward Bankson and Margaret Turnpaw are candidates. Full-text search of Warren, Clinton and Shelby counties found nothing that names him. Mary Ann Bankson, who married Benjamin Wills in 1851, was probably his sister, so her papers may name them. Next: an indenture for her, how Jane McCon came to have her, Irvin T. Wills’s death certificate at full size, and the original 1833 indenture or the Greenville Township trustees’ book, if either survives, and the older Abraham Bankson’s 1821 estate in Warren County. `lead-abraham-bankson-parents`
 - **Sarah Ann Hendrickson:** were they Barzilla and Jane? `lead-hendrickson-parents`
 - **Henry B. Harris:** were they Nathaniel and Penina? `lead-henry-harris-parents`
 - **Finley Reed, Albert Riggin and Alice Brandon:** Allen and Mary Reed and Nehemiah and Sarah Riggin fit the first two, but no record says so. Alice’s are unknown. `lead-reed-riggin`
@@ -66,10 +69,12 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 **Bankson**
 
-- Page 536 of [Abraham’s case](transcripts/1853-bankson-v-hiller.md), with the verdict, again from a full-size scan. We read it only on FamilySearch’s screen, and four jurors’ names are doubtful.
+- Page 536 of [Abraham’s case](transcripts/1853-bankson-v-hiller.md), with the verdict, again from a full-size scan. We read it and the minute book’s copy only on FamilySearch’s screen. Five jurors’ names are still doubtful.
+- At Sharpeye Cemetery, read two worn stones: the day Abraham died, the 26th or the 28th, and the last figure of the year on [Margaret J.’s](https://www.findagrave.com/memorial/30314194/margaret-j-bankson), a 4 or an 8. If it’s 1868, she is probably the “Mary Jane Bankston,” 12, in the county’s [record of deaths](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRYW-SNHL) for that March.
 - Check the [funeral home notice for Mary E. Bankson](https://www.dignitymemorial.com/obituaries/greenville-oh/mary-bankson-10751122) against the full newspaper obituary for birthplace and schools.
 
-- Roy’s draft card, his 1970 death record, and Ohio’s printed roster of World War soldiers. `lead-roy-bankson`
+- Roy’s draft card and enrollment card (both now found in the index and linked in the log), his 1970 death record, and Ohio’s printed roster of World War soldiers. `lead-roy-bankson`
+- **Doyle Bankson**, killed in France in June 1944. Chic’s older brother in the [1930 census](records/1930-census-bankson.jpg) has that name, and is very likely the same man. Read the *Daily Advocate* of October 30 and November 2, 1944, and February 16, 1945, and his line on the 1940 census sheet.
 - Roy, Blanche and Juanita in the 1920 census, and the original 1940 Brown Township sheets, indexed as `Bankon`. `lead-brown-1940`
 
 **Lephart and Clawson**
@@ -87,7 +92,7 @@ What any reader could send is in the `gaps` of each chapter in [web/content/chap
 
 - From Holly: did Chic ever speak of Gunskirchen? Did he run the Chuck Wagon before 1971 or after 1974, and what did it look like?
 - From whoever has the photographs: is anything written on the back of [Theodore in uniform](records/theodore-finnarn-fireman.jpg), [the firehouse](records/greenville-firehouse-horses.jpg), [the two men in caps](records/two-men-in-caps.jpg) or [Ted on the pony](records/theodore-lincoln-finnarn-pony.jpg)? Alex doesn’t know who the two men are, so someone older might.
-- From Ted: was the 1966 barn fire at 3153 or at the Butler Township farm? Does he have anything about his father’s Feed Grains Council? Did Orie buy any farms besides the one in Butler Township? Does he have the pictures of the double wedding in Aberdeen, or Theodore Lincoln’s discharge papers? The papers should give the dates he left for Europe and came back.
+- From Ted: was the 1966 barn fire at 3153 or at the Butler Township farm? Does he have anything about his father’s Feed Grains Council? Did Orie buy any farms besides the one in Butler Township? Does he have the pictures of the double wedding in Aberdeen, the original of the [photograph printed in 1995](records/1995-finnarn-anniversary.jpg) and where it was taken, or Theodore Lincoln’s discharge papers? The papers should give the dates he left for Europe and came back.
 
 ## Copies to save
 

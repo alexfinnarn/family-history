@@ -149,6 +149,21 @@ Names her parents as Theodore L. and Jeannie (Kelman) Finnarn, and her sister Na
 
 Born Mar 30, 1954. Died Feb 2, 2000. Seen through AncientFaces. Janis’s obituary supports it.
 
+### [“Finnarn Taxi Sold to Richard Lorton,” April 10, 1952](https://www.newspapers.com/image/651415979/)
+
+`taxi-sold-1952` · Greenville Daily Advocate, April 10, 1952, p. 1.
+
+Ted Finnarn sold the business on April 9, with seven taxis and the radio equipment. He and his family expected to leave on May 2 for three months in Scotland with his wife’s parents.
+
+**Saved:** [The front-page story](records/1952-finnarn-taxi-sold.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The front-page story](records/1952-finnarn-taxi-sold.jpg)
+
+</details>
+
 ### [93rd Bomb Group sortie reports, July 2 to 19, 1943](https://hardwickskies.com/records/3696bfeb-7b58-4907-8809-d9d593ed1a3b?page=30)
 
 `sorties-93bg-1943` · Air Force Historical Research Agency, IRIS 81307, 329th Squadron, Lt. Freese’s crew, scan pages 30, 90, 194, 288 and 538.
@@ -968,11 +983,47 @@ Died Jan 30, 2010. Residence: Greenville, OH. Published in Dayton Daily News, Fe
 
 Ancestry APID `1,7545::22287129`
 
-### Helen Kelman Post's obituary, 2005
+### [Helen Kelman Post’s obituary, 2005](https://www.newspapers.com/image/688510297/)
 
-`obit-helen-post-2005` · Washington Times / Legacy.com, December 2005.
+`obit-helen-post-2005` · Kansas City Star, December 2, 2005, p. 65, and Washington Times / Legacy.com, December 2005.
 
-Jeannie’s sister, who died Nov 22, 2005. Names Jeannie and her children in Greenville.
+Jeannie’s sister, who died November 22, 2005. Born in Aberdeen on January 16, 1920, “(McDonald Clan),” to Isabella and James Kelman. The Kansas City paper says she was a registered nurse in London from 1940 to 1944 and met Stanley E. Post there, then worked as a private duty nurse in Kansas and Missouri for over 50 years. The other version names Jeannie and her children in Greenville.
+
+### [“Finnarn’s celebrate,” May 7, 1995](https://www.newspapers.com/image/853928266/)
+
+`finnarn-anniversary-1995` · The Early Bird, Arcanum, Ohio, May 7, 1995, p. 10.
+
+The Rev. John Symington married Jeannie and Theodore, and Helen and her soldier, on May 12, 1945 at the North Presbyterian Church, Church of Scotland, in Aberdeen. It says the sisters were nurses in England and met their husbands there. The caption doesn’t say when or where the photograph was taken.
+
+**Saved:** [Theodore and Jeannie in a wartime photograph, printed for their 50th anniversary. Three pictures joined, leaving out the end of the notice.](records/1995-finnarn-anniversary.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Theodore and Jeannie in a wartime photograph, printed for their 50th anniversary. Three pictures joined, leaving out the end of the notice.](records/1995-finnarn-anniversary.jpg)
+
+</details>
+
+### [Jeannie Finnarn’s citizenship index card, July 23, 1951](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9C7-Z983-R)
+
+`naturalization-jeannie-1951` · Ohio, Southern District Naturalization Index, FamilySearch, image 5,068 of 6,606.
+
+The card has only her name, petition number 19123, volume 84, and the date. We haven’t seen the petition itself.
+
+### [Jeannie’s trip to Scotland, August 23, 1963](https://www.newspapers.com/image/652424537/)
+
+`scotland-trip-1963` · Greenville Daily Advocate, August 23, 1963, p. 2.
+
+Jeannie and her daughter Nancy were back from six weeks in Scotland and England. They visited her mother, Mrs. Isabella Kelman, in Aberdeen, and other relatives, going by ship and coming back by jet.
+
+**Saved:** [The notice of her trip](records/1963-finnarn-scotland-trip.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The notice of her trip](records/1963-finnarn-scotland-trip.jpg)
+
+</details>
 
 ### [The Queen Mary, Timeline, Stats & Fun Facts](https://www.queenmary.com/timeline-stats--fun-facts.htm)
 
@@ -1042,7 +1093,7 @@ James Kelman, the father of Mrs. Theodore Finnarn of 211 South Broadway, died in
 
 `court-bankson-hiller-1853` · Darke County, Ohio, Court of Common Pleas, Civil & Chancery Records, volume 8 (1852–1853), pages 532–536, FamilySearch film 8139974, images 806–808.
 
-Recites the indenture of December 25, 1833. The Greenville Township trustees bound Abraham, “a poor boy,” to Murphy for 18 years, 4 months and 5 days, until he turned 21. On November 5, 1852, a justice of the peace heard four witnesses for Abraham, Margaret Murphy among them, and awarded him $60.12. The estate appealed, and in August 1853 a jury awarded him $58.75.
+Recites the indenture of December 25, 1833. The Greenville Township trustees bound Abraham, “a poor boy,” to Murphy for 18 years, 4 months and 5 days, until he turned 21. On November 5, 1852, a justice of the peace heard four witnesses for Abraham, Margaret Murphy among them, and awarded him $60.12. The estate appealed, and at the August term of 1853 a jury awarded him $58.75. This book dates the verdict August 30. The court’s minute book puts it on September 2.
 
 [Pages 534–535](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YNSH) · [Page 536](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-YFYG)
 
@@ -1112,11 +1163,127 @@ Martin Brady, 40, farmer, with Sarah J., 27, Margret J., 5, Brazill, 3, and Sara
 
 </details>
 
-### [Cemetery index, Abraham W. Bankson](https://www.familysearch.org/ark:/61903/1:1:QVVB-13QK)
+### [Gravestone of Abraham W. Bankson](https://www.findagrave.com/memorial/30314122/abraham-w-bankson)
 
-`grave-abraham-bankson` · Find a Grave index at FamilySearch, Sharpeye Cemetery, Darke County, Ohio.
+`grave-abraham-bankson` · Sharpeye Cemetery, Darke County, Ohio. Photograph by a volunteer, 2008, on Find a Grave, memorial 30314122.
 
-Index only; the stone has not been seen. May 30, 1831 to September 28, 1859.
+Read from the photograph. He died in September 1859, aged 28 years, 4 months and some days. The worn day looks more like 26 than 28, which is what the volunteer read. The index’s birth date, May 30, 1831, doesn’t fit the age on the stone. That age puts his birth between April 27 and May 6, 1831, and the court record’s count puts it at April 30.
+
+[The index entry at FamilySearch](https://www.familysearch.org/ark:/61903/1:1:QVVB-13QK)
+
+### [Gravestone of Margaret J. Bankson](https://www.findagrave.com/memorial/30314194/margaret-j-bankson)
+
+`grave-margaret-bankson` · Sharpeye Cemetery, Darke County, Ohio. Photograph by a volunteer, 2008, on Find a Grave, memorial 30314194.
+
+Read from the photograph: “Margaret J., Dau. of A.W. & S.A. Bankson,” died February 16, 186–. The last figure of the year could be a 4 or an 8, and her age in years is worn away.
+
+### [Common Pleas minute book, Bankson v. Hiller, September 2, 1853](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-F99B-S)
+
+`minutes-bankson-hiller-1853` · Darke County, Ohio, Court of Common Pleas minutes, page 423, FamilySearch film 8139972, image 251 of 784.
+
+The page is headed “August term A.D. 1853, Friday, 4th day, Sept 2d.” It gives the parties, the twelve jurors, the $58.75 and the judgment, and leaves the costs blank. It has no testimony. The clerk’s fuller copy of the case dates the verdict August 30, which was the day the term opened.
+
+### [Letters waiting at the Greenville post office, August 14, 1851](https://www.newspapers.com/image/652921302/)
+
+`letters-greenville-1851` · Greenville Journal, August 14, 1851, p. 3.
+
+The list doesn’t say who wrote to him.
+
+**Saved:** [“Bankson Abram” is in the first column](records/1851-greenville-journal-letters.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![“Bankson Abram” is in the first column](records/1851-greenville-journal-letters.jpg)
+
+</details>
+
+### [Letters waiting at the Greenville post office, July 1, 1855](https://www.newspapers.com/image/652926392/)
+
+`letters-greenville-1855` · Greenville Journal, July 4, 1855, p. 3.
+
+Margaret Murphey has the same name as the widow who spoke for Abraham in 1852, and James Nolder the same name as one of the jurors of 1853. The list doesn’t say who the letters were from.
+
+**Saved:** [“Bankson Abram” is near the end of the B’s. “Murphey Margaret” and “Nolder James” are in the second column. Two pictures joined.](records/1855-greenville-journal-letters.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![“Bankson Abram” is near the end of the B’s. “Murphey Margaret” and “Nolder James” are in the second column. Two pictures joined.](records/1855-greenville-journal-letters.jpg)
+
+</details>
+
+### [Administrator’s notice, estate of Abraham W. Bankson, January 4, 1860](https://www.newspapers.com/image/653142193/)
+
+`notice-bankson-estate-1860` · Darke County Democrat, January 4, 1860, p. 2.
+
+Gives Abraham’s middle initial, W., as his gravestone does.
+
+**Saved:** [James M. Brady’s notice as administrator](records/1860-bankson-administrator.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![James M. Brady’s notice as administrator](records/1860-bankson-administrator.jpg)
+
+</details>
+
+### [Obituary of Sarah Ann Brady, October 25, 1893](https://www.newspapers.com/image/654391900/)
+
+`obit-sarah-brady-1893` · Greenville Democrat, October 25, 1893, p. 3.
+
+Born Hendrickson in Darke County, December 13, 1833. She married Abraham Bankson on November 9, 1852 and had three children with him, two of whom died before her, and two more with J. M. Brady. She died at home in Coletown on October 19, 1893. Both papers give her age as 69, but the dates make it 59. This one leaves her one son, though Barzilia Bankson and Newton Brady were both still living in 1929.
+
+[The Advocate’s version, October 26](https://www.newspapers.com/image/653969312/)
+
+**Saved:** [Sarah Ann Brady’s obituary. Two pictures joined.](records/1893-brady-obituary.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Sarah Ann Brady’s obituary. Two pictures joined.](records/1893-brady-obituary.jpg)
+
+</details>
+
+### [Obituary of Barzilia Bankson, November 11, 1929](https://www.newspapers.com/image/651124552/)
+
+`obit-barzilia-bankson-1929` · Greenville Daily Advocate, November 11, 1929, p. 6.
+
+Says he was one of three children, born near Weimer’s Mill in Greenville Township, and 18 months old when his father died. The dates make him two and a half, and his death certificate says Washington Township. It names seven living children, Roy among them, and a half-brother, Newton Brady. He was buried in Manuel Cemetery.
+
+**Saved:** [The obituary of “Brazilla Hendrickson Bankson,” which runs on into a second column. Four pictures joined.](records/1929-bankson-obituary.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![The obituary of “Brazilla Hendrickson Bankson,” which runs on into a second column. Four pictures joined.](records/1929-bankson-obituary.jpg)
+
+</details>
+
+### [1850 U.S. Census, Jane McCon household](https://archive.org/details/populationschedu0674unix/page/n77/mode/1up)
+
+`census-1850-mccon` · Greenville Township, Darke County, Ohio, M432 roll 674, page 557, dwelling 64, family 66.
+
+Jane McCon, 67, born in New Jersey, with Mary Ann Bankton, 17, born in Ohio. Mary Ann may have been Abraham’s sister. Benjamin Wills, 16, whom she married the next year, was four houses on. The schedule gives no relationships.
+
+[The same page at FamilySearch](https://www.familysearch.org/ark:/61903/3:1:S3HT-63K9-XS5)
+
+**Saved:** [Mary Ann “Bankton” is on line 3, and Benjamin Wills on line 15](records/1850-census-mccon.jpg)
+
+<details>
+<summary>See it here</summary>
+
+![Mary Ann “Bankton” is on line 3, and Benjamin Wills on line 15](records/1850-census-mccon.jpg)
+
+</details>
+
+### [Marriage of Benjamin Wills and Mary Ann Bankson, Dec 21, 1851](https://www.familysearch.org/ark:/61903/3:1:9392-S53Q-W3)
+
+`marriage-wills-bankson-1851` · Darke County, Ohio, marriage records, pages 270–271, entry 208.
+
+A. R. Doty, justice of the peace, married them. FamilySearch indexes him as Mills. It doesn’t name her parents.
+
+[The county’s typed index](https://www.familysearch.org/ark:/61903/3:1:3QHK-Q3RK-B8D)
 
 ### [Marriage of B. H. Bankson and Penina E. Harris, Oct 5, 1882](https://www.familysearch.org/ark:/61903/3:1:S3HY-DYQ1-6S)
 
@@ -1215,7 +1382,7 @@ Born March 23, 1857 in Washington Township. Names father Abraham Bankson, born i
 
 `census-1930-bankson` · Brown Township, Darke County, Ohio, T626 roll 1788, ED 19-10, sheet 3A, household 63, lines 30–36.
 
-Boyce, age five, and Juanita, age ten, are listed as son and daughter in Roy and Blanche E. Bankson's household. Roy was a farmer. Roy and Blanche reported ages 22 and 20, respectively, at first marriage. Roy is marked as a World War veteran. Both of Blanche's parents are listed as born in Ohio.
+Boyce, age five, Doyle, age eight, and Juanita, age ten, are listed as children in Roy and Blanche E. Bankson's household. Roy was a farmer. Roy and Blanche reported ages 22 and 20, respectively, at first marriage. Roy is marked as a World War veteran. Both of Blanche's parents are listed as born in Ohio.
 
 Ancestry APID `1,6224::73050704`
 

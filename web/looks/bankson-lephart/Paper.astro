@@ -31,6 +31,7 @@ const fit = `--tall: ${height(false) + drawn}; --tall-phone: ${height(true) + dr
         <div class="clipping">{crops.map(crop => <Excerpt name={crop} />)}</div>
       </>
     ) : crops.map(crop => <Excerpt name={crop} />)}
+    {name === 'trial' && <Excerpt name="letters-1851" />}
     {(name === 'bound' || name === 'trial') && <Court part={name} />}
     {(name === 'farms' || name === 'township') && <Land near={name === 'farms'} />}
     {name === 'film' && <Film />}
@@ -73,6 +74,39 @@ const fit = `--tall: ${height(false) + drawn}; --tall-phone: ${height(true) + dr
     }
     .paper[data-name='century'] :global(figure:nth-child(2)) {
       grid-area: 1 / 1 / span 2;
+    }
+  }
+  /* The list of letters is a strip over the tailor's shop. */
+  .paper[data-name='trial'] :global(figure:has(> .excerpt)) {
+    width: min(100%, 24rem);
+    margin-inline: auto;
+    text-align: center;
+  }
+  /* On a phone on its side, the list goes over the engraving, beside the clerk's words. */
+  @media (width < 60rem) and (height < 30rem) {
+    .paper[data-name='trial'] .fit {
+      grid-template: auto auto 1fr / 1fr 1fr;
+      gap: 0.5rem 1.5rem;
+    }
+    .paper[data-name='trial'] :global(figure:has(> .excerpt)) {
+      position: relative;
+      z-index: 1; /* The other figure's empty corner is over it. */
+      grid-area: 1 / 1;
+    }
+    /* The court record shares the page's rows, so its engraving starts under the list. */
+    .paper[data-name='trial'] :global(figure:has(> blockquote)) {
+      grid-area: 1 / 1 / span 3 / span 2;
+      grid-template: subgrid / subgrid;
+      container-type: normal;
+    }
+    .paper[data-name='trial'] :global(figure:has(> blockquote) > .plate) {
+      grid-area: 2 / 1 / span 2;
+    }
+    .paper[data-name='trial'] :global(figure:has(> blockquote) > blockquote) {
+      grid-area: 1 / 2 / span 2;
+    }
+    .paper[data-name='trial'] :global(figure:has(> blockquote) > figcaption) {
+      grid-area: 3 / 2;
     }
   }
   /* A portrait stands in the middle of the page. */
