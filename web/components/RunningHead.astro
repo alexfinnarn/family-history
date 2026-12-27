@@ -50,4 +50,10 @@ const { years } = Astro.props;
       grid-area: 2 / 1;
     }
   }
+  /* The smallest phones, where the title would run up against the button. */
+  @container (width < 20rem) {
+    p {
+      font-size: 0.9rem;
+    }
+  }
 </style>

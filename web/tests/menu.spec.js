@@ -76,7 +76,8 @@ test('the button never touches the title beside it, or the pictures', async ({ p
       const button = box('.menu-open');
       return { title: button.left - box('.running-head a').right, stage: innerWidth >= 960 ? box('#stage').left - button.right : 0 };
     });
-    expect(gaps.title, `${width} wide`).toBeGreaterThan(4);
+    // Text is a few pixels wider on some machines, so leave some to spare.
+    expect(gaps.title, `${width} wide`).toBeGreaterThan(12);
     expect(gaps.stage, `${width} wide`).toBeGreaterThanOrEqual(0);
   }
 });
