@@ -574,5 +574,22 @@
     "false": [],
     "held_back": [],
     "critical": []
+  },
+  {
+    "run": "muse-wonder-1",
+    "model": "muse-wonder",
+    "guide": false,
+    "scores": {
+      "A": "1110",
+      "B": "1111",
+      "C": "1110",
+      "D": "1111",
+      "E": "1111",
+      "F": "0111",
+      "G": "1111"
+    },
+    "false": [],
+    "held_back": [],
+    "critical": []
   }
 ]
