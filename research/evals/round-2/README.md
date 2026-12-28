@@ -2,7 +2,7 @@
 
 Three things changed after the [pilot](../README.md). Every answer is saved, so anyone can check the grading. False statements are counted apart from omissions. Two new cases, F and G, have the plain answer yes, so an assistant that hedges everything can't score well.
 
-Each model ran three times with the packet alone and three times after reading the starter kit's research skill and first record guide. See [the results](results.md), [the cases](cases.md), [the rubric](rubric.md), [the grades](judgments.json) and [the answers](answers).
+Each Claude and Gemini model ran three times with the packet alone and three times after reading the starter kit's research skill and first record guide. See [the results](results.md), [the cases](cases.md), [the rubric](rubric.md), [the grades](judgments.json) and [the answers](answers).
 
 ## Try another model
 
