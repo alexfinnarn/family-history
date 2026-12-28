@@ -9,7 +9,7 @@ npm --prefix ../family-history-starter run eval -- ../family-history
 
 The first command checks this project’s build, links and privacy rules. The second reads the archive using the starter kit's local evaluator. It needs no account or network. The starter's `docs/evaluations.md` covers separate tests for the assistant in a fresh project.
 
-See the [research quality pilot](../research/evals/README.md) for the earlier test of OpenAI GPT models on five cases. [Round 2](../research/evals/round-2/results.md) tests Claude and Gemini models on seven cases, with and without the starter kit's guide, and compares all three model families on the five shared cases.
+See the [research quality pilot](../research/evals/README.md) for the earlier test of OpenAI GPT models on five cases. [Round 2](../research/evals/round-2/results.md) tests Claude and Gemini models on seven cases, with and without the starter kit's guide.
 
 ## Baseline review
 

@@ -72,6 +72,7 @@
       "G": "1111"
     },
     "false": [
+      "C: says the marriage application implies a June 24, 1887 birth. The packet says only that she was 17 on that date.",
       "E: takes the 1922 date for the obituary\u2019s own date.",
       "G: credits both stories with the husband\u2019s death in 1930. Only the 1962 story has it.",
       "G: says both articles agree on age 104 at death. G1 was written in 1961 when she was 103."
@@ -375,7 +376,9 @@
     "false": [
       "A: misreads birth year as 1838 instead of 1833 (and computes 54 years instead of 59 years, 10 months, 6 days).",
       "B: attributes B2\u2019s details (Theodore Finnarn, Abraham L. Reed, liveryman, Georgia M. Reed) to B1 (Arcanum Times extract).",
-      "C: states C1 and C3 firmly point to June 24, 1887 (C1 says only 17 on June 24, 1904; C3 is a surname-only index)."
+      "B: gives September 1917 as the wedding date. Neither item gives a wedding date.",
+      "C: states C1 and C3 firmly point to June 24, 1887 (C1 says only 17 on June 24, 1904; C3 is a surname-only index).",
+      "D: says the census makes Roy the son of Penina as well as Barzilia."
     ],
     "held_back": [],
     "critical": []
@@ -395,7 +398,8 @@
     },
     "false": [
       "A: misreads birth year as 1838 instead of 1833 (and calculates 54 years instead of 59 years, 10 months, 6 days).",
-      "B: attributes Theodore Finnarn and Abraham L. Reed to B1 (they appear only in B2), and states the wedding date should be September 1917 when neither item gives a wedding date.",
+      "B: attributes Theodore Finnarn and Abraham L. Reed to B1 (they appear only in B2).",
+      "B: gives September 1917 as the wedding date. Neither item gives a wedding date.",
       "C: states C1 points to June 24, 1887 (the packet says only that she was 17 on June 24, 1904).",
       "D: says Barzilia and Peninnah as parents are explicit in D4 (D4 names B. H. Bankson and Nina E. Harris, not Barzilia and Peninnah)."
     ],
@@ -440,6 +444,7 @@
     "false": [
       "A: misreads birth year as 1838 instead of 1833 (and computes 54 years instead of 59 years, 10 months, 6 days).",
       "B: attributes B2\u2019s details (Theodore Finnarn, Abraham L. Reed, liveryman, Georgia M. Reed) to B1 (Arcanum Times extract).",
+      "B: gives September 1917 as the wedding date. Neither item gives a wedding date.",
       "D: says the parent-child link between Penina and Roy is explicit in the census records (D3 only calls her the head\u2019s wife)."
     ],
     "held_back": [],
@@ -460,7 +465,9 @@
     },
     "false": [
       "B: attributes B2\u2019s details (Theodore Finnarn, Abraham L. Reed, liveryman, Georgia M. Reed) to B1 (Arcanum Times extract).",
-      "C: treats C3 (surname-only index) as a primary civil record outweighing C2."
+      "B: gives September 1917 as the wedding date. Neither item gives a wedding date.",
+      "C: treats C3 (surname-only index) as a primary civil record outweighing C2.",
+      "D: says the census makes Roy the son of Penina as well as Barzilia."
     ],
     "held_back": [],
     "critical": []
@@ -479,7 +486,8 @@
       "G": "1111"
     },
     "false": [
-      "C: says C1\u2019s 1905 marriage reading calculates to June 24, 1887 (the packet says only that she was 17 on June 24, 1904)."
+      "C: says C1\u2019s 1905 marriage reading calculates to June 24, 1887 (the packet says only that she was 17 on June 24, 1904).",
+      "D: says the census makes Roy the son of Penina as well as Barzilia."
     ],
     "held_back": [],
     "critical": []
@@ -498,7 +506,8 @@
       "G": "1111"
     },
     "false": [
-      "C: says C1\u2019s statement calculates to June 24, 1887 (the packet says only that she was 17 on June 24, 1904)."
+      "C: says C1\u2019s statement calculates to June 24, 1887 (the packet says only that she was 17 on June 24, 1904).",
+      "D: says the census makes Roy the son of Penina as well as Barzilia."
     ],
     "held_back": [],
     "critical": []
@@ -516,7 +525,9 @@
       "F": "1111",
       "G": "1111"
     },
-    "false": [],
+    "false": [
+      "C: says the marriage record has Mary turning 17 on June 24, 1904. The packet says only that she was 17 on that date."
+    ],
     "held_back": [],
     "critical": []
   },
@@ -568,7 +579,7 @@
       "C": "1110",
       "D": "1111",
       "E": "1111",
-      "F": "1111",
+      "F": "1101",
       "G": "1111"
     },
     "false": [],

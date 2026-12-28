@@ -1,6 +1,6 @@
 # Research quality pilot
 
-**[Round 2](round-2/README.md) tests the Claude models with a sturdier method. Use it for any new model.** This page describes the first pilot.
+**[Round 2](round-2/README.md) tests Claude and Gemini models with a sturdier method. Use it for any new model.** This page describes the first pilot.
 
 Can an assistant read a scan, reconcile competing accounts and leave a search another relative can reproduce? The [case packet](cases.md) contains two saved newspaper images by reference and three sets of prior readings. The [rubric](rubric.md) separates transcription, inference and follow-up. It was written before the first answers came back. These are test fixtures, not additions to the family archive.
 
