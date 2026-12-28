@@ -79,6 +79,11 @@ Work highest-leverage records first—one marriage application or death certific
 - It has British papers too. Check which years it holds for the town before searching, on its [list of papers](https://www.newspapers.com/papers/).
 - Decide what you’re looking for, and stop when the passage has enough to stand on. Log what you didn’t find.
 
+### Before you write what a source says
+
+- **Find the words.** Before saying a source states something, find the words in that source that say it. Credit only the source that has them, even when another one agrees with the rest. A census that gives relationships gives them to the head of the household and to nobody else. An age on a certain date allows two birth years, unless the record says that date was the birthday.
+- **Ask for a record so that someone else can find it.** When a relative or a library has to look, give them the place, year, collection and full reference. Add other ways the name might be spelled, and the chance that a child was entered without a name. List what to compare, such as the exact date, ages, birthplaces, parents and spouse. Say what to do if the page won’t open or doesn’t match.
+
 ### Before you cite a clipping
 
 1. Open the page image, not the machine-read text, and read the words around the ones you want.

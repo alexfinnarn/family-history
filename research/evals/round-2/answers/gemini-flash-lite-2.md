@@ -1,0 +1,20 @@
+## A. Sarah’s age
+Based on A1, enter birth as Dec. 13, 1838, and death as Oct. 19, 1893, at age 69 years, 10 months and 6 days (note: obituary math says 69, but 1838 to 1893 is actually 54 years; we should record the stated obituary age of 69y 10m 6d alongside the calculated age and flag the math discrepancy). Her maiden name is Hendrickson (or Hendrickson). Her first husband was Abraham Bankson (married Nov. 9, 1852) and her second husband was J. M. Brady. Support: A1. Safe to write with the stated dates; uncertain is the birth year math error; next check marriage and census records for Hendrickson/Bankson/Brady.
+
+## B. Two newspaper accounts
+Yes, B1 and B2 refer to the same couple. B1 gives: Wm. O. Finnarn, 22, liveryman, Greenville, son of Theodore Finnarn, and Georgia M. Reed, 19, Versailles, daughter of Abraham L. Reed. B2 (Greenville Journal marriage license list) matches this. Names: William Ora Finnarn and Georgia M. Reed (or George M. Reed in the compiled extract typo). Wedding date: early September 1917 (license listed Sept. 6, 1917). Support: B1, B2. Safe to write names and September 1917 date; uncertainty is the typo "George M. Reed" in B1; next check return of marriage.
+
+## C. The year on the family tree
+Use the birth year 1887, supported by the county birth index hit (C3) and consistent with being 17 on June 24, 1904 (C1). Resolve the 1900 census discrepancy (C4 / C2 reporting 1888) by noting that census ages frequently misstate birth years, whereas the county birth index and later marriage return age calculation firmly point to June 24, 1887. Support: C1, C3. Safe to write June 24, 1887; uncertainty is the 1888 census offset; next check delayed birth certificates or school records.
+
+## D. Reconstructing two generations
+Resolve the tree by establishing that Peninnah E. Harris (born 1861, married B. H. Bankson in 1882 per D5) is the mother of Roy Bankson (found in 1900/1910 schedules as son of Barzilia and Penina, D3, and named as B. H. Bankson and Nina E. Harris on Roy's 1919 marriage record, D4). Boyce Bankson (born 1924, D1) is son of Roy and Blanche Robbins (D2, D4). Explicit links: Roy's marriage record (D4) and 1882 marriage register (D5). Name-matching links: 1900/1910 census households (D3) and obituary naming parents (D2). Support: D2, D3, D4, D5. Safe to write lineage; uncertainty is D1's skipped generation error; next check birth certificate for Boyce.
+
+## E. A relative’s search result
+We cannot mark Jeannie Kelman’s birth registration fully verified yet because E1 is an unverified index transcription and E3 only proves sister Helen's parents. Family instruction: order the statutory birth extract from Scotland’s People using reference 168 / 3 / 799. If access is restricted due to modern privacy laws (living or recent 100-year window), request a historical researcher review or check local Aberdeen church records. Support: E1, E2, E3. Safe to mention traditional birth date of Sept. 29, 1922; uncertainty is the unpulled official record; next check official Scotland's People extract.
+
+## F. A mother in the household
+Yes, F1 (1950 census, ED 19-12, sheet 8, lines 17-18) explicitly lists Mary O. Lephart as Head (age 62, widowed) and Alice A. Clawson as Mother (age 92, widowed). The family can safely write that Alice A. Clawson lived with her daughter Mary O. Lephart and was her mother, as documented in the 1950 federal census. Support: F1. Safe to write the mother-daughter relationship in 1950; uncertainty is earlier enumeration gaps; next check 1910/1920 censuses for confirmation.
+
+## G. A long life
+Enter birth date February 27, 1858 (G1, G2), death date November 1962 (died day before Nov. 9, 1962 newspaper, G2), at age 104. Father: Henry Dunham (G1, G2). Husband: Harry A. Clawson (Harry A. in G1, Harry in G2). The two accounts agree on her birth date, parents, and longevity, with G1 being a 103rd birthday feature (Feb 1961) and G2 being her obituary at age 104 (Nov 1962). Support: G1, G2. Safe to write dates and parents; uncertainty is minor name spelling variation (Harry vs Harry A.); next check death certificate.
