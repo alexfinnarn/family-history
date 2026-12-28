@@ -132,6 +132,8 @@ test('how we found it is linked from the front and from help, and its records op
   await expect(page).toHaveURL('/how-we-found-it/');
   await page.goto('/');
   await page.getByRole('link', { name: 'How we found it' }).click();
+  // Wait for the page to load, or the click below can come before the viewer's script is ready.
+  await page.waitForURL('/how-we-found-it/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('How we found it');
   await page.getByRole('link', { name: 'See the whole page: Greenville Township, Darke County, August 1850' }).click();
   await expect(page.locator('#viewer')).toBeVisible();
@@ -155,7 +157,8 @@ test('the names page has all eight, sorts them by kind, and its records open', a
   const ledeLinks = await page.locator('header .lede a').evaluateAll(all => all.map(a => a.getAttribute('href')));
   expect(ledeLinks).toEqual(['/names/#finnarn', '/names/#kelman', '/names/#bankson', '/names/#lephart']);
   await page.getByRole('link', { name: 'What our names mean' }).click();
-  await expect(page).toHaveURL('/names/');
+  // This also waits for the page to load, so the viewer's script is ready for the click below.
+  await page.waitForURL('/names/');
   for (const href of ledeLinks) await expect(page.locator(`#${href.split('#')[1]}`)).toHaveCount(1);
   const names = ['Finnarn', 'Reed', 'Kelman', 'MacDonald', 'Bankson', 'Robbins', 'Lephart', 'Clawson'];
   await expect(page.locator('h3')).toHaveText(names);
