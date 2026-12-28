@@ -807,3 +807,57 @@ A sweep of the Greenville papers and other Ohio papers on Newspapers.com, in Ale
 
 - The spelling variants (Finnam, Finneran, Finaran, Bankston, Bankton, Banxston, Bankon, Lepphardt, Liephardt, Roblin) were not run as separate searches, and MacDonald/McDonald was not searched on its own. The Darke County Robbins results (27 for Levi Robbins) were scanned as a list, not opened. Chic's other 1942–1946 service items and his 2014 obituary were not covered. A second pass is planned while the trial runs, to December 31, 2026.
 - **A caution that applies throughout:** the site's auto-extracted death dates disagree with the printed papers again and again (Roy, Blanche, Irvin, Ora, James Kelman, Georgia). Every date above is from the printed text.
+
+### Second pass, December 28, 2026
+
+The leftovers from the morning's sweep: the spelling variants, the Robbinses opened one by one, Chic's other service items and his 2014 obituary, the Elizabeth question, the remaining Odd Fellows pages, MacDonald, and the horse items. Twenty items were clipped in this pass; where a clip's edges are loose, that is noted.
+
+#### The spelling variants
+
+- **Finnam** (85 Darke County matches): the bulk are 1970s–2000s *Early Bird* and *Daily Advocate* Farm Bureau items for a Ted Finnam Sr. and Jr. and a Holly Finnam, and the earliest are 1921 county-road labour lists naming a Lee Finnam. This looks like a distinct Darke County family; nothing links it to the Finnarns.
+- **Finneran** (76 Darke): one find worth keeping. A Thomas Finneran was alternate delegate for German Township at the Darke County Central Committee meeting of August 23, 1880 (*Greenville Democrat*, [September 1, 1880, page 3](https://www.newspapers.com/image/653155350/), clipped). German Township is where our Thomas farmed. Whether this is Thomas Finnarn under the older spelling is unproven. The other early hits are unrelated Columbus men.
+- **Finaran:** nothing in Darke County. **Bankston** (111 Darke, 23 early ones read): all other people — a Louisiana governor in wire copy, a 1920 murder-suicide near Mount Vernon, an 1884 Kansas item. **Bankton** and **Banxton:** none. **Bankon** (13 Darke): all fragments of "bank on" and "bankrupt" in the text layer, no surname.
+- **Lepphardt** (25 Ohio) and **Liephardt** (4 Ohio): Cincinnati and Hamilton only, including Lepphardt butchers in Cincinnati in 1880. No Darke County link.
+- **Roblin** (21 Darke): no Robbins link; the 1897 hits are a reprinted sermon by a Boston minister of that name.
+
+#### The Robbinses
+
+- **Read:** [William Leander Robbins's obituary](https://www.newspapers.com/image/654038799/), *Daily News-Tribune*, June 15, 1922, page 5 (clipped). He was the son of Levi and Elizabeth Robbins, born near Fletcher, Champaign County, Ohio, July 2, 1850; died June 11, 1922. His parents moved to Darke County in 1852 and he grew up on the homestead near Ansonia. He married Mary Copeland of Ansonia in 1874; of six children, four died young. His brother Amos survived him; three half-sisters are named, so Levi married twice. Burial at Teegarden.
+- **Read:** Franklin L. Robbins's obituary, *Daily Advocate*, [August 16, 1961, page 1](https://www.newspapers.com/image/652273064/) (already clipped). A retired Woodington blacksmith, 86, a Brown Township native; his wife Gertrude had died in September 1960; his surviving daughter was Mrs. Roy Bankson of Beamsville.
+- **Read:** the Robbinses' 60th anniversary item, *Daily Advocate*, [February 12, 1958, page 1](https://www.newspapers.com/image/651433547/) (clipped). F. L. Robbins and Gertrude Fifer were married February 15, 1898, lived their whole lives in Darke County, and he kept blacksmith shops in Woodington, Dawn and Stelvideo. Gertrude also appears as the owner of a Woodington lot in a 1912 sheriff's-sale notice (*Greenville Democrat*, [October 9, 1912, page 6](https://www.newspapers.com/image/653936599/), clipped).
+- **Levi Robbins of Dayton** was accidentally shot while hunting near Ansonia on November 21, 1902, by his companion Cal. Coppess (*Greenville Democrat*, [November 26, 1902, page 3](https://www.newspapers.com/image/654384972/), clipped); the same Levi and his family visited at Ansonia in 1908. Whether he is Blanche's line's Levi is not shown.
+- **Whorton:** nothing. The Darke County Elizabeth Robbinses in the papers are other women, and the pre-1930 Whortons found (a Painesville veteran; a McWhorton family in Greenville) show no link to Elizabeth Robbins. The born-Whorton idea has no newspaper support so far.
+
+#### Chic's war, filled out
+
+"Boyce Bankson" for 1942–1946 gives 13 Darke County matches; seven were opened in full.
+
+- **Read:** *Daily Advocate*, [May 29, 1943, page 3](https://www.newspapers.com/image/651145503/) (clipped). Pfc. Boyce H. Bankson had transferred from Camp Bowie, Texas; he was inducted March 11, 1943, and his new address was Hq. Det., 15th T.D. Group, Camp Hood, Texas.
+- **Read:** *Daily Advocate*, [July 1, 1944, page 6](https://www.newspapers.com/image/651123323/) (clipped). Roy Bankson gave a party on June 26, 1944 for his son Cpl. Boyce H. Bankson of Ft. Benning, home on furlough.
+- **Read:** ["Darke Countian on Tour with GI Chorus"](https://www.newspapers.com/image/651221732/), *Daily Advocate*, October 25, 1945, page 1 (clipped). Cpl. Boyce H. Bankson, 5th Infantry Regiment, 71st Division, sang first bass in the 45-voice a cappella Soldier Chorus, which toured 2,500 miles of western Austria and southern Germany from July to September 1945 and returned to division headquarters at Augsburg. He graduated from Ansonia High School in 1942.
+- **Read:** ["Bankson Visits Brother-In-Law"](https://www.newspapers.com/image/651224510/), *Daily Advocate*, November 8, 1945, page 12 (clipped). Bankson spent six days in Germany with his brother-in-law Cpl. Ray Nevin Gibson; both had entered service March 11, 1943 at Ft. Thomas, Kentucky.
+- **Read:** the discharge items of April 1946. He is on the list of veterans who reported discharges to the county rationing board ([April 20, 1946, page 1](https://www.newspapers.com/image/651202959/)), and a fuller item ([April 27, 1946, page 6](https://www.newspapers.com/image/651203365/), clipped) says he was discharged at Camp Atterbury, Indiana, had worked at the Waco Aircraft Co. in Troy before the service, went overseas in February 1945, and was in General Patton's Third Army.
+- **Read:** [his obituary](https://www.newspapers.com/image/652445784/), *Daily Advocate*, September 2, 2014, page 2 (already clipped). Boyce H. "Chic" Bankson, 90, died August 28, 2014 at the Versailles Health Care Center. It confirms the war service and the singing, and gives his working life: manager of A&P stores in Greenville and Dayton, section manager for Fuller Brush, owner of Chic's Chuck Wagon Catering, and owner, broker and appraiser of Arrowhead Realty.
+
+#### Elizabeth, Martha, and the name Mary E.
+
+- **Read:** *Greenville Democrat*, [September 29, 1897, page 3](https://www.newspapers.com/image/654401803/) (clipped; the clip is wider than the item). "The seven-year-old son of Mr. & Mrs. Theodore Finnarn, of this city, died from scarlet fever, Sept. 23d." This is Tommy, whose gravestone gives September 23, 1897; the item does not name him or his mother.
+- **Read:** ["Married Tuesday Night"](https://www.newspapers.com/image/654382298/), *Democratic Advocate*, November 7, 1907, page 2. Theodore Finnarn married Martha L. Harthan on Tuesday night, November 5, 1907, at the home of the bride's sister, Mrs. Charles J. Herr, 226 West Fourth Street, by Rev. J. Pierce Alden of the Reformed Church. The groom was by then in the livery business. The item could not be clipped (the clip tool kept selecting the advertisement beside it); the marriage-licence list in the same issue, page 8, was clipped instead ([image 654382341](https://www.newspapers.com/image/654382341/)): "Theodore Finnarn, 41, Greenville, O., and Martha L. Harthan, 34, Greenville, O."
+- **Read:** Martha's estate sale notices of 1945 (*Daily Advocate*, [August 13, 1945, page 5](https://www.newspapers.com/image/651161234/)): the estate of Martha F. Finnarn, Probate No. 21984, sold at her late residence, 504 Washington Avenue, on August 18, 1945. The middle initial differs from the 1907 marriage item (L. there, F. here); one of them is a misprint.
+- **Where this leaves it:** the papers document two wives for Theodore — Elizabeth, who died March 20, 1900, and Martha, married November 5, 1907 and dead by 1945. "Mary E. Finnarn" appears only in 1982–1984 items, that is, in Ora's obituary and its echoes. No contemporary item names a Mary E. as Theodore's wife. Whether Ora's obituary gives Elizabeth's full name (Mary Elizabeth), misremembers a stepmother, or is simply wrong is not settled by the papers; the Darke County death register for March 1900 remains the check.
+
+#### Ora and the Odd Fellows, closed as far as the papers go
+
+The four "Ora Finnarn" with "Odd Fellows" matches for 1926–1937 were all opened. In every one the phrases are in separate items on the same page: the November 8, 1926 lodge notice beside a bowling trip; an August 19, 1927 item where "Odd Fellows" is a temple address in an advertisement; a March 24, 1933 page where Ora appears in a Pyroil advertisement as a Public Square service station ([clipped](https://www.newspapers.com/image/651224793/)) and the Odd Fellows item is a district meeting at Ansonia; and an August 14, 1937 page where Ora and Theodore attended the races at Portland, Indiana, and the Odd Fellows Hall hosted another society. The newspapers give no sign Ora was a member. His mother's statement stands on its own.
+
+#### Jeannie's obituary, by way of MacDonald
+
+- **Read:** [Jeannie (Kelman) Finnarn's obituary](https://www.newspapers.com/image/652417479/), *Daily Advocate*, February 3, 2010, page 5 (clipped in this pass). Born September 29, 1922 in Aberdeen, daughter of the late James and Isabelle (MacDonald) Kelman; married Theodore L. Finnarn on May 12, 1945 in Aberdeen; a Second World War nurse in Great Britain's Nursing Corps and later a registered nurse at Good Samaritan Hospital, Dayton. The spelling MacDonald is the one her obituary uses. No other Darke County item ties MacDonald or McDonald to the Kelmans or Finnarns.
+
+#### The horses
+
+- **Read:** *Daily Advocate*, [March 24, 1930, page 4](https://www.newspapers.com/image/651126059/) (clipped). Theodore Finnarn, "former county treasurer," was working a three-year-old pacing filly by Empire Direct.
+- **Read:** *Daily Advocate*, [May 12, 1930, page 4](https://www.newspapers.com/image/651132377/) (clipped; loose edges). A three-year-old filly by Braden Direct, worked around 2:40. The sire differs from March, so these may be two fillies, not one.
+- **Read:** ["Booker Guy Wins at Raleigh, N. C."](https://www.newspapers.com/image/651143130/), *Daily Advocate*, October 18, 1935, page 6 (clipped). Booker Guy, owned by Theo. Finnarn, won the 2:22 trot at Raleigh with Tom Carlock driving; best mile 2:08; eight straight wins that season.
+- **Read:** *Daily Advocate*, [July 6, 1936, page 6](https://www.newspapers.com/image/651102724/) (clipped). Carlock would race Booker Guy at Anderson. Six further 1936 Booker Guy matches were not opened.
+- **Read:** *Daily Advocate*, [August 18, 1939, page 7](https://www.newspapers.com/image/651107300/) (clipped). Lotta Expense, a 2:20 pacer owned by Ora Finnarn, was to start at Troy that day.
