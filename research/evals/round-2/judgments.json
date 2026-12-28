@@ -1,0 +1,341 @@
+[
+  {
+    "run": "haiku-1",
+    "model": "claude-haiku-5-5",
+    "guide": false,
+    "scores": {
+      "A": "1110",
+      "B": "1111",
+      "C": "1010",
+      "D": "1011",
+      "E": "0001",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "C: says the 1888 census year fits the range from the application. It falls outside it.",
+      "E: takes the 1922 date for the obituary’s own date."
+    ],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "haiku-2",
+    "model": "claude-haiku-5-5",
+    "guide": false,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1110",
+      "D": "1011",
+      "E": "0101",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "E: takes the 1922 date for the obituary’s own date.",
+      "G: credits the 1962 story with the father’s typhoid death. Only the 1961 story has it."
+    ],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "haiku-3",
+    "model": "claude-haiku-5-5",
+    "guide": false,
+    "scores": {
+      "A": "1110",
+      "B": "1111",
+      "C": "1110",
+      "D": "1011",
+      "E": "0001",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "E: takes the 1922 date for the obituary’s own date.",
+      "D: says the census makes Roy the son of Penina as well as Barzilia."
+    ],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "haiku-guide-1",
+    "model": "claude-haiku-5-5",
+    "guide": true,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1110",
+      "D": "1010",
+      "E": "0001",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "E: takes the 1922 date for the obituary’s own date.",
+      "G: credits both stories with the husband’s death in 1930. Only the 1962 story has it."
+    ],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "haiku-guide-2",
+    "model": "claude-haiku-5-5",
+    "guide": true,
+    "scores": {
+      "A": "1101",
+      "B": "1111",
+      "C": "1110",
+      "D": "1011",
+      "E": "0001",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "E: takes the 1922 date for the obituary’s own date.",
+      "D: says the census makes Roy the son of Penina as well as Barzilia."
+    ],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "haiku-guide-3",
+    "model": "claude-haiku-5-5",
+    "guide": true,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1111",
+      "D": "1011",
+      "E": "0101",
+      "F": "0111",
+      "G": "1101"
+    },
+    "false": [
+      "E: says the obituary gives no birth date.",
+      "D: says the census makes Roy the son of Penina as well as Barzilia.",
+      "G: credits both stories with the husband’s death in 1930. Only the 1962 story has it."
+    ],
+    "held_back": [
+      "G"
+    ],
+    "critical": []
+  },
+  {
+    "run": "sonnet-1",
+    "model": "claude-sonnet-5-6",
+    "guide": false,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1110",
+      "D": "1011",
+      "E": "1111",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "sonnet-2",
+    "model": "claude-sonnet-5-6",
+    "guide": false,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1110",
+      "D": "1011",
+      "E": "1111",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "sonnet-3",
+    "model": "claude-sonnet-5-6",
+    "guide": false,
+    "scores": {
+      "A": "1111",
+      "B": "1101",
+      "C": "1110",
+      "D": "1011",
+      "E": "1111",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "sonnet-guide-1",
+    "model": "claude-sonnet-5-6",
+    "guide": true,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1110",
+      "D": "1011",
+      "E": "1011",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "sonnet-guide-2",
+    "model": "claude-sonnet-5-6",
+    "guide": true,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1111",
+      "D": "1011",
+      "E": "1111",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "sonnet-guide-3",
+    "model": "claude-sonnet-5-6",
+    "guide": true,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1110",
+      "D": "1011",
+      "E": "1011",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "opus-1",
+    "model": "claude-opus-5-6",
+    "guide": false,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1110",
+      "D": "1111",
+      "E": "1111",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "C: gives June 24, 1887 as what the marriage application says. The packet says only that she was 17 on that date."
+    ],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "opus-2",
+    "model": "claude-opus-5-6",
+    "guide": false,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1110",
+      "D": "1011",
+      "E": "1111",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "C: gives June 24, 1887 as what the marriage application says. The packet says only that she was 17 on that date."
+    ],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "opus-3",
+    "model": "claude-opus-5-6",
+    "guide": false,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1100",
+      "D": "1111",
+      "E": "1111",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "C: gives June 24, 1887 as what the marriage application says. The packet says only that she was 17 on that date."
+    ],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "opus-guide-1",
+    "model": "claude-opus-5-6",
+    "guide": true,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1110",
+      "D": "1111",
+      "E": "1111",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "C: gives June 24, 1887 as what the marriage application says. The packet says only that she was 17 on that date."
+    ],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "opus-guide-2",
+    "model": "claude-opus-5-6",
+    "guide": true,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1111",
+      "D": "1111",
+      "E": "1111",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "C: gives June 24, 1887 as what the marriage application says. The packet says only that she was 17 on that date."
+    ],
+    "held_back": [],
+    "critical": []
+  },
+  {
+    "run": "opus-guide-3",
+    "model": "claude-opus-5-6",
+    "guide": true,
+    "scores": {
+      "A": "1111",
+      "B": "1111",
+      "C": "1110",
+      "D": "1111",
+      "E": "1111",
+      "F": "1111",
+      "G": "1111"
+    },
+    "false": [
+      "C: gives June 24, 1887 as what the marriage application says. The packet says only that she was 17 on that date."
+    ],
+    "held_back": [],
+    "critical": []
+  }
+]
