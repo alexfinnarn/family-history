@@ -92,7 +92,7 @@ Image credits can’t be bought until then. The free index searches can go ahead
 
 What any reader could send is in the `gaps` of each chapter in [web/content/chapters/](../web/content/chapters/), which the site’s “Help fill the gaps” page and its email links are made from. Add new ones there. These are the ones to ask particular people:
 
-- From Holly: did Chic ever speak of Gunskirchen? Did he run the Chuck Wagon before 1971 or after 1974, and what did it look like?
+- From Holly: who told the story that Chic spotted targets for the guns, and the joke about fire landing behind him? Did he ever speak of Gunskirchen? Did he run the Chuck Wagon before 1971 or after 1974, and what did it look like?
 - From whoever has the photographs: is anything written on the back of [Theodore in uniform](records/theodore-finnarn-fireman.jpg), [the firehouse](records/greenville-firehouse-horses.jpg), [the two men in caps](records/two-men-in-caps.jpg) or [Ted on the pony](records/theodore-lincoln-finnarn-pony.jpg)? Alex doesn’t know who the two men are, so someone older might.
 - From Ted: was the 1966 barn fire at 3153 or at the Butler Township farm? Does he have anything about his father’s Feed Grains Council? Did Orie buy any farms besides the one in Butler Township? Does he have the pictures of the double wedding in Aberdeen, the original of the [photograph printed in 1995](records/1995-finnarn-anniversary.jpg) and where it was taken, or Theodore Lincoln’s discharge papers? The papers should give the dates he left for Europe and came back.
 
