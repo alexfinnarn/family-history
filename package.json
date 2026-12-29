@@ -29,6 +29,6 @@
     "openseadragon": "^6.1.1",
     "pagefind": "^1.6.0",
     "sharp": "^0.35.6",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   }
 }
