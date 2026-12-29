@@ -105,7 +105,7 @@
     },
     {
       "id": "knee", "chapter": "thomas", "year": "1863", "title": "Thomas marries Elizabeth Knee", "family": "knee",
-      "text": "Elizabeth's family came from Pennsylvania by way of Germantown, Ohio, and settled on a farm in German Township. She has two children from an earlier marriage and land of her own. Theodore is born on the farm in 1866.",
+      "text": "Elizabeth's family came from Pennsylvania by way of Germantown, Ohio, and settled on a farm in German Township. She has two children from an earlier marriage and land of her own. Theodore is born on a farm there in 1866.",
       "events": ["knee-pennsylvania", "knee-germantown", "knee-german-township", "thomas-elizabeth-married", "theodore-born"],
       "legs": [["pennsylvania", "germantown", "knee"], ["germantown", "german-township", "knee"], ["darke-county", "german-township", "finnarn"]],
       "items": [

@@ -753,3 +753,23 @@ Alex’s brother Thom sent us the [Wikipedia article on Elphin](https://en.wikip
 - **Couldn’t read:** a [Finnerin/Finneran thread](https://irelandxo.com/ireland/roscommon/roscommon/message-board/finnerinfinneran) on IrelandXO’s Roscommon message board, which came back empty, and two threads on the Leitrim-Roscommon board, which are gone.
 - **Added to the site:** a paragraph on [the names page](../web/pages/names.astro), with the sources `elphin-place-name` and `woulfe-irish-surnames`.
 - **What would help:** Thomas’s baptism in the Elphin registers, already in [next.md](next.md), would show how a priest there wrote the name.
+
+## Checking 24 facts against their sources, December 28, 2026
+
+We drew six facts per line at random from the record and published events that cite at least one source with a saved file. Readers who hadn’t seen our notes compared each one with the scans, and we checked what they flagged. They couldn’t play the recordings and didn’t go online.
+
+- **Result:** nothing was contradicted. The saved files back 8 facts fully and 13 partly, and 3 couldn’t be checked from them.
+
+| Line | Fully | Partly | Couldn’t check |
+|---|---|---|---|
+| Finnarn | 1 | 5 | 0 |
+| Kelman | 4 | 1 | 1 |
+| Bankson | 1 | 3 | 2 |
+| Lephart | 2 | 4 | 0 |
+
+- **Corrected reading:** the [1914 sketch](records/1914-darke-county-p524.jpg) has Theodore born “on a farm in German township,” not on the family’s farm. Fixed in `theodore-born`, [the story](story.md), the chapter about Thomas and the story map.
+- **Relabeled:** `bankson-1916-directory` is published, not a record, like our other facts that rest only on a directory.
+- **Sources added** for things the notes already said: `jeannie-war-bride`, `ora-taxi`, `boyce-mary-bankson-1950`, `chic-letter-home` and `mary-evelyn-contest`.
+- **No source:** nothing we have mentions Chic spotting targets for the guns, including his obituary. The note on `chic-spotter` now says so, and [next.md](next.md) has the question for the family.
+- **Left alone:** `margaret-bankson-stone` was flagged for giving 1864 when the stone could say 1868. It is already marked approximate, and its note gives both readings.
+- **Main claim not in a saved file:** `jeannie-ohio`, `margaret-bankson-stone` and `chic-mary-evelyn-married`. We read those pages online. A count of facts with a saved source is higher than the number that can be checked without going online.
