@@ -13,6 +13,8 @@
   - `events.json` — every documented event and its confidence label, on the site or not.
   - `leads.json` — unproven claims and known tree errors. These stay out of the website.
 - `records/` — the scans, clippings and photographs. Each one belongs to a source.
+- `transcripts/` — the words of the long court records and family recordings.
+- `evals/` — tests of how well AI models handle our records, with their results, and a [review of the archive](../research/evals/archive-review.md).
 - `log.md` — what has been checked and what it showed.
 - `next.md` — everything still to look up or save.
 - `sources.md` — the readable list of sources. Generated, so edit `sources.json` instead.
@@ -41,6 +43,7 @@ Python 3 and Node 22.23.4 or newer. Run `npm install` once.
 | Build the finished pages into `dist/web/` | `npm run web:build` |
 | Check types | `npm run web:check` |
 | Run the browser tests | `npm run test:e2e` |
+| Count what has a source, with the starter kit beside this folder | `npm --prefix ../family-history-starter run eval -- ../family-history` |
 
 `npm run check` rebuilds the archive, `research/sources.md` and the story map's data, then runs the privacy, link and JavaScript checks. Commit the regenerated files along with your edit. The preview is at http://localhost:4321 (add `-- --port 4330` if that's taken). The browser tests need `npx playwright install chromium` once.
 
@@ -112,6 +115,7 @@ The map follows the same events as the chapters, in order of year. `web/story-ma
 
 - `.github/workflows/archive-check.yml` — runs `check_repo.py`, and fails if a generated file is out of date.
 - `.github/workflows/e2e.yml` — type checks and browser tests on desktop and mobile. It can be run by hand for one `project` or test title.
+- `.github/workflows/pages.yml` — builds and publishes the site on each push to `main`.
 
 ## Privacy
 
