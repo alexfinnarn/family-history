@@ -13,6 +13,7 @@ Project workflows live in `.agents/skills/` (`.claude/skills` symlinks there):
 
 - `research/archive/` — canonical JSON (`people.json`, `places.json`, `sources.json`, `events.json`, `leads.json`).
 - `research/records/` — saved scans, clippings, and photographs. Each must be listed in the `files` of a source.
+- `research/transcripts/` — the words of long records and recordings. `research/evals/` — tests of AI models and their results, which never go in `docs/`.
 - `research/log.md` — what was checked and found. `research/next.md` — the only list of open research tasks.
 - `research/sources.md` — generated from `sources.json`; never edit it by hand. `research/story.md` — narrative prose.
 - `research/build/` — archive build, source list, GEDCOM reader, and repo checks.
